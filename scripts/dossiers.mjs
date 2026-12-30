@@ -250,6 +250,17 @@ const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,eva
     assert(ligneCatherine().includes('class="catherine">15</li>'));
     assert(medaillesWendel().includes('43 noms sur 66'));
     assert(pompiersSchwarzenholz().includes(e(S.SHZMAN.url)));
+    for(const k of ['celina','mercy'])assert(article.includes('href="#heritage-'+k+'"')&&article.includes('id="heritage-'+k+'"'));
+    const communs=dossiersCommuns1898();
+    assert.equal(communs.total,23);
+    assert.deepEqual(communs.lignes.map(l=>l.second),[1,9,7,13,16,18,3,2,4,5,22]);
+    assert.deepEqual(communs.lignes.filter(l=>l.second===l.rang).map(l=>l.nom),['Camus']);
+    assert(article.includes(images.celinaCamus)&&article.includes(images.charlesBarbier));
+    const m1936=colonneMercy();
+    assert.equal(m1936.split('<li ').length-1,54);
+    assert.equal(m1936.split('class="mc-v').length-1,13);
+    assert.equal(m1936.split('mc-marie')[0].split('<li ').length-1,46);
+    assert(m1936.includes('cinq enfants à 32 femmes, six à 12 et sept à 10'));
     const maldenBook=dossiers.originesleydinger.sections;
     const pompiers=pompiersSchwarzenholz();
     assert.equal(pompiers.split('<li ').length-1,29);
@@ -328,6 +339,9 @@ for(const [alias,keys] of Object.entries({
   jeanpierre1685:['WYP2','WYP4'],marraineweyer:['WYP8','WYP9','WYP10'],deuxoswalt:['WYP15','WYP14'],
   bansjoeuf:['JTR15','JTR16'],emilejoeuf:['JTR17','JTR18','JTR19'],charlesdonnelay:['DNE1','DNE7','DNE2'],
   pauloucharles:['DNE4','DNE5','CIN1977','CIN1982','CIN2022','DNE6'],
+  mariemercy:['MRC1','MRC2'],margueritemercy:['CIN1984'],josephduss:['DIE41'],deuxseptiemes:['GRM23','GRM24'],
+  jeannefriche:['JRF13'],deuxfoyersjeanne:['JRF14','JRF15'],embermenil:['MNC13'],augustinejustine:['MNC16'],
+  enfantsbarbier:['MNC19','MNC20'],troisprenomsbarbier:['VS80'],deuxdecrets:['BCN3','BCN4'],moncourt1871:['BCN1','BCN2'],vandeleville:['BCN14'],troismariecamus:['BCN18'],
   pereswussler:['MWU1','MWU2'],deuxannamaria:['MWU3'],dixseptans:['HSF10','WHK68'],onclejakob:['MWU1','BLB37'],
   lignequinze:['MLD32','MLD41','MLD42'],frontierescure:['MLD32','MLD1','MLD15'],ethelparker:['MLD11','MLD36'],deuxusines:['MLD23','MLD35'],
   portelance:['SHZMAN','SWG30035'],nocesrollar:['KBT155','KBT405'],dixjoursweis:['SWG8848','SWG19491'],palmareswendel:['EMV39','EMV3'],

@@ -543,7 +543,8 @@ birth_refs[119].append('MNC2')
 death_refs[451]=['JRF2','JRF12']
 marriage_refs[225]=['JRF1','JRF2']
 marriage_refs[59].append('MNC2')
-marriage_refs[935].append('MNC1')
+marriage_refs[935].extend(['MNC1','MNC11'])
+marriage_refs.setdefault(112,[]).append('JRF16')
 birth_refs[50]=['SM1858','SM18821']
 birth_refs[51]=['SM18821','SM1405']
 death_refs[50]=['SM1858','SM1405','MV3']
@@ -1351,12 +1352,40 @@ relative_birth_refs.update({
 })
 relative_death_refs.update({974265:['MLD11'],974512:['SWG30035','SHZF'],
     974513:['SWG30036'],974514:['SWG30033']})
+relative_birth_refs.update({
+    965479:['CJC1','GHC45','FTD3'],965480:['GHC45_36','MRC3'],965481:['CIN1984'],
+    974233:['JRF2','JRF13'],974252:['MNC5','MNC6','MNC12','MNC13'],
+    974520:['BCN2','BCN4','MNC19'],974537:['BCN3','BCN14'],974538:['BCN17'],974539:['BCN16','BCN18'],974528:['MNC20','VS80']
+})
+relative_death_refs.update({965479:['GHC45'],965481:['CIN1984'],974233:['JRF2','JRF12'],974528:['VS80']})
 relative_birth_refs[965758]=['JTR4']
 relative_birth_refs[969358]=['BAW4','BAW17']
 for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     refs=sources.split()
     person(i,g,s,sex,private=(960025<=i<=960038 or i>=960075 and i!=960160 and not 960443<=i<=960456 and not 960460<=i<=960477 and not 960480<=i<=960526 and not 965081<=i<=965595 and not 965609<=i<=965678 and not 965710<=i<=965761 and not 969300<=i<=969689 and not 969700<=i<=969751 and not 965812<=i<=965948 and not 971500<=i<=971683
-            and i not in (960319,967051,967052,974015,974016,974281,974407,974450,974451,974452,974464,974466,974471,974473,974475,974517) and not 970118<=i<=970162 and not birth) and not death)
+            and i not in (960319,967051,967052,974015,974016,974281,974407,974450,974451,974452,974464,974466,974471,974473,974475,974517,974519,974529,974530,974542,974543,974544,974545,974546) and not 970118<=i<=970162 and not birth) and not death)
+    if i==974520:
+        event('RESI','28 FEB 1896','Vandeléville (Meurthe-et-Moselle)',['BCN1','BCN2','BCN7','BCN10'])
+        text_line(2,'NOTE','Admission à domicile pour cinq ans. Lecture probable de la commune, Vaudeléville dans le répertoire.')
+        event('NATU','4 SEP 1898',refs=['BCN4','BCN6','BCN9'])
+    if i==974537:
+        raw('1 EVEN')
+        raw('2 TYPE Réintégration dans la nationalité française')
+        raw('2 DATE 4 SEP 1898')
+        cite(['BCN3','BCN5','BCN8'],2)
+    if i in (974520,974537):
+        event('RESI','4 SEP 1898','Bar-le-Duc',['BCN3' if i==974537 else 'BCN4'])
+    if i in (974537,974539,974540,974541,974542):
+        day,code={974537:('28 JUL 1869','BCN14'),974539:('8 MAR 1836','BCN16'),
+                  974540:('9 JUN 1862','BCN14'),974541:('21 FEB 1864','BCN14'),974542:('12 MAR 1866','BCN15')}[i]
+        event('BAPM',day,'Vandeléville (Meurthe-et-Moselle)',[code])
+    if i==965479:
+        raw('1 EVEN')
+        raw('2 TYPE Médaille de bronze de la Famille française, attribution probable')
+        raw('2 DATE BEF 15 FEB 1936')
+        text_line(2,'PLAC',place('Haraucourt-sur-Seille'))
+        text_line(2,'NOTE','Une seule annonce reprise par deux journaux. Six enfants. L’identification de Marie à Marie-Clémentine reste à vérifier.')
+        cite(['MRC1','MRC2'],2)
     if i==965808:
         raw('1 EVEN')
         raw('2 TYPE Médaille de bronze de la Famille française')
@@ -1914,7 +1943,7 @@ for f,dad,mum,when,where,ref in parentes.unions:
     if f==960474:text_line(1,'NOTE','Date et lieu à vérifier. Le 6 février à Daxlanden selon Badische Heimat, le 6 août à Flaxlanden selon la notice alsacienne.')
     if f==960472:text_line(1,'NOTE','Le père est identifié par son métier et son hameau. Les deux actes de 1667 ne nomment pas la mère. Rien ne permet de déduire une autre union.')
     if f==964308:event('MARR',location=parentes.SEE,refs=ref.split())
-    if f in (974366,974367,974368,974370):
+    if f in (974366,974367,974368,974370,974379,974380,974381):
         event('MARR',refs=ref.split())
         text_line(2,'NOTE','Union proposée à vérifier dans le registre. Jour et lieu non établis.')
     if f==974369:text_line(1,'NOTE','Enfants attribués au premier mariage de Jean Jules, mère à rechercher.')
@@ -2481,7 +2510,9 @@ assert '1 BIRT' not in records['@I974407@']
 assert '2 DATE FROM 1 APR 1914 TO 31 MAR 1922' in records['@I974285@']
 assert '2 DATE APR 1959' in records['@I965758@']
 assert '2 DATE 25 APR 1959' not in records['@I965758@']
-for key,count in [(225,12),(935,10),(59,4),(974333,9)]:
+assert '1 NATU' in records['@I974520@'] and '1 NATU' not in records['@I974537@']
+assert '1 BIRT' not in records['@I974542@'] and '1 BAPM' in records['@I974542@']
+for key,count in [(225,12),(935,10),(59,5),(974333,9),(974379,9),(974380,5),(974381,1)]:
     rows=[s for s in records[f'@F{key}@'] if s.startswith('1 CHIL ')]
     assert len(rows)==len(set(rows))==count,(key,rows)
 assert {'2 DATE 12 FEB 1754','2 SOUR @SJRF1@'} <= set(records['@F225@'])

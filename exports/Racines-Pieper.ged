@@ -45293,6 +45293,13 @@
 2 GIVN Marie-Clémentine
 2 SURN CROUVOISIER
 1 SEX F
+1 EVEN
+2 TYPE Médaille de bronze de la Famille française, attribution probable
+2 DATE BEF 15 FEB 1936
+2 PLAC Haraucourt-sur-Seille
+2 NOTE Une seule annonce reprise par deux journaux. Six enfants. L’identification de Marie à Marie-Clémentine reste à vérifier.
+2 SOUR @SMRC1@
+2 SOUR @SMRC2@
 1 BIRT
 2 DATE 11 APR 1875
 2 PLAC Donnelay
@@ -45302,15 +45309,19 @@
 1 DEAT
 2 DATE 24 OCT 1961
 2 PLAC Vic-sur-Seille
-2 SOUR @SCJC1@
 2 SOUR @SGHC45@
-2 SOUR @SFTD3@
 1 FAMC @F28@
 2 STAT challenged
 1 FAMS @F964148@
+1 NOTE Probablement la Marie Crouvoisier de Haraucourt-sur-Seille, veuve de Louis Mercy, citée en février 1936 pour la médaille de bronze de la Famille française. Six enfants selon les deux journaux. Le prénom Clémentine ne figure pas dan
+2 CONC s le palmarès.
 1 SOUR @SCJC1@
 1 SOUR @SGHC45@
 1 SOUR @SFTD3@
+1 SOUR @SMRC1@
+1 SOUR @SMRC2@
+1 SOUR @SMRC3@
+1 SOUR @SMRC5@
 0 @I965480@ INDI
 1 NAME Louis /MERCY/
 2 GIVN Louis
@@ -45319,31 +45330,37 @@
 1 BIRT
 2 DATE 25 MAR 1876
 2 PLAC Haraucourt-sur-Seille
-2 SOUR @SGHC45@
 2 SOUR @SGHC45_36@
+2 SOUR @SMRC3@
 1 FAMS @F964148@
+1 NOTE Probablement le Louis Mercy dont la veuve est citée en février 1936 à Haraucourt. Son décès reste à retrouver.
 1 SOUR @SGHC45@
 1 SOUR @SGHC45_36@
+1 SOUR @SMRC1@
+1 SOUR @SMRC2@
+1 SOUR @SMRC3@
 0 @I965481@ INDI
 1 NAME Marguerite /MERCY/
 2 GIVN Marguerite
 2 SURN MERCY
 1 SEX F
 1 BIRT
-2 DATE 8 DEC 1903
+2 DATE 6 DEC 1903
 2 PLAC Haraucourt-sur-Seille
-2 SOUR @SGHC45@
-2 SOUR @SGHC45_37@
+2 SOUR @SCIN1984@
 1 DEAT
 2 DATE 22 JUN 1984
-2 PLAC Vic-sur-Seille
-2 SOUR @SGHC45@
-2 SOUR @SGHC45_37@
+2 PLAC Château-Salins
+2 SOUR @SCIN1984@
 1 FAMC @F964148@
 2 STAT challenged
-1 NOTE Le relevé lui attribue pour époux Paul, dit Léon, Clasquin.
+1 NOTE Le fichier Insee donne le 6 décembre et Château-Salins, décès n° 35. L’arbre donne le 8 décembre et Vic-sur-Seille. Le nom, le village de naissance et le jour du décès concordent. Vérifier la filiation et le mariage proposé a
+2 CONC vec Paul dit Léon Clasquin.
 1 SOUR @SGHC45@
 1 SOUR @SGHC45_37@
+1 SOUR @SCIN1984@
+1 SOUR @SMRC4@
+1 SOUR @SMRC6@
 0 @I965482@ INDI
 1 NAME Eugénie /CROUVOISIER/
 2 GIVN Eugénie
@@ -85507,6 +85524,489 @@
 1 NOTE De Hatley selon la notice de John. Ne pas la confondre avec leur fille Ethel. Ni le lieu ni la date du mariage ne sont établis.
 1 SOUR @SMLD11@
 1 SOUR @SMLD39@
+0 @I974518@ INDI
+1 NAME Marie Virginie /GUÉPRATTE/
+2 GIVN Marie Virginie
+2 SURN GUÉPRATTE
+1 SEX F
+1 BIRT
+2 DATE 1848
+2 PLAC Meurthe-et-Moselle
+2 SOUR @SMNC16@
+2 SOUR @SMNC17@
+2 SOUR @SMNC2@
+1 FAMC @F59@
+2 STAT challenged
+1 NOTE Absente du foyer 604. Naissance et baptême indexés sous les deux parents. Chercher à Vaucourt.
+1 SOUR @SMNC16@
+1 SOUR @SMNC17@
+1 SOUR @SMNC2@
+0 @I974519@ INDI
+1 NAME Jean Joseph /BARBIER/
+2 GIVN Jean Joseph
+2 SURN BARBIER
+1 SEX M
+1 FAMS @F974379@
+1 NOTE Époux de Marie Joséphine Guépratte selon le foyer 604 et le relevé de mariage. Les enfants sont à vérifier à Moncourt.
+1 SOUR @SMNC2@
+1 SOUR @SMNC18@
+1 SOUR @SMNC19@
+1 SOUR @SMNC20@
+0 @I974529@ INDI
+1 NAME Jean Claude /HURON/
+2 GIVN Jean Claude
+2 SURN HURON
+1 SEX M
+1 FAMS @F974380@
+1 NOTE Premier époux de Jeanne Friche selon le foyer 588 de Juvrecourt, avec renvoi au foyer 802.
+1 SOUR @SJRF2@
+1 SOUR @SJRF14@
+1 SOUR @SJRF17@
+0 @I974530@ INDI
+1 NAME Christophe /BENEDIC/
+2 GIVN Christophe
+2 SURN BENEDIC
+1 SEX M
+1 FAMS @F974381@
+1 NOTE Second époux de Jeanne Friche selon le foyer 588, avec renvoi au foyer 124. Une fille Anne est indexée pour ce couple en 1803.
+1 SOUR @SJRF2@
+1 SOUR @SJRF15@
+0 @I974531@ INDI
+1 NAME François /HURON/
+2 GIVN François
+2 SURN HURON
+1 SEX M
+1 BIRT
+2 DATE 1784
+2 PLAC Moselle
+2 SOUR @SJRF14@
+2 SOUR @SJRF2@
+1 FAMC @F974380@
+2 STAT challenged
+1 NOTE Naissance et mention dans un relevé de décès sous les mêmes parents. Une seule fiche en attendant les actes.
+1 SOUR @SJRF14@
+1 SOUR @SJRF2@
+0 @I974532@ INDI
+1 NAME Jean Louis /HURON/
+2 GIVN Jean Louis
+2 SURN HURON
+1 SEX M
+1 BIRT
+2 DATE 1786
+2 SOUR @SJRF14@
+2 SOUR @SJRF2@
+1 FAMC @F974380@
+2 STAT challenged
+1 NOTE Année tirée du relevé de son mariage en Meurthe-et-Moselle, origine à vérifier.
+1 SOUR @SJRF14@
+1 SOUR @SJRF2@
+0 @I974533@ INDI
+1 NAME Joseph /HURON/
+2 GIVN Joseph
+2 SURN HURON
+1 SEX M
+1 BIRT
+2 DATE 1788
+2 PLAC Moselle
+2 SOUR @SJRF14@
+2 SOUR @SJRF2@
+1 FAMC @F974380@
+2 STAT challenged
+1 NOTE Naissance indexée avec les noms de Jean Claude Huron et Jeanne Friche.
+1 SOUR @SJRF14@
+1 SOUR @SJRF2@
+0 @I974534@ INDI
+1 NAME Barbe /HURON/
+2 GIVN Barbe
+2 SURN HURON
+1 SEX F
+1 BIRT
+2 DATE 1790
+2 PLAC Meurthe-et-Moselle
+2 SOUR @SJRF14@
+2 SOUR @SJRF2@
+1 FAMC @F974380@
+2 STAT challenged
+1 NOTE Naissance indexée en Meurthe-et-Moselle. La commune reste à établir.
+1 SOUR @SJRF14@
+1 SOUR @SJRF2@
+0 @I974535@ INDI
+1 NAME Fille sans prénom /HURON/
+2 GIVN Fille sans prénom
+2 SURN HURON
+1 SEX F
+1 BIRT
+2 DATE 1791
+2 PLAC Moselle
+2 SOUR @SJRF14@
+2 SOUR @SJRF2@
+1 DEAT
+2 DATE 1791
+2 PLAC Moselle
+2 SOUR @SJRF14@
+2 SOUR @SJRF2@
+1 FAMC @F974380@
+2 STAT challenged
+1 NOTE Le relevé signale une enfant mort-née sous les noms de Jean Claude Huron et Jeanne Friche.
+1 SOUR @SJRF14@
+1 SOUR @SJRF2@
+0 @I974536@ INDI
+1 NAME Anne /BENEDIC/
+2 GIVN Anne
+2 SURN BENEDIC
+1 SEX F
+1 BIRT
+2 DATE 1803
+2 PLAC Moselle
+2 SOUR @SJRF15@
+2 SOUR @SJRF2@
+1 FAMC @F974381@
+2 STAT challenged
+1 NOTE Naissance proposée par le relevé au nom de Christophe Benedic et Jeanne Friche. Vérifier l’acte du second mariage de Jeanne.
+1 SOUR @SJRF15@
+1 SOUR @SJRF2@
+0 @I974537@ INDI
+1 NAME Marie Célina /CAMUS/
+2 GIVN Marie Célina
+2 SURN CAMUS
+1 SEX F
+1 EVEN
+2 TYPE Réintégration dans la nationalité française
+2 DATE 4 SEP 1898
+2 SOUR @SBCN3@
+2 SOUR @SBCN5@
+2 SOUR @SBCN8@
+1 RESI
+2 DATE 4 SEP 1898
+2 PLAC Bar-le-Duc
+2 SOUR @SBCN3@
+1 BAPM
+2 DATE 28 JUL 1869
+2 PLAC Vandeléville, Meurthe-et-Moselle, France
+2 SOUR @SBCN14@
+1 BIRT
+2 DATE 28 JUL 1869
+2 PLAC Vandeléville, Meurthe-et-Moselle, France
+2 SOUR @SBCN3@
+2 SOUR @SBCN14@
+1 FAMC @F974383@
+2 STAT challenged
+1 FAMS @F974382@
+1 NOTE Réintégrée dans la nationalité française le 4 septembre 1898 à la même date que la naturalisation de son mari. Le relevé du baptême à Vandeléville recoupe les prénoms et la date du décret. L’inventaire écrit Vaudeléville
+2 CONC .
+1 SOUR @SBCN3@
+1 SOUR @SBCN5@
+1 SOUR @SBCN8@
+1 SOUR @SBCN10@
+1 SOUR @SBCN14@
+1 SOUR @SMNC22@
+1 SOUR @SMNC21@
+1 SOUR @SMNC26@
+1 SOUR @SBCN13@
+0 @I974520@ INDI
+1 NAME Charles Mansuy /BARBIER/
+2 GIVN Charles Mansuy
+2 SURN BARBIER
+1 SEX M
+1 RESI
+2 DATE 28 FEB 1896
+2 PLAC Vandeléville, Meurthe-et-Moselle, France
+2 SOUR @SBCN1@
+2 SOUR @SBCN2@
+2 SOUR @SBCN7@
+2 SOUR @SBCN10@
+2 NOTE Admission à domicile pour cinq ans. Lecture probable de la commune, Vaudeléville dans le répertoire.
+1 NATU
+2 DATE 4 SEP 1898
+2 SOUR @SBCN4@
+2 SOUR @SBCN6@
+2 SOUR @SBCN9@
+1 RESI
+2 DATE 4 SEP 1898
+2 PLAC Bar-le-Duc
+2 SOUR @SBCN4@
+1 BIRT
+2 DATE 26 FEB 1871
+2 PLAC Moncourt
+2 SOUR @SBCN2@
+2 SOUR @SBCN4@
+2 SOUR @SMNC19@
+1 OCCU Mécanicien
+2 SOUR @SMNC19@
+2 SOUR @SMNC25@
+2 SOUR @SMNC21@
+2 SOUR @SMNC22@
+2 SOUR @SMNC23@
+2 SOUR @SMNC26@
+2 SOUR @SBCN1@
+2 SOUR @SBCN2@
+2 SOUR @SBCN4@
+2 SOUR @SBCN6@
+2 SOUR @SBCN7@
+2 SOUR @SBCN9@
+2 SOUR @SBCN13@
+1 FAMC @F974379@
+2 STAT challenged
+1 FAMS @F974382@
+1 NOTE Mécanicien, admis à domicile en 1896, naturalisé le jour où Marie Célina Camus est réintégrée en 1898. Les deux décrets le font naître à Moncourt le 26 février 1871. Le relevé du mariage suggère 1872. Vérifier les parent
+2 CONC s sur l’acte de Bar-le-Duc.
+1 SOUR @SMNC19@
+1 SOUR @SMNC25@
+1 SOUR @SMNC21@
+1 SOUR @SMNC22@
+1 SOUR @SMNC23@
+1 SOUR @SMNC26@
+1 SOUR @SBCN1@
+1 SOUR @SBCN2@
+1 SOUR @SBCN4@
+1 SOUR @SBCN6@
+1 SOUR @SBCN7@
+1 SOUR @SBCN9@
+1 SOUR @SBCN13@
+0 @I974521@ INDI
+1 NAME Edmond Joseph /BARBIER/
+2 GIVN Edmond Joseph
+2 SURN BARBIER
+1 SEX M
+1 BIRT
+2 DATE 1872
+2 PLAC Moselle
+2 SOUR @SMNC19@
+2 SOUR @SMNC25@
+1 FAMC @F974379@
+2 STAT challenged
+1 NOTE Naissance indexée en Moselle sous les noms de Jean Joseph Barbier et Marie Joséphine Guépratte. Chercher le registre de Moncourt.
+1 SOUR @SMNC19@
+1 SOUR @SMNC25@
+0 @I974522@ INDI
+1 NAME Marie Aline Justine /BARBIER/
+2 GIVN Marie Aline Justine
+2 SURN BARBIER
+1 SEX F
+1 BIRT
+2 DATE 1875
+2 PLAC Moselle
+2 SOUR @SMNC19@
+2 SOUR @SMNC25@
+1 FAMC @F974379@
+2 STAT challenged
+1 NOTE Naissance indexée en Moselle sous les noms de Jean Joseph Barbier et Marie Joséphine Guépratte. Chercher le registre de Moncourt.
+1 SOUR @SMNC19@
+1 SOUR @SMNC25@
+0 @I974523@ INDI
+1 NAME Joseph Théophile /BARBIER/
+2 GIVN Joseph Théophile
+2 SURN BARBIER
+1 SEX M
+1 BIRT
+2 DATE 1877
+2 PLAC Moselle
+2 SOUR @SMNC19@
+2 SOUR @SMNC25@
+1 FAMC @F974379@
+2 STAT challenged
+1 NOTE Naissance indexée en Moselle sous les noms de Jean Joseph Barbier et Marie Joséphine Guépratte. Chercher le registre de Moncourt.
+1 SOUR @SMNC19@
+1 SOUR @SMNC25@
+0 @I974524@ INDI
+1 NAME Enfant sans prénom /BARBIER/
+2 GIVN Enfant sans prénom
+2 SURN BARBIER
+1 SEX U
+1 BIRT
+2 DATE 1879
+2 PLAC Moselle
+2 SOUR @SMNC19@
+2 SOUR @SMNC25@
+1 FAMC @F974379@
+2 STAT challenged
+1 NOTE Naissance indexée en Moselle sous les noms de Jean Joseph Barbier et Marie Joséphine Guépratte. Chercher le registre de Moncourt. Le décès figure également dans les relevés. Sa date reste à établir.
+1 SOUR @SMNC19@
+1 SOUR @SMNC25@
+0 @I974525@ INDI
+1 NAME Émile /BARBIER/
+2 GIVN Émile
+2 SURN BARBIER
+1 SEX M
+1 BIRT
+2 DATE 1880
+2 PLAC Moselle
+2 SOUR @SMNC19@
+2 SOUR @SMNC25@
+1 FAMC @F974379@
+2 STAT challenged
+1 NOTE Naissance indexée en Moselle sous les noms de Jean Joseph Barbier et Marie Joséphine Guépratte. Chercher le registre de Moncourt.
+1 SOUR @SMNC19@
+1 SOUR @SMNC25@
+0 @I974526@ INDI
+1 NAME Victor Edmond /BARBIER/
+2 GIVN Victor Edmond
+2 SURN BARBIER
+1 SEX M
+1 BIRT
+2 DATE 1884
+2 PLAC Moselle
+2 SOUR @SMNC20@
+2 SOUR @SMNC24@
+1 FAMC @F974379@
+2 STAT challenged
+1 NOTE Naissance indexée en Moselle sous les noms de Jean Joseph Barbier et Marie Joséphine Guépratte. Chercher le registre de Moncourt.
+1 SOUR @SMNC20@
+1 SOUR @SMNC24@
+0 @I974527@ INDI
+1 NAME Eugène Joseph /BARBIER/
+2 GIVN Eugène Joseph
+2 SURN BARBIER
+1 SEX M
+1 BIRT
+2 DATE 1890
+2 PLAC Moselle
+2 SOUR @SMNC20@
+2 SOUR @SMNC24@
+1 FAMC @F974379@
+2 STAT challenged
+1 NOTE Naissance indexée en Moselle sous les noms de Jean Joseph Barbier et Marie Joséphine Guépratte. Chercher le registre de Moncourt. Le décès figure également dans les relevés. Sa date reste à établir.
+1 SOUR @SMNC20@
+1 SOUR @SMNC24@
+0 @I974528@ INDI
+1 NAME Marie Joséphine Anne /BARBIER/
+2 GIVN Marie Joséphine Anne
+2 SURN BARBIER
+1 SEX F
+1 BIRT
+2 DATE 5 APR 1894
+2 PLAC Moncourt
+2 SOUR @SMNC20@
+2 SOUR @SVS80@
+1 DEAT
+2 DATE 14 SEP 1980
+2 PLAC Dieuze
+2 SOUR @SVS80@
+1 FAMC @F974379@
+2 STAT challenged
+1 NOTE Nom, trois prénoms et année concordent avec le relevé de naissance. Le fichier Insee indique les dates et le décès n° 70 à Dieuze. Il ne donne pas les parents.
+1 SOUR @SMNC20@
+1 SOUR @SMNC24@
+1 SOUR @SVS80@
+0 @I974538@ INDI
+1 NAME François Pierre /CAMUS/
+2 GIVN François Pierre
+2 SURN CAMUS
+1 SEX M
+1 BIRT
+2 DATE 10 JUL 1833
+2 PLAC Fécocourt, Meurthe-et-Moselle, France
+2 SOUR @SBCN17@
+1 FAMC @F974384@
+2 STAT challenged
+1 FAMS @F974383@
+1 NOTE Naissance donnée par le relevé de son mariage à Vandeléville le 7 janvier 1862.
+1 SOUR @SBCN17@
+1 SOUR @SBCN18@
+1 SOUR @SBCN14@
+0 @I974539@ INDI
+1 NAME Marie Rose Félicienne /THOMAS/
+2 GIVN Marie Rose Félicienne
+2 SURN THOMAS
+1 SEX F
+1 BAPM
+2 DATE 8 MAR 1836
+2 PLAC Vandeléville, Meurthe-et-Moselle, France
+2 SOUR @SBCN16@
+1 BIRT
+2 DATE 8 MAR 1836
+2 PLAC Vandeléville, Meurthe-et-Moselle, France
+2 SOUR @SBCN16@
+2 SOUR @SBCN18@
+1 FAMC @F974385@
+2 STAT challenged
+1 FAMS @F974383@
+1 NOTE Le relevé du mariage donne la même date et les mêmes parents que celui du baptême.
+1 SOUR @SBCN16@
+1 SOUR @SBCN18@
+1 SOUR @SBCN17@
+1 SOUR @SBCN14@
+0 @I974540@ INDI
+1 NAME Marie Félicie /CAMUS/
+2 GIVN Marie Félicie
+2 SURN CAMUS
+1 SEX F
+1 BAPM
+2 DATE 9 JUN 1862
+2 PLAC Vandeléville, Meurthe-et-Moselle, France
+2 SOUR @SBCN14@
+1 BIRT
+2 DATE 8 JUN 1862
+2 PLAC Vandeléville, Meurthe-et-Moselle, France
+2 SOUR @SBCN14@
+1 FAMC @F974383@
+2 STAT challenged
+1 NOTE Baptisée le 9 juin selon le relevé.
+1 SOUR @SBCN14@
+0 @I974541@ INDI
+1 NAME Marie Adèle /CAMUS/
+2 GIVN Marie Adèle
+2 SURN CAMUS
+1 SEX F
+1 BAPM
+2 DATE 21 FEB 1864
+2 PLAC Vandeléville, Meurthe-et-Moselle, France
+2 SOUR @SBCN14@
+1 BIRT
+2 DATE 21 FEB 1864
+2 PLAC Vandeléville, Meurthe-et-Moselle, France
+2 SOUR @SBCN14@
+1 FAMC @F974383@
+2 STAT challenged
+1 NOTE Baptisée le jour même selon le relevé.
+1 SOUR @SBCN14@
+0 @I974542@ INDI
+1 NAME Auguste Eugène /CAMUS/
+2 GIVN Auguste Eugène
+2 SURN CAMUS
+1 SEX M
+1 BAPM
+2 DATE 12 MAR 1866
+2 PLAC Vandeléville, Meurthe-et-Moselle, France
+2 SOUR @SBCN15@
+1 FAMC @F974383@
+2 STAT challenged
+1 NOTE Le 12 mars 1866 est le jour du baptême. La date de naissance reste à retrouver.
+1 SOUR @SBCN15@
+0 @I974543@ INDI
+1 NAME Pierre Antoine /CAMUS/
+2 GIVN Pierre Antoine
+2 SURN CAMUS
+1 SEX M
+1 FAMS @F974384@
+1 NOTE Père de François Pierre selon le relevé de son mariage.
+1 SOUR @SBCN17@
+0 @I974544@ INDI
+1 NAME Marie Thérèse /POULET/
+2 GIVN Marie Thérèse
+2 SURN POULET
+1 SEX F
+1 FAMS @F974384@
+1 NOTE Mère de François Pierre selon le relevé de son mariage.
+1 SOUR @SBCN17@
+0 @I974545@ INDI
+1 NAME Pierre Joseph /THOMAS/
+2 GIVN Pierre Joseph
+2 SURN THOMAS
+1 SEX M
+1 FAMS @F974385@
+1 NOTE Père de Marie Rose Félicienne selon les relevés de 1836 et 1862.
+1 SOUR @SBCN16@
+1 SOUR @SBCN18@
+0 @I974546@ INDI
+1 NAME Anne Claire /PERRIN/
+2 GIVN Anne Claire
+2 SURN PERRIN
+1 SEX F
+1 FAMS @F974385@
+1 NOTE Mère de Marie Rose Félicienne selon les relevés de 1836 et 1862.
+1 SOUR @SBCN16@
+1 SOUR @SBCN18@
 0 @I974220@ INDI
 1 NAME Elisabeth /MOHR/
 2 GIVN Elisabeth
@@ -85614,20 +86114,25 @@
 2 DATE 30 NOV 1759
 2 PLAC Juvrecourt, Meurthe-et-Moselle, France
 2 SOUR @SJRF2@
-2 SOUR @SJRF10@
-2 SOUR @SJRF12@
+2 SOUR @SJRF13@
 1 DEAT
 2 DATE 29 AUG 1817
 2 PLAC Bezange-la-Petite
 2 SOUR @SJRF2@
-2 SOUR @SJRF10@
 2 SOUR @SJRF12@
 1 FAMC @F225@
 2 STAT challenged
-1 NOTE Le foyer 588 indique 1759, puis deux unions, avec Jean Claude Huron et Christophe Benedic. Un autre arbre situe sa naissance en 1762.
+1 FAMS @F974380@
+1 FAMS @F974381@
+1 NOTE Le foyer 588 indique 1759, puis deux unions, avec Jean Claude Huron et Christophe Benedic. Des arbres placent sa naissance en 1762. Les index de naissance et de baptême appuient 1759, sans établir à eux seuls que cette fille a vécu j
+2 CONC usqu’en 1817.
 1 SOUR @SJRF2@
 1 SOUR @SJRF10@
 1 SOUR @SJRF12@
+1 SOUR @SJRF13@
+1 SOUR @SJRF14@
+1 SOUR @SJRF15@
+1 SOUR @SJRF17@
 0 @I974234@ INDI
 1 NAME François /FRICHE/
 2 GIVN François
@@ -85791,10 +86296,12 @@
 2 DATE 2 NOV 1703
 2 PLAC Moncourt
 2 SOUR @SMNC1@
+2 SOUR @SMNC10@
 1 FAMC @F935@
 2 STAT challenged
 1 NOTE Même date que Georges. Vérifier les baptêmes avant de parler de jumeaux.
 1 SOUR @SMNC1@
+1 SOUR @SMNC10@
 0 @I974244@ INDI
 1 NAME Georges /BAGARD/
 2 GIVN Georges
@@ -85804,10 +86311,12 @@
 2 DATE 2 NOV 1703
 2 PLAC Moncourt
 2 SOUR @SMNC1@
+2 SOUR @SMNC10@
 1 FAMC @F935@
 2 STAT challenged
 1 NOTE Même date que Thomas. La gémellité reste à établir.
 1 SOUR @SMNC1@
+1 SOUR @SMNC10@
 0 @I974245@ INDI
 1 NAME Marguerite /BAGARD/
 2 GIVN Marguerite
@@ -85889,10 +86398,14 @@
 1 BIRT
 2 DATE ABT 1845
 2 SOUR @SMNC2@
+2 SOUR @SMNC16@
+2 SOUR @SMNC17@
 1 FAMC @F59@
 2 STAT challenged
-1 NOTE Deuxième fille du foyer 604, renvoi au n° 605.
+1 NOTE Deuxième fille du foyer 604, renvoi au n° 605. Marie Justine, indexée en 1844, pourrait être une autre fille ou la même sous un autre prénom. Chercher le devenir des deux avant de les compter séparément.
 1 SOUR @SMNC2@
+1 SOUR @SMNC16@
+1 SOUR @SMNC17@
 0 @I974251@ INDI
 1 NAME Marie Joséphine /GUÉPRATTE/
 2 GIVN Marie Joséphine
@@ -85902,27 +86415,45 @@
 2 DATE 23 DEC 1849
 2 PLAC Vaucourt, Meurthe-et-Moselle, France
 2 SOUR @SMNC2@
+2 SOUR @SMNC16@
+2 SOUR @SMNC17@
+2 SOUR @SMNC18@
+2 SOUR @SMNC19@
+2 SOUR @SMNC20@
 1 FAMC @F59@
 2 STAT challenged
-1 NOTE Le foyer 604 la donne pour épouse de Jean Joseph Barbier, n° 100. Vérifier la naissance dans le registre de Vaucourt.
+1 FAMS @F974379@
+1 NOTE Le foyer 604 la donne pour épouse de Jean Joseph Barbier, n° 100. Vérifier la naissance dans le registre de Vaucourt. La recherche par les deux parents retrouve aussi le mariage en Moselle. Les neuf enfants proposés restent à contr
+2 CONC ôler.
 1 SOUR @SMNC2@
+1 SOUR @SMNC16@
+1 SOUR @SMNC17@
+1 SOUR @SMNC18@
+1 SOUR @SMNC19@
+1 SOUR @SMNC20@
 0 @I974252@ INDI
 1 NAME Joseph /GUÉPRATTE/
 2 GIVN Joseph
 2 SURN GUÉPRATTE
 1 SEX M
 1 BIRT
-2 DATE 8 MAR 1837
-2 PLAC Vaucourt, Meurthe-et-Moselle, France
+2 DATE MAR 1837
+2 PLAC Meurthe-et-Moselle
 2 SOUR @SMNC5@
 2 SOUR @SMNC6@
+2 SOUR @SMNC12@
+2 SOUR @SMNC13@
 1 FAMC @F59@
 2 STAT challenged
 1 FAMS @F974332@
-1 NOTE Frère possible de Marie Sophie. Deux entrées du même arbre le disent fils de Jean Baptiste et de Marguerite Boileau. Il ne figure pas parmi les trois filles du foyer 604. Vérifier le mariage de Xanrey.
+1 NOTE Frère probable de Marie Sophie. Deux notices du même auteur donnent le 8 mars à Vaucourt. La carte des résultats en 1837 avec les deux parents pointe vers Emberménil, lieu de travail des parents en 1836. Vérifier les deux registre
+2 CONC s et le mariage de Xanrey avant de préciser le jour et la commune.
 1 SOUR @SMNC5@
 1 SOUR @SMNC6@
 1 SOUR @SMNC2@
+1 SOUR @SMNC12@
+1 SOUR @SMNC13@
+1 SOUR @SMNC14@
 0 @I974253@ INDI
 1 RESN privacy
 1 NAME Joseph /ANTOINE/
@@ -85950,9 +86481,10 @@
 2 SURN DEVOGE
 1 SEX F
 1 FAMS @F974332@
-1 NOTE Épouse proposée de Joseph Guépratte dans deux notices du même auteur.
+1 NOTE Épouse proposée de Joseph Guépratte dans deux notices du même auteur. Le mariage ressort en 1863 avec les noms des deux parents de Joseph.
 1 SOUR @SMNC5@
 1 SOUR @SMNC6@
+1 SOUR @SMNC14@
 0 @I974260@ INDI
 1 NAME Catherine /LIDENGER/
 2 GIVN Catherine
@@ -90499,8 +91031,10 @@
 2 PLAC Donnelay
 2 SOUR @SGHC45@
 2 SOUR @SGHC45_36@
+2 SOUR @SMRC3@
 1 SOUR @SGHC45@
 1 SOUR @SGHC45_36@
+1 SOUR @SMRC3@
 0 @F964149@ FAM
 1 HUSB @I965483@
 1 WIFE @I965482@
@@ -97819,6 +98353,85 @@
 1 WIFE @I974517@
 1 SOUR @SMLD11@
 1 SOUR @SMLD39@
+0 @F974379@ FAM
+1 HUSB @I974519@
+1 WIFE @I974251@
+1 MARR Y
+2 SOUR @SMNC2@
+2 SOUR @SMNC18@
+2 NOTE Union proposée à vérifier dans le registre. Jour et lieu non établis.
+1 CHIL @I974520@
+1 CHIL @I974521@
+1 CHIL @I974522@
+1 CHIL @I974523@
+1 CHIL @I974524@
+1 CHIL @I974525@
+1 CHIL @I974526@
+1 CHIL @I974527@
+1 CHIL @I974528@
+1 SOUR @SMNC2@
+1 SOUR @SMNC18@
+0 @F974380@ FAM
+1 HUSB @I974529@
+1 WIFE @I974233@
+1 MARR Y
+2 SOUR @SJRF2@
+2 SOUR @SJRF17@
+2 NOTE Union proposée à vérifier dans le registre. Jour et lieu non établis.
+1 CHIL @I974531@
+1 CHIL @I974532@
+1 CHIL @I974533@
+1 CHIL @I974534@
+1 CHIL @I974535@
+1 SOUR @SJRF2@
+1 SOUR @SJRF17@
+0 @F974381@ FAM
+1 HUSB @I974530@
+1 WIFE @I974233@
+1 MARR Y
+2 SOUR @SJRF2@
+2 SOUR @SJRF15@
+2 NOTE Union proposée à vérifier dans le registre. Jour et lieu non établis.
+1 CHIL @I974536@
+1 SOUR @SJRF2@
+1 SOUR @SJRF15@
+0 @F974382@ FAM
+1 HUSB @I974520@
+1 WIFE @I974537@
+1 MARR
+2 DATE 1898
+2 PLAC Bar-le-Duc
+2 SOUR @SMNC21@
+2 SOUR @SMNC22@
+2 SOUR @SBCN13@
+1 SOUR @SMNC21@
+1 SOUR @SMNC22@
+1 SOUR @SBCN13@
+0 @F974383@ FAM
+1 HUSB @I974538@
+1 WIFE @I974539@
+1 CHIL @I974537@
+1 CHIL @I974540@
+1 CHIL @I974541@
+1 CHIL @I974542@
+1 MARR
+2 DATE 7 JAN 1862
+2 PLAC Vandeléville, Meurthe-et-Moselle, France
+2 SOUR @SBCN17@
+2 SOUR @SBCN18@
+1 SOUR @SBCN17@
+1 SOUR @SBCN18@
+0 @F974384@ FAM
+1 HUSB @I974543@
+1 WIFE @I974544@
+1 CHIL @I974538@
+1 SOUR @SBCN17@
+0 @F974385@ FAM
+1 HUSB @I974545@
+1 WIFE @I974546@
+1 CHIL @I974539@
+1 SOUR @SBCN16@
+1 SOUR @SBCN18@
 0 @F974320@ FAM
 1 HUSB @I974221@
 1 WIFE @I974222@
@@ -97853,9 +98466,11 @@
 2 PLAC Xanrey
 2 SOUR @SMNC5@
 2 SOUR @SMNC6@
+2 SOUR @SMNC14@
 2 NOTE Mariage à confirmer dans le registre. Date d’après un arbre publié.
 1 SOUR @SMNC5@
 1 SOUR @SMNC6@
+1 SOUR @SMNC14@
 0 @F974333@ FAM
 1 HUSB @I974261@
 1 WIFE @I974260@
@@ -99661,6 +100276,7 @@
 0 @F59@ FAM
 1 HUSB @I118@
 1 WIFE @I119@
+1 CHIL @I974518@
 1 CHIL @I974250@
 1 CHIL @I974251@
 1 CHIL @I974252@
@@ -100477,6 +101093,7 @@
 2 DATE 3 NOV 1796
 2 PLAC Juvelize
 2 SOUR @SC1@
+2 SOUR @SJRF16@
 1 SOUR @SJRF2@
 1 SOUR @SC1@
 1 SOUR @SC2@
@@ -104957,6 +105574,7 @@
 2 PLAC Moncourt
 2 SOUR @SLRAL1@
 2 SOUR @SMNC1@
+2 SOUR @SMNC11@
 1 SOUR @SMNC1@
 1 SOUR @SLRAL1@
 1 SOUR @SLRAL2@
@@ -111435,13 +112053,14 @@
 1 TITL Nomistoria • Décès de Jean-Louis Schmitt, né le 27 juillet 1949 à Moyeuvre-Grande, d’après les données agrégées de l’Insee
 1 NOTE https://www.nomistoria.com/personne/schmitt-jean-louis-1949-1998-0744ff61/
 0 @SVS73@ SOUR
-1 TITL Insee • Fichier des décès de 1973, Léopold Schmitt, Metz, n° 1425 (fichier texte annuel) • Charles Bechtel, ligne 255 748, Boulay-Moselle n° 16
+1 TITL Insee • Fichier des décès de 1973, Léopold Schmitt, Metz, n° 1425 (fichier texte annuel) • Charles Bechtel, ligne 255 748, Boulay-Moselle n° 16 • Marie Clémentine Mercy, ligne 191 087, Haraucourt-sur-Seille, Vic-sur-Seille n
+2 CONC ° 8
 1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-183046/deces-1973.txt
 0 @SVS75@ SOUR
 1 TITL Insee • Fichier des décès de 1975, François Schmitt, Rosselange, n° 9 (fichier texte annuel)
 1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-183159/deces-1975.txt
 0 @SVS80@ SOUR
-1 TITL Insee • Fichier des décès de 1980, Anne Schmitt, Chartres, n° 656 (fichier texte annuel)
+1 TITL Insee • Fichier des décès de 1980, Anne Schmitt, Chartres, n° 656 (fichier texte annuel) • Marie Victoire Mercy, ligne 225 897, Vic-sur-Seille n° 7 et Marie Joséphine Anne Barbier, ligne 227 957, Dieuze n° 70
 1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-184308/deces-1980.txt
 0 @SVS05@ SOUR
 1 TITL Insee • Fichier des décès de 2005, Charles Schmitt, Metz, n° 2080 (fichier texte annuel)
@@ -115656,10 +116275,10 @@
 1 TITL Insee • Fichier des décès de 1974, CROUVOISIER*MARIE HERMINE GERMAINE, Dieuze, n° 8
 1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-183125/deces-1974.txt
 0 @SCIN1984@ SOUR
-1 TITL Insee • Fichier des décès de 1984, CROUVOISIER*ALPHONSE EDMOND, Nancy, n° 1074
+1 TITL Insee • Fichier des décès de 1984, CROUVOISIER*ALPHONSE EDMOND, Nancy, n° 1074 • Marguerite Mercy, ligne 238 989, née le 6 décembre 1903 à Haraucourt-sur-Seille, Château-Salins n° 35
 1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-184602/deces-1984.txt
 0 @SCIN2010@ SOUR
-1 TITL Insee • Fichier des décès de 2010, CROUVOISIER*ODETTE MARIE ZUSANE, Dauendorf, n° 29
+1 TITL Insee • Fichier des décès de 2010, CROUVOISIER*ODETTE MARIE ZUSANE, Dauendorf, n° 29 • Charles Paul Mercy, ligne 526 512, Haraucourt-sur-Seille, Dieuze n° 78
 1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-191659/deces-2010.txt
 0 @SCIN1995@ SOUR
 1 TITL Insee • Fichier des décès de 1995, CROUVOISIER*EUGENE, Metz, n° 1289
@@ -131552,4 +132171,159 @@
 0 @SMLD42@ SOUR
 1 TITL NARA • Extrait de la feuille 15 de Malden, district 23-73, 1950, ligne supplémentaire de Catherine, colonnes 25 à 27
 1 NOTE https://1950census.archives.gov/iiif/2/1950census%2F43290879-Massachusetts%2F43290879-Massachusetts-165886%2F43290879-Massachusetts-165886-0016.jpg/1483,3861,580,89/full/0/default.jpg
+0 @SMRC1@ SOUR
+1 TITL Limédia • Le Messin, n° 44 du 14 février 1936, p. 3, première colonne, médaille de bronze de la Famille française, 46ᵉ sur 54, veuve Mercy née Crouvoisier
+1 NOTE https://kiosque.limedia.fr/ark:/79345/dglwz104fq5qg6dw/p3
+0 @SMRC2@ SOUR
+1 TITL Limédia • Metzer freies Journal, n° 42 du 19 février 1936, p. 9, cinquième colonne, veuve de Louis Mercy à Haraucourt-sur-Seille et ligne répétée à Freyming
+1 NOTE https://kiosque.limedia.fr/ark:/79345/dtbcc1plb0b92jv0/p9
+0 @SMRC3@ SOUR
+1 TITL Filae • Mariage en Moselle, Louis Mercy et Crouvoisier, recherche limitée à 1898, relevé associatif
+1 NOTE https://www.filae.com/search?ln=Mercy&pln=Crouvoisier&sy=1898&ey=1898&yf=5
+0 @SMRC4@ SOUR
+1 TITL Filae • Marguerite Mercy, naissance en 1903, recherche avec les noms du couple à Haraucourt, deux arbres, pas de registre consulté
+1 NOTE https://www.filae.com/search?ln=Mercy&ffn=Louis&mln=Crouvoisier&sy=1898&ey=1959&yf=5
+0 @SMRC5@ SOUR
+1 TITL Filae • Louis Mercy, épouse Crouvoisier, 1935–1936, index du Journal officiel, page à retrouver
+1 NOTE https://www.filae.com/search?ln=Mercy&fn=Louis&pln=Crouvoisier&sy=1935&ey=1936&yf=5
+0 @SMRC6@ SOUR
+1 TITL Filae • Marguerite Mercy, père Louis, conjoint Clasquin, deux arbres
+1 NOTE https://www.filae.com/search?ln=Mercy&pln=Clasquin&fn=Marguerite&ffn=Louis
+0 @SGRM23@ SOUR
+1 TITL Service historique de la Défense • Archives de la Guerre, tome IV, p. 311–312, 34 N 1121, 4ᵉ légion de garde républicaine mobile, dossiers 21 à 23
+1 NOTE https://www.servicehistorique.sga.defense.gouv.fr/sites/default/files/2019-10/SHDGR_INV_34N_1920_1940_T4_0.pdf#page=324
+0 @SGRM24@ SOUR
+1 TITL Service historique de la Défense • 4ᵉ légion de garde républicaine mobile, GR/34/N/1121/21 à 23, notice du fonds
+1 NOTE https://www.servicehistorique.sga.defense.gouv.fr/ark/1109601
+0 @SGRM25@ SOUR
+1 TITL Service historique de la Défense • 4ᵉ armée, archives de la Guerre, tome III, p. 78, GR 29 N 256 et 257, notes et journal de la prévôté des étapes
+1 NOTE https://www.servicehistorique.sga.defense.gouv.fr/sites/default/files/notices_files/SHDGR_INV_27N_33N_1920_1940_T3.pdf#page=88
+0 @SGRM26@ SOUR
+1 TITL Philippe Wilmouth • Thèse, université de Lorraine, 2014, vol. 1, vue 145, retours de prêtres mobilisés et prisonniers dès 1940. Contexte régional
+1 NOTE https://docnum.univ-lorraine.fr/public/DDOC_T_2014_0349_WILMOUTH_vol1.pdf#page=145
+0 @SGRM27@ SOUR
+1 TITL Service historique de la Défense • GR 29 N 257, journal de la prévôté des étapes du 3 septembre 1939 au 13 juillet 1940, notice
+1 NOTE https://www.servicehistorique.sga.defense.gouv.fr/ark/1107431
+0 @SJRF13@ SOUR
+1 TITL Filae • Jeanne Friche, père Joseph, mère Barbelin, 1759–1762, baptême et naissance indexés en Meurthe-et-Moselle, arbres divergents
+1 NOTE https://www.filae.com/search?ln=Friche&fn=Jeanne&mln=Barbelin&ffn=Joseph&sy=1759&ey=1762&yf=5
+0 @SJRF14@ SOUR
+1 TITL Filae • Jean Claude Huron et Jeanne Friche, relevés associatifs des enfants, 1773–1818, Moselle et Meurthe-et-Moselle
+1 NOTE https://www.filae.com/search?ln=Huron&ffn=Jean+Claude&mln=Friche&mfn=Jeanne&sy=1773&ey=1818&yf=5
+0 @SJRF15@ SOUR
+1 TITL Filae • Christophe Benedic et Jeanne Friche, relevé associatif de la naissance d’Anne en 1803 en Moselle
+1 NOTE https://www.filae.com/search?ln=Benedic&ffn=Christophe&mln=Friche&mfn=Jeanne&sy=1773&ey=1818&yf=5
+0 @SJRF16@ SOUR
+1 TITL Filae • Mariage Croisier et Friche en Moselle, recherche avec les deux prénoms du marié et les deux parents de la mariée, 1783–1800
+1 NOTE https://www.filae.com/search?ln=Friche&fn=Elisabeth&pln=Croisier&pfn=Jean+Nicolas&ffn=Joseph&mln=Barbelin&mfn=Elisabeth&sy=1783&ey=1800&yf=5
+0 @SJRF17@ SOUR
+1 TITL Filae • Jeanne Friche et Huron, mariage en Moselle et mentions de la mère dans les relevés associatifs
+1 NOTE https://www.filae.com/search?ln=Friche&fn=Jeanne&pln=Huron
+0 @SMNC10@ SOUR
+1 TITL Filae • Thomas et Georges Bagard en 1703, parents Charles Bagard et Barbe Boubel, naissances indexées en Moselle
+1 NOTE https://www.filae.com/search?ln=Bagard&ffn=Charles&mln=Boubel&mfn=Barbe&sy=1703&ey=1703&yf=5
+0 @SMNC11@ SOUR
+1 TITL Filae • Christienne Bagard et Gaspard Louis, parents de l’épouse, mariage de 1728 en Moselle
+1 NOTE https://www.filae.com/search?ln=Bagard&fn=Christienne&pln=Louis&pfn=Gaspard&ffn=Charles&mln=Boubel&mfn=Barbe&sy=1728&ey=1728&yf=5
+0 @SMNC12@ SOUR
+1 TITL Filae • Joseph et Marie Sophie Guépratte, recherche avec les parents Guépratte et Boileau, 1836–1843, Meurthe-et-Moselle
+1 NOTE https://www.filae.com/search?ln=Guepratte&ffn=Jean+Baptiste&mln=Boileau&mfn=Marguerite&sy=1836&ey=1843&yf=5
+0 @SMNC13@ SOUR
+1 TITL Filae • Carte des deux résultats à Emberménil pour 1837, Guépratte et Boileau. Index, commune à vérifier sur l’acte
+1 NOTE https://www.filae.com/search?ln=Guepratte&ffn=Jean+Baptiste&mln=Boileau&mfn=Marguerite&sy=1837&ey=1837&yf=5&tab=2&longmin=5.85434&latmin=48.64017&longmax=6.88431&latmax=48.88459&mz=11
+0 @SMNC14@ SOUR
+1 TITL Filae • Joseph Guépratte et Rosalie Devoge, recherche avec les deux parents, mariage en Moselle en 1863
+1 NOTE https://www.filae.com/search?ln=Guepratte&ffn=Jean+Baptiste&mln=Boileau&mfn=Marguerite&pln=Devoge&pfn=Rosalie&sy=1863&ey=1863&yf=5
+0 @SMNC15@ SOUR
+1 TITL Filae • Marie Sophie Guépratte et Alphonse Robert, recherche avec les deux parents, mariage en 1869
+1 NOTE https://www.filae.com/search?ln=Guepratte&ffn=Jean+Baptiste&mln=Boileau&mfn=Marguerite&pln=Robert&pfn=Alphonse&sy=1869&ey=1869&yf=5&lon=6.6369&lat=48.71796&gid=2993376&fc=PPL&di=2991627&ri=11071622&pn=Moncourt%2C+Moselle%2C+Grand+Est%2C
+2 CONC +France&pf=1
+0 @SMNC16@ SOUR
+1 TITL Filae • Guépratte et Boileau, naissances 1844–1857 autour de Vaucourt, index de l’état civil et des baptêmes
+1 NOTE https://www.filae.com/search?ln=Guepratte&ffn=Jean+Baptiste&mln=Boileau&mfn=Marguerite&sy=1844&ey=1857&yf=5&lon=6.69228&lat=48.66918&gid=2970543&fc=PPL&di=2994111&ri=11071622&pn=Vaucourt%2C+Meurthe-et-Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SMNC17@ SOUR
+1 TITL Filae • Carte des résultats de Vaucourt, 1844–1857. Huit occurrences, plusieurs par enfant
+1 NOTE https://www.filae.com/search?ln=Guepratte&ffn=Jean+Baptiste&mln=Boileau&mfn=Marguerite&sy=1844&ey=1857&yf=5&tab=2&longmin=5.85434&latmin=48.64017&longmax=6.88431&latmax=48.88459&mz=11
+0 @SMNC18@ SOUR
+1 TITL Filae • Guépratte et Barbier, recherche avec les deux parents de la mariée, mariage en Moselle, 1865–1871
+1 NOTE https://www.filae.com/search?ln=Guepratte&ffn=Jean+Baptiste&mln=Boileau&mfn=Marguerite&pln=Barbier&pfn=Jean+Joseph&sy=1865&ey=1871&yf=5&lon=6.6369&lat=48.71796&gid=2993376&fc=PPL&di=2991627&ri=11071622&pn=Moncourt%2C+Moselle%2C+Grand+Es
+2 CONC t%2C+France&pf=1
+0 @SMNC19@ SOUR
+1 TITL Filae • Jean Joseph Barbier et Marie Joséphine Guépratte, relevés associatifs des enfants, 1870–1880, secteur de Moncourt
+1 NOTE https://www.filae.com/search?ln=Barbier&ffn=Jean+Joseph&mln=Guepratte&mfn=Marie+Jos%C3%A9phine&sy=1870&ey=1880&yf=5&lon=6.6369&lat=48.71796&gid=2993376&fc=PPL&di=2991627&ri=11071622&pn=Moncourt%2C+Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SMNC20@ SOUR
+1 TITL Filae • Même couple Barbier et Guépratte, relevés des enfants, 1881–1897, secteur de Moncourt
+1 NOTE https://www.filae.com/search?ln=Barbier&ffn=Jean+Joseph&mln=Guepratte&mfn=Marie+Jos%C3%A9phine&sy=1881&ey=1897&yf=5&lon=6.6369&lat=48.71796&gid=2993376&fc=PPL&di=2991627&ri=11071622&pn=Moncourt%2C+Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SMNC21@ SOUR
+1 TITL Filae • Charles Mansuy Barbier et Camus, recherche sur le nom des deux parents, 1898 en Meuse
+1 NOTE https://www.filae.com/search?ln=Barbier&pln=Camus&fn=Charles+Mansuy&ffn=Jean+Joseph&mln=Guepratte&mfn=Marie+Jos%C3%A9phine&sy=1898&ey=1898&yf=5
+0 @SMNC22@ SOUR
+1 TITL Filae • Marie Célina Camus et Charles Mansuy Barbier, état civil de la Meuse et relevé associatif, 1898
+1 NOTE https://www.filae.com/search?ln=Camus&fn=Marie+Celina&pln=Barbier&pfn=Charles+Mansuy&sy=1898&ey=1898&yf=5
+0 @SMNC23@ SOUR
+1 TITL Filae • Charles Mansuy Barbier né en 1871, recensements de la Meuse, identification à vérifier
+1 NOTE https://www.filae.com/search?ln=Barbier&fn=Charles+Mansuy&sy=1871&ey=1871&yf=5
+0 @SMNC24@ SOUR
+1 TITL Filae • Carte des occurrences à Moncourt pour Barbier et Guépratte, 1881–1899
+1 NOTE https://www.filae.com/search?ln=Barbier&ffn=Jean+Joseph&mln=Guepratte&mfn=Marie+Jos%C3%A9phine&sy=1881&ey=1899&yf=5&tab=2&longmin=6.34872&latmin=48.65650&longmax=7.37869&latmax=48.88459&mz=11
+0 @SMNC25@ SOUR
+1 TITL Filae • Carte des occurrences à Moncourt pour Barbier et Guépratte, 1870–1878
+1 NOTE https://www.filae.com/search?ln=Barbier&ffn=Jean+Joseph&mln=Guepratte&mfn=Marie+Jos%C3%A9phine&sy=1870&ey=1878&yf=5&tab=2&longmin=6.34872&latmin=48.80325&longmax=7.37869&latmax=49.04687&mz=11
+0 @SMNC26@ SOUR
+1 TITL Archives de la Meuse • Bar-le-Duc, 1 E 33, tables décennales, 1883–1902. Inventaire
+1 NOTE https://archives.meuse.fr/media/ed0c8126-e35d-4b28-862b-1c110282e543.pdf#page=3
+0 @SBCN1@ SOUR
+1 TITL Archives nationales • BB/34/410, 28 février 1896, document 47, p. 1, admission à domicile pour cinq ans · DAFANCH94_NUMJ023459_D
+1 NOTE https://www.siv.archives-nationales.culture.gouv.fr/mm/media/download/DAFANCH94_NUMJ023459_D-medium.jpg
+0 @SBCN2@ SOUR
+1 TITL Archives nationales • BB/34/410, document 47, p. 2, Charles Mansuy Barbier, mécanicien, premier nom de cette page · DAFANCH94_NUMJ023460_D
+1 NOTE https://www.siv.archives-nationales.culture.gouv.fr/mm/media/download/DAFANCH94_NUMJ023460_D-medium.jpg
+0 @SBCN3@ SOUR
+1 TITL Archives nationales • BB/34/414, 4 septembre 1898, document 211, p. 1, réintégration de Marie Célina Camus, femme Barbier · DAFANCH94_NUMJ026948_D
+1 NOTE https://www.siv.archives-nationales.culture.gouv.fr/mm/media/download/DAFANCH94_NUMJ026948_D-medium.jpg
+0 @SBCN4@ SOUR
+1 TITL Archives nationales • BB/34/414, 4 septembre 1898, document 215, p. 1, naturalisation de Charles Mansuy Barbier, article premier · DAFANCH94_NUMJ026956_D
+1 NOTE https://www.siv.archives-nationales.culture.gouv.fr/mm/media/download/DAFANCH94_NUMJ026956_D-medium.jpg
+0 @SBCN5@ SOUR
+1 TITL Archives nationales • BB/34/414, document 211, dernière page, Paris, 4 septembre 1898, signature de Félix Faure · DAFANCH94_NUMJ026950_D
+1 NOTE https://www.siv.archives-nationales.culture.gouv.fr/mm/media/download/DAFANCH94_NUMJ026950_D-medium.jpg
+0 @SBCN6@ SOUR
+1 TITL Archives nationales • BB/34/414, document 215, dernière page, Paris, 4 septembre 1898, signature de Félix Faure · DAFANCH94_NUMJ026961_D
+1 NOTE https://www.siv.archives-nationales.culture.gouv.fr/mm/media/download/DAFANCH94_NUMJ026961_D-medium.jpg
+0 @SBCN7@ SOUR
+1 TITL Archives nationales • Inventaire 1896, p. 195, admission à domicile, dossier BB/11/3210, 5693 X 95
+1 NOTE https://www.siv.archives-nationales.culture.gouv.fr/siv/rechercheconsultation/consultation/ir/pdfIR.action?irId=FRAN_IR_056877#page=195
+0 @SBCN8@ SOUR
+1 TITL Archives nationales • Inventaire 1898, p. 625–626, onze réintégrations, BB/34/414
+1 NOTE https://www.siv.archives-nationales.culture.gouv.fr/siv/rechercheconsultation/consultation/ir/pdfIR.action?irId=FRAN_IR_057201#page=625
+0 @SBCN9@ SOUR
+1 TITL Archives nationales • Inventaire 1898, p. 628–632, vingt-trois dossiers de naturalisation, BB/34/414
+1 NOTE https://www.siv.archives-nationales.culture.gouv.fr/siv/rechercheconsultation/consultation/ir/pdfIR.action?irId=FRAN_IR_057201#page=628
+0 @SBCN10@ SOUR
+1 TITL Insee • Code officiel géographique, Vandeléville, Meurthe-et-Moselle, 54545
+1 NOTE https://www.insee.fr/fr/metadonnees/geographie/commune/54545-vandeleville
+0 @SBCN11@ SOUR
+1 TITL BnF • Traité de Francfort, notice, signature des préliminaires de paix à Versailles le 26 février 1871
+1 NOTE https://catalogue.bnf.fr/ark:/12148/cb16204690r
+0 @SBCN12@ SOUR
+1 TITL Archives nationales • Conditions de réutilisation des images et crédit photographique
+1 NOTE https://www.archives-nationales.culture.gouv.fr/commande-dimages-presse-et-edition
+0 @SBCN13@ SOUR
+1 TITL Geneanet • Relevés des mariages de la Meuse, Bar-le-Duc, Charles Mansuy Barbier et Marie Célina Camus, colgnecac55m
+1 NOTE https://nl.geneanet.org/fonds/individus/?go=1&nom=BARBIER&page=4&place__0__=Bar-le-Duc&size=50
+0 @SBCN14@ SOUR
+1 TITL Maiaux • Relevé FamilySearch de Vandeléville, Marie Félicie, Marie Adèle et Marie Célina Camus, naissances et baptêmes, 1862 à 1869, p. 7
+1 NOTE https://maiaux.fr/maiaux/3-3-familysearch/fs_fichier/Vandeleville%20-%20naissances.pdf#page=7
+0 @SBCN15@ SOUR
+1 TITL Maiaux • Relevé FamilySearch de Vandeléville, Auguste Eugène, baptême de 1866, et Irma Victorine Camus, parents aux prénoms abrégés, 1872, p. 6
+1 NOTE https://maiaux.fr/maiaux/3-3-familysearch/fs_fichier/Vandeleville%20-%20naissances.pdf#page=6
+0 @SBCN16@ SOUR
+1 TITL Maiaux • Relevé FamilySearch de Vandeléville, Marie Rose Félicienne Thomas, naissance et baptême du 8 mars 1836, p. 27
+1 NOTE https://maiaux.fr/maiaux/3-3-familysearch/fs_fichier/Vandeleville%20-%20naissances.pdf#page=27
+0 @SBCN17@ SOUR
+1 TITL Maiaux • Relevé FamilySearch de Vandeléville, 7 janvier 1862, Camus et Thomas, entrée au nom de l’époux, p. 7
+1 NOTE https://maiaux.fr/maiaux/3-3-familysearch/fs_fichier/Vandeleville%20-%20mariages.pdf#page=7
+0 @SBCN18@ SOUR
+1 TITL Maiaux • Relevé FamilySearch de Vandeléville, même mariage du 7 janvier 1862, entrée au nom de l’épouse, p. 32
+1 NOTE https://maiaux.fr/maiaux/3-3-familysearch/fs_fichier/Vandeleville%20-%20mariages.pdf#page=32
 0 TRLR

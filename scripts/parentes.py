@@ -951,9 +951,9 @@ people.extend([
  (965476,None,False,'Anne-Marie Adèle','NICLAUS','F',('26 JUL 1873', 'Donnelay'),None,'','GHC44 GHC44_36','Autre graphie du relevé, Niclas.'),
  (965477,964147,True,'Paul François','CROUVOISIER','M',('20 SEP 1897', 'Donnelay'),None,'','GHC44 GHC44_37 DNE3 DNE4 CIN1977 CIN1982 DNE5 CIN2022 DNE6','L’arbre propose un mariage le 10 septembre 1919 à Donnelay avec Anne Claire Romac. Le relevé du mariage répond au prénom Paul. Pourtant, à la même date de naissance et dans le même village, l’Insee donne Charles François. Il meurt à Saint-Laurent-de-Chamousset en 1977, Anne Claire en 1982 et Claire Mathilde Crouvoisier en 2022. Cette concordance rend probable un seul homme sous deux prénoms. Vérifier les parents et le conjoint dans l’acte de décès n° 8 de 1977 avant de retenir cette identité.'),
  (965478,964147,True,'Émile Paul','CROUVOISIER','M',('4 AUG 1904', 'Donnelay'),('3 FEB 1990', 'Donnelay'),'','GHC44 CF4 GHC44_38','Décès n° 1.'),
- (965479, 28, True, 'Marie-Clémentine', 'CROUVOISIER', 'F', ('11 APR 1875', 'Donnelay'), ('24 OCT 1961', 'Vic-sur-Seille'), '', 'CJC1 GHC45 FTD3', ''),
- (965480,None,False,'Louis','MERCY','M',('25 MAR 1876', 'Haraucourt-sur-Seille'),None,'','GHC45 GHC45_36',''),
- (965481,964148,True,'Marguerite','MERCY','F',('8 DEC 1903', 'Haraucourt-sur-Seille'),('22 JUN 1984', 'Vic-sur-Seille'),'','GHC45 GHC45_37','Le relevé lui attribue pour époux Paul, dit Léon, Clasquin.'),
+ (965479,28,True,'Marie-Clémentine','CROUVOISIER','F',('11 APR 1875','Donnelay'),('24 OCT 1961','Vic-sur-Seille'),'','CJC1 GHC45 FTD3 MRC1 MRC2 MRC3 MRC5','Probablement la Marie Crouvoisier de Haraucourt-sur-Seille, veuve de Louis Mercy, citée en février 1936 pour la médaille de bronze de la Famille française. Six enfants selon les deux journaux. Le prénom Clémentine ne figure pas dans le palmarès.'),
+ (965480,None,False,'Louis','MERCY','M',('25 MAR 1876','Haraucourt-sur-Seille'),None,'','GHC45 GHC45_36 MRC1 MRC2 MRC3','Probablement le Louis Mercy dont la veuve est citée en février 1936 à Haraucourt. Son décès reste à retrouver.'),
+ (965481,964148,True,'Marguerite','MERCY','F',('6 DEC 1903','Haraucourt-sur-Seille'),('22 JUN 1984','Château-Salins'),'','GHC45 GHC45_37 CIN1984 MRC4 MRC6','Le fichier Insee donne le 6 décembre et Château-Salins, décès n° 35. L’arbre donne le 8 décembre et Vic-sur-Seille. Le nom, le village de naissance et le jour du décès concordent. Vérifier la filiation et le mariage proposé avec Paul dit Léon Clasquin.'),
  (965482,964144,False,'Eugénie','CROUVOISIER','F',('19 MAY 1901', 'Juvelize'),('20 APR 1974', 'Paris 14ᵉ'),'Domestique en 1925, concierge en 1931','APC2 APC3 APC7 CF4 DGC55 POU31 POU36','Née à Juvelize, acte n° 2, elle travaille à Paris et réside rue de Rennes. Victor et Apolline, journaliers à Juvelize, signent à son mariage. En 1931, Eugénie est concierge au 43, rue de la Tombe-Issoire. En 1936, le couple y réside encore. La case de sa profession est vide. L’acte de décès n° 1504 la dit épouse de Michel Pougetoux. Elle résidait à Fontenay-aux-Roses et meurt à Paris à 12 h 20.'),
  (965483,964156,False,'Michel','POUGETOUX','M',('16 MAR 1898', 'Saint-Exupéry-les-Roches (Corrèze)'),('28 AUG 1978', 'Clamart'),'Employé d’autobus en 1925','APC2 APC3 APC5 DGC55_37 POU31 POU36 GEN37M','Il vit à Montrouge à son mariage. En 1931 et en 1936, il habite avec Eugénie au 43, rue de la Tombe-Issoire à Paris. Même nom, même adresse et même secteur d’activité pour le témoin de Marie Amélie, sa nièce par alliance, en 1937. Identification très probable. Ses parents, Jean Baptiste Pougetoux et Marie Coudert, sont cultivateurs à Saint-Exupéry. L’acte de mariage et le fichier des décès donnent le seul prénom Michel et le 16 mars 1898. Décès n° 707.'),
  (965484,964157,False,'François','CHAMBOURG','M',('12 FEB 1901', 'Chamboulive (Corrèze)'),('27 APR 1973', 'Paris 14ᵉ'),'Employé de tramways en 1925, forain en 1973','APC2 APC4','Fils de Pierre Chambourg et de Catherine Colin, cultivateurs à Seilhac en 1925. Le 27 avril 1973 à 14 h, François meurt à Paris, quatorze jours après son ancienne épouse Constance. L’acte de décès n° 1798 le dit divorcé.'),
@@ -984,7 +984,7 @@ unions.extend([
  (964145, 965470, 965469, '9 JUL 1921', 'Paris 14ᵉ', 'APC1 DGC38 CJC4 GHC38 GHC38_36 GEN37M'),
  (964146, 965473, 965474, '24 APR 1933', 'Donnelay', 'GHC39 GHC39_36'),
  (964147, 965475, 965476, '19 FEB 1895', 'Ley', 'GHC44 GHC44_36'),
- (964148, 965480, 965479, '8 NOV 1898', 'Donnelay', 'GHC45 GHC45_36'),
+ (964148, 965480, 965479, '8 NOV 1898', 'Donnelay', 'GHC45 GHC45_36 MRC3'),
  (964149, 965483, 965482, '9 MAY 1925', 'Paris 6ᵉ', 'APC2 APC3'),
  (964150, 965484, 965472, '9 MAY 1925', 'Paris 6ᵉ', 'APC2 APC4'),
  (964151,None,965485,None,None,'DGC56 DGC56_39'),
@@ -3118,6 +3118,69 @@ unions.extend([
  (974378,974265,974517,None,None,'MLD11 MLD39')
 ])
 
+# Noms et années relevés sous les deux parents. Ne pas doubler une naissance
+# lorsqu’un mariage ou un décès mentionne l’enfant une seconde fois.
+people.extend([
+ (974518,59,True,'Marie Virginie','GUÉPRATTE','F',('1848','Meurthe-et-Moselle'),None,'','MNC16 MNC17 MNC2','Absente du foyer 604. Naissance et baptême indexés sous les deux parents. Chercher à Vaucourt.'),
+ (974519,None,False,'Jean Joseph','BARBIER','M',None,None,'','MNC2 MNC18 MNC19 MNC20','Époux de Marie Joséphine Guépratte selon le foyer 604 et le relevé de mariage. Les enfants sont à vérifier à Moncourt.'),
+ (974529,None,False,'Jean Claude','HURON','M',None,None,'','JRF2 JRF14 JRF17','Premier époux de Jeanne Friche selon le foyer 588 de Juvrecourt, avec renvoi au foyer 802.'),
+ (974530,None,False,'Christophe','BENEDIC','M',None,None,'','JRF2 JRF15','Second époux de Jeanne Friche selon le foyer 588, avec renvoi au foyer 124. Une fille Anne est indexée pour ce couple en 1803.'),
+ (974531,974380,True,'François','HURON','M',('1784','Moselle'),None,'','JRF14 JRF2','Naissance et mention dans un relevé de décès sous les mêmes parents. Une seule fiche en attendant les actes.'),
+ (974532,974380,True,'Jean Louis','HURON','M',('1786',''),None,'','JRF14 JRF2','Année tirée du relevé de son mariage en Meurthe-et-Moselle, origine à vérifier.'),
+ (974533,974380,True,'Joseph','HURON','M',('1788','Moselle'),None,'','JRF14 JRF2','Naissance indexée avec les noms de Jean Claude Huron et Jeanne Friche.'),
+ (974534,974380,True,'Barbe','HURON','F',('1790','Meurthe-et-Moselle'),None,'','JRF14 JRF2','Naissance indexée en Meurthe-et-Moselle. La commune reste à établir.'),
+ (974535,974380,True,'Fille sans prénom','HURON','F',('1791','Moselle'),('1791','Moselle'),'','JRF14 JRF2','Le relevé signale une enfant mort-née sous les noms de Jean Claude Huron et Jeanne Friche.'),
+ (974536,974381,True,'Anne','BENEDIC','F',('1803','Moselle'),None,'','JRF15 JRF2','Naissance proposée par le relevé au nom de Christophe Benedic et Jeanne Friche. Vérifier l’acte du second mariage de Jeanne.'),
+ (974537,974383,True,'Marie Célina','CAMUS','F',('28 JUL 1869','Vandeléville (Meurthe-et-Moselle)'),None,'','BCN3 BCN5 BCN8 BCN10 BCN14 MNC22 MNC21 MNC26 BCN13','Réintégrée dans la nationalité française le 4 septembre 1898 à la même date que la naturalisation de son mari. Le relevé du baptême à Vandeléville recoupe les prénoms et la date du décret. L’inventaire écrit Vaudeléville.'),
+])
+for ident,g,sex,year in [
+ (974520,'Charles Mansuy','M','1871'),(974521,'Edmond Joseph','M','1872'),
+ (974522,'Marie Aline Justine','F','1875'),(974523,'Joseph Théophile','M','1877'),
+ (974524,'Enfant sans prénom','U','1879'),(974525,'Émile','M','1880'),
+ (974526,'Victor Edmond','M','1884'),(974527,'Eugène Joseph','M','1890'),
+ (974528,'Marie Joséphine Anne','F','1894')
+]:
+    birth=(year,'Moselle')
+    death=None
+    refs='MNC19 MNC25' if year<='1880' else 'MNC20 MNC24'
+    note='Naissance indexée en Moselle sous les noms de Jean Joseph Barbier et Marie Joséphine Guépratte. Chercher le registre de Moncourt.'
+    if ident==974520:
+        birth=('26 FEB 1871','Moncourt')
+        refs+=' MNC21 MNC22 MNC23 MNC26 BCN1 BCN2 BCN4 BCN6 BCN7 BCN9 BCN13'
+        note='Mécanicien, admis à domicile en 1896, naturalisé le jour où Marie Célina Camus est réintégrée en 1898. Les deux décrets le font naître à Moncourt le 26 février 1871. Le relevé du mariage suggère 1872. Vérifier les parents sur l’acte de Bar-le-Duc.'
+    if ident in (974524,974527):
+        note+=' Le décès figure également dans les relevés. Sa date reste à établir.'
+    if ident==974528:
+        refs+=' VS80'
+        birth=('5 APR 1894','Moncourt')
+        death=('14 SEP 1980','Dieuze')
+        note='Nom, trois prénoms et année concordent avec le relevé de naissance. Le fichier Insee indique les dates et le décès n° 70 à Dieuze. Il ne donne pas les parents.'
+    people.append((ident,974379,True,g,'BARBIER',sex,birth,death,'Mécanicien' if ident==974520 else '',refs,note))
+unions.extend([
+ (974379,974519,974251,None,None,'MNC2 MNC18'),
+ (974380,974529,974233,None,None,'JRF2 JRF17'),
+ (974381,974530,974233,None,None,'JRF2 JRF15'),
+ (974382,974520,974537,'1898','Bar-le-Duc','MNC21 MNC22 BCN13')
+])
+
+# Foyer Camus et Thomas. L’index ne donne à Auguste que le baptême.
+people.extend([
+ (974538,974384,True,'François Pierre','CAMUS','M',('10 JUL 1833','Fécocourt (Meurthe-et-Moselle)'),None,'','BCN17 BCN18 BCN14','Naissance donnée par le relevé de son mariage à Vandeléville le 7 janvier 1862.'),
+ (974539,974385,True,'Marie Rose Félicienne','THOMAS','F',('8 MAR 1836','Vandeléville (Meurthe-et-Moselle)'),None,'','BCN16 BCN18 BCN17 BCN14','Le relevé du mariage donne la même date et les mêmes parents que celui du baptême.'),
+ (974540,974383,True,'Marie Félicie','CAMUS','F',('8 JUN 1862','Vandeléville (Meurthe-et-Moselle)'),None,'','BCN14','Baptisée le 9 juin selon le relevé.'),
+ (974541,974383,True,'Marie Adèle','CAMUS','F',('21 FEB 1864','Vandeléville (Meurthe-et-Moselle)'),None,'','BCN14','Baptisée le jour même selon le relevé.'),
+ (974542,974383,True,'Auguste Eugène','CAMUS','M',None,None,'','BCN15','Le 12 mars 1866 est le jour du baptême. La date de naissance reste à retrouver.'),
+ (974543,None,False,'Pierre Antoine','CAMUS','M',None,None,'','BCN17','Père de François Pierre selon le relevé de son mariage.'),
+ (974544,None,False,'Marie Thérèse','POULET','F',None,None,'','BCN17','Mère de François Pierre selon le relevé de son mariage.'),
+ (974545,None,False,'Pierre Joseph','THOMAS','M',None,None,'','BCN16 BCN18','Père de Marie Rose Félicienne selon les relevés de 1836 et 1862.'),
+ (974546,None,False,'Anne Claire','PERRIN','F',None,None,'','BCN16 BCN18','Mère de Marie Rose Félicienne selon les relevés de 1836 et 1862.'),
+])
+unions.extend([
+ (974383,974538,974539,'7 JAN 1862','Vandeléville (Meurthe-et-Moselle)','BCN17 BCN18'),
+ (974384,974543,974544,None,None,'BCN17'),
+ (974385,974545,974546,None,None,'BCN16 BCN18')
+])
+
 # Deux Elisabeth possibles. Seul l’acte de 1831 attribue des parents à l’enfant.
 people.extend([
  (974220,974320,False,'Elisabeth','MOHR','F',('16 MAY 1831','Schwarzenholz (Sarre)'),None,'','SM1831','Née à neuf heures du matin, déclarée à quinze heures par son père. Elle aurait eu 27 ans et 18 jours à la naissance de Jacob, dont la mère est dite âgée de 26 ans. Identité possible, à vérifier.'),
@@ -3143,11 +3206,11 @@ for ident,g,sex,b,d in [
  (974240,'Marguerite','F','17 MAY 1777','2 JAN 1778'),
 ]:
     info={
-        974233:'Le foyer 588 indique 1759, puis deux unions, avec Jean Claude Huron et Christophe Benedic. Un autre arbre situe sa naissance en 1762.',
+        974233:'Le foyer 588 indique 1759, puis deux unions, avec Jean Claude Huron et Christophe Benedic. Des arbres placent sa naissance en 1762. Les index de naissance et de baptême appuient 1759, sans établir à eux seuls que cette fille a vécu jusqu’en 1817.',
         974236:'Le foyer 588 cite Joseph Royer, renvoi au n° 1374.',
         974239:'Le foyer 588 porte le 7 septembre, le relevé Strauss le 8. Vérifier naissance et baptême avant de retenir un jour.',
     }.get(ident,'Fratrie d’Elisabeth Friche selon le foyer 588. Vérifier dans le registre paroissial de Juvrecourt.')
-    codes='JRF2 JRF10'+{974233:' JRF12',974239:' JRF11'}.get(ident,'')
+    codes='JRF2 JRF10'+{974233:' JRF12 JRF13 JRF14 JRF15 JRF17',974239:' JRF11'}.get(ident,'')
     death=(d,'Bezange-la-Petite' if ident==974233 else JUVREC) if d else None
     people.append((ident,225,True,g,'FRICHE',sex,(b,JUVREC),death,'',codes,info))
 
@@ -3164,20 +3227,20 @@ for ident,g,sex,b,info in [
  (974249,'Pierre','M','6 APR 1715','Le foyer 39 le dit époux de Barbe Janin et renvoie au n° 41.'),
 ]:
     where='Moncourt' if not b.startswith('ABT') else ''
-    codes='MNC1'+{974245:' MNC4',974247:' MNC3'}.get(ident,'')
+    codes='MNC1'+{974243:' MNC10',974244:' MNC10',974245:' MNC4',974247:' MNC3'}.get(ident,'')
     people.append((ident,935,True,g,'BAGARD',sex,(b,where),('10 DEC 1726','Moncourt') if ident==974248 else None,'',codes,info))
 people.extend([
- (974250,59,True,'Augustine','GUÉPRATTE','F',('ABT 1845',''),None,'','MNC2','Deuxième fille du foyer 604, renvoi au n° 605.'),
- (974251,59,True,'Marie Joséphine','GUÉPRATTE','F',('23 DEC 1849','Vaucourt (Meurthe-et-Moselle)'),None,'','MNC2','Le foyer 604 la donne pour épouse de Jean Joseph Barbier, n° 100. Vérifier la naissance dans le registre de Vaucourt.'),
- (974252,59,True,'Joseph','GUÉPRATTE','M',('8 MAR 1837','Vaucourt (Meurthe-et-Moselle)'),None,'','MNC5 MNC6 MNC2','Frère possible de Marie Sophie. Deux entrées du même arbre le disent fils de Jean Baptiste et de Marguerite Boileau. Il ne figure pas parmi les trois filles du foyer 604. Vérifier le mariage de Xanrey.'),
+ (974250,59,True,'Augustine','GUÉPRATTE','F',('ABT 1845',''),None,'','MNC2 MNC16 MNC17','Deuxième fille du foyer 604, renvoi au n° 605. Marie Justine, indexée en 1844, pourrait être une autre fille ou la même sous un autre prénom. Chercher le devenir des deux avant de les compter séparément.'),
+ (974251,59,True,'Marie Joséphine','GUÉPRATTE','F',('23 DEC 1849','Vaucourt (Meurthe-et-Moselle)'),None,'','MNC2 MNC16 MNC17 MNC18 MNC19 MNC20','Le foyer 604 la donne pour épouse de Jean Joseph Barbier, n° 100. Vérifier la naissance dans le registre de Vaucourt. La recherche par les deux parents retrouve aussi le mariage en Moselle. Les neuf enfants proposés restent à contrôler.'),
+ (974252,59,True,'Joseph','GUÉPRATTE','M',('MAR 1837','Meurthe-et-Moselle'),None,'','MNC5 MNC6 MNC2 MNC12 MNC13 MNC14','Frère probable de Marie Sophie. Deux notices du même auteur donnent le 8 mars à Vaucourt. La carte des résultats en 1837 avec les deux parents pointe vers Emberménil, lieu de travail des parents en 1836. Vérifier les deux registres et le mariage de Xanrey avant de préciser le jour et la commune.'),
  (974253,None,False,'Joseph','ANTOINE','M',None,None,'','MNC1 MNC4','Le foyer 39 nomme le mari de Marguerite. La date de mariage vient du relevé d’Hubert Betting.'),
  (974254,None,False,'Joseph','BRETON','M',None,None,'','MNC1 MNC3','Le foyer 39 nomme le mari d’Anne. Le jour du mariage est donné par Jean Louis Strauss.'),
- (974255,None,False,'Rosalie','DEVOGE','F',None,None,'','MNC5 MNC6','Épouse proposée de Joseph Guépratte dans deux notices du même auteur.'),
+ (974255,None,False,'Rosalie','DEVOGE','F',None,None,'','MNC5 MNC6 MNC14','Épouse proposée de Joseph Guépratte dans deux notices du même auteur. Le mariage ressort en 1863 avec les noms des deux parents de Joseph.'),
 ])
 unions.extend([
  (974330,974253,974245,'30 JAN 1731','Moncourt','MNC4'),
  (974331,974254,974247,'12 JAN 1732','Moncourt','MNC3'),
- (974332,974252,974255,'24 NOV 1863','Xanrey','MNC5 MNC6'),
+ (974332,974252,974255,'24 NOV 1863','Xanrey','MNC5 MNC6 MNC14'),
 ])
 
 # Malden. La famille américaine reste séparée de la fille née à Falck.
