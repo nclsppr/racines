@@ -237,6 +237,11 @@ const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,eva
     assert(article.includes('href="#heritage-noel"')&&article.includes('id="heritage-noel"'));
     assert(article.includes('44,2 %')&&article.includes(images.douaneSept)&&article.includes(images.douaneDebut));
     assert(pieperVoyages(62).includes(images.annonceNoel)&&pieperVoyages(64).includes(images.coupeBishop));
+    assert(article.includes('href="#heritage-avre"')&&article.includes('id="heritage-avre"'));
+    assert(article.includes(e(S.AVS2.url))&&article.includes('doubles cousins germains'));
+    assert(article.includes(images.oetztal)&&paysageAvre('farst').includes(images.farst));
+    assert.equal((nocesAvre().match(/avre-Fritz/g)||[]).length,2);
+    assert.equal((nocesAvre().match(/avre-Bolay/g)||[]).length,2);
     const maldenBook=dossiers.originesleydinger.sections;
     const pompiers=pompiersSchwarzenholz();
     assert.equal(pompiers.split('<li ').length-1,29);
@@ -315,6 +320,12 @@ for(const [alias,keys] of Object.entries({
   jeanpierre1685:['WYP2','WYP4'],marraineweyer:['WYP8','WYP9','WYP10'],deuxoswalt:['WYP15','WYP14'],
   bansjoeuf:['JTR15','JTR16'],emilejoeuf:['JTR17','JTR18','JTR19'],charlesdonnelay:['DNE1','DNE7','DNE2'],
   pauloucharles:['DNE4','DNE5','CIN1977','CIN1982','CIN2022','DNE6'],
+  horlogersavre:['AVS1','AVS2'],temoindessin:['AVS2','AVS4','AVS10'],troiscorbeil:['AVS3','AVS5'],
+  nocesavre:['AVR1','AVF1','AVF2'],trouzler:['AVF5','AVF8'],neuffritz:['AVR6','AVR7'],cousinsavre:['AVF11','AVF12'],
+  corbeilfritz:['AVF21','AVR12'],amelieleger:['AVF17','AVF27'],parrainmarcus:['SFT61','SFT68'],
+  farst:['FAR3','FAR5'],mariagesumhausen:['SFT200','SFT201'],oetztal:['FAR6','FAR7'],
+  uhlipetersbach:['PET13','PKE1'],parentskling:['PKF1','PKF4'],deuxjeankling:['PKE1','PKE2'],
+  deuxsecretaires:['FKU3','BMP6'],medaillemarguerite:['FKU4','FKU5','DU4'],
   noelpieper1926:['PLU75','PLU83','PLU84'],aventpieper:['PLU81'],susanne1964:['PLU78','PLU79'],
   bishoprock:['PLU88','PLU89','PLU91','PLU92'],capnord:['PLU32','PLU100','PLU101'],
   jeannepieper:['PJE19','PJE2'],jeannot:['CRE02'],paulakreuz:['PJE7'],mariabechtel:['PJE16','VS73'],

@@ -90,7 +90,8 @@ function heritagePage(){
  <h1 id="h-title">La médaille de papier de Willy Pieper</h1>
  <p>En 1931, un apprenti ferblantier de Merlebach remporte le bronze. Quatre jours après le palmarès, le journal prévient qu’aucune médaille ne sera distribuée.</p>
  <div class="h-tools"><button class="btn" data-tour>Lire l’histoire ${ic('down')}</button><button data-heritage-copy>Partager</button><button data-act="print">Imprimer</button><span role="status" id="h-status"></span></div>
- <div role="navigation" class="h-picks h-digital" aria-label="Quatorze histoires à découvrir">
+ <div role="navigation" class="h-picks h-digital" aria-label="Quinze histoires à découvrir">
+ <a href="#heritage-avre"><span>1884</span>Marie signe entre deux horlogers du même nom, une piste côté Yvette ${ic('arrow')}</a>
  <a href="#heritage-noel"><span>1926</span>Combien pèse Noël chez les Pieper&nbsp;? Une piste côté Willy ${ic('arrow')}</a>
  <a href="#heritage-bisping"><span>1740</span>Trois Christophe et une signature sur une piste de Liliane ${ic('arrow')}</a>
  <a href="#heritage-hebams"><span>1858</span>La sage-femme qui relierait Lucien et Yvette ${ic('arrow')}</a>
@@ -168,12 +169,22 @@ function heritagePage(){
  <p class="h-digital">Bien avant le mariage de Willy et d’Yvette, on retrouve déjà les deux familles ${heritagePassage('deuxmaisons','dans la même rue')}. En juillet 1937, pour les obsèques d’Anne Pfeiffer, la grand-mère maternelle d’Yvette, rendez-vous au 12, rue de Forbach. En janvier 1951, pour ${heritagePassage('maisonmarguerite','Marguerite, la mère de Willy')}, rendez-vous au 11. Aujourd’hui, les deux numéros se font presque face.</p>
  <p class="h-digital">En juillet 1951, Willy cherche des couvreurs au 11. En décembre, on peut y acheter un poste de radio à crédit. Deux ans plus tard, dans une réclame pour ${heritagePassage('radiola','un tourne-disques en forme de valise')}, on reconnaît le nom du mari de Jeanne, la petite sœur de Willy. Il reste à vérifier que c’est bien lui.</p>
  <p>Des années plus tard, on retrouve le nom d’Yvette rue de Forbach, cette fois au registre des entreprises de couverture. Son acte de décès la dit « commerçante retraitée ». Dans les souvenirs de la famille, c’est leur fille Marie-Jeanne qui dirige la maison après la mort de Willy.</p>
+ <h3 class="h-digital" id="heritage-avre" tabindex="-1">La signature de Marie entre deux Fritz</h3>
+ <p class="h-digital">Dans une branche probable d’Yvette, il y a un mariage à lire en commençant par la fin. Regardez ${heritageLink('AVS2','les quatre signatures')}, tout en bas à gauche. La première et la troisième disent «&nbsp;Fritz&nbsp;». Entre les deux, Marie Müller vient d’écrire son nom.</p>
+ <p class="h-digital">Revenez ${heritageLink('AVS1','une page en arrière')}. Nous sommes à Sarreguemines, le 22 septembre 1884. Marie épouse Johann Fritz, horloger comme son père Philippe. Pour retrouver l’autre Fritz, tournez de nouveau la page. C’est le premier témoin. Lui aussi s’appelle Johann. Lui aussi est horloger.</p>
+ <p class="h-digital">Un détail les distingue. Le marié est né à Saint-Rémy-sur-Avre et vit à Sarreguemines. Le témoin habite toujours au bord de l’Avre, à Saint-Germain. Serait-ce son oncle Jean&nbsp;? L’âge inscrit paraît décalé d’un an. Et le registre ne dit rien de leur parenté. ${heritagePassage('horlogersavre','Comparer les deux Johann')}.</p>
+ <p class="h-digital">Il reste une quatrième signature. Huit ans plus tard, ${heritagePassage('temoindessin','le nom du second témoin réapparaît')} à une autre page de la vie de Marie.</p>
+ <p class="h-digital">Le marié est né le 5 juin 1848. En remontant de quarante jours dans ${heritageLink('AVR1','le relevé des actes de Saint-Rémy')}, on trouve le mariage de ses parents. Et, à la même date, les deux mêmes noms de famille dans l’autre sens.</p>
+ ${nocesAvre()}
+ <p class="h-digital">${heritagePassage('neuffritz','Les neuf enfants Fritz')} · ${heritagePassage('troiscorbeil','Où sont restés les grands-parents ?')}</p>
  <h3 class="h-digital" id="heritage-marcus" tabindex="-1">Les grandes lettres au-dessus du marié</h3>
  <p class="h-digital">Au-dessus du nom de Marcus Mang, un ancêtre possible d’Yvette, le scribe grossit certaines lettres en plein mot. Dans le titre latin, le D et le I de <i lang="la">DIe</i> prennent presque toute la place. Le e final est minuscule.</p>
  <p class="h-digital">Essayez de lire ces lettres comme des chiffres romains. Rien qu’avec D et I, vous avez déjà 501.</p>
  <div class="h-digital">${datesWadgassen()}</div>
  <p class="h-digital">Pourquoi ces deux années&nbsp;? En 1901, Michael Tritz décrit ce registre. Le registre de Wadgassen a été ouvert en 1708. Pour les mariages, on a remonté le temps de quarante ans. Et le premier nom souligné sous le titre, sur la page de 1668, est celui de ${heritagePassage('umhausen','Marcus, qui épouse Maria Löw')}.</p>
  <p class="h-digital">Juste après son nom, on croit lire <i lang="de">von Umbhaußen</i>. D’Umhausen. Ouvrez ${heritageLink('SFT68','le registre de ce village du Tyrol')}. Page de droite, cinquième inscription. En avril 1640, on baptise un petit Marcus, fils de Philipp Mang et d’Elisabeth Santer. Au mariage en Sarre, on retrouve Philipp et Elisabeth. C’est très probablement le même garçon.</p>
+ <p class="h-digital">Au baptême d’un des frères de Marcus, on croit lire un nom minuscule, Farst. Dix ans avant ce baptême, le hameau comptait deux maisons. ${heritagePassage('farst','Regarder le village depuis Farst')}.</p>
+ ${paysageAvre('oetztal')}
  <p class="h-digital">Qu’a-t-il emporté de sa vallée&nbsp;? L’histoire de Werbeln situe son départ en 1664. Ni le baptême ni le mariage ne disent comment il a fait le voyage.</p>
  ${heritageProof('Les deux registres et le récit de Werbeln','MNG68 MNG71 MNG72 SFT68 SFB283 SFB260 SFW1')}
  <h3 class="h-digital" id="heritage-coffre" tabindex="-1">Il suffit de dire «&nbsp;du pain de boulanger&nbsp;»</h3>

@@ -135,10 +135,10 @@ marriage_refs.update({25:['MV3','MV4'],51:['SW2','SW3','SW8','SW9'],102:['RSRT54
 birth_refs[7207]=death_refs[7207]=['C2']
 birth_refs.update({56:['C1','C2','FTD1'],115:['C1','C3','FTD6']})
 marriage_refs.update({28:['C1','FTD5','FTD19','FTD20'],57:['C1','FTD6']})
-birth_refs.update({92:['VEC1','SIE3'],93:['SIE8','SIE14'],186:['SIE10'],187:['SIE20']})
+birth_refs.update({92:['VEC1','SIE3'],93:['SIE8','SIE14'],186:['SIE10','PKF5','PKF16'],187:['SIE20']})
 death_refs.update({185:['VEC2','VEC3','VEC4','SIE3'],186:['SIE10','SIE3']})
-birth_refs.update({372:['PET2'],744:['PET10']})
-death_refs.update({372:['PET1','PET2','PET8'],744:['PET10']})
+birth_refs.update({372:['PET2','PKF7','PKE1']})
+death_refs.update({372:['PET1','PET2','PET8'],744:['PET10','PKE1']})
 marriage_refs[93]=['SIE11','SIE12']
 marriage_refs[17]=['P15','MEG7']
 # Herchenbach, Rittenhofen et Bietschied. Les index ne prouvent pas les filiations.
@@ -499,6 +499,7 @@ death_refs[266]=['SAL4','PAU11']
 marriage_refs[133]=['SAL4','PAU7','PAU9','PAU10']
 marriage_refs[266].extend(['PAU12','PAU13','PAU14','PAU15'])
 uncertain_parentage = {
+    186,372,  # Le mariage de Siewiller et les deux Jean Kling.
     37,74,  # Les deux Catherine Foltz de Betting et la filiation de Jean.
     113,117,227,235,454,455,  # Les deux chemins proposés vers le couple Caps et Florentin.
     7207,  # Catherine Prieur, née vers 1603, mariage des parents proposé en 1605.
@@ -1130,7 +1131,7 @@ for i,f,given,sex,birth,death,town,ref in collateral:
     if i==930010:
         text_line(1,'NOTE','Un Paul Kupper dirige la section de Merlebach de l’Œuvre des vieux militaires et reçoit une médaille en novembre 1938. L’adresse de 1934 concorde avec celle de Guillaume Breyer en 1937, mais les articles ne donnent pas sa filiation.')
         text_line(1,'NOTE','Le journal donne le métier de mécanicien et le titre de chevalier de l’association à ce Paul Kupper dès 1933.')
-        cite(['YKM3','YKM4','YKM5','RFB1','YKM11','YKM12','KUX1','KUX2','KUX18','KUX21','KUX22','KUX23'])
+        cite(['FKU1','FKU2','FKU11','YKM3','YKM4','YKM5','RFB1','YKM11','YKM12','KUX1','KUX2','KUX18','KUX21','KUX22','KUX23'])
     if i==930013:cite(['YKM9','YKM10','YKM31','YKM32','YKM33'])
     if i==930014:
         occupation('Pâtre et journalier',[ref])
@@ -1335,6 +1336,14 @@ relative_birth_refs.update({974453:['BIS8'],974465:['BIS10'],974467:['BIS11'],97
 relative_death_refs.update({974453:['BIS8'],974465:['BIS10'],974468:['BIS14','BIS16']})
 relative_birth_refs.update({974478:['BTF6'],974480:['BTF12'],974481:['BTF13'],974482:['BTF8'],974483:['PJE6'],974484:['BREI2011','PJE18'],974485:['PJE3'],974486:['CRE02','C'],974487:['CRE02','C'],974488:['PJE16']})
 relative_death_refs.update({974484:['BREI2011','PJE18'],974486:['CRE02','C'],974487:['CRE02','C'],974480:['BTF12']})
+relative_birth_refs.update({
+    974490:['AVS3','AVR1','AVR2','AVF2'],974491:['AVR1','AVR7','AVF1'],974494:['AVR1','AVF6'],
+    974500:['AVS5','AVR1','AVF3'],974501:['AVR1','AVF4'],974502:['AVR1','AVF7'],
+    974511:['AVS1'],974503:['AVS1','AVF11','AVR2'],974504:['AVF13','AVR1'],974505:['AVF14','AVR1'],
+    974506:['AVF24','AVF29'],974507:['AVF24','AVF29'],974508:['AVF21','AVF22'],
+    974509:['AVF21','AVF23'],974510:['AVF18','AVF19','AVF20']
+})
+relative_death_refs.update({974490:['AVS3','AVS7'],974503:['AVS4','AVS8'],974500:['AVS5','AVS9'],974504:['AVF13','AVR1'],974505:['AVF15','AVF29']})
 relative_birth_refs[965758]=['JTR4']
 relative_birth_refs[969358]=['BAW4','BAW17']
 for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:

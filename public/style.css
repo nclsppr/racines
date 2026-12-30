@@ -1632,3 +1632,19 @@ main :focus:not(:focus-visible){outline:none}
 .phare-bishop figcaption strong{font:600 1.48em/1.15 Grenze,Georgia,serif;color:var(--ink);display:block;margin-bottom:10px}
 .phare-bishop small{display:block;margin-top:9px;line-height:1.35}
 @media(max-width:390px){.poids-noel table{font-size:14px}.poids-noel th,.poids-noel td{padding-left:5px}.phare-bishop figcaption{font-size:14px}}
+
+.avre-noces{margin:26px auto;color:var(--ink);font:400 16px/1.45 Barlow,Arial,sans-serif;border-block:1px solid var(--line);padding:16px 0}
+.avre-noces figcaption{font:500 17px/1.45 Barlow,Arial,sans-serif;text-align:center;color:var(--ink);margin:0 0 16px}
+.avre-noces figcaption span,.avre-noces small{display:block;color:var(--muted);font:400 14px/1.45 Barlow,Arial,sans-serif}
+.avre-noces>div,.avre-noces details>div{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));text-align:center;margin:15px 0;font:500 clamp(18px,3vw,25px)/1.22 "EB Garamond",Georgia,serif}
+.avre-noces div>div{padding-inline:6px;overflow-wrap:anywhere}
+.avre-noces div>div+div{border-left:1px solid var(--line)}
+.avre-noces i{display:block;color:var(--muted);padding-block:5px}
+.avre-noces b{font-weight:600}
+.avre-Fritz{color:var(--link)}
+.avre-Bolay{text-decoration:underline;text-underline-offset:3px;text-decoration-color:#ba894a}
+.avre-noces details{margin:10px auto 12px;border-block:1px solid var(--line)}
+.avre-noces details[open]{padding-bottom:14px}
+.avre-noces summary{cursor:pointer;color:var(--link);font-weight:500;min-height:44px;padding-block:12px}
+.avre-noces a{color:var(--link)}
+@media(max-width:480px){.avre-noces b{display:block}}

@@ -76,3 +76,5 @@ images.douaneSept="assets/noel-pieper-1926.jpg";
 images.douaneDebut="assets/noel-pieper-provisoire.jpg";
 images.annonceNoel="assets/avent-pieper-1953.jpg";
 images.coupeBishop="assets/phare-bishop-rock-1911.jpg";
+images.farst="assets/umhausen-depuis-farst.jpg";
+images.oetztal="assets/vallee-oetztal-374.jpg";

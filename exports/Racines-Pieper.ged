@@ -3927,7 +3927,12 @@
 2 STAT challenged
 1 FAMS @F42@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Charpentier, dit Zimmermann. Dernier des neuf enfants recensés du maître d’école, il est né à Berus en 1808. Sa mère meurt en 1809 et son père en 1814. Son mariage de 1833 est également cité dans l’index de Berus.
+1 NOTE Charpentier, dit Zimmermann. Dernier des neuf enfants recensés du maître d’école, il est né à Berus en 1808. Sa mère meurt en 1809 et son père en 1814. Son mariage de 1833 est également cité dans l’index de Berus. Sa sœur p
+2 CONC résumée Elisabeth, épouse de Johann Fritz, serait la mère de deux mariés du même jour à Saint-Rémy-sur-Avre.
+1 SOUR @SAVR6@
+1 SOUR @SAVR8@
+1 SOUR @SAVF1@
+1 SOUR @SAVF2@
 1 SOUR @SSF3973@
 1 SOUR @SSF3964@
 1 SOUR @SSF3943@
@@ -5649,7 +5654,11 @@
 2 STAT challenged
 1 FAMS @F84@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Joes dans le relevé de Jacobs. Il est maître d’école à Schwalbach puis à Berus. Sa famille apparaît pour la première fois à Berus dans le relevé des naissances de ses enfants en 1804. Il meurt la veille de ses 45 ans.
+1 NOTE Joes dans le relevé de Jacobs. Il est maître d’école à Schwalbach puis à Berus. Sa famille apparaît pour la première fois à Berus dans le relevé des naissances de ses enfants en 1804. Il meurt la veille de ses 45 ans. Deux lie
+2 CONC ux de naissance sont proposés pour leur fille Elisabeth en 1800, Schwalbach et Schaffhausen.
+1 SOUR @SAVR4@
+1 SOUR @SAVR6@
+1 SOUR @SAVR8@
 1 SOUR @SSF3964@
 1 SOUR @SSF3943@
 1 SOUR @SSF3973@
@@ -5692,7 +5701,10 @@
 1 FAMS @F84@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE Aînée des sept enfants recensés de Matthias Mang et d’Anna Eva Burg, elle se marie à Schwalbach. Les six premières naissances y sont relevées, les trois suivantes à Berus. Son fils Johann a moins de neuf mois lorsqu’elle meurt
-2 CONC .
+2 CONC . Deux lieux de naissance sont proposés pour leur fille Elisabeth en 1800, Schwalbach et Schaffhausen.
+1 SOUR @SAVR4@
+1 SOUR @SAVR6@
+1 SOUR @SAVR8@
 1 SOUR @SSF3940@
 1 SOUR @SSF3943@
 1 SOUR @SSF3937@
@@ -6348,8 +6360,11 @@
 2 SURN KLING
 1 SEX M
 1 BIRT
+2 DATE ABT 1778
 2 PLAC Petersbach, Bas-Rhin, France
 2 SOUR @SSIE10@
+2 SOUR @SPKF5@
+2 SOUR @SPKF16@
 1 DEAT
 2 DATE 31 MAR 1819
 2 PLAC Siewiller, Bas-Rhin, France
@@ -6372,9 +6387,17 @@
 2 SOUR @SSIE8@
 2 SOUR @SSIE10@
 1 FAMC @F186@
+2 STAT challenged
 1 FAMS @F93@
-1 NOTE Domicilié à Petersbach à son mariage, Jean Nicolas est appelé Nicolas à la naissance de ses filles et à son décès à Siewiller. Le décès le dit âgé de quarante ans. Son mariage situe la mort de son père au 30 messidor an VI
-2 CONC , jour où les frères du charpentier Johannes déclarent son décès à Petersbach. La lecture du prénom et du nom de la mère doit être confrontée à un baptême.
+1 NOTE À Siewiller, le charpentier Jean Nicolas, appelé aussi Nicolas, a quarante ans à sa mort en mars 1819. Vers 1778 d’après les arbres et cet âge. Le relevé du mariage avec Dorothée Gossé ressort sous Jean et Madeleine Beitz comm
+2 CONC e parents. Le prénom composé du père et la présence de la mère en 1808 restent à confronter à un baptême.
+1 SOUR @SPKF1@
+1 SOUR @SPKF2@
+1 SOUR @SPKF3@
+1 SOUR @SPKF4@
+1 SOUR @SPKF5@
+1 SOUR @SPKF6@
+1 SOUR @SPKF16@
 1 SOUR @SPET1@
 1 SOUR @SPET2@
 1 SOUR @SPET5@
@@ -9364,6 +9387,8 @@
 1 BIRT
 2 PLAC Petersbach, Bas-Rhin, France
 2 SOUR @SPET2@
+2 SOUR @SPKF7@
+2 SOUR @SPKE1@
 1 DEAT
 2 DATE 18 JUL 1798
 2 PLAC Petersbach, Bas-Rhin, France
@@ -9381,9 +9406,18 @@
 2 PLAC Petersbach, Bas-Rhin, France
 2 SOUR @SPET2@
 1 FAMC @F372@
+2 STAT challenged
 1 FAMS @F186@
-1 NOTE Le mariage de Jean Nicolas à Siewiller désigne un père portant les mêmes prénoms. La date de décès correspond à celle de Johannes Kling, charpentier de Petersbach, âgé de 55 ans. Ses frères Nicolas et Philippe font la déclara
-2 CONC tion. Le rapprochement avec le Jean né en 1744 est probable. La date de naissance exacte reste à vérifier.
+1 NOTE Jean Nicolas au mariage de son fils. Le décès de 1798, à la date donnée en 1808, désigne Johannes Kling, charpentier, frère de Nicolas et Philippe. Deux arbres relient ce décès au Jean né en 1744. Une autre reconstitution propos
+2 CONC e Jean Nicolas Antoine né en 1750. Les deux hommes restent distincts tant que le baptême du fils n’a pas été retrouvé.
+1 SOUR @SPKF1@
+1 SOUR @SPKF2@
+1 SOUR @SPKF7@
+1 SOUR @SPKF8@
+1 SOUR @SPKF9@
+1 SOUR @SPKF13@
+1 SOUR @SPKE1@
+1 SOUR @SPKE2@
 1 SOUR @SPET1@
 1 SOUR @SPET2@
 1 SOUR @SPET8@
@@ -9399,8 +9433,14 @@
 2 SURN BEITZ
 1 SEX F
 1 FAMS @F186@
-1 NOTE La graphie de 1808 se lit probablement Beitz. L’acte indique que Madeleine est présente et consentante. Or, à Petersbach en 1804, la femme du charpentier Johannes Kling est déjà dite décédée au mariage de sa fille. L’identit
-2 CONC é de la mère reste à vérifier. Le nom est conservé comme piste.
+1 NOTE Le relevé du mariage de 1808 réapparaît avec Madeleine Beitz comme critère maternel. La lecture concorde avec le nom proposé à partir de l’acte. Présente au mariage selon ce dernier, elle serait déjà morte en 1804 selon le mar
+2 CONC iage Hartmann et Kling. Deux candidates nées vers 1743 et 1755. Ne pas choisir entre ces dates sur la foi des arbres.
+1 SOUR @SPKF1@
+1 SOUR @SPKF2@
+1 SOUR @SPKF4@
+1 SOUR @SPKF10@
+1 SOUR @SPKF12@
+1 SOUR @SPKE1@
 1 SOUR @SPET3@
 1 SOUR @SPET4@
 1 SOUR @SPET9@
@@ -13617,37 +13657,47 @@
 2 SURN KLING
 1 SEX M
 1 BIRT
-2 DATE 1700
 2 PLAC Petersbach, Bas-Rhin, France
-2 SOUR @SPET10@
 1 DEAT
 2 DATE 22 NOV 1775
 2 PLAC Petersbach, Bas-Rhin, France
 2 SOUR @SPET10@
+2 SOUR @SPKE1@
 1 OCCU Meunier
 2 PLAC Petersbach, Bas-Rhin, France
 2 SOUR @SPET10@
 1 FAMS @F372@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE La table des décès donne Nicolas pour père de Johannes. Marlyse Kauffmann réunit sous le nom de ce meunier les trois frères cités dans le décès de 1798. Les dates viennent de cet arbre.
+1 NOTE La table du décès de Johannes donne Nicolas pour père. Le meunier est né en 1700 chez Ott et Kauffmann, en 1720 dans un autre arbre. Le décès proposé est le 22 novembre 1775. L’année de naissance reste ouverte.
+1 SOUR @SPKE1@
+1 SOUR @SPKE2@
+1 SOUR @SPKF8@
+1 SOUR @SPKF9@
+1 SOUR @SPKF13@
 1 SOUR @SPET1@
 1 SOUR @SPET9@
 1 SOUR @SPET10@
 1 SOUR @SPET11@
 1 SOUR @SPET12@
 0 @I745@ INDI
-1 NAME /UHLI/
+1 NAME Anne Élisabeth /UHLI/
+2 GIVN Anne Élisabeth
 2 SURN UHLI
 1 SEX F
 1 FAMS @F372@
-1 NOTE Le nom de la mère de Johannes dans la table se lit Uhlin, avec une terminaison féminine allemande. Le prénom abrégé est incertain. Anne Élisabeth Uhli est proposée pour les frères Philippe et Nicolas mais le même arbre laisse l
-2 CONC a mère de Jean en blanc. Son prénom reste à établir.
+1 NOTE Anne Élisabeth est une hypothèse. La table du décès de Johannes donne Uhlin et un prénom abrégé. Ott-Masson nomme Anne-Élisabeth Uhli comme mère du Jean de 1744. Un autre arbre écrit Ühli. Les recherches avec Nicolas et Uhli r
+2 CONC etrouvent aussi le candidat de 1750. Contrôler les baptêmes et le mariage de Neuwiller avant d’établir cette filiation.
+1 SOUR @SPKE1@
+1 SOUR @SPKE2@
+1 SOUR @SPKF8@
+1 SOUR @SPKF9@
+1 SOUR @SPKF14@
+1 SOUR @SPET13@
 1 SOUR @SPET1@
 1 SOUR @SPET9@
 1 SOUR @SPET10@
 1 SOUR @SPET11@
 1 SOUR @SPET12@
-1 SOUR @SPET13@
 0 @I748@ INDI
 1 NAME Jean Thomas /GOSSÉ/
 2 GIVN Jean Thomas
@@ -21472,12 +21522,13 @@
 2 DATE ABT 1680
 2 PLAC Schaffhausen, Sarre, Allemagne
 2 SOUR @SSFT68@
-2 SOUR @SSFB283@
-2 SOUR @SSFB260@
-2 SOUR @SSFT55@
 2 SOUR @SSFT61@
 2 SOUR @SSFT64@
 2 SOUR @SSFT71@
+2 SOUR @SSFT239@
+2 SOUR @SSFB283@
+2 SOUR @SSFB260@
+2 SOUR @SSFT55@
 2 SOUR @SSFT205@
 2 SOUR @SSFT67@
 2 SOUR @SSFW1@
@@ -21500,16 +21551,18 @@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE Sur la transcription du mariage de février 1668 à Wadgassen, le nom de Marcus Mang est souligné. On lit une origine à Umhausen et les noms de ses parents, Philipp Mang et Elisabeth. À Umhausen, sur la page de droite, le troisième b
 2 CONC aptême d’avril 1640 donne Marcus pour fils de Philipp Mang et d’Elisabeth Santer. Cette concordance rend l’identification très probable. Le jour du baptême est taché. Le 1ᵉʳ avril 1639 de certains arbres reste sans confirmat
-2 CONC ion. Le départ en 1664 est rapporté dans l’histoire de Werbeln. Le titre latin indique deux fois 1708, année d’ouverture du livre, puis 1668, début des mariages recopiés.
+2 CONC ion. Le départ en 1664 est rapporté dans l’histoire de Werbeln. Le titre latin indique deux fois 1708, année d’ouverture du livre, puis 1668, début des mariages recopiés. Dans le baptême de Marcus, le nom de son parrain pourrai
+2 CONC t se lire Joan. Finckh. Le même nom apparaît aux baptêmes des deux Jacob en 1635 et 1637.
 1 SOUR @SSFT68@
+1 SOUR @SSFT61@
+1 SOUR @SSFT64@
+1 SOUR @SSFT71@
+1 SOUR @SSFT239@
 1 SOUR @SMNG68@
 1 SOUR @SMNG71@
 1 SOUR @SSFB283@
 1 SOUR @SSFB260@
 1 SOUR @SSFT55@
-1 SOUR @SSFT61@
-1 SOUR @SSFT64@
-1 SOUR @SSFT71@
 1 SOUR @SSFT205@
 1 SOUR @SSFT67@
 1 SOUR @SSFW1@
@@ -25303,18 +25356,21 @@
 1 SEX M
 1 BIRT
 2 PLAC Umhausen, Tyrol, Autriche
+2 SOUR @SSFT200@
+2 SOUR @SSFT201@
+2 SOUR @SSFT33@
 2 SOUR @SSFT68@
+2 SOUR @SSFT61@
+2 SOUR @SSFT64@
+2 SOUR @SSFT71@
+2 SOUR @SSFT239@
 2 SOUR @SSFT212@
 2 SOUR @SSFT215@
 2 SOUR @SSFT205@
-2 SOUR @SSFT33@
 2 SOUR @SSFT37@
 2 SOUR @SSFT40@
 2 SOUR @SSFT46@
 2 SOUR @SSFT55@
-2 SOUR @SSFT61@
-2 SOUR @SSFT64@
-2 SOUR @SSFT71@
 2 SOUR @SSFT235@
 2 SOUR @SSFT238@
 2 SOUR @SSFT241@
@@ -25336,21 +25392,25 @@
 1 NOTE Le registre d’Umhausen nomme Philipp Mang auprès d’Anna Frischmann de 1614 à 1627, puis d’Elisabeth Santer de 1632 à 1643. Une autre Barbara, baptisée en 1644, semble fille du même couple. Le marié de 1631 est veuf. Le rappro
 2 CONC chement des deux Philipp suit les généalogistes. La première épouse n’est pas nommée au remariage. L’année de naissance de Philipp proposée vers 1610 ne convient pas au père de Christian. Son décès, le 5 novembre, clôt l
 2 CONC a page de 1654. Le 14 janvier suivant, le curé nomme Philipp lors du remariage de sa veuve Elisabeth Santer. En janvier 1662, le mari de Catharina Perger est dit fils de feu Philipp Mang. L’identité de ce fils reste à préciser. L
-2 CONC e mariage de 1631 figure à Umhausen. Le registre de Längenfeld passe du 3 mars au 9 juin. Le mariage de Marcus à Wadgassen donne Philipp Mang pour père du marié.
+2 CONC e mariage de 1631 figure à Umhausen. Le registre de Längenfeld passe du 3 mars au 9 juin. Le mariage de Marcus à Wadgassen donne Philipp Mang pour père du marié. Dans le baptême de Marcus, le nom de son parrain pourrait se lire Joa
+2 CONC n. Finckh. Le même nom apparaît aux baptêmes des deux Jacob en 1635 et 1637. Le registre des mariages passe de 1612 à 1615. Au baptême de Christian en 1614, Anna Frischmann est déjà nommée.
+1 SOUR @SSFT200@
+1 SOUR @SSFT201@
+1 SOUR @SSFT33@
 1 SOUR @SSFT68@
+1 SOUR @SSFT61@
+1 SOUR @SSFT64@
+1 SOUR @SSFT71@
+1 SOUR @SSFT239@
 1 SOUR @SMNG68@
 1 SOUR @SMNG71@
 1 SOUR @SSFT212@
 1 SOUR @SSFT215@
 1 SOUR @SSFT205@
-1 SOUR @SSFT33@
 1 SOUR @SSFT37@
 1 SOUR @SSFT40@
 1 SOUR @SSFT46@
 1 SOUR @SSFT55@
-1 SOUR @SSFT61@
-1 SOUR @SSFT64@
-1 SOUR @SSFT71@
 1 SOUR @SSFT235@
 1 SOUR @SSFT238@
 1 SOUR @SSFT241@
@@ -25378,17 +25438,18 @@
 1 NOTE Le 29 avril 1631, le prêtre d’Umhausen dit Elisabeth Santerin originaire de Längenfeld. On ignore où elle est née. Cinq baptêmes la nomment auprès de Philipp Mang de 1632 à 1643. Un sixième en 1644 donne le prénom de Barbara u
 2 CONC ne nouvelle fois. Le nom de la mère semble se lire Elsa Santerin. Veuve de Philipp, elle épouse Abraham Schöpff, lui aussi veuf, le 14 janvier 1655. Elle meurt le 1ᵉʳ février 1665, cinq jours après Abraham. En 1662, au mariage d
 2 CONC e Jacob, fils de feu Philipp Mang, un Abraham Schöpff est cité comme témoin. Il existe au moins deux hommes de ce nom dans le registre. Le mariage de Marcus à Wadgassen donne Elisabeth pour mère. Son nom de naissance, Santer, se li
-2 CONC t au baptême du Tyrol.
+2 CONC t au baptême du Tyrol. Dans le baptême de Marcus, le nom de son parrain pourrait se lire Joan. Finckh. Le même nom apparaît aux baptêmes des deux Jacob en 1635 et 1637.
 1 SOUR @SSFT68@
+1 SOUR @SSFT61@
+1 SOUR @SSFT64@
+1 SOUR @SSFT71@
+1 SOUR @SSFT239@
 1 SOUR @SMNG68@
 1 SOUR @SMNG71@
 1 SOUR @SSFT212@
 1 SOUR @SSFT241@
 1 SOUR @SSFT205@
 1 SOUR @SSFT55@
-1 SOUR @SSFT61@
-1 SOUR @SSFT64@
-1 SOUR @SSFT71@
 1 SOUR @SSFT246@
 1 SOUR @SSFB283@
 1 SOUR @SSFW2@
@@ -31013,6 +31074,9 @@
 1 NOTE Un Paul Kupper dirige la section de Merlebach de l’Œuvre des vieux militaires et reçoit une médaille en novembre 1938. L’adresse de 1934 concorde avec celle de Guillaume Breyer en 1937, mais les articles ne donnent pas sa filiatio
 2 CONC n.
 1 NOTE Le journal donne le métier de mécanicien et le titre de chevalier de l’association à ce Paul Kupper dès 1933.
+1 SOUR @SFKU1@
+1 SOUR @SFKU2@
+1 SOUR @SFKU11@
 1 SOUR @SYKM3@
 1 SOUR @SYKM4@
 1 SOUR @SYKM5@
@@ -42560,15 +42624,32 @@
 2 SOUR @SSF4072@
 2 SOUR @SSF3967@
 2 SOUR @SSF4070@
+2 SOUR @SAVR1@
+2 SOUR @SAVR4@
+2 SOUR @SAVR6@
+2 SOUR @SAVR7@
+2 SOUR @SAVR8@
+2 SOUR @SAVF5@
+2 SOUR @SAVF8@
+2 SOUR @SAVS3@
 1 FAMC @F84@
 1 FAMS @F964129@
-1 NOTE Son mariage avec Johann Fritz est relevé sept ans jour pour jour après celui de sa sœur Anna Margarete avec Paul Ahr.
+1 NOTE Son mariage avec Johann Fritz est relevé sept ans jour pour jour après celui de sa sœur Anna Margarete avec Paul Ahr. Schwalbach chez Grathwohl et Jacobs, Schaffhausen dans l’index des départs. La mère des trois mariés de Saint-R
+2 CONC émy est indexée sous Trouzler puis Trunzler. Vérifier son prénom et celui de son époux au registre. Le décès de son fils Philippe la nomme Elisa née Drunzler et la situe à Corbeil avec son mari.
 1 SOUR @SSF3969@
 1 SOUR @SSF3964@
 1 SOUR @SSF3943@
 1 SOUR @SSF4072@
 1 SOUR @SSF3967@
 1 SOUR @SSF4070@
+1 SOUR @SAVR1@
+1 SOUR @SAVR4@
+1 SOUR @SAVR6@
+1 SOUR @SAVR7@
+1 SOUR @SAVR8@
+1 SOUR @SAVF5@
+1 SOUR @SAVF8@
+1 SOUR @SAVS3@
 0 @I965360@ INDI
 1 NAME Anna /TRUNTZLER/
 2 GIVN Anna
@@ -43058,13 +43139,28 @@
 2 SOUR @SSF4104@
 2 SOUR @SSF4103@
 2 SOUR @SSF3969@
+2 SOUR @SAVR1@
+2 SOUR @SAVR2@
+2 SOUR @SAVR6@
+2 SOUR @SAVF1@
+2 SOUR @SAVF2@
+2 SOUR @SAVF6@
+2 SOUR @SAVS3@
 1 FAMC @F964133@
 1 FAMS @F964129@
-1 NOTE Fils d’Anna Danner et de Jakob Fritz. Il épouse la sœur de la femme de son demi-frère Paul Ahr.
+1 NOTE Fils d’Anna Danner et de Jakob Fritz. Il épouse la sœur de la femme de son demi-frère Paul Ahr. Jean en France, Johann ou Jakob selon les extraits allemands. L’index des départs réunit les deux prénoms. Le relevé du mariage d
+2 CONC e Philippe le dit journalier à Saint-Rémy. Le décès de son fils Philippe le nomme Johann et situe les parents défunts à Corbeil.
 1 SOUR @SSF4072@
 1 SOUR @SSF4104@
 1 SOUR @SSF4103@
 1 SOUR @SSF3969@
+1 SOUR @SAVR1@
+1 SOUR @SAVR2@
+1 SOUR @SAVR6@
+1 SOUR @SAVF1@
+1 SOUR @SAVF2@
+1 SOUR @SAVF6@
+1 SOUR @SAVS3@
 0 @I965387@ INDI
 1 NAME Paul /WOLF/
 2 GIVN Paul
@@ -56257,6 +56353,8 @@
 2 SOUR @SKPF1@
 2 SOUR @SKPF2@
 2 SOUR @SKPF3@
+2 SOUR @SFKU3@
+2 SOUR @SBMP6@
 1 DEAT
 2 DATE 25 OCT 1995
 2 PLAC Freyming-Merlebach
@@ -56281,6 +56379,8 @@
 2 SOUR @SKPF1@
 2 SOUR @SKPF2@
 2 SOUR @SKPF3@
+2 SOUR @SFKU3@
+2 SOUR @SBMP6@
 1 OCCU Employé de bureau en 1934
 2 SOUR @SKUX3@
 2 SOUR @SKUX4@
@@ -56303,6 +56403,8 @@
 2 SOUR @SKPF1@
 2 SOUR @SKPF2@
 2 SOUR @SKPF3@
+2 SOUR @SFKU3@
+2 SOUR @SBMP6@
 1 FAMC @F11@
 2 STAT challenged
 1 ASSO @I960258@
@@ -56312,7 +56414,8 @@
 2 SOUR @SBMP15@
 1 FAMS @F960085@
 1 NOTE Johann à la naissance, n° 129. Époux de Joséphine Marie Adt. Le relevé du mariage retrouvé par le nom des deux parents fait de Jean le second fils probable de Nicolas Kupper et Anne Pfeiffer. En 1934, le secrétaire de l’Œuvre d
-2 CONC es vieux militaires au 12 rue de Forbach porte le même nom. Ce sera l’adresse du faire-part d’Anne en 1937. Un Jean Kupper est aussi secrétaire des colombophiles de Merlebach. Son âge manque pour l’identifier avec certitude.
+2 CONC es vieux militaires au 12 rue de Forbach porte le même nom. Ce sera l’adresse du faire-part d’Anne en 1937. Un Jean Kupper est aussi secrétaire des colombophiles de Merlebach. Son âge manque pour l’identifier avec certitude. Le
+2 CONC s 19 et 20 février 1937, deux comités citent un secrétaire nommé Jean Kupper. Son identification reste à établir.
 1 SOUR @SKUX3@
 1 SOUR @SKUX4@
 1 SOUR @SKUX18@
@@ -56334,6 +56437,8 @@
 1 SOUR @SKPF1@
 1 SOUR @SKPF2@
 1 SOUR @SKPF3@
+1 SOUR @SFKU3@
+1 SOUR @SBMP6@
 0 @I960257@ INDI
 1 NAME Joséphine Marie /ADT/
 2 GIVN Joséphine Marie
@@ -73923,7 +74028,7 @@
 2 SOUR @SSFT61@
 1 FAMC @F2704@
 1 NOTE Le premier des deux baptêmes au nom de Jacobus. Aucun décès de Jacob fils de Philipp n’a été identifié entre les deux baptêmes aux vues 237 et 238. Les cinq baptêmes du couple Mang et Perger de 1665 à 1674 restent à part. Han
-2 CONC s Finkh est inscrit comme parrain. Le mari de Catharina Perger, en janvier 1662, est dit fils de feu Philipp. Le baptême auquel le rattacher reste inconnu.
+2 CONC s Finkh est inscrit comme parrain. Le mari de Catharina Perger, en janvier 1662, est dit fils de feu Philipp. Le baptême auquel le rattacher reste inconnu. Le parrain, Hans Finkh, porte aussi le nom relevé au baptême de Marcus.
 1 SOUR @SSFT61@
 1 SOUR @SSFT64@
 1 SOUR @SSFT215@
@@ -73934,6 +74039,8 @@
 1 SOUR @SSFT107@
 1 SOUR @SSFT111@
 1 SOUR @SSFT121@
+1 SOUR @SSFT60@
+1 SOUR @SSFT68@
 0 @I965848@ INDI
 1 NAME Jacob /MANG/
 2 GIVN Jacob
@@ -73945,7 +74052,8 @@
 2 SOUR @SSFT64@
 1 FAMC @F2704@
 1 NOTE Nouvelle inscription au nom de Jacobus en 1637 avec les mêmes parents et le même nom de parrain. Aucun décès de Jacob fils de Philipp n’a été identifié entre les deux baptêmes aux vues 237 et 238. Les cinq baptêmes du couple M
-2 CONC ang et Perger de 1665 à 1674 restent à part. Le mari de Catharina Perger, en janvier 1662, est dit fils de feu Philipp. Le baptême auquel le rattacher reste inconnu.
+2 CONC ang et Perger de 1665 à 1674 restent à part. Le mari de Catharina Perger, en janvier 1662, est dit fils de feu Philipp. Le baptême auquel le rattacher reste inconnu. Le lieu qui suit les noms des parents ressemble à Farst. Le nom d
+2 CONC e Hans Finkh revient.
 1 SOUR @SSFT64@
 1 SOUR @SSFT61@
 1 SOUR @SSFT215@
@@ -73956,6 +74064,9 @@
 1 SOUR @SSFT107@
 1 SOUR @SSFT111@
 1 SOUR @SSFT121@
+1 SOUR @SSFT68@
+1 SOUR @SSFT239@
+1 SOUR @SFAR3@
 0 @I974281@ INDI
 1 NAME Barbara /MANG/
 2 GIVN Barbara
@@ -84654,6 +84765,484 @@
 1 SOUR @SPJE19@
 1 SOUR @SD@
 1 SOUR @SVS73@
+0 @I974489@ INDI
+1 NAME Johann /FRITZ/
+2 GIVN Johann
+2 SURN FRITZ
+1 SEX M
+1 BIRT
+2 DATE 1826
+2 SOUR @SAVR6@
+2 SOUR @SAVR7@
+1 DEAT
+2 DATE 1827
+2 SOUR @SAVR6@
+2 SOUR @SAVR7@
+1 FAMC @F964129@
+2 STAT challenged
+1 NOTE Premier Johann de la fratrie d’après deux arbres qui peuvent s’appuyer sur la même compilation.
+1 SOUR @SAVR6@
+1 SOUR @SAVR7@
+0 @I974490@ INDI
+1 NAME Philippe /FRITZ/
+2 GIVN Philippe
+2 SURN FRITZ
+1 SEX M
+1 BIRT
+2 DATE 30 DEC 1827
+2 PLAC Werbeln, Sarre, Allemagne
+2 SOUR @SAVS3@
+2 SOUR @SAVR1@
+2 SOUR @SAVR2@
+2 SOUR @SAVF2@
+1 DEAT
+2 DATE 20 AUG 1888
+2 PLAC Sarreguemines (Moselle)
+2 SOUR @SAVS3@
+2 SOUR @SAVS7@
+1 OCCU Horloger
+2 SOUR @SAVS3@
+2 SOUR @SAVS7@
+2 SOUR @SAVS1@
+2 SOUR @SAVS4@
+2 SOUR @SAVS5@
+2 SOUR @SAVR1@
+2 SOUR @SAVR2@
+2 SOUR @SAVR6@
+2 SOUR @SAVR7@
+2 SOUR @SAVF2@
+2 SOUR @SAVF3@
+2 SOUR @SAVF5@
+2 SOUR @SAVF11@
+1 FAMC @F964129@
+2 STAT challenged
+1 FAMS @F974372@
+1 NOTE Philipp dans les relevés allemands. Werbeln dans les extraits, Differten dans l’index. Le mariage avec Ève Bolay à Saint-Rémy est à comparer à celui de sa sœur le même jour. Le décès situe sa naissance à Werbeln mais donne a
+2 CONC pparemment 59 ans, un an de moins que ne le voudrait la date du relevé. Son épouse et ses parents concordent.
+1 SOUR @SAVS3@
+1 SOUR @SAVS7@
+1 SOUR @SAVS1@
+1 SOUR @SAVS4@
+1 SOUR @SAVS5@
+1 SOUR @SAVR1@
+1 SOUR @SAVR2@
+1 SOUR @SAVR6@
+1 SOUR @SAVR7@
+1 SOUR @SAVF2@
+1 SOUR @SAVF3@
+1 SOUR @SAVF5@
+1 SOUR @SAVF11@
+0 @I974491@ INDI
+1 NAME Élisabeth /FRITZ/
+2 GIVN Élisabeth
+2 SURN FRITZ
+1 SEX F
+1 BIRT
+2 DATE 24 JUL 1829
+2 PLAC Werbeln, Sarre, Allemagne
+2 SOUR @SAVR1@
+2 SOUR @SAVR7@
+2 SOUR @SAVF1@
+1 FAMC @F964129@
+2 STAT challenged
+1 FAMS @F974373@
+1 NOTE Le relevé de Werbeln et l’arbre Jacobs indiquent le même jour. En France, les résultats donnent entre autres 1826 et vers 1830. Retrouver l’âge sur son mariage avec Mathias Bolay.
+1 SOUR @SAVR1@
+1 SOUR @SAVR2@
+1 SOUR @SAVR6@
+1 SOUR @SAVR7@
+1 SOUR @SAVF1@
+1 SOUR @SAVF4@
+1 SOUR @SAVF12@
+1 SOUR @SAVF25@
+0 @I974492@ INDI
+1 NAME Peter /FRITZ/
+2 GIVN Peter
+2 SURN FRITZ
+1 SEX M
+1 BIRT
+2 DATE 6 APR 1831
+2 PLAC Werbeln, Sarre, Allemagne
+2 SOUR @SAVR6@
+2 SOUR @SAVR7@
+1 DEAT
+2 DATE 15 FEB 1832
+2 PLAC Werbeln, Sarre, Allemagne
+2 SOUR @SAVR6@
+2 SOUR @SAVR7@
+1 FAMC @F964129@
+2 STAT challenged
+1 NOTE Son arbre permet de retrouver les deux Johann et les deux mariés de 1848.
+1 SOUR @SAVR6@
+1 SOUR @SAVR7@
+0 @I974493@ INDI
+1 NAME Margarethe /FRITZ/
+2 GIVN Margarethe
+2 SURN FRITZ
+1 SEX F
+1 BIRT
+2 DATE 1833
+2 SOUR @SAVR6@
+2 SOUR @SAVR7@
+1 FAMC @F964129@
+2 STAT challenged
+1 NOTE Aucune installation en France établie.
+1 SOUR @SAVR6@
+1 SOUR @SAVR7@
+0 @I974494@ INDI
+1 NAME Jean /FRITZ/
+2 GIVN Jean
+2 SURN FRITZ
+1 SEX M
+1 BIRT
+2 DATE 28 JUL 1834
+2 PLAC Werbeln, Sarre, Allemagne
+2 SOUR @SAVR1@
+2 SOUR @SAVF6@
+1 FAMC @F964129@
+2 STAT challenged
+1 FAMS @F974374@
+1 NOTE Johann dans la liste des enfants de Werbeln. Le mariage de 1854 le distingue de son frère du même prénom mort en 1827. Chercher son ménage dans la liste nominative de Saint-Rémy en 1872. Le témoin homonyme à Saint-Germain-sur-Avr
+2 CONC e en 1884 est une piste. Son métier et sa parenté demandent confirmation avant rapprochement.
+1 SOUR @SAVS2@
+1 SOUR @SAVR1@
+1 SOUR @SAVR2@
+1 SOUR @SAVR6@
+1 SOUR @SAVR7@
+1 SOUR @SAVF6@
+1 SOUR @SAVF7@
+1 SOUR @SAVF8@
+1 SOUR @SAVF16@
+1 SOUR @SAVF18@
+1 SOUR @SAVF19@
+0 @I974495@ INDI
+1 NAME Michael /FRITZ/
+2 GIVN Michael
+2 SURN FRITZ
+1 SEX M
+1 BIRT
+2 DATE 1836
+2 SOUR @SAVR6@
+2 SOUR @SAVR7@
+1 DEAT
+2 DATE 1836
+2 SOUR @SAVR6@
+2 SOUR @SAVR7@
+1 FAMC @F964129@
+2 STAT challenged
+1 NOTE Les deux arbres donnent la même année à la naissance et au décès.
+1 SOUR @SAVR6@
+1 SOUR @SAVR7@
+0 @I974496@ INDI
+1 NAME Georg /FRITZ/
+2 GIVN Georg
+2 SURN FRITZ
+1 SEX M
+1 BIRT
+2 DATE 1838
+2 SOUR @SAVR6@
+2 SOUR @SAVR7@
+1 FAMC @F964129@
+2 STAT challenged
+1 NOTE Ne pas confondre avec Georg, fils de Jakob Fritz et d’Anna Danner.
+1 SOUR @SAVR6@
+1 SOUR @SAVR7@
+0 @I974497@ INDI
+1 NAME Nikolaus /FRITZ/
+2 GIVN Nikolaus
+2 SURN FRITZ
+1 SEX M
+1 BIRT
+2 DATE 1843
+2 SOUR @SAVR6@
+2 SOUR @SAVR7@
+1 FAMC @F964129@
+2 STAT challenged
+1 NOTE Dernier des neuf enfants énumérés dans ces arbres.
+1 SOUR @SAVR6@
+1 SOUR @SAVR7@
+0 @I974498@ INDI
+1 NAME Paul /BOLAY/
+2 GIVN Paul
+2 SURN BOLAY
+1 SEX M
+1 BIRT
+2 DATE BEF 1825
+2 SOUR @SAVS5@
+2 SOUR @SAVR1@
+2 SOUR @SAVF3@
+2 SOUR @SAVF4@
+1 FAMS @F974371@
+1 NOTE Boley à Werbeln. Père présumé d’Ève et Mathias. Le relevé le dit journalier à Saint-Rémy. La limite de naissance découle de celle de sa fille. Paul Boley, domicilié en dernier lieu à Corbeil selon le décès de sa fille.
+1 SOUR @SAVS5@
+1 SOUR @SAVR1@
+1 SOUR @SAVF3@
+1 SOUR @SAVF4@
+0 @I974499@ INDI
+1 NAME Marguerite /DALEM/
+2 GIVN Marguerite
+2 SURN DALEM
+1 SEX F
+1 BIRT
+2 DATE BEF 1825
+2 SOUR @SAVS5@
+2 SOUR @SAVR1@
+2 SOUR @SAVF3@
+2 SOUR @SAVF4@
+2 SOUR @SAVF10@
+1 FAMS @F974371@
+1 NOTE Margaretha Dahlem dans le relevé de Werbeln. Le critère Dalem permet de retrouver les deux mariages français. La limite de naissance découle de celle de sa fille. Dernier domicile à Saint-Rémy selon le décès d’Ève.
+1 SOUR @SAVS5@
+1 SOUR @SAVR1@
+1 SOUR @SAVF3@
+1 SOUR @SAVF4@
+1 SOUR @SAVF10@
+0 @I974500@ INDI
+1 NAME Ève /BOLAY/
+2 GIVN Ève
+2 SURN BOLAY
+1 SEX F
+1 BIRT
+2 DATE 11 JUN 1824
+2 PLAC Werbeln, Sarre, Allemagne
+2 SOUR @SAVS5@
+2 SOUR @SAVR1@
+2 SOUR @SAVF3@
+1 DEAT
+2 DATE 4 JAN 1905
+2 PLAC Sarreguemines (Moselle)
+2 SOUR @SAVS5@
+2 SOUR @SAVS9@
+1 FAMC @F974371@
+2 STAT challenged
+1 FAMS @F974372@
+1 NOTE Eva Boley dans le relevé allemand. À distinguer d’Élisabeth Fritz qui épouserait son frère le même jour. Le décès, déclaré le 5, précise ses deux parents et donne Werbeln pour lieu de naissance. Son âge de 80 ans et six moi
+2 CONC s concorde avec le relevé.
+1 SOUR @SAVS5@
+1 SOUR @SAVS9@
+1 SOUR @SAVS1@
+1 SOUR @SAVS3@
+1 SOUR @SAVS4@
+1 SOUR @SAVR1@
+1 SOUR @SAVR3@
+1 SOUR @SAVF2@
+1 SOUR @SAVF3@
+1 SOUR @SAVF11@
+0 @I974501@ INDI
+1 NAME Mathias /BOLAY/
+2 GIVN Mathias
+2 SURN BOLAY
+1 SEX M
+1 BIRT
+2 DATE 24 OCT 1826
+2 PLAC Werbeln, Sarre, Allemagne
+2 SOUR @SAVR1@
+2 SOUR @SAVF4@
+1 FAMC @F974371@
+2 STAT challenged
+1 FAMS @F974373@
+1 NOTE Époux présumé d’Élisabeth Fritz. Le serrurier Mathias Boley né en 1805, qui épouse Marie Louise Félicitée Wender en 1860, appartient à un autre foyer.
+1 SOUR @SAVR1@
+1 SOUR @SAVR3@
+1 SOUR @SAVF1@
+1 SOUR @SAVF4@
+1 SOUR @SAVF12@
+0 @I974502@ INDI
+1 NAME Virginie Amélie /LÉGER/
+2 GIVN Virginie Amélie
+2 SURN LÉGER
+1 SEX F
+1 BIRT
+2 DATE 8 MAY 1832
+2 PLAC Bois-le-Roi (Eure)
+2 SOUR @SAVR1@
+2 SOUR @SAVF7@
+1 FAMS @F974374@
+1 NOTE Fille de Joseph et de Marie Anne Radegonde selon le relevé. Rechercher aussi Amélie tout court. Distinguer Virginie Antoinette Léger dans le recensement.
+1 SOUR @SAVR1@
+1 SOUR @SAVR5@
+1 SOUR @SAVF6@
+1 SOUR @SAVF7@
+1 SOUR @SAVF17@
+1 SOUR @SAVF20@
+1 SOUR @SAVF27@
+0 @I974503@ INDI
+1 NAME Jean /FRITZ/
+2 GIVN Jean
+2 SURN FRITZ
+1 SEX M
+1 BIRT
+2 DATE 5 JUN 1848
+2 PLAC Saint-Rémy-sur-Avre (Eure-et-Loir)
+2 SOUR @SAVS1@
+2 SOUR @SAVF11@
+2 SOUR @SAVR2@
+1 DEAT
+2 DATE 25 APR 1892
+2 PLAC Sarreguemines (Moselle)
+2 SOUR @SAVS4@
+2 SOUR @SAVS8@
+1 OCCU Horloger
+2 SOUR @SAVS1@
+2 SOUR @SAVS2@
+2 SOUR @SAVS4@
+2 SOUR @SAVS6@
+2 SOUR @SAVS8@
+2 SOUR @SAVF11@
+2 SOUR @SAVR2@
+1 FAMC @F974372@
+2 STAT challenged
+1 FAMS @F974375@
+1 NOTE Dans le relevé français, le critère Philippe pour père et Ève Bolay pour mère le distingue du Jean né en 1834. Johann à Sarreguemines. Le mariage et le décès donnent le même métier, la même épouse, les deux parents et le li
+2 CONC eu de naissance.
+1 SOUR @SAVS1@
+1 SOUR @SAVS2@
+1 SOUR @SAVS4@
+1 SOUR @SAVS6@
+1 SOUR @SAVS8@
+1 SOUR @SAVF11@
+1 SOUR @SAVR2@
+0 @I974504@ INDI
+1 NAME Philippe /BOLAY/
+2 GIVN Philippe
+2 SURN BOLAY
+1 SEX M
+1 BIRT
+2 DATE 1850
+2 PLAC Saint-Rémy-sur-Avre (Eure-et-Loir)
+2 SOUR @SAVF13@
+2 SOUR @SAVR1@
+1 DEAT
+2 DATE 5 MAY 1850
+2 PLAC Saint-Rémy-sur-Avre (Eure-et-Loir)
+2 SOUR @SAVF13@
+2 SOUR @SAVR1@
+1 FAMC @F974373@
+2 STAT challenged
+1 NOTE Bolaÿ à la naissance et Bolay au décès. Le relevé allemand le dit âgé de huit jours.
+1 SOUR @SAVR1@
+1 SOUR @SAVF12@
+1 SOUR @SAVF13@
+1 SOUR @SAVF28@
+0 @I974505@ INDI
+1 NAME Mathias /BOLAY/
+2 GIVN Mathias
+2 SURN BOLAY
+1 SEX M
+1 BIRT
+2 DATE 21 DEC 1851
+2 PLAC Saint-Rémy-sur-Avre (Eure-et-Loir)
+2 SOUR @SAVF14@
+2 SOUR @SAVR1@
+1 DEAT
+2 DATE 1852
+2 PLAC Saint-Rémy-sur-Avre (Eure-et-Loir)
+2 SOUR @SAVF15@
+2 SOUR @SAVF29@
+1 FAMC @F974373@
+2 STAT challenged
+1 NOTE Le décès d’un enfant du même nom est indexé en 1852 avec les mêmes parents. Rapprochement probable à vérifier sur l’acte.
+1 SOUR @SAVR1@
+1 SOUR @SAVF12@
+1 SOUR @SAVF14@
+1 SOUR @SAVF15@
+1 SOUR @SAVF29@
+0 @I974506@ INDI
+1 NAME Geneviève Élisabeth /BOLAY/
+2 GIVN Geneviève Élisabeth
+2 SURN BOLAY
+1 SEX F
+1 BIRT
+2 DATE 1855
+2 PLAC Essonne, commune à vérifier
+2 SOUR @SAVF24@
+2 SOUR @SAVF29@
+1 FAMC @F974373@
+2 STAT challenged
+1 NOTE Piste limitée à un arbre. Rechercher les deux anciennes communes de Corbeil et d’Essonnes séparément.
+1 SOUR @SAVF24@
+1 SOUR @SAVF25@
+1 SOUR @SAVF29@
+0 @I974507@ INDI
+1 NAME Mathias /BOLAY/
+2 GIVN Mathias
+2 SURN BOLAY
+1 SEX M
+1 BIRT
+2 DATE 1860
+2 PLAC Essonne, commune à vérifier
+2 SOUR @SAVF24@
+2 SOUR @SAVF29@
+1 FAMC @F974373@
+2 STAT challenged
+1 NOTE Second fils de ce prénom selon l’arbre Jvaudel. Ne pas fusionner avec le premier enfant né en 1851.
+1 SOUR @SAVF24@
+1 SOUR @SAVF25@
+1 SOUR @SAVF29@
+0 @I974508@ INDI
+1 NAME Rose /FRITZ/
+2 GIVN Rose
+2 SURN FRITZ
+1 SEX F
+1 BIRT
+2 DATE 1865
+2 PLAC Essonne, commune à vérifier
+2 SOUR @SAVF21@
+2 SOUR @SAVF22@
+1 FAMC @F974374@
+2 STAT challenged
+1 NOTE Le mariage dans l’Eure ressort avec les critères Jean et Amélie Léger. Vérifier la commune de naissance et le ménage de 1872 à Saint-Rémy.
+1 SOUR @SAVF16@
+1 SOUR @SAVF21@
+1 SOUR @SAVF22@
+0 @I974509@ INDI
+1 NAME Héloïse Prudence /FRITZ/
+2 GIVN Héloïse Prudence
+2 SURN FRITZ
+1 SEX F
+1 BIRT
+2 DATE 1868
+2 PLAC Essonne, commune à vérifier
+2 SOUR @SAVF21@
+2 SOUR @SAVF23@
+1 FAMC @F974374@
+2 STAT challenged
+1 NOTE Héloïse dans le recensement de Saint-Rémy. Le mariage dans l’Eure donne aussi Prudence avec Jean et Amélie Léger en critères.
+1 SOUR @SAVF16@
+1 SOUR @SAVF21@
+1 SOUR @SAVF23@
+0 @I974510@ INDI
+1 NAME Étienne Victor /FRITZ/
+2 GIVN Étienne Victor
+2 SURN FRITZ
+1 SEX M
+1 BIRT
+2 DATE 1872
+2 PLAC Saint-Rémy-sur-Avre (Eure-et-Loir)
+2 SOUR @SAVF18@
+2 SOUR @SAVF19@
+2 SOUR @SAVF20@
+1 FAMC @F974374@
+2 STAT challenged
+1 NOTE Son année de naissance figure aussi dans une mention de mariage. Ces deux résultats sont rapprochés dans une seule fiche.
+1 SOUR @SAVF18@
+1 SOUR @SAVF19@
+1 SOUR @SAVF20@
+0 @I974511@ INDI
+1 NAME Marie /MÜLLER/
+2 GIVN Marie
+2 SURN MÜLLER
+1 SEX F
+1 BIRT
+2 DATE 1857
+2 PLAC Moselle
+2 SOUR @SAVS1@
+1 FAMS @F974375@
+1 NOTE À Sarreguemines en 1884, épouse de l’horloger Johann Fritz. Le décès de Johann nomme à nouveau Marie Müller. Année lue sur le mariage, à vérifier sur la naissance.
+1 SOUR @SAVS1@
+1 SOUR @SAVS2@
+1 SOUR @SAVS4@
+1 SOUR @SAVS6@
 0 @I974220@ INDI
 1 NAME Elisabeth /MOHR/
 2 GIVN Elisabeth
@@ -89310,6 +89899,15 @@
 0 @F964129@ FAM
 1 HUSB @I965386@
 1 WIFE @I965359@
+1 CHIL @I974489@
+1 CHIL @I974490@
+1 CHIL @I974491@
+1 CHIL @I974492@
+1 CHIL @I974493@
+1 CHIL @I974494@
+1 CHIL @I974495@
+1 CHIL @I974496@
+1 CHIL @I974497@
 1 MARR
 2 DATE 12 JAN 1826
 2 PLAC Wadgassen, Sarre, Allemagne
@@ -96790,6 +97388,84 @@
 1 SOUR @SPJE17@
 1 SOUR @SPJE19@
 1 SOUR @SD@
+0 @F974371@ FAM
+1 HUSB @I974498@
+1 WIFE @I974499@
+1 CHIL @I974500@
+1 CHIL @I974501@
+1 SOUR @SAVR1@
+1 SOUR @SAVF3@
+1 SOUR @SAVF4@
+0 @F974372@ FAM
+1 HUSB @I974490@
+1 WIFE @I974500@
+1 CHIL @I974503@
+1 MARR
+2 DATE 26 APR 1848
+2 PLAC Saint-Rémy-sur-Avre (Eure-et-Loir)
+2 SOUR @SAVR1@
+2 SOUR @SAVR2@
+2 SOUR @SAVR3@
+2 SOUR @SAVF2@
+2 SOUR @SAVF3@
+1 SOUR @SAVR1@
+1 SOUR @SAVR2@
+1 SOUR @SAVR3@
+1 SOUR @SAVF2@
+1 SOUR @SAVF3@
+0 @F974373@ FAM
+1 HUSB @I974501@
+1 WIFE @I974491@
+1 CHIL @I974504@
+1 CHIL @I974505@
+1 CHIL @I974506@
+1 CHIL @I974507@
+1 MARR
+2 DATE 26 APR 1848
+2 PLAC Saint-Rémy-sur-Avre (Eure-et-Loir)
+2 SOUR @SAVR1@
+2 SOUR @SAVR2@
+2 SOUR @SAVR3@
+2 SOUR @SAVF1@
+2 SOUR @SAVF4@
+1 SOUR @SAVR1@
+1 SOUR @SAVR2@
+1 SOUR @SAVR3@
+1 SOUR @SAVF1@
+1 SOUR @SAVF4@
+0 @F974374@ FAM
+1 HUSB @I974494@
+1 WIFE @I974502@
+1 CHIL @I974508@
+1 CHIL @I974509@
+1 CHIL @I974510@
+1 MARR
+2 DATE 23 DEC 1854
+2 PLAC Saint-Rémy-sur-Avre (Eure-et-Loir)
+2 SOUR @SAVR1@
+2 SOUR @SAVR5@
+2 SOUR @SAVF6@
+2 SOUR @SAVF7@
+2 SOUR @SAVF8@
+1 SOUR @SAVR1@
+1 SOUR @SAVR5@
+1 SOUR @SAVF6@
+1 SOUR @SAVF7@
+1 SOUR @SAVF8@
+0 @F974375@ FAM
+1 HUSB @I974503@
+1 WIFE @I974511@
+1 MARR
+2 DATE 22 SEP 1884
+2 PLAC Sarreguemines (Moselle)
+2 SOUR @SAVS1@
+2 SOUR @SAVS2@
+2 SOUR @SAVS6@
+2 SOUR @SAVS4@
+1 SOUR @SAVS1@
+1 SOUR @SAVS2@
+1 SOUR @SAVS6@
+1 SOUR @SAVS4@
 0 @F974320@ FAM
 1 HUSB @I974221@
 1 WIFE @I974222@
@@ -98250,6 +98926,10 @@
 2 SOUR @STJ84@
 2 SOUR @STJ85@
 2 SOUR @SSB1@
+1 SOUR @SAVR6@
+1 SOUR @SAVR8@
+1 SOUR @SAVF1@
+1 SOUR @SAVF2@
 1 SOUR @SSF3973@
 1 SOUR @SSF3964@
 1 SOUR @SSF3943@
@@ -98942,6 +99622,9 @@
 2 SOUR @STJ168@
 2 SOUR @STJ169@
 2 SOUR @SSB1@
+1 SOUR @SAVR4@
+1 SOUR @SAVR6@
+1 SOUR @SAVR8@
 1 SOUR @SSF3964@
 1 SOUR @SSF3943@
 1 SOUR @SSF3973@
@@ -99175,6 +99858,13 @@
 2 PLAC Siewiller, Bas-Rhin, France
 2 SOUR @SSIE11@
 2 SOUR @SSIE12@
+1 SOUR @SPKF1@
+1 SOUR @SPKF2@
+1 SOUR @SPKF3@
+1 SOUR @SPKF4@
+1 SOUR @SPKF5@
+1 SOUR @SPKF6@
+1 SOUR @SPKF16@
 1 SOUR @SPET1@
 1 SOUR @SPET2@
 1 SOUR @SPET5@
@@ -100191,6 +100881,14 @@
 1 HUSB @I372@
 1 WIFE @I373@
 1 CHIL @I186@
+1 SOUR @SPKF1@
+1 SOUR @SPKF2@
+1 SOUR @SPKF7@
+1 SOUR @SPKF8@
+1 SOUR @SPKF9@
+1 SOUR @SPKF13@
+1 SOUR @SPKE1@
+1 SOUR @SPKE2@
 1 SOUR @SPET1@
 1 SOUR @SPET2@
 1 SOUR @SPET8@
@@ -100200,6 +100898,9 @@
 1 SOUR @SPET11@
 1 SOUR @SPET12@
 1 SOUR @SSIE11@
+1 SOUR @SPKF4@
+1 SOUR @SPKF10@
+1 SOUR @SPKF12@
 1 SOUR @SPET4@
 1 SOUR @SPET14@
 1 SOUR @SPET18@
@@ -101623,11 +102324,17 @@
 1 HUSB @I744@
 1 WIFE @I745@
 1 CHIL @I372@
+1 SOUR @SPKE1@
+1 SOUR @SPKE2@
+1 SOUR @SPKF8@
+1 SOUR @SPKF9@
+1 SOUR @SPKF13@
 1 SOUR @SPET1@
 1 SOUR @SPET9@
 1 SOUR @SPET10@
 1 SOUR @SPET11@
 1 SOUR @SPET12@
+1 SOUR @SPKF14@
 1 SOUR @SPET13@
 0 @F374@ FAM
 1 HUSB @I748@
@@ -104223,14 +104930,15 @@
 2 NOTE Le mariage a été recopié dans un registre ouvert en 1708. Le 12 février 1668 est la date des relevés. Sur la copie de Wadgassen, le mois se lit en bas de l’acte, le jour est pâle. La date de janvier concerne les fiançailles. L
 3 CONC e mariage ne donne pas la filiation de Michael.
 1 SOUR @SSFT68@
+1 SOUR @SSFT61@
+1 SOUR @SSFT64@
+1 SOUR @SSFT71@
+1 SOUR @SSFT239@
 1 SOUR @SMNG68@
 1 SOUR @SMNG71@
 1 SOUR @SSFB283@
 1 SOUR @SSFB260@
 1 SOUR @SSFT55@
-1 SOUR @SSFT61@
-1 SOUR @SSFT64@
-1 SOUR @SSFT71@
 1 SOUR @SSFT205@
 1 SOUR @SSFT67@
 1 SOUR @SSFW1@
@@ -105565,20 +106273,23 @@
 2 SOUR @SSF3855@
 2 SOUR @SSF3856@
 2 NOTE Le jour semble être le 29, sur la page de droite, à la fin de la série de 1631. Plusieurs arbres donnent le 26 avril. Cette inscription est placée après celle du mois d’août.
+1 SOUR @SSFT200@
+1 SOUR @SSFT201@
+1 SOUR @SSFT33@
 1 SOUR @SSFT68@
+1 SOUR @SSFT61@
+1 SOUR @SSFT64@
+1 SOUR @SSFT71@
+1 SOUR @SSFT239@
 1 SOUR @SMNG68@
 1 SOUR @SMNG71@
 1 SOUR @SSFT212@
 1 SOUR @SSFT215@
 1 SOUR @SSFT205@
-1 SOUR @SSFT33@
 1 SOUR @SSFT37@
 1 SOUR @SSFT40@
 1 SOUR @SSFT46@
 1 SOUR @SSFT55@
-1 SOUR @SSFT61@
-1 SOUR @SSFT64@
-1 SOUR @SSFT71@
 1 SOUR @SSFT235@
 1 SOUR @SSFT238@
 1 SOUR @SSFT241@
@@ -130100,4 +130811,296 @@
 0 @SPLU101@ SOUR
 1 TITL Tromsø • 21 août 1939, n° 191, p. 4, « Årets siste turistskib », 448 touristes au passage du Steuben
 1 NOTE https://www.nb.no/items/66dd05d651f73750395621adec44d830?page=3&searchText=Steuben
+0 @SAVR1@ SOUR
+1 TITL Werbeln • Hans-Gerd Dauster, relevés d’état civil, St. Rémy-sur-Avre. Mariages de 1848 et 1854, naissances et décès Bol(e)y. Renvois aux foyers 410 et 1198 du livre de Wadgassen
+1 NOTE https://www.werbeln.de/historisches-aus-werbeln-und-umgebung/auswanderung-im-19-jahrhundert/auswanderer-nach-frankreich/
+0 @SAVR2@ SOUR
+1 TITL Verein für Heimatkunde im Landkreis Saarlouis • Auswanderung in die Industriegebiete um Gisors und Nonancourt, index, p. 27, Fritz, l’origine de Philipp et les trois mariages
+1 NOTE https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/NL-Auswanderung.pdf#page=27
+0 @SAVR3@ SOUR
+1 TITL Verein für Heimatkunde im Landkreis Saarlouis • Auswanderung in die Industriegebiete um Gisors und Nonancourt, index, p. 11, Bolay, Eva et Matthias
+1 NOTE https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/NL-Auswanderung.pdf#page=11
+0 @SAVR4@ SOUR
+1 TITL Verein für Heimatkunde im Landkreis Saarlouis • Auswanderung in die Industriegebiete um Gisors und Nonancourt, index, p. 83, Trunzler, Elisabeth et Johann Jakob Fritz
+1 NOTE https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/NL-Auswanderung.pdf#page=83
+0 @SAVR5@ SOUR
+1 TITL Verein für Heimatkunde im Landkreis Saarlouis • Auswanderung in die Industriegebiete um Gisors und Nonancourt, index, p. 46, Leger, Virginie Amélie
+1 NOTE https://www.vfh-saarlouis.de/wp-content/uploads/2022/11/NL-Auswanderung.pdf#page=46
+0 @SAVR6@ SOUR
+1 TITL Geneanet • Kurt Grathwohl, Peter Fritz et les neuf enfants du couple Fritz et Truntzler
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=fritz&oc=4&p=peter
+0 @SAVR7@ SOUR
+1 TITL Geneanet • Édouard Jacobs, Elisabeth Fritz née à Werbeln le 24 juillet 1829 et sa fratrie
+1 NOTE https://gw.geneanet.org/ejacobs?lang=fr&n=fritz&oc=7&p=elisabeth
+0 @SAVR8@ SOUR
+1 TITL Geneanet • Édouard Jacobs, Elisabeth Trunzler, naissance à Schwalbach et mariage à Wadgassen
+1 NOTE https://gw.geneanet.org/ejacobs?lang=fr&n=trunzler&oc=1&p=elisabeth
+0 @SAVR9@ SOUR
+1 TITL Ville de Saint-Rémy-sur-Avre • Les usines Waddington, les deux filatures, le transport des bobines et les tissages
+1 NOTE https://www.ville-st-remy-sur-avre.fr/Patrimoine/57/62
+0 @SAVR10@ SOUR
+1 TITL GeoNames • Werbeln, point de la localité. Calcul de la distance à vol d’oiseau, données CC BY 4.0
+1 NOTE https://www.geonames.org/2810990/
+0 @SAVR11@ SOUR
+1 TITL GeoNames • Saint-Rémy-sur-Avre, point de la localité. Calcul de la distance à vol d’oiseau, données CC BY 4.0
+1 NOTE https://www.geonames.org/2977193/
+0 @SAVR12@ SOUR
+1 TITL Ville de Corbeil-Essonnes • Archives communales, fonds de Corbeil et d’Essonnes, registres et recensements distincts
+1 NOTE https://www.corbeil-essonnes.fr/lieux-culturels/presentation-du-service-des-archives-communales/
+0 @SAVF1@ SOUR
+1 TITL Filae • Saint-Rémy-sur-Avre en 1848, Élisabeth Fritz et Mathias Bolay, critères Jean et Élisabeth Trouzler. Recherche publique, lecture de l’acte à compléter
+1 NOTE https://www.filae.com/search?ln=Fritz&pln=Bolay&pfn=Mathias&mln=Trouzler&ffn=Jean&mfn=Elisabeth&sy=1848&ey=1848&lon=1.24532&lat=48.76143&gid=2977193&fc=PPL&di=3019316&ri=3027939&pn=Saint-R%C3%A9my-sur-Avre%2C+Eure-et-Loir%2C+Centre-Val+
+2 CONC de+Loire%2C+France&pf=1
+0 @SAVF2@ SOUR
+1 TITL Filae • Même recherche, Philippe Fritz et Ève Bolay, critères Jean et Élisabeth Trouzler. Recherche publique, lecture de l’acte à compléter
+1 NOTE https://www.filae.com/search?ln=Fritz&pln=Bolay&pfn=Eve&mln=Trouzler&ffn=Jean&mfn=Elisabeth&sy=1848&ey=1848&lon=1.24532&lat=48.76143&gid=2977193&fc=PPL&di=3019316&ri=3027939&pn=Saint-R%C3%A9my-sur-Avre%2C+Eure-et-Loir%2C+Centre-Val+de+L
+2 CONC oire%2C+France&pf=1
+0 @SAVF3@ SOUR
+1 TITL Filae • Ève Bolay avec Philippe Fritz, critères Paul et Marguerite Dalem. Recherche publique, lecture de l’acte à compléter
+1 NOTE https://www.filae.com/search?ln=Bolay&pln=Fritz&ffn=Paul&mfn=Marguerite&mln=Dalem&pfn=Philippe&sy=1848&ey=1848&lon=1.24532&lat=48.76143&gid=2977193&fc=PPL&di=3019316&ri=3027939&pn=Saint-R%C3%A9my-sur-Avre%2C+Eure-et-Loir%2C+Centre-Val+d
+2 CONC e+Loire%2C+France&pf=1
+0 @SAVF4@ SOUR
+1 TITL Filae • Mathias Bolay avec Élisabeth Fritz, critères Paul et Marguerite Dalem. Recherche publique, lecture de l’acte à compléter
+1 NOTE https://www.filae.com/search?ln=Bolay&pln=Fritz&ffn=Paul&mfn=Marguerite&mln=Dalem&pfn=Elisabeth&sy=1848&ey=1848&lon=1.24532&lat=48.76143&gid=2977193&fc=PPL&di=3019316&ri=3027939&pn=Saint-R%C3%A9my-sur-Avre%2C+Eure-et-Loir%2C+Centre-Val+
+2 CONC de+Loire%2C+France&pf=1
+0 @SAVF5@ SOUR
+1 TITL Filae • Trouzler, Élisabeth, avec Jean Fritz à Saint-Rémy en 1848. Recherche publique, lecture de l’acte à compléter
+1 NOTE https://www.filae.com/search?ln=Trouzler&fn=Elisabeth&pln=Fritz&pfn=Jean&sy=1848&ey=1848&lon=1.24532&lat=48.76143&gid=2977193&fc=PPL&di=3019316&ri=3027939&pn=Saint-R%C3%A9my-sur-Avre%2C+Eure-et-Loir%2C+Centre-Val+de+Loire%2C+France&pf=1
+0 @SAVF6@ SOUR
+1 TITL Filae • Saint-Rémy en 1854, Jean Fritz né en 1834, critères Léger, Jean et Élisabeth Trunzler. Recherche publique, lecture de l’acte à compléter
+1 NOTE https://www.filae.com/search?ln=Fritz&pln=Leger&mln=Trunzler&fn=Jean&ffn=Jean&mfn=Elisabeth&sy=1854&ey=1854&lon=1.24532&lat=48.76143&gid=2977193&fc=PPL&di=3019316&ri=3027939&pn=Saint-R%C3%A9my-sur-Avre%2C+Eure-et-Loir%2C+Centre-Val+de+L
+2 CONC oire%2C+France&pf=1
+0 @SAVF7@ SOUR
+1 TITL Filae • Virginie Amélie Léger en 1854, critères Joseph et Jean Fritz. Recherche publique, lecture de l’acte à compléter
+1 NOTE https://www.filae.com/search?ln=Leger&pln=Fritz&pfn=Jean&ffn=Joseph&sy=1854&ey=1854&lon=1.24532&lat=48.76143&gid=2977193&fc=PPL&di=3019316&ri=3027939&pn=Saint-R%C3%A9my-sur-Avre%2C+Eure-et-Loir%2C+Centre-Val+de+Loire%2C+France&pf=1
+0 @SAVF8@ SOUR
+1 TITL Filae • Trunzler, Élisabeth, avec Jean Fritz en 1854. Recherche publique, lecture de l’acte à compléter
+1 NOTE https://www.filae.com/search?ln=Trunzler&fn=Elisabeth&pln=Fritz&pfn=Jean&sy=1854&ey=1854&lon=1.24532&lat=48.76143&gid=2977193&fc=PPL&di=3019316&ri=3027939&pn=Saint-R%C3%A9my-sur-Avre%2C+Eure-et-Loir%2C+Centre-Val+de+Loire%2C+France&pf=1
+0 @SAVF9@ SOUR
+1 TITL Filae • Contrôle du prénom Jacques pour le père des Fritz en 1848. Recherche publique, lecture de l’acte à compléter
+1 NOTE https://www.filae.com/search?ln=Fritz&pln=Bolay&mln=Tr*&ffn=Jacques&mfn=Elisabeth&sy=1848&ey=1848&lon=1.24532&lat=48.76143&gid=2977193&fc=PPL&di=3019316&ri=3027939&pn=Saint-R%C3%A9my-sur-Avre%2C+Eure-et-Loir%2C+Centre-Val+de+Loire%2C+Fr
+2 CONC ance&pf=1
+0 @SAVF10@ SOUR
+1 TITL Filae • Contrôle de la graphie Dahlem à Saint-Rémy en 1848. Recherche publique, lecture de l’acte à compléter
+1 NOTE https://www.filae.com/search?ln=Bolay&pln=Fritz&ffn=Paul&mln=Dahlem&sy=1848&ey=1848&lon=1.24532&lat=48.76143&gid=2977193&fc=PPL&di=3019316&ri=3027939&pn=Saint-R%C3%A9my-sur-Avre%2C+Eure-et-Loir%2C+Centre-Val+de+Loire%2C+France&pf=1
+0 @SAVF11@ SOUR
+1 TITL Filae • Naissance de Jean Fritz en 1848, critères Philippe et Ève Bolay. Recherche publique, lecture de l’acte à compléter
+1 NOTE https://www.filae.com/search?ln=Fritz&ffn=Philippe&mln=Bolay&mfn=Eve&lon=1.24532&lat=48.76143&gid=2977193&fc=PPL&di=3019316&ri=3027939&pn=Saint-R%C3%A9my-sur-Avre%2C+Eure-et-Loir%2C+Centre-Val+de+Loire%2C+France&pf=1
+0 @SAVF12@ SOUR
+1 TITL Filae • Philippe et Mathias Bolay, naissances et décès sous Mathias et Élisabeth Fritz. Recherche publique, lecture de l’acte à compléter
+1 NOTE https://www.filae.com/search?ln=Bolay&ffn=Mathias&mln=Fritz&mfn=Elisabeth&lon=1.24532&lat=48.76143&gid=2977193&fc=PPL&di=3019316&ri=3027939&pn=Saint-R%C3%A9my-sur-Avre%2C+Eure-et-Loir%2C+Centre-Val+de+Loire%2C+France&pf=1
+0 @SAVF13@ SOUR
+1 TITL Filae • Philippe Bolaÿ, naissance et décès en 1850, critère Fritz. Recherche publique, lecture de l’acte à compléter
+1 NOTE https://www.filae.com/search?ln=Bolay&fn=Philippe&mln=Fritz&sy=1850&ey=1850&yf=5
+0 @SAVF14@ SOUR
+1 TITL Filae • Mathias Bolay né en 1851, critère Fritz. Recherche publique, lecture de l’acte à compléter
+1 NOTE https://www.filae.com/search?ln=Bolay&fn=Mathias&mln=Fritz&sy=1851&ey=1851&yf=5
+0 @SAVF15@ SOUR
+1 TITL Filae • Mathias Bolay en 1852, décès avec les critères Mathias et Élisabeth Fritz. Recherche publique, lecture de l’acte à compléter
+1 NOTE https://www.filae.com/search?ln=Bolay&ffn=Mathias&mln=Fritz&mfn=Elisabeth&sy=1852&ey=1852&yf=5
+0 @SAVF16@ SOUR
+1 TITL Filae • Saint-Rémy-sur-Avre, recensement de 1872 sous Fritz. Distinguer les lignes de recensement et les autres résultats. Recherche publique, lecture de l’acte à compléter
+1 NOTE https://www.filae.com/search?ln=Fritz&lon=1.24532&lat=48.76143&gid=2977193&fc=PPL&di=3019316&ri=3027939&pn=Saint-R%C3%A9my-sur-Avre%2C+Eure-et-Loir%2C+Centre-Val+de+Loire%2C+France&pf=1&sy=1872&ey=1872&yf=5
+0 @SAVF17@ SOUR
+1 TITL Filae • Saint-Rémy, Amélie Léger, naissance en 1832, recensement et rôle de mère en 1872. Recherche publique, lecture de l’acte à compléter
+1 NOTE https://www.filae.com/search?ln=Leger&fn=Amelie&lon=1.24532&lat=48.76143&gid=2977193&fc=PPL&di=3019316&ri=3027939&pn=Saint-R%C3%A9my-sur-Avre%2C+Eure-et-Loir%2C+Centre-Val+de+Loire%2C+France&pf=1&sy=1872&ey=1872&yf=5
+0 @SAVF18@ SOUR
+1 TITL Filae • Saint-Rémy, Étienne Victor Fritz né en 1872, critères Jean et Léger. Recherche publique, lecture de l’acte à compléter
+1 NOTE https://www.filae.com/search?ln=Fritz&ffn=Jean&mln=Leger&lon=1.24532&lat=48.76143&gid=2977193&fc=PPL&di=3019316&ri=3027939&pn=Saint-R%C3%A9my-sur-Avre%2C+Eure-et-Loir%2C+Centre-Val+de+Loire%2C+France&pf=1&sy=1872&ey=1872&yf=5
+0 @SAVF19@ SOUR
+1 TITL Filae • Jean Fritz, né vers 1834, dans une naissance à Saint-Rémy en 1872, critère Léger. Recherche publique, lecture de l’acte à compléter
+1 NOTE https://www.filae.com/search?ln=Fritz&pln=Leger&lon=1.24532&lat=48.76143&gid=2977193&fc=PPL&di=3019316&ri=3027939&pn=Saint-R%C3%A9my-sur-Avre%2C+Eure-et-Loir%2C+Centre-Val+de+Loire%2C+France&pf=1&sy=1872&ey=1872&yf=5
+0 @SAVF20@ SOUR
+1 TITL Filae • Amélie Léger, née vers 1832, dans une naissance à Saint-Rémy en 1872, critère Fritz. Recherche publique, lecture de l’acte à compléter
+1 NOTE https://www.filae.com/search?ln=Leger&pln=Fritz&fn=Amelie&lon=1.24532&lat=48.76143&gid=2977193&fc=PPL&di=3019316&ri=3027939&pn=Saint-R%C3%A9my-sur-Avre%2C+Eure-et-Loir%2C+Centre-Val+de+Loire%2C+France&pf=1&sy=1872&ey=1872&yf=5
+0 @SAVF21@ SOUR
+1 TITL Filae • Mariages dans l’Eure de Rose et Héloïse Prudence Fritz, critères Jean, Amélie Léger et Corbeil-Essonnes. Recherche publique, lecture de l’acte à compléter
+1 NOTE https://www.filae.com/search?ln=Fritz&ffn=Jean&mln=Leger&mfn=Amelie&lon=2.48757&lat=48.60603&gid=3023763&fc=PPL&di=3019599&ri=3012874&pn=Corbeil-Essonnes%2C+Essonne%2C+%C3%8Ele-de-France%2C+France&pf=1
+0 @SAVF22@ SOUR
+1 TITL Filae • Rose Fritz en 1865, origine dans l’Essonne au mariage, critères des deux parents. Recherche publique, lecture de l’acte à compléter
+1 NOTE https://www.filae.com/search?ln=Fritz&fn=Rose&ffn=Jean&mln=Leger&lon=2.48757&lat=48.60603&gid=3023763&fc=PPL&di=3019599&ri=3012874&pn=Corbeil-Essonnes%2C+Essonne%2C+%C3%8Ele-de-France%2C+France&pf=1&sy=1865&ey=1865&yf=5
+0 @SAVF23@ SOUR
+1 TITL Filae • Héloïse Prudence Fritz en 1868, origine dans l’Essonne au mariage, critères des deux parents. Recherche publique, lecture de l’acte à compléter
+1 NOTE https://www.filae.com/search?ln=Fritz&fn=Heloise&ffn=Jean&mln=Leger&lon=2.48757&lat=48.60603&gid=3023763&fc=PPL&di=3019599&ri=3012874&pn=Corbeil-Essonnes%2C+Essonne%2C+%C3%8Ele-de-France%2C+France&pf=1&sy=1868&ey=1868&yf=5
+0 @SAVF24@ SOUR
+1 TITL Filae • Arbre Jvaudel, deux naissances dans l’Essonne, critères Mathias Bolay et Fritz. Recherche publique, lecture de l’acte à compléter
+1 NOTE https://www.filae.com/search?ln=Bolay&ffn=Mathias&mln=Fritz&lon=2.48757&lat=48.60603&gid=3023763&fc=PPL&di=3019599&ri=3012874&pn=Corbeil-Essonnes%2C+Essonne%2C+%C3%8Ele-de-France%2C+France&pf=1
+0 @SAVF25@ SOUR
+1 TITL Filae • Arbre Jvaudel, Élisabeth Fritz, née en 1829, critère Bolay et Corbeil-Essonnes. Recherche publique, lecture de l’acte à compléter
+1 NOTE https://www.filae.com/search?ln=Fritz&pln=Bolay&lon=2.48757&lat=48.60603&gid=3023763&fc=PPL&di=3019599&ri=3012874&pn=Corbeil-Essonnes%2C+Essonne%2C+%C3%8Ele-de-France%2C+France&pf=1
+0 @SAVF26@ SOUR
+1 TITL Filae • Contre-épreuve, Jean Fritz fils de Jean et de Léger à Saint-Rémy. Recherche publique, lecture de l’acte à compléter
+1 NOTE https://www.filae.com/search?ln=Fritz&ffn=Jean&mln=Leger&fn=Jean&lon=1.24532&lat=48.76143&gid=2977193&fc=PPL&di=3019316&ri=3027939&pn=Saint-R%C3%A9my-sur-Avre%2C+Eure-et-Loir%2C+Centre-Val+de+Loire%2C+France&pf=1
+0 @SAVF27@ SOUR
+1 TITL Filae • Virginie Antoinette Léger née en 1831, homonyme possible à écarter dans le recensement de 1872. Recherche publique, lecture de l’acte à compléter
+1 NOTE https://www.filae.com/search?ln=Leger&fn=Virginie&lon=1.24532&lat=48.76143&gid=2977193&fc=PPL&di=3019316&ri=3027939&pn=Saint-R%C3%A9my-sur-Avre%2C+Eure-et-Loir%2C+Centre-Val+de+Loire%2C+France&pf=1&sy=1872&ey=1872&yf=5
+0 @SAVF28@ SOUR
+1 TITL Filae • Saint-Rémy, recherches sous Bolay et Bolaÿ avec Fritz pour mère. Recherche publique, lecture de l’acte à compléter
+1 NOTE https://www.filae.com/search?ln=Bolay&mln=Fritz&lon=1.24532&lat=48.76143&gid=2977193&fc=PPL&di=3019316&ri=3027939&pn=Saint-R%C3%A9my-sur-Avre%2C+Eure-et-Loir%2C+Centre-Val+de+Loire%2C+France&pf=1
+0 @SAVF29@ SOUR
+1 TITL Filae • Les enfants Bolay avec les critères Mathias et Élisabeth Fritz, de 1848 à 1870. Recherche publique, lecture de l’acte à compléter
+1 NOTE https://www.filae.com/search?ln=Bolay&ffn=Mathias&mln=Fritz&mfn=Elisabeth&sy=1848&ey=1870&yf=5
+0 @SPKE1@ SOUR
+1 TITL Généalogie Ott-Masson • Jean Kling, 9 février 1744, parents et filles, puis Nicolas Kling dans le même index
+1 NOTE https://genealogie.ott.fr/ged2web/p00000n4.htm
+0 @SPKE2@ SOUR
+1 TITL Geneanet • L. Choupignon, Jean Kling, le foyer de Nicolas Kling et d’Anne-Élisabeth Ühli, 1744 et 1750
+1 NOTE https://gw.geneanet.org/lchoupignon1?lang=fr&n=kling&p=jean
+0 @SPKF1@ SOUR
+1 TITL Filae • Siewiller en 1808, mariage de Jean Nicolas Kling et de Gossé, état civil et relevé. Recherche publique, lecture de l’acte à compléter
+1 NOTE https://www.filae.com/search?ln=Kling&fn=Jean+Nicolas&pln=Gosse&lon=7.20185&lat=48.84354&gid=2974595&fc=PPL&di=3034720&ri=11071622&pn=Siewiller%2C+Bas-Rhin%2C+Grand+Est%2C+France&pf=1&sy=1808&ey=1808&yf=5
+0 @SPKF2@ SOUR
+1 TITL Filae • Même mariage, critères Jean et Madeleine Beitz comme parents du marié. Recherche publique, lecture de l’acte à compléter
+1 NOTE https://www.filae.com/search?ln=Kling&fn=Jean+Nicolas&pln=Gosse&ffn=Jean&mln=Beitz&mfn=Madeleine&lon=7.20185&lat=48.84354&gid=2974595&fc=PPL&di=3034720&ri=11071622&pn=Siewiller%2C+Bas-Rhin%2C+Grand+Est%2C+France&pf=1&sy=1808&ey=1808&yf=5
+0 @SPKF3@ SOUR
+1 TITL Filae • Même recherche avec Philippe pour père, contrôle. Recherche publique, lecture de l’acte à compléter
+1 NOTE https://www.filae.com/search?ln=Kling&fn=Jean+Nicolas&pln=Gosse&ffn=Philippe&mln=Beitz&lon=7.20185&lat=48.84354&gid=2974595&fc=PPL&di=3034720&ri=11071622&pn=Siewiller%2C+Bas-Rhin%2C+Grand+Est%2C+France&pf=1&sy=1808&ey=1808&yf=5
+0 @SPKF4@ SOUR
+1 TITL Filae • Même recherche avec Jean Nicolas pour père. Recherche publique, lecture de l’acte à compléter
+1 NOTE https://www.filae.com/search?ln=Kling&fn=Jean+Nicolas&pln=Gosse&ffn=Jean+Nicolas&mln=Beitz&mfn=Madeleine&lon=7.20185&lat=48.84354&gid=2974595&fc=PPL&di=3034720&ri=11071622&pn=Siewiller%2C+Bas-Rhin%2C+Grand+Est%2C+France&pf=1&sy=1808&ey=
+2 CONC 1808&yf=5
+0 @SPKF5@ SOUR
+1 TITL Filae • Petersbach, Jean Nicolas Kling, 1778, critères Jean et Beitz. Arbres Pfeiffer et Schahl. Recherche publique, lecture de l’acte à compléter
+1 NOTE https://www.filae.com/search?ln=Kling&fn=Jean+Nicolas&ffn=Jean&mln=Beitz&lon=7.26624&lat=48.87091&gid=2987784&fc=PPL&di=3034720&ri=11071622&pn=Petersbach%2C+Bas-Rhin%2C+Grand+Est%2C+France&pf=1&sy=1778&ey=1778&yf=5
+0 @SPKF6@ SOUR
+1 TITL Filae • Contrôle à Petersbach sous les mêmes parents en 1779. Recherche publique, lecture de l’acte à compléter
+1 NOTE https://www.filae.com/search?ln=Kling&ffn=Jean&mln=Beitz&fn=Jean+Nicolas&lon=7.26624&lat=48.87091&gid=2987784&fc=PPL&di=3034720&ri=11071622&pn=Petersbach%2C+Bas-Rhin%2C+Grand+Est%2C+France&pf=1&sy=1779&ey=1779&yf=5
+0 @SPKF7@ SOUR
+1 TITL Filae • Petersbach, décès en 1798 avec le critère Beitz, arbres de V. Schahl et B. Policand. Recherche publique, lecture de l’acte à compléter
+1 NOTE https://www.filae.com/search?ln=Kling&fn=Jean&pln=Beitz&lon=7.26624&lat=48.87091&gid=2987784&fc=PPL&di=3034720&ri=11071622&pn=Petersbach%2C+Bas-Rhin%2C+Grand+Est%2C+France&pf=1&sy=1798&ey=1798&yf=5
+0 @SPKF8@ SOUR
+1 TITL Filae • Jean Kling, 1744, critères Nicolas et Uhli, conjointe Beitz. Recherche publique, lecture de l’acte à compléter
+1 NOTE https://www.filae.com/search?ln=Kling&fn=Jean&ffn=Nicolas&mln=Uhli&pln=Beitz&sy=1744&ey=1744&yf=5
+0 @SPKF9@ SOUR
+1 TITL Filae • Jean Nicolas Antoine Kling, 1750, critères Nicolas et Uhli, conjointe Beitz, arbre Pfeiffer. Recherche publique, lecture de l’acte à compléter
+1 NOTE https://www.filae.com/search?ln=Kling&fn=Jean&ffn=Nicolas&mln=Uhli&pln=Beitz&sy=1750&ey=1750&yf=5
+0 @SPKF10@ SOUR
+1 TITL Filae • Neuwiller-lès-Saverne en 1774, les différentes années de naissance proposées pour Madeleine Beitz. Recherche publique, lecture de l’acte à compléter
+1 NOTE https://www.filae.com/search?ln=Beitz&fn=Madeleine&pln=Kling&lon=7.40513&lat=48.82506&gid=2990477&fc=PPL&di=3034720&ri=11071622&pn=Neuwiller-l%C3%A8s-Saverne%2C+Bas-Rhin%2C+Grand+Est%2C+France&pf=1&sy=1774&ey=1774&yf=5
+0 @SPKF11@ SOUR
+1 TITL Filae • Odile Kling de 1781, critères Jean et Beitz à Petersbach. Recherche publique, lecture de l’acte à compléter
+1 NOTE https://www.filae.com/search?ln=Kling&ffn=Jean&mln=Beitz&lon=7.26624&lat=48.87091&gid=2987784&fc=PPL&di=3034720&ri=11071622&pn=Petersbach%2C+Bas-Rhin%2C+Grand+Est%2C+France&pf=1&sy=1781&ey=1781&yf=5
+0 @SPKF12@ SOUR
+1 TITL Filae • Petersbach, Madeleine Beitz et Kling, intervalle de 1798 à 1804, arbres uniquement. Recherche publique, lecture de l’acte à compléter
+1 NOTE https://www.filae.com/search?ln=Beitz&fn=Madeleine&pln=Kling&lon=7.26624&lat=48.87091&gid=2987784&fc=PPL&di=3034720&ri=11071622&pn=Petersbach%2C+Bas-Rhin%2C+Grand+Est%2C+France&pf=1&sy=1798&ey=1804&yf=5
+0 @SPKF13@ SOUR
+1 TITL Filae • Petersbach, 1798, critère Nicolas comme père de Jean Kling. Recherche publique, lecture de l’acte à compléter
+1 NOTE https://www.filae.com/search?ln=Kling&fn=Jean&ffn=Nicolas&lon=7.26624&lat=48.87091&gid=2987784&fc=PPL&di=3034720&ri=11071622&pn=Petersbach%2C+Bas-Rhin%2C+Grand+Est%2C+France&pf=1&sy=1798&ey=1798&yf=5
+0 @SPKF14@ SOUR
+1 TITL Filae • Petersbach, Kling, enfants sous Nicolas et Uhli. Recherche publique, lecture de l’acte à compléter
+1 NOTE https://www.filae.com/search?ln=Kling&ffn=Nicolas&mln=Uhli&lon=7.26624&lat=48.87091&gid=2987784&fc=PPL&di=3034720&ri=11071622&pn=Petersbach%2C+Bas-Rhin%2C+Grand+Est%2C+France&pf=1
+0 @SPKF15@ SOUR
+1 TITL Filae • Petersbach, Marie Anne Catherine Kling, 1780, Jean et Beitz. Recherche publique, lecture de l’acte à compléter
+1 NOTE https://www.filae.com/search?ln=Kling&ffn=Jean&mln=Beitz&lon=7.26624&lat=48.87091&gid=2987784&fc=PPL&di=3034720&ri=11071622&pn=Petersbach%2C+Bas-Rhin%2C+Grand+Est%2C+France&pf=1&sy=1780&ey=1780&yf=5
+0 @SPKF16@ SOUR
+1 TITL Filae • Siewiller, 1819, Jean Nicolas Kling sous les critères Jean et Beitz, arbres uniquement. Recherche publique, lecture de l’acte à compléter
+1 NOTE https://www.filae.com/search?ln=Kling&ffn=Jean&mln=Beitz&fn=Jean+Nicolas&lon=7.20185&lat=48.84354&gid=2974595&fc=PPL&di=3034720&ri=11071622&pn=Siewiller%2C+Bas-Rhin%2C+Grand+Est%2C+France&pf=1&sy=1819&ey=1819&yf=5
+0 @SSFT60@ SOUR
+1 TITL Tiroler Landesarchiv • Umhausen, MF 0793-5, baptêmes, vue 60, Joannes Mang à Östen en juin 1635, avant le Jacob de juillet
+1 NOTE https://matriken.tirol.gv.at/view/699345
+0 @SSFT200@ SOUR
+1 TITL Tiroler Landesarchiv • Umhausen, MF 0793-5, mariages, vue 200, la fin de 1612 et le passage à 1615
+1 NOTE https://matriken.tirol.gv.at/view/701296
+0 @SSFT201@ SOUR
+1 TITL Tiroler Landesarchiv • Umhausen, MF 0793-5, mariages, vue 201, même double page et feuillet mobile
+1 NOTE https://matriken.tirol.gv.at/view/701299
+0 @SSFT239@ SOUR
+1 TITL Tiroler Landesarchiv • Umhausen, MF 0793-5, sépultures, vue 239, deux mentions de Farst en février et mars 1642
+1 NOTE https://matriken.tirol.gv.at/view/700375
+0 @SSFT240@ SOUR
+1 TITL Tiroler Landesarchiv • Umhausen, MF 0793-5, sépultures, vue 240, Joan. Finckh à Umhausen en 1647, dernière ligne de gauche
+1 NOTE https://matriken.tirol.gv.at/view/700377
+0 @SFAR1@ SOUR
+1 TITL Commune d’Umhausen • Kirchlein Farst, le hameau à 1 482 m et le chemin taillé dans la roche
+1 NOTE https://www.umhausen.gv.at/gemeinde/geschichte/historische-gebaeude/kirchlein-farst
+0 @SFAR2@ SOUR
+1 TITL Franz Huter • Umhausen, eine Berggemeinde im Ötztal, Jahrbuch des Alpenvereins 1970, p. 71, le fermage en fromages
+1 NOTE https://bibliothek.alpenverein.de/webOPAC/01_Alpenvereins-Publikationen/01_AV-Jahrbuch/AV_Jahrbuch_095.1970-web.pdf#page=83
+0 @SFAR3@ SOUR
+1 TITL Franz Huter • Umhausen, eine Berggemeinde im Ötztal, Jahrbuch des Alpenvereins 1970, p. 75, les maisons de six localités en 1627 et 1777
+1 NOTE https://bibliothek.alpenverein.de/webOPAC/01_Alpenvereins-Publikationen/01_AV-Jahrbuch/AV_Jahrbuch_095.1970-web.pdf#page=87
+0 @SFAR4@ SOUR
+1 TITL Akademie der Wissenschaften • Historisches Ortslexikon Tirol, p. 39, Farst, données anciennes
+1 NOTE https://www.oeaw.ac.at/fileadmin/subsites/Institute/VID/PDF/Publications/diverse_Publications/Historisches_Ortslexikon/Ortslexikon_Tirol.pdf#page=39
+0 @SFAR5@ SOUR
+1 TITL Haeferl • Umhausen et l’église Saint-Guy, vue prise de Farst le 5 juin 2015, Wikimedia Commons, CC BY-SA 3.0 AT
+1 NOTE https://commons.wikimedia.org/wiki/File:Umhausen_-_Blick_von_Farst_auf_Umhausen-Dorf.jpg
+0 @SFAR6@ SOUR
+1 TITL Rijksmuseum, Amsterdam • RP-F-F08371, vue stéréoscopique sur verre de l’Ötztal, anonyme, 1856–1890, domaine public
+1 NOTE https://id.rijksmuseum.nl/200339503
+0 @SFAR7@ SOUR
+1 TITL Rijksmuseum • Vue 374, reproduction numérique de la plaque RP-F-F08371
+1 NOTE https://iiif.micr.io/bKsjo/full/1600,/0/default.jpg
+0 @SFKU1@ SOUR
+1 TITL Limédia • Le Républicain lorrain du 23 décembre 1938, p. 8, Merlebach, Petites nouvelles, bas de la première colonne, Paul Kupper
+1 NOTE https://kiosque.limedia.fr/ark:/79345/d6671h67vt6jl6cq/p8
+0 @SFKU2@ SOUR
+1 TITL Limédia • Metzer freies Journal, 22 décembre 1938, p. 6, quatrième colonne, le même comité
+1 NOTE https://kiosque.limedia.fr/ark:/79345/d0sk1fw54250w9hd/p6
+0 @SFKU3@ SOUR
+1 TITL Limédia • Le Républicain lorrain du 19 février 1937, p. 7, quatrième et cinquième colonnes, l’Avenir, les deux secrétaires
+1 NOTE https://kiosque.limedia.fr/ark:/79345/dslpx7w3q1ggmv78/p7
+0 @SFKU4@ SOUR
+1 TITL Limédia • Le Messin, 28 février 1932, p. 6, deuxième colonne, médaille de Marguerite Breyer entre Saenger et Sander
+1 NOTE https://kiosque.limedia.fr/ark:/79345/dn6g7srvwwdl89rg/p6
+0 @SFKU5@ SOUR
+1 TITL Archives nationales • BB/34/466, 13 février 1929, document 87, f. 13, Marguerite Breyer, femme Sanavio, dossier 104376 X 28, BB/11/11797
+1 NOTE https://www.siv.archives-nationales.culture.gouv.fr/mm/media/download/DAFANCH94_NUMJ077993_D-medium.jpg
+0 @SFKU6@ SOUR
+1 TITL Archives nationales • BB/34/466, 13 février 1929, document 86, f. 38, Louis Sanavio et ses enfants, dossier 104376 X 28, BB/11/11797
+1 NOTE https://www.siv.archives-nationales.culture.gouv.fr/mm/media/download/DAFANCH94_NUMJ077961_D-medium.jpg
+0 @SFKU7@ SOUR
+1 TITL Archives nationales • BB/34/466, 13 février 1929, document 86, f. 39, suite du même décret, dossier 104376 X 28, BB/11/11797
+1 NOTE https://www.siv.archives-nationales.culture.gouv.fr/mm/media/download/DAFANCH94_NUMJ077962_D-medium.jpg
+0 @SFKU8@ SOUR
+1 TITL Archives nationales • Répertoire des naturalisations, p. 604, date divergente de Marguerite Breyer
+1 NOTE https://www.siv.archives-nationales.culture.gouv.fr/siv/rechercheconsultation/consultation/ir/pdfIR.action?irId=FRAN_IR_057677#page=604
+0 @SFKU9@ SOUR
+1 TITL Filae • Mariage de Marguerite Breyer en 1919 avec Sanavio, critères Nicolas et Gertrude Graff
+1 NOTE https://www.filae.com/search?ln=Breyer&pln=Sanavio&mln=Graff&mfn=Gertrude&ffn=Nicolas&sy=1919&ey=1919
+0 @SFKU10@ SOUR
+1 TITL Storb et Naumann • Die Einwohner der Pfarrei St. Albanus Thalexweiler, p. 292–293, famille 730, Gertrud Graf, renvoi au livre de Riegelsberg n° 2169
+1 NOTE https://www.besse.de/thomas/heimatverein/Schriften/Thalexweiler_Familienbuch_2002_vergriffen.pdf#page=126
+0 @SFKU11@ SOUR
+1 TITL Limédia • Le Républicain lorrain, 20 janvier 1938, p. 5, début de la cinquième colonne, le comité et son président Paul Kupper
+1 NOTE https://kiosque.limedia.fr/ark:/79345/dqt8jpplvcbnbfp8/p5
+0 @SFKU12@ SOUR
+1 TITL Storb et Naumann • Thalexweiler, p. 167, n° 350, Friedrich Breyer et Catharina Graf
+1 NOTE https://www.besse.de/thomas/heimatverein/Schriften/Thalexweiler_Familienbuch_2002_vergriffen.pdf#page=63
+0 @SAVS1@ SOUR
+1 TITL Archives municipales de Sarreguemines • 9E/16, mariage n° 56 du 22 septembre 1884, vue 117, Johann Fritz et Marie Müller
+1 NOTE https://archives.sarreguemines.fr/ark:/84138/t5c4gn01pqj6/2b4092be-2b0b-48cc-87e0-10cc6e7cb087
+0 @SAVS2@ SOUR
+1 TITL Archives municipales de Sarreguemines • 9E/16, même acte, vue 118, les témoins et les deux signatures Fritz
+1 NOTE https://archives.sarreguemines.fr/ark:/84138/t5c4gn01pqj6/742c1436-6eb1-44f1-b9c0-d8aee2945d10
+0 @SAVS3@ SOUR
+1 TITL Archives municipales de Sarreguemines • 11E/21, décès n° 229 du 20 août 1888, vue 245, Philipp Fritz, fils de Johann et Elisa
+1 NOTE https://archives.sarreguemines.fr/ark:/84138/zbmc5xgvw186/36c2fb7a-8a17-4db0-b241-73eb688f47d7
+0 @SAVS4@ SOUR
+1 TITL Archives municipales de Sarreguemines • 11E/25, décès n° 124 du 26 avril 1892, vue 124, Johann Fritz mort le 25
+1 NOTE https://archives.sarreguemines.fr/ark:/84138/vrb8k17h6q4l/6c9ff3f5-4f82-4b88-b808-113d41c0cbc9
+0 @SAVS5@ SOUR
+1 TITL Archives municipales de Sarreguemines • 11E/38, décès n° 11 du 5 janvier 1905, vue 30, Eva Boley, veuve Fritz, morte le 4
+1 NOTE https://archives.sarreguemines.fr/ark:/84138/39kpj04xgmsf/ae891942-1be3-45ce-8eb3-6f17187cc261
+0 @SAVS6@ SOUR
+1 TITL Archives municipales de Sarreguemines • 9E/16, table de 1884, vue 2, ligne 19
+1 NOTE https://archives.sarreguemines.fr/ark:/84138/t5c4gn01pqj6/a3d628ed-b55f-456f-9443-913c1a324017
+0 @SAVS7@ SOUR
+1 TITL Archives municipales de Sarreguemines • 11E/21, table de 1888, ligne 96, Philipp Fritz
+1 NOTE https://archives.sarreguemines.fr/ark:/84138/zbmc5xgvw186/4d0dcd8d-81cf-4698-bd9b-418d431a0600
+0 @SAVS8@ SOUR
+1 TITL Archives municipales de Sarreguemines • 11E/25, table de 1892, ligne 97, Johann Fritz
+1 NOTE https://archives.sarreguemines.fr/ark:/84138/vrb8k17h6q4l/b83741e9-4fc8-4fb3-8b44-8e19f804b877
+0 @SAVS9@ SOUR
+1 TITL Archives municipales de Sarreguemines • 11E/38, table de 1905, ligne 45, Eva Boley
+1 NOTE https://archives.sarreguemines.fr/ark:/84138/39kpj04xgmsf/50f9e820-adf8-4a4a-9c23-33d4e5f7f9e0
+0 @SAVS10@ SOUR
+1 TITL Kédange-sur-Canner • Bulletin municipal de 2016, p. 12, les trois fils sculpteurs de François Adolphe Laroche
+1 NOTE https://www.kedangesurcanner.fr/wp-content/uploads/2017/09/Bulletin_Kedange_2016_bd.pdf#page=12
+0 @SAVS11@ SOUR
+1 TITL Filae • Ferdinand Laroche à Sarreguemines, année de naissance proposée 1856. Index à contrôler sur acte
+1 NOTE https://www.filae.com/search?ln=Laroche&lon=7.06747&lat=49.10995&gid=2975964&fc=PPLA3&di=2991627&ri=11071622&pn=Sarreguemines%2C+Moselle%2C+Grand+Est%2C+France&pf=1&sy=1850&ey=1920&fn=Ferdinand
+0 @SAVS12@ SOUR
+1 TITL Archives départementales de l’Essonne • Tables décennales du canton de Corbeil, 4E/3103, 1853–1862
+1 NOTE https://francearchives.gouv.fr/fr/facomponent/553b3bf66ce5bab50edea2e4cd12b6d92c3fd608
 0 TRLR
