@@ -85587,9 +85587,11 @@
 2 SOUR @SAVF18@
 2 SOUR @SAVF19@
 2 SOUR @SAVF20@
+2 SOUR @SAVE12@
+2 SOUR @SAVE13@
 1 FAMC @F974374@
 1 NOTE Le matricule 337 donne les prénoms, les parents et le métier du fils de Jean et Amélie, recensé en 1891. Son beau-frère Jean Émile Lesueur était déjà typographe en 1887. Appelé le 13 novembre 1894. En 1919, Étienne se retire a
-2 CONC u Mans.
+2 CONC u Mans. Les bans des 22 et 29 décembre 1895 annoncent son mariage avec Alexandrine Augustine Oursel, tisseuse de Saint-Rémy. Il fête ses 23 ans entre les deux publications. Retrouver la célébration pour établir la date des noces.
 1 SOUR @SAVE2@
 1 SOUR @SAVE10@
 1 SOUR @SAVE11@
@@ -85597,6 +85599,8 @@
 1 SOUR @SAVF18@
 1 SOUR @SAVF19@
 1 SOUR @SAVF20@
+1 SOUR @SAVE12@
+1 SOUR @SAVE13@
 0 @I974511@ INDI
 1 NAME Marie /MÜLLER/
 2 GIVN Marie
@@ -133104,4 +133108,10 @@
 0 @SAVE11@ SOUR
 1 TITL AD Eure • Bureau d’Évreux, classe 1892, 41 R 53 tome 1, vue 537, matricule 337, Étienne Victor Fritz, typographe
 1 NOTE https://archives.eure.fr/ark:/26335/gdhkrxlcv685/5f1f426a-f8b2-4221-b37e-ed98954c224d
+0 @SAVE12@ SOUR
+1 TITL AD Eure • Saint-Germain-sur-Avre, 8 Mi 5035, vue 285, début de la publication n° 19 du 22 décembre 1895, en bas à droite
+1 NOTE https://archives.eure.fr/ark:/26335/xjq23v7491h0/82800832-8723-483a-b127-7da1896d8478
+0 @SAVE13@ SOUR
+1 TITL AD Eure • Saint-Germain-sur-Avre, 8 Mi 5035, vue 286, fin de la publication n° 19 et publication n° 20 du 29 décembre 1895, Étienne Fritz et Alexandrine Augustine Oursel
+1 NOTE https://archives.eure.fr/ark:/26335/xjq23v7491h0/f3d35881-a693-4ffa-8635-6371a887492f
 0 TRLR
