@@ -2997,6 +2997,54 @@ unions.extend([
  (974357, 974448, 974449, '31 OCT 1885', 'Saarwellingen (Sarre)', 'SWG28547 SWG28548'),
 ])
 
+# Bisping. Distinguer les témoins de 1740 et le foyer proposé en 1715.
+people.extend([
+ (974450, None, False, 'Louise', 'CAPS', 'F', None, None, '', 'BIS1', 'Marraine de Christophe à Bisping. Le curé la nomme Louise dans l’acte. La fin de la signature est moins nette.'),
+ (974451, 974358, False, 'Christophe', 'BAILLY', 'M', None, None, '', 'BIS1', 'Parrain de Christophe Caps. Bally dans le texte, Bailly à la signature. Seul son père André est nommé.'),
+ (974452, None, False, 'André', 'BAILLY', 'M', None, None, 'Laboureur', 'BIS1', 'Père de Christophe Bally, le parrain. L’acte ne précise ni le nom de sa femme ni sa présence au baptême.'),
+ (974453, 454, True, 'Joseph', 'CAPS', 'M', ('2 JUN 1724', 'Domnom-lès-Dieuze'), ('25 JUL 1787', 'Bourdonnay'), 'Tisserand', 'BIS6 BIS8', 'Le relevé situe le décès à sept heures et la sépulture au lendemain. Vérifier la vue 211/312 de Bourdonnay.'),
+ (974454, 454, True, 'Marie', 'CAPS', 'F', ('1726', ''), None, '', 'BIS6', 'Sœur proposée de Christophe.'),
+ (974455, 454, True, 'Jean', 'CAPS', 'M', ('1728', ''), None, '', 'BIS6', 'Première des deux mentions de Jean dans la fratrie. Chercher une sépulture avant 1746.'),
+ (974456, 454, True, 'Hubert', 'CAPS', 'M', ('1730', ''), None, '', 'BIS6', 'Frère proposé de Christophe.'),
+ (974457, 454, True, 'Anne', 'CAPS', 'F', ('1733', ''), None, '', 'BIS6', 'Sœur proposée de Christophe.'),
+ (974458, 454, True, 'André', 'CAPS', 'M', ('1735', ''), ('1820', ''), '', 'BIS6', 'Frère proposé de Christophe.'),
+ (974459, 454, True, 'Marie Élisabeth', 'CAPS', 'F', ('13 OCT 1738', 'Bisping'), ('6 JUN 1762', 'Bisping'), '', 'BIS6', 'Anciennes vues 46/83, 69/101 et 93/101 pour la naissance, le mariage et le décès. Le relevé rattache un enfant Perle au couple Lapeire. À contrôler.'),
+ (974460, 454, True, 'Jean Pierre', 'CAPS', 'M', ('1743', ''), ('1818', ''), '', 'BIS6', 'Frère proposé de Christophe.'),
+ (974461, 454, True, 'Jean', 'CAPS', 'M', ('1746', ''), ('1815', ''), '', 'BIS6', 'Un autre Jean est signalé en 1728. Comparer les baptêmes.'),
+ (974462, 454, True, 'Françoise', 'CAPS', 'F', ('1750', ''), None, '', 'BIS6', 'Dernière enfant proposée du couple.'),
+ (974463, None, False, 'Jean Philippe', 'LAPEIRE', 'M', ('1734', ''), None, '', 'BIS6', 'Mariage à vérifier dans le registre de Bisping.'),
+ (974464, None, False, 'Lucie', 'LECRIVAIN', 'F', None, None, '', 'BIS8', 'Mariage proposé à Donnelay en février 1759.'),
+ (974465, None, False, 'Louise', 'CAPS', 'F', ('NOV 1692', ''), ('12 DEC 1776', ''), '', 'BIS6 BIS9 BIS10 BIS13', 'Cappelot dans un relevé de mariage. Les arbres donnent le 6 ou le 9 novembre. Le mariage proposé pour ses parents est postérieur à sa naissance. Comparer sa signature à celle de la marraine de 1740.'),
+ (974466, None, False, 'André', 'BAILLY', 'M', None, None, '', 'BIS9 BIS10', 'Époux proposé de Louise Caps à Domnom-lès-Dieuze. Le père du parrain de 1740 porte le même nom.'),
+ (974467, 974359, True, 'Christophe', 'BAILLY', 'M', ('ABT 1722', ''), None, '', 'BIS11 BIS12', 'Une recherche avec les noms des deux parents fait ressortir un mariage. Filiation masquée dans le résultat. Écarter pour l’instant Jean Christophe, donné pour fils de Jean Pierre et Catherine Dietsch.'),
+ (974468, 227, True, 'Jean Christophe', 'CAPS', 'M', ('4 MAR 1772', ''), ('18 APR 1828', ''), '', 'BIS14 BIS16 BIS18', 'À distinguer de son père présumé, Christophe, dont le décès est situé en mars 1828.'),
+ (974469, None, False, 'Marie Anne', 'GUBELMAN', 'F', ('9 JUN 1780', 'Blanche-Église'), ('7 JAN 1828', 'Blanche-Église'), '', 'BIS18', 'Le relevé donne un mariage en janvier 1802.'),
+ (974470, 227, True, 'Thècle', 'CAPS', 'F', ('4 MAR 1774', ''), ('3 APR 1845', 'Juvelize'), '', 'BIS15', 'Le relevé donne le même jour et le même mois de naissance que pour Jean Christophe, deux ans plus tôt. Vérifier les baptêmes.'),
+ (974471, None, False, 'François', 'BARCHAT', 'M', None, None, '', 'BIS15', 'Époux proposé de Thècle. Le lien éventuel avec Anne Barchat reste à établir.'),
+ (974472, 227, True, 'Nicolas Sébastien', 'CAPS', 'M', ('20 JAN 1776', ''), ('26 MAR 1848', 'Juvelize'), '', 'BIS17', 'Filiation à vérifier au mariage avec Marie Thérèse Dessey.'),
+ (974473, None, False, 'Marie Thérèse', 'DESSEY', 'F', None, None, '', 'BIS17', 'Épouse proposée de Nicolas Sébastien Caps.'),
+ (974474, 113, True, 'Joseph', 'MERCY', 'M', ('17 FEB 1797', 'Donnelay'), ('24 MAY 1863', 'Donnelay'), 'Tailleur', 'BIS21', 'Le relevé le fait frère de Marguerite et donne un mariage avec Barbe Caromel à Salonnes le 3 juin 1821.'),
+ (974475, None, False, 'Barbe', 'CAROMEL', 'F', None, None, '', 'BIS21', 'Épouse proposée de Joseph Mercy.'),
+])
+unions.extend([
+ (974358, 974452, None, None, None, 'BIS1'),
+ (974359, 974466, 974465, '5 FEB 1715', 'Domnom-lès-Dieuze', 'BIS9 BIS10'),
+ (974360, 974453, 974464, '6 FEB 1759', 'Donnelay', 'BIS8'),
+ (974361, 974463, 974459, '11 JAN 1757', 'Bisping', 'BIS6'),
+ (974362, 974468, 974469, '11 JAN 1802', None, 'BIS16 BIS18'),
+ (974363, 974471, 974470, '7 FEB 1797', None, 'BIS15'),
+ (974364, 974472, 974473, '22 OCT 1801', None, 'BIS17'),
+ (974365, 974474, 974475, '3 JUN 1821', 'Salonnes', 'BIS21'),
+])
+relations.extend([
+ (974450, 454, 'Filleul', 'Marraine', 'BIS1'),
+ (974451, 454, 'Filleul', 'Parrain', 'BIS1'),
+ (974465, 974450, 'Identité possible', 'Identité possible', 'BIS1 BIS9 BIS10'),
+ (974466, 974452, 'Identité possible', 'Identité possible', 'BIS1 BIS9'),
+ (974467, 974451, 'Identité possible', 'Identité possible', 'BIS1 BIS11'),
+ (974465, 908, 'Frère possible', 'Sœur possible', 'BIS6 BIS10 BIS13'),
+])
+
 # Deux Elisabeth possibles. Seul l’acte de 1831 attribue des parents à l’enfant.
 people.extend([
  (974220,974320,False,'Elisabeth','MOHR','F',('16 MAY 1831','Schwarzenholz (Sarre)'),None,'','SM1831','Née à neuf heures du matin, déclarée à quinze heures par son père. Elle aurait eu 27 ans et 18 jours à la naissance de Jacob, dont la mère est dite âgée de 26 ans. Identité possible, à vérifier.'),

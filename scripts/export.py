@@ -499,6 +499,7 @@ death_refs[266]=['SAL4','PAU11']
 marriage_refs[133]=['SAL4','PAU7','PAU9','PAU10']
 marriage_refs[266].extend(['PAU12','PAU13','PAU14','PAU15'])
 uncertain_parentage = {
+    113,117,227,235,454,455,  # Les deux chemins proposés vers le couple Caps et Florentin.
     7207,  # Catherine Prieur, née vers 1603, mariage des parents proposé en 1605.
     1538,1539,3078,6156,  # Pistes Schneider et Eblinger à confirmer.
     121,242,319,2514,  # Parents des Frison, d’Anne Haman et de Simon Schmitt à vérifier.
@@ -527,6 +528,10 @@ for n,p in ppl.items():
         birth_refs[n]=death_refs[n]=[record]
 death_refs[206]=['SW6','WZG206']
 birth_refs.update({225:['JRF2','C1'],450:['C1','C2'],451:['JRF2','JRF12','C1'],935:['MNC1','LRTE10']})
+birth_refs.update({454:['BIS1'],455:['C1','C3','BIS14'],227:['C1','C3'],235:['C3','BIS15'],908:['C3','BIS7'],909:['C3','BIS7']})
+death_refs.update({454:['C1','C3','BIS15','BIS16'],227:['C1','C3'],235:['C3','BIS15'],908:['C3','BIS7'],909:['C3','BIS7']})
+marriage_refs[113]=['C1','C3','BIS21','BIS22']
+marriage_refs[117]=['C3','BIS15']
 birth_refs[118].append('MNC2')
 birth_refs[119].append('MNC2')
 death_refs[451]=['JRF2','JRF12']
@@ -588,6 +593,8 @@ for n in sorted(ppl):
             event(ev,p[field],p[loc],refs.get(n,()))
             if n==39 and ev=='BIRT':
                 text_line(2,'NOTE','Victoire Manck dans le registre commun à Kirsch et Apach. Le 11 est la lecture la plus probable du jour manuscrit. La date du 12 avril donnée auparavant reste à comparer au mariage de 1845.')
+    if n==454:event('BAPM','6 SEP 1740','Bisping',['BIS1'])
+    if n==908:occupation('Manœuvre',['BIS1'],'6 SEP 1740','Bisping')
     if n==1:
         event('BAPM','18 OCT 1992','Merlebach (église de la Nativité)',['LV5'])
         text_line(2,'NOTE','Acte de baptême n° 88.')
@@ -1319,12 +1326,14 @@ for num,keys in {
 for num,key in {974424: 'SF3833', 974425: 'SWG27991', 974426: 'SWG27990', 974427: 'SWG28327', 974428: 'SWG28326', 974429: 'SWG29638', 974430: 'SWG29637', 974431: 'SWG28135', 974432: 'SWG28134', 974433: 'SWG29635', 974434: 'SWG29636', 974435: 'SWG28502', 974436: 'SWG28501', 974437: 'SWG28337', 974438: 'SWG28338', 974439: 'SWG28720', 974440: 'SWG28721', 974441: 'SWG30106', 974442: 'SWG29617', 974443: 'SWG29618', 974444: 'SWG27977', 974445: 'SWG27978', 974446: 'SF3833', 974447: 'SF3833', 974448: 'SWG28547', 974449: 'SWG28548'}.items():
     relative_birth_refs[num]=relative_death_refs[num]=[key]
 relative_death_refs[974204]=['RUGS1','RUGP','RUGA4']
+relative_birth_refs.update({974453:['BIS8'],974465:['BIS10'],974467:['BIS11'],974468:['BIS14','BIS16']})
+relative_death_refs.update({974453:['BIS8'],974465:['BIS10'],974468:['BIS14','BIS16']})
 relative_birth_refs[965758]=['JTR4']
 relative_birth_refs[969358]=['BAW4','BAW17']
 for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     refs=sources.split()
     person(i,g,s,sex,private=(960025<=i<=960038 or i>=960075 and i!=960160 and not 960443<=i<=960456 and not 960460<=i<=960477 and not 960480<=i<=960526 and not 965081<=i<=965595 and not 965609<=i<=965678 and not 965710<=i<=965761 and not 969300<=i<=969689 and not 969700<=i<=969746 and not 965812<=i<=965948 and not 971500<=i<=971683
-            and i not in (960319,967051,967052,974015,974016,974281,974407) and not 970118<=i<=970162 and not birth) and not death)
+            and i not in (960319,967051,967052,974015,974016,974281,974407,974450,974451,974452,974464,974466,974471,974473,974475) and not 970118<=i<=970162 and not birth) and not death)
     if i==965808:
         raw('1 EVEN')
         raw('2 TYPE Médaille de bronze de la Famille française')
@@ -1398,6 +1407,9 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
         text_line(2,'TYPE','Emprunt de trente thalers')
         text_line(2,'NOTE','Michael Groß prête à Nikolaus Naumann de Neipel et à son épouse Anna Catharina Traud. Notariat de Schaumburg, 2/159–162, d’après le livre de Thalexweiler.')
     if death:event('DEAT',*death,relative_death_refs.get(i,refs))
+    if i in (974450,974451):
+        event('EVEN','6 SEP 1740','Bisping',['BIS1'])
+        text_line(2,'TYPE',('Marraine' if i==974450 else 'Parrain')+' de Christophe Caps')
     if i==974436:
         event('EVEN','FROM 10 JUL 1984 TO 24 AUG 1989','Schwarzenholz (Sarre)',['SHZN','SWG28501'])
         text_line(2,'TYPE','Mandat local')
@@ -1446,7 +1458,9 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
         event('EVEN','JUN 1917','Saint-Étienne (Loire)',['ICR4','ICR6'])
         text_line(2,'TYPE','Hospitalisation')
         text_line(2,'NOTE','Hôpital mixte, fracture du troisième orteil droit. P 23019 donne le numéro 25 et P 13806 le 251.')
-    if i==974221:occupation(job,['SM1831'],'16 MAY 1831','Schwarzenholz (Sarre)')
+    if i==974452:occupation(job,['BIS1'],'6 SEP 1740')
+    elif i==974453:occupation(job,['BIS8'])
+    elif i==974221:occupation(job,['SM1831'],'16 MAY 1831','Schwarzenholz (Sarre)')
     elif i==974280:occupation(job,['PLU52'],'FROM 1969','Sarrelouis (Saarlouis)')
     elif job:occupation(job,{
         974425:['SWG27991'],974426:['SWG27990'],974427:['SWG28327'],974428:['SWG28326'],974430:['SWG29637'],974432:['SWG28134'],974433:['SWG29635'],974436:['SWG28501'],974438:['SWG28338'],974439:['SWG28720'],974441:['SWG30106'],974442:['SWG29617'],974444:['SWG27977'],974448:['SWG28547'],
@@ -1899,6 +1913,7 @@ for f,dad,mum,when,where,ref in parentes.unions:
         cite(['RSRT374'],2)
     extra_children(f)
     if when or f in (972003,972008,972011,960081,960082,960083,964025,964043,964048,964049,964050,964063,964074,964077,964079,964152,964154,964155,964156,964157,964158,964168,964196,964197,964198,964228,964230,964234,964235,969303,969420):event('MARR',when,where,ref.split())
+    if 974359<=f<=974365:text_line(2,'NOTE','Union proposée sur relevé. Vérifier les conjoints et les filiations dans le registre.')
     if 974330<=f<=974332:text_line(2,'NOTE','Mariage à confirmer dans le registre. Date d’après un arbre publié.')
     if when and (971700<=f<=971761 or f in (964287,964288)):
         text_line(2,'NOTE','Mariage à confirmer sur le registre. Date donnée par les relevés de Sarre.')

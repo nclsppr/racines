@@ -1201,7 +1201,11 @@
 2 CONC t « garde républicain, peloton 91 ». En mai 1930, la presse de Dieuze avait annoncé la remise d’un fanion à ce peloton à cheval. En novembre 1933, il déclare la naissance de François Laurent dans le même quartier Boussat. Le M
 2 CONC essin félicite le garde Crouvoisier quelques jours après. En juillet 1941, sous le nom de Josef Johann Baptist, il déclare la naissance de Roland Alfred. Le registre de Duss le dit gendarme. Le détail de ses affectations pendant la g
 2 CONC uerre reste inconnu. Le 4 septembre 1946, l’acte de naissance de Jean-Marie à Creutzwald nomme les deux parents, domiciliés à L’Hôpital. Joseph y est dit garde. Le décès d’Eugène Hubert à Haguenau en 1976 donne les mêmes p
-2 CONC arents que la naissance de Joseph à Juvelize. Son frère cadet, gendarme retraité, était médaillé militaire.
+2 CONC arents que la naissance de Joseph à Juvelize. Son frère cadet, gendarme retraité, était médaillé militaire. La fiche de prisonnier de 1918 se trouve entre Krowke et Kroworsch. Son verso porte un cachet du 24 mars 1919. La date de s
+2 CONC on retour reste à établir.
+1 SOUR @SICR24@
+1 SOUR @SICR25@
+1 SOUR @SICR26@
 1 SOUR @SDIE31@
 1 SOUR @SDIE33@
 1 SOUR @SDIE41@
@@ -4610,9 +4614,11 @@
 2 DATE 25 NOV 1868
 2 PLAC Donnelay
 1 FAMC @F113@
+2 STAT challenged
 1 FAMS @F56@
 1 NOTE Le rattachement de cette branche à Liliane Crouvoisier dépend de sa filiation, qui reste à confirmer.
-1 NOTE Les relevés proposent pour enfants François, Paul, Christine, Jean-Pierre et Appoline. Les deux années données pour la naissance de François précèdent les noces de 1834.
+1 NOTE Les relevés proposent pour enfants François, Paul, Christine, Jean-Pierre et Appoline. Les deux années données pour la naissance de François précèdent les noces de 1834. Joseph Mercy, tailleur à Donnelay, serait son frère.
+1 SOUR @SBIS21@
 1 SOUR @SGTD1@
 1 SOUR @SGTD2@
 1 SOUR @SFTD1@
@@ -4718,6 +4724,7 @@
 2 DATE 17 MAR 1887
 2 PLAC Juvelize
 1 FAMC @F117@
+2 STAT challenged
 1 FAMS @F58@
 1 NOTE Le rattachement de cette branche à Liliane Crouvoisier dépend de sa filiation, qui reste à confirmer.
 1 NOTE Journalière.
@@ -7032,12 +7039,22 @@
 1 BIRT
 2 DATE 1770
 2 PLAC Juvelize
+2 SOUR @SC1@
+2 SOUR @SC3@
 1 DEAT
 2 DATE 26 NOV 1838
 2 PLAC Donnelay
+2 SOUR @SC1@
+2 SOUR @SC3@
 1 FAMC @F227@
+2 STAT challenged
 1 FAMS @F113@
 1 NOTE Le rattachement de cette branche à Liliane Crouvoisier dépend de sa filiation, qui reste à confirmer.
+1 NOTE Mariage proposé à Donnelay le 6 septembre 1796 avec François Mercy. Vérifier les noms de ses parents dans cet acte et les comparer avec ceux du mariage de Marguerite Caps en 1806. Ne pas la confondre avec Marie Anne sans vérifier le
+2 CONC s deux prénoms.
+1 SOUR @SBIS21@
+1 SOUR @SBIS22@
+1 SOUR @SBIS14@
 1 SOUR @SC1@
 1 SOUR @SC3@
 0 @I228@ INDI
@@ -7185,13 +7202,19 @@
 1 BIRT
 2 DATE 8 JUL 1781
 2 PLAC Juvelize
+2 SOUR @SC3@
+2 SOUR @SBIS15@
 1 DEAT
 2 DATE 23 FEB 1847
 2 PLAC Juvelize
+2 SOUR @SC3@
+2 SOUR @SBIS15@
 1 FAMC @F227@
+2 STAT challenged
 1 FAMS @F117@
 1 NOTE Le rattachement de cette branche à Liliane Crouvoisier dépend de sa filiation, qui reste à confirmer.
-1 NOTE Le couple Caps et Florentin apparaît aussi aux numéros 454 et 455.
+1 NOTE Le mariage avec Nicolas Humbert à Juvelize en 1806 permettrait de contrôler sa filiation et le lien proposé avec Marie Caps, épouse Mercy.
+1 SOUR @SBIS15@
 1 SOUR @SC3@
 0 @I236@ INDI
 1 NAME Claude /GUÉPRATTE/
@@ -10339,14 +10362,37 @@
 1 SEX M
 1 BIRT
 2 DATE 6 SEP 1740
-2 PLAC Juvelize
+2 PLAC Bisping
+2 SOUR @SBIS1@
 1 DEAT
-2 DATE 15 MAR 1828
+2 DATE MAR 1828
 2 PLAC Juvelize
+2 SOUR @SC1@
+2 SOUR @SC3@
+2 SOUR @SBIS15@
+2 SOUR @SBIS16@
+1 BAPM
+2 DATE 6 SEP 1740
+2 PLAC Bisping
+2 SOUR @SBIS1@
+1 ASSO @I974450@
+2 RELA Marraine
+2 SOUR @SBIS1@
+1 ASSO @I974451@
+2 RELA Parrain
+2 SOUR @SBIS1@
 1 FAMC @F454@
+2 STAT challenged
 1 FAMS @F227@
 1 NOTE Le rattachement de cette branche à Liliane Crouvoisier dépend de sa filiation, qui reste à confirmer.
-1 NOTE Guerquin propose Bisping pour la naissance et le 14 mars 1828 pour le décès. Les deux actes restent à vérifier.
+1 NOTE Le 6 septembre 1740, le curé de Bisping inscrit la naissance et le baptême du fils de Christophe Caps et de Marguerite Pleneurt. Le parrain porte aussi le prénom Christophe. L’identification de l’enfant au mari de Catherine Floren
+2 CONC tin reste probable. Lire son mariage présumé avec Jeanne Baltz en 1800 et son décès à Juvelize, daté du 14 ou du 15 mars 1828 selon les relevés.
+1 SOUR @SBIS1@
+1 SOUR @SBIS3@
+1 SOUR @SBIS6@
+1 SOUR @SBIS15@
+1 SOUR @SBIS16@
+1 SOUR @SBIS20@
 1 SOUR @SC1@
 1 SOUR @SC3@
 0 @I455@ INDI
@@ -10357,13 +10403,18 @@
 1 BIRT
 2 DATE 11 MAR 1742
 2 PLAC Château-Salins
-1 DEAT
-2 DATE 15 JUL 1795
-2 PLAC Juvelize
+2 SOUR @SC1@
+2 SOUR @SC3@
+2 SOUR @SBIS14@
 1 FAMC @F455@
+2 STAT challenged
 1 FAMS @F227@
 1 NOTE Le rattachement de cette branche à Liliane Crouvoisier dépend de sa filiation, qui reste à confirmer.
-1 NOTE Pour ce couple, les tableaux de Strauss et Guerquin divergent dans le détail des dates. Contrôler les actes.
+1 NOTE Les dates proposées pour sa mort, les 15 et 16 juillet 1795, jouxtent ou reprennent celle du mariage attribué à Christophe avec Anne Barchat. L’index mentionne Catherine dans un mariage. Vérifier le décès séparément et lire l
+2 CONC a mention de veuvage.
+1 SOUR @SBIS14@
+1 SOUR @SBIS16@
+1 SOUR @SBIS19@
 1 SOUR @SC1@
 1 SOUR @SC3@
 0 @I456@ INDI
@@ -14902,12 +14953,28 @@
 1 BIRT
 2 DATE 25 SEP 1688
 2 PLAC Bassing
+2 SOUR @SC3@
+2 SOUR @SBIS7@
 1 DEAT
 2 DATE 19 JAN 1762
 2 PLAC Bisping
+2 SOUR @SC3@
+2 SOUR @SBIS7@
+1 OCCU Manœuvre
+2 DATE 6 SEP 1740
+2 PLAC Bisping
+2 SOUR @SBIS1@
+1 ASSO @I974465@
+2 RELA Sœur possible
+2 SOUR @SBIS6@
+2 SOUR @SBIS10@
+2 SOUR @SBIS13@
 1 FAMS @F454@
 1 NOTE Le rattachement de cette branche à Liliane Crouvoisier dépend de sa filiation, qui reste à confirmer.
-1 NOTE Manœuvre.
+1 NOTE Le 6 septembre 1740, à Bisping, le père de Christophe est dit manœuvre. Les dates de sa naissance à Bassing et de son décès à Bisping viennent de relevés. La parenté avec Louise Caps reste à vérifier.
+1 SOUR @SBIS1@
+1 SOUR @SBIS6@
+1 SOUR @SBIS7@
 1 SOUR @SC3@
 0 @I909@ INDI
 1 NAME Marguerite /PLÉNEURT/
@@ -14916,11 +14983,19 @@
 1 SEX F
 1 BIRT
 2 DATE 1704
+2 SOUR @SC3@
+2 SOUR @SBIS7@
 1 DEAT
 2 DATE 2 DEC 1769
 2 PLAC Bisping
+2 SOUR @SC3@
+2 SOUR @SBIS7@
 1 FAMS @F454@
 1 NOTE Le rattachement de cette branche à Liliane Crouvoisier dépend de sa filiation, qui reste à confirmer.
+1 NOTE Marguerite Pleneurt dans l’acte de baptême de son fils Christophe à Bisping. Chercher aussi Pleneur et Pléneurt. La fratrie de onze enfants proposée par un arbre reste à contrôler.
+1 SOUR @SBIS1@
+1 SOUR @SBIS6@
+1 SOUR @SBIS7@
 1 SOUR @SC3@
 0 @I910@ INDI
 1 NAME Joseph /FLORENTIN/
@@ -83925,6 +84000,395 @@
 1 SOUR @SSWG28548@
 1 SOUR @SSWG28547@
 1 SOUR @SSWG28338@
+0 @I974450@ INDI
+1 NAME Louise /CAPS/
+2 GIVN Louise
+2 SURN CAPS
+1 SEX F
+1 EVEN
+2 DATE 6 SEP 1740
+2 PLAC Bisping
+2 SOUR @SBIS1@
+2 TYPE Marraine de Christophe Caps
+1 ASSO @I454@
+2 RELA Filleul
+2 SOUR @SBIS1@
+1 ASSO @I974465@
+2 RELA Identité possible
+2 SOUR @SBIS1@
+2 SOUR @SBIS9@
+2 SOUR @SBIS10@
+1 NOTE Marraine de Christophe à Bisping. Le curé la nomme Louise dans l’acte. La fin de la signature est moins nette.
+1 SOUR @SBIS1@
+0 @I974451@ INDI
+1 NAME Christophe /BAILLY/
+2 GIVN Christophe
+2 SURN BAILLY
+1 SEX M
+1 EVEN
+2 DATE 6 SEP 1740
+2 PLAC Bisping
+2 SOUR @SBIS1@
+2 TYPE Parrain de Christophe Caps
+1 FAMC @F974358@
+1 ASSO @I454@
+2 RELA Filleul
+2 SOUR @SBIS1@
+1 ASSO @I974467@
+2 RELA Identité possible
+2 SOUR @SBIS1@
+2 SOUR @SBIS11@
+1 NOTE Parrain de Christophe Caps. Bally dans le texte, Bailly à la signature. Seul son père André est nommé.
+1 SOUR @SBIS1@
+0 @I974452@ INDI
+1 NAME André /BAILLY/
+2 GIVN André
+2 SURN BAILLY
+1 SEX M
+1 OCCU Laboureur
+2 DATE 6 SEP 1740
+2 SOUR @SBIS1@
+1 ASSO @I974466@
+2 RELA Identité possible
+2 SOUR @SBIS1@
+2 SOUR @SBIS9@
+1 FAMS @F974358@
+1 NOTE Père de Christophe Bally, le parrain. L’acte ne précise ni le nom de sa femme ni sa présence au baptême.
+1 SOUR @SBIS1@
+0 @I974453@ INDI
+1 NAME Joseph /CAPS/
+2 GIVN Joseph
+2 SURN CAPS
+1 SEX M
+1 BIRT
+2 DATE 2 JUN 1724
+2 PLAC Domnom-lès-Dieuze
+2 SOUR @SBIS8@
+1 DEAT
+2 DATE 25 JUL 1787
+2 PLAC Bourdonnay
+2 SOUR @SBIS8@
+1 OCCU Tisserand
+2 SOUR @SBIS8@
+1 FAMC @F454@
+2 STAT challenged
+1 FAMS @F974360@
+1 NOTE Le relevé situe le décès à sept heures et la sépulture au lendemain. Vérifier la vue 211/312 de Bourdonnay.
+1 SOUR @SBIS6@
+1 SOUR @SBIS8@
+0 @I974454@ INDI
+1 NAME Marie /CAPS/
+2 GIVN Marie
+2 SURN CAPS
+1 SEX F
+1 BIRT
+2 DATE 1726
+2 SOUR @SBIS6@
+1 FAMC @F454@
+2 STAT challenged
+1 NOTE Sœur proposée de Christophe.
+1 SOUR @SBIS6@
+0 @I974455@ INDI
+1 NAME Jean /CAPS/
+2 GIVN Jean
+2 SURN CAPS
+1 SEX M
+1 BIRT
+2 DATE 1728
+2 SOUR @SBIS6@
+1 FAMC @F454@
+2 STAT challenged
+1 NOTE Première des deux mentions de Jean dans la fratrie. Chercher une sépulture avant 1746.
+1 SOUR @SBIS6@
+0 @I974456@ INDI
+1 NAME Hubert /CAPS/
+2 GIVN Hubert
+2 SURN CAPS
+1 SEX M
+1 BIRT
+2 DATE 1730
+2 SOUR @SBIS6@
+1 FAMC @F454@
+2 STAT challenged
+1 NOTE Frère proposé de Christophe.
+1 SOUR @SBIS6@
+0 @I974457@ INDI
+1 NAME Anne /CAPS/
+2 GIVN Anne
+2 SURN CAPS
+1 SEX F
+1 BIRT
+2 DATE 1733
+2 SOUR @SBIS6@
+1 FAMC @F454@
+2 STAT challenged
+1 NOTE Sœur proposée de Christophe.
+1 SOUR @SBIS6@
+0 @I974458@ INDI
+1 NAME André /CAPS/
+2 GIVN André
+2 SURN CAPS
+1 SEX M
+1 BIRT
+2 DATE 1735
+2 SOUR @SBIS6@
+1 DEAT
+2 DATE 1820
+2 SOUR @SBIS6@
+1 FAMC @F454@
+2 STAT challenged
+1 NOTE Frère proposé de Christophe.
+1 SOUR @SBIS6@
+0 @I974459@ INDI
+1 NAME Marie Élisabeth /CAPS/
+2 GIVN Marie Élisabeth
+2 SURN CAPS
+1 SEX F
+1 BIRT
+2 DATE 13 OCT 1738
+2 PLAC Bisping
+2 SOUR @SBIS6@
+1 DEAT
+2 DATE 6 JUN 1762
+2 PLAC Bisping
+2 SOUR @SBIS6@
+1 FAMC @F454@
+2 STAT challenged
+1 FAMS @F974361@
+1 NOTE Anciennes vues 46/83, 69/101 et 93/101 pour la naissance, le mariage et le décès. Le relevé rattache un enfant Perle au couple Lapeire. À contrôler.
+1 SOUR @SBIS6@
+0 @I974460@ INDI
+1 NAME Jean Pierre /CAPS/
+2 GIVN Jean Pierre
+2 SURN CAPS
+1 SEX M
+1 BIRT
+2 DATE 1743
+2 SOUR @SBIS6@
+1 DEAT
+2 DATE 1818
+2 SOUR @SBIS6@
+1 FAMC @F454@
+2 STAT challenged
+1 NOTE Frère proposé de Christophe.
+1 SOUR @SBIS6@
+0 @I974461@ INDI
+1 NAME Jean /CAPS/
+2 GIVN Jean
+2 SURN CAPS
+1 SEX M
+1 BIRT
+2 DATE 1746
+2 SOUR @SBIS6@
+1 DEAT
+2 DATE 1815
+2 SOUR @SBIS6@
+1 FAMC @F454@
+2 STAT challenged
+1 NOTE Un autre Jean est signalé en 1728. Comparer les baptêmes.
+1 SOUR @SBIS6@
+0 @I974462@ INDI
+1 NAME Françoise /CAPS/
+2 GIVN Françoise
+2 SURN CAPS
+1 SEX F
+1 BIRT
+2 DATE 1750
+2 SOUR @SBIS6@
+1 FAMC @F454@
+2 STAT challenged
+1 NOTE Dernière enfant proposée du couple.
+1 SOUR @SBIS6@
+0 @I974463@ INDI
+1 NAME Jean Philippe /LAPEIRE/
+2 GIVN Jean Philippe
+2 SURN LAPEIRE
+1 SEX M
+1 BIRT
+2 DATE 1734
+2 SOUR @SBIS6@
+1 FAMS @F974361@
+1 NOTE Mariage à vérifier dans le registre de Bisping.
+1 SOUR @SBIS6@
+0 @I974464@ INDI
+1 NAME Lucie /LECRIVAIN/
+2 GIVN Lucie
+2 SURN LECRIVAIN
+1 SEX F
+1 FAMS @F974360@
+1 NOTE Mariage proposé à Donnelay en février 1759.
+1 SOUR @SBIS8@
+0 @I974465@ INDI
+1 NAME Louise /CAPS/
+2 GIVN Louise
+2 SURN CAPS
+1 SEX F
+1 BIRT
+2 DATE NOV 1692
+2 SOUR @SBIS10@
+1 DEAT
+2 DATE 12 DEC 1776
+2 SOUR @SBIS10@
+1 ASSO @I974450@
+2 RELA Identité possible
+2 SOUR @SBIS1@
+2 SOUR @SBIS9@
+2 SOUR @SBIS10@
+1 ASSO @I908@
+2 RELA Frère possible
+2 SOUR @SBIS6@
+2 SOUR @SBIS10@
+2 SOUR @SBIS13@
+1 FAMS @F974359@
+1 NOTE Cappelot dans un relevé de mariage. Les arbres donnent le 6 ou le 9 novembre. Le mariage proposé pour ses parents est postérieur à sa naissance. Comparer sa signature à celle de la marraine de 1740.
+1 SOUR @SBIS6@
+1 SOUR @SBIS9@
+1 SOUR @SBIS10@
+1 SOUR @SBIS13@
+0 @I974466@ INDI
+1 NAME André /BAILLY/
+2 GIVN André
+2 SURN BAILLY
+1 SEX M
+1 ASSO @I974452@
+2 RELA Identité possible
+2 SOUR @SBIS1@
+2 SOUR @SBIS9@
+1 FAMS @F974359@
+1 NOTE Époux proposé de Louise Caps à Domnom-lès-Dieuze. Le père du parrain de 1740 porte le même nom.
+1 SOUR @SBIS9@
+1 SOUR @SBIS10@
+0 @I974467@ INDI
+1 NAME Christophe /BAILLY/
+2 GIVN Christophe
+2 SURN BAILLY
+1 SEX M
+1 BIRT
+2 DATE ABT 1722
+2 SOUR @SBIS11@
+1 FAMC @F974359@
+2 STAT challenged
+1 ASSO @I974451@
+2 RELA Identité possible
+2 SOUR @SBIS1@
+2 SOUR @SBIS11@
+1 NOTE Une recherche avec les noms des deux parents fait ressortir un mariage. Filiation masquée dans le résultat. Écarter pour l’instant Jean Christophe, donné pour fils de Jean Pierre et Catherine Dietsch.
+1 SOUR @SBIS11@
+1 SOUR @SBIS12@
+0 @I974468@ INDI
+1 NAME Jean Christophe /CAPS/
+2 GIVN Jean Christophe
+2 SURN CAPS
+1 SEX M
+1 BIRT
+2 DATE 4 MAR 1772
+2 SOUR @SBIS14@
+2 SOUR @SBIS16@
+1 DEAT
+2 DATE 18 APR 1828
+2 SOUR @SBIS14@
+2 SOUR @SBIS16@
+1 FAMC @F227@
+2 STAT challenged
+1 FAMS @F974362@
+1 NOTE À distinguer de son père présumé, Christophe, dont le décès est situé en mars 1828.
+1 SOUR @SBIS14@
+1 SOUR @SBIS16@
+1 SOUR @SBIS18@
+0 @I974469@ INDI
+1 NAME Marie Anne /GUBELMAN/
+2 GIVN Marie Anne
+2 SURN GUBELMAN
+1 SEX F
+1 BIRT
+2 DATE 9 JUN 1780
+2 PLAC Blanche-Église
+2 SOUR @SBIS18@
+1 DEAT
+2 DATE 7 JAN 1828
+2 PLAC Blanche-Église
+2 SOUR @SBIS18@
+1 FAMS @F974362@
+1 NOTE Le relevé donne un mariage en janvier 1802.
+1 SOUR @SBIS18@
+0 @I974470@ INDI
+1 NAME Thècle /CAPS/
+2 GIVN Thècle
+2 SURN CAPS
+1 SEX F
+1 BIRT
+2 DATE 4 MAR 1774
+2 SOUR @SBIS15@
+1 DEAT
+2 DATE 3 APR 1845
+2 PLAC Juvelize
+2 SOUR @SBIS15@
+1 FAMC @F227@
+2 STAT challenged
+1 FAMS @F974363@
+1 NOTE Le relevé donne le même jour et le même mois de naissance que pour Jean Christophe, deux ans plus tôt. Vérifier les baptêmes.
+1 SOUR @SBIS15@
+0 @I974471@ INDI
+1 NAME François /BARCHAT/
+2 GIVN François
+2 SURN BARCHAT
+1 SEX M
+1 FAMS @F974363@
+1 NOTE Époux proposé de Thècle. Le lien éventuel avec Anne Barchat reste à établir.
+1 SOUR @SBIS15@
+0 @I974472@ INDI
+1 NAME Nicolas Sébastien /CAPS/
+2 GIVN Nicolas Sébastien
+2 SURN CAPS
+1 SEX M
+1 BIRT
+2 DATE 20 JAN 1776
+2 SOUR @SBIS17@
+1 DEAT
+2 DATE 26 MAR 1848
+2 PLAC Juvelize
+2 SOUR @SBIS17@
+1 FAMC @F227@
+2 STAT challenged
+1 FAMS @F974364@
+1 NOTE Filiation à vérifier au mariage avec Marie Thérèse Dessey.
+1 SOUR @SBIS17@
+0 @I974473@ INDI
+1 NAME Marie Thérèse /DESSEY/
+2 GIVN Marie Thérèse
+2 SURN DESSEY
+1 SEX F
+1 FAMS @F974364@
+1 NOTE Épouse proposée de Nicolas Sébastien Caps.
+1 SOUR @SBIS17@
+0 @I974474@ INDI
+1 NAME Joseph /MERCY/
+2 GIVN Joseph
+2 SURN MERCY
+1 SEX M
+1 BIRT
+2 DATE 17 FEB 1797
+2 PLAC Donnelay
+2 SOUR @SBIS21@
+1 DEAT
+2 DATE 24 MAY 1863
+2 PLAC Donnelay
+2 SOUR @SBIS21@
+1 OCCU Tailleur
+2 SOUR @SBIS21@
+1 FAMC @F113@
+2 STAT challenged
+1 FAMS @F974365@
+1 NOTE Le relevé le fait frère de Marguerite et donne un mariage avec Barbe Caromel à Salonnes le 3 juin 1821.
+1 SOUR @SBIS21@
+0 @I974475@ INDI
+1 NAME Barbe /CAROMEL/
+2 GIVN Barbe
+2 SURN CAROMEL
+1 SEX F
+1 FAMS @F974365@
+1 NOTE Épouse proposée de Joseph Mercy.
+1 SOUR @SBIS21@
 0 @I974220@ INDI
 1 NAME Elisabeth /MOHR/
 2 GIVN Elisabeth
@@ -95910,6 +96374,75 @@
 2 SOUR @SSWG28548@
 1 SOUR @SSWG28547@
 1 SOUR @SSWG28548@
+0 @F974358@ FAM
+1 HUSB @I974452@
+1 CHIL @I974451@
+1 SOUR @SBIS1@
+0 @F974359@ FAM
+1 HUSB @I974466@
+1 WIFE @I974465@
+1 CHIL @I974467@
+1 MARR
+2 DATE 5 FEB 1715
+2 PLAC Domnom-lès-Dieuze
+2 SOUR @SBIS9@
+2 SOUR @SBIS10@
+2 NOTE Union proposée sur relevé. Vérifier les conjoints et les filiations dans le registre.
+1 SOUR @SBIS9@
+1 SOUR @SBIS10@
+0 @F974360@ FAM
+1 HUSB @I974453@
+1 WIFE @I974464@
+1 MARR
+2 DATE 6 FEB 1759
+2 PLAC Donnelay
+2 SOUR @SBIS8@
+2 NOTE Union proposée sur relevé. Vérifier les conjoints et les filiations dans le registre.
+1 SOUR @SBIS8@
+0 @F974361@ FAM
+1 HUSB @I974463@
+1 WIFE @I974459@
+1 MARR
+2 DATE 11 JAN 1757
+2 PLAC Bisping
+2 SOUR @SBIS6@
+2 NOTE Union proposée sur relevé. Vérifier les conjoints et les filiations dans le registre.
+1 SOUR @SBIS6@
+0 @F974362@ FAM
+1 HUSB @I974468@
+1 WIFE @I974469@
+1 MARR
+2 DATE 11 JAN 1802
+2 SOUR @SBIS16@
+2 SOUR @SBIS18@
+2 NOTE Union proposée sur relevé. Vérifier les conjoints et les filiations dans le registre.
+1 SOUR @SBIS16@
+1 SOUR @SBIS18@
+0 @F974363@ FAM
+1 HUSB @I974471@
+1 WIFE @I974470@
+1 MARR
+2 DATE 7 FEB 1797
+2 SOUR @SBIS15@
+2 NOTE Union proposée sur relevé. Vérifier les conjoints et les filiations dans le registre.
+1 SOUR @SBIS15@
+0 @F974364@ FAM
+1 HUSB @I974472@
+1 WIFE @I974473@
+1 MARR
+2 DATE 22 OCT 1801
+2 SOUR @SBIS17@
+2 NOTE Union proposée sur relevé. Vérifier les conjoints et les filiations dans le registre.
+1 SOUR @SBIS17@
+0 @F974365@ FAM
+1 HUSB @I974474@
+1 WIFE @I974475@
+1 MARR
+2 DATE 3 JUN 1821
+2 PLAC Salonnes
+2 SOUR @SBIS21@
+2 NOTE Union proposée sur relevé. Vérifier les conjoints et les filiations dans le registre.
+1 SOUR @SBIS21@
 0 @F974320@ FAM
 1 HUSB @I974221@
 1 WIFE @I974222@
@@ -97670,6 +98203,7 @@
 1 SOUR @SC1@
 1 SOUR @SC2@
 1 SOUR @SC3@
+1 SOUR @SBIS21@
 0 @F57@ FAM
 1 HUSB @I114@
 1 WIFE @I115@
@@ -98536,13 +99070,20 @@
 0 @F113@ FAM
 1 HUSB @I226@
 1 WIFE @I227@
+1 CHIL @I974474@
 1 CHIL @I113@
 1 MARR
 2 DATE 6 SEP 1796
 2 PLAC Donnelay
 2 SOUR @SC1@
+2 SOUR @SC3@
+2 SOUR @SBIS21@
+2 SOUR @SBIS22@
 1 SOUR @SC1@
 1 SOUR @SC3@
+1 SOUR @SBIS21@
+1 SOUR @SBIS22@
+1 SOUR @SBIS14@
 0 @F114@ FAM
 1 HUSB @I228@
 1 WIFE @I229@
@@ -98609,7 +99150,9 @@
 2 DATE 23 SEP 1806
 2 PLAC Juvelize
 2 SOUR @SC3@
+2 SOUR @SBIS15@
 1 SOUR @SC3@
+1 SOUR @SBIS15@
 0 @F118@ FAM
 1 HUSB @I236@
 1 WIFE @I237@
@@ -99667,10 +100210,21 @@
 0 @F227@ FAM
 1 HUSB @I454@
 1 WIFE @I455@
+1 CHIL @I974468@
+1 CHIL @I974470@
+1 CHIL @I974472@
 1 CHIL @I227@
 1 CHIL @I235@
+1 SOUR @SBIS1@
+1 SOUR @SBIS3@
+1 SOUR @SBIS6@
+1 SOUR @SBIS15@
+1 SOUR @SBIS16@
+1 SOUR @SBIS20@
 1 SOUR @SC1@
 1 SOUR @SC3@
+1 SOUR @SBIS14@
+1 SOUR @SBIS19@
 0 @F228@ FAM
 1 HUSB @I456@
 1 WIFE @I457@
@@ -101170,7 +101724,20 @@
 0 @F454@ FAM
 1 HUSB @I908@
 1 WIFE @I909@
+1 CHIL @I974453@
+1 CHIL @I974454@
+1 CHIL @I974455@
+1 CHIL @I974456@
+1 CHIL @I974457@
+1 CHIL @I974458@
+1 CHIL @I974459@
+1 CHIL @I974460@
+1 CHIL @I974461@
+1 CHIL @I974462@
 1 CHIL @I454@
+1 SOUR @SBIS1@
+1 SOUR @SBIS6@
+1 SOUR @SBIS7@
 1 SOUR @SC3@
 0 @F455@ FAM
 1 HUSB @I910@
@@ -128798,4 +129365,128 @@
 0 @SSHZB54@ SOUR
 1 TITL SULB • Annuaire du cercle de Sarrelouis, 1953, p. 373, vue 383, les trois boulangeries de Schwarzenholz
 1 NOTE https://digital.sulb.uni-saarland.de/viewer/api/v1/records/184335764X_1953/files/images/00000383.tif/653,1838,788,214/full/0/default.jpg
+0 @SBIS1@ SOUR
+1 TITL Bisping • Registre paroissial, page marquée 124, premier acte, naissance et baptême de Christophe le 6 septembre 1740. Lecture sur copie intégrale de la page, signatures et ajout au-dessus de la ligne.
+0 @SBIS2@ SOUR
+1 TITL Bisping • Même registre, même page, baptême du 9 septembre 1740 puis sépultures de septembre. Marque de la marraine et signatures du curé Ch. Bertrand.
+0 @SBIS3@ SOUR
+1 TITL Cercle généalogique de la Moselle • Liste des microfilms, vue 6, Bisping, registres paroissiaux, 1716–1792, films 626004 et 1895255
+1 NOTE https://genealogie-metz-moselle.fr/wp-content/uploads/2023/10/Microfilms-site.pdf#page=6
+0 @SBIS4@ SOUR
+1 TITL Cercle généalogique de la Moselle • Liste des microfilms, vue 12, Domnon-lès-Dieuze, 1684–1791, films 1170314 et 1960821
+1 NOTE https://genealogie-metz-moselle.fr/wp-content/uploads/2023/10/Microfilms-site.pdf#page=12
+0 @SBIS5@ SOUR
+1 TITL Robert Boehm • Les anciennes populations de Bisping, Belles-Forêts, 2007, notice bibliographique de la BnF. Volume à consulter
+1 NOTE https://catalogue.bnf.fr/ark%3A/12148/cb41192396t
+0 @SBIS6@ SOUR
+1 TITL Geneanet • michelarielli, Marie Élisabeth Caps, ses dix frères et sœurs et la famille paternelle. Anciennes vues 46/83, 69 et 93/101 à contrôler
+1 NOTE https://gw.geneanet.org/michelarielli?lang=pt&n=caps&p=marie+elisabeth
+0 @SBIS7@ SOUR
+1 TITL Geneanet • michelarielli, Christophe Caps, époux de Marguerite Pleneur et père présumé des onze enfants
+1 NOTE https://gw.geneanet.org/michelarielli?lang=pt&n=caps&oc=2&p=christophe
+0 @SBIS8@ SOUR
+1 TITL Geneanet • michelarielli, Joseph Caps, tisserand, et Lucie Lecrivain. Bourdonnay, ancienne vue 211/312 à contrôler
+1 NOTE https://gw.geneanet.org/michelarielli?lang=pt&n=caps&p=joseph
+0 @SBIS9@ SOUR
+1 TITL Geneanet • climon1, mariage Bailly et Caps ou Cappelot du 5 février 1715 à Domnom-lès-Dieuze, piste à contrôler
+1 NOTE https://www.geneanet.org/fonds/individus/?go=1&nom=cappelot&place__0__=Domnom-l%C3%A8s-Dieuze&size=50
+0 @SBIS10@ SOUR
+1 TITL Geneanet • Jean Marc Sales et autres relevés de Louise Caps, épouse d’André Bailly. Naissance et parents proposés
+1 NOTE https://nl.geneanet.org/fonds/individus/?go=1&nom=CAPS&place__0__=Domnon+les+Dieuze%2C+57260&size=50
+0 @SBIS11@ SOUR
+1 TITL Filae • Christophe Bailly, mariage en Moselle, naissance estimée vers 1722. Recherche avec les prénoms et noms des parents supposés, détails masqués
+1 NOTE https://www.filae.com/search?ln=Bailly&fn=Christophe&ffn=Andre&mln=Caps&mfn=Louise&sy=1715&ey=1750&yf=5
+0 @SBIS12@ SOUR
+1 TITL Geneanet • Thierry Belorgeot, Jean Claude Bailly, son père Jean Christophe et ses grands-parents paternels
+1 NOTE https://gw.geneanet.org/ascbelorgeot?lang=en&n=bailly&p=jean+claude
+0 @SBIS13@ SOUR
+1 TITL Geneanet • Hubert Betting, Élisabeth Bour, union attribuée à Henry Caps et datation à vérifier
+1 NOTE https://gw.geneanet.org/hbetting?lang=en&n=bour&oc=37&p=elisabeth
+0 @SBIS14@ SOUR
+1 TITL Geneanet • Hubert Betting, Catherine Florentin, épouse de Christophe Caps, et leurs enfants Marie Anne et Jean Christophe
+1 NOTE https://gw.geneanet.org/hbetting?lang=en&n=florentin&oc=1&p=catherine
+0 @SBIS15@ SOUR
+1 TITL Geneanet • Caps à Juvelize, relevés de Michel Dalloz, carpecuir et Gérard Oswald. Christophe, Thècle, Marguerite et Nicolas
+1 NOTE https://www.geneanet.org/fonds/individus/?go=1&nom=CAPS&place__0__=Juvelize&size=50
+0 @SBIS16@ SOUR
+1 TITL Geneanet • Caps à Juvelize, relevés de carpecuir et Erwan Piriou. Les mariages avec Barchat et Baltz, le fils Jean Christophe et les dates de 1828
+1 NOTE https://en.geneanet.org/fonds/individus/?go=1&nom=CAPS&place__0__=Juvelize&size=50
+0 @SBIS17@ SOUR
+1 TITL Geneanet • Caps à Juvelize, relevés de Michel Dalloz et Alain Lacombe. Nicolas Sébastien Caps et Marie Thérèse Dessey
+1 NOTE https://nl.geneanet.org/fonds/individus/?go=1&nom=CAPS&place__0__=Juvelize%2C+57353&size=50
+0 @SBIS18@ SOUR
+1 TITL Geneanet • Erwan Piriou, Marie Anne Gubelman à Blanche-Église, mariage de 1802 et décès de janvier 1828
+1 NOTE https://en.geneanet.org/fonds/individus/?go=1&nom=GUBELMAN&place__0__=Blanche-Eglise%2C+57090&size=50
+0 @SBIS19@ SOUR
+1 TITL Filae • Index associatif, Catherine Florentin citée dans un mariage en Moselle, recherche Juvelize en 1795. Le détail de l’acte reste à lire
+1 NOTE https://www.filae.com/search?ln=Florentin&fn=Catherine&pln=Caps&pfn=Christophe&sy=1795&ey=1795&yf=5&lon=6.64892&lat=48.76387&gid=3012006&fc=PPL&di=2991627&ri=11071622&pn=Juvelize%2C+Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SBIS20@ SOUR
+1 TITL Filae • Index associatif, mariage de Christophe Caps né en 1740. Filtres Jeanne Baltz, Christophe, Marguerite Pleneur et année 1800. Détails masqués
+1 NOTE https://www.filae.com/search?ln=Caps&fn=Christophe&ffn=Christophe&mfn=Marguerite&pln=Baltz&pfn=Jeanne&sy=1800&ey=1800&yf=5&mln=Pleneur
+0 @SBIS21@ SOUR
+1 TITL Geneanet • Hubert Thomas, le tailleur Joseph Mercy, ses parents François Mercy et Marie Caps, sa sœur Marguerite
+1 NOTE https://gw.geneanet.org/hthomas?lang=en&n=mercy&oc=1&p=joseph
+0 @SBIS22@ SOUR
+1 TITL Geneanet • Jean-Louis Strauss, Nicolas Mercy, mariage des grands-parents François Mercy et Marie Caps en 1796
+1 NOTE https://gw.geneanet.org/straussjeanloui?lang=fr&n=mercy&oc=7&p=nicolas
+0 @SBIS23@ SOUR
+1 TITL Jean-Yves Chauvet • La restauration de la maison du Clément à Bisping, décembre 2009, p. 3–4, le linteau de 1750
+1 NOTE https://lorraine.maisons-paysannes.org/wp-content/uploads/sites/15/2013/11/Maison-du-Cl%C3%A9ment.pdf#page=4
+0 @SBIS24@ SOUR
+1 TITL Jean-Yves Chauvet • Même étude, p. 10–11, la cuisine, la pièce chauffée et le parquet
+1 NOTE https://lorraine.maisons-paysannes.org/wp-content/uploads/sites/15/2013/11/Maison-du-Cl%C3%A9ment.pdf#page=10
+0 @SBIS25@ SOUR
+1 TITL Jean-Yves Chauvet • La transmission des maisons lorraines, p. 13, vue 14, fonds historiques de Bisping, anciennes cotes
+1 NOTE https://api.pageplace.de/preview/DT0400.9782140009013_A45665732/preview-9782140009013_A45665732.pdf#page=14
+0 @SBIS26@ SOUR
+1 TITL Archives départementales de Meurthe-et-Moselle • Concordance des anciennes cotes, vue 187. Bisping, 56 B 491, 493 et 497, dossiers à consulter
+1 NOTE https://archives.meurthe-et-moselle.fr/sites/default/files/Contenu/Guide/BJ_concordances.pdf#page=187
+0 @SBIS27@ SOUR
+1 TITL Jean-Pierre Husson • La forêt lorraine, thèse de Metz, 1987, t. I, p. 63, note 117, Bisping en 1764, AD54 B 10 691
+1 NOTE https://docnum.univ-lorraine.fr/public/UPV-M/Theses/1987/Husson.Jean_Pierre.LMZ8703_1.pdf#page=69
+0 @SBIS28@ SOUR
+1 TITL Communauté de communes Sarrebourg Moselle Sud • Belles-Forêts, le village de Bisping et la maison du Clément
+1 NOTE https://www.cc-sms.fr/belles-forets/
+0 @SICR24@ SOUR
+1 TITL Comité international de la Croix-Rouge • Fichier de la Grande Guerre, C_G1_D_15_01_0758, image 0680, Otto Krowke, en-tête KRO
+1 NOTE https://grandeguerre.icrc.org/fr/File/Details/3737165/1/2/
+0 @SICR25@ SOUR
+1 TITL Comité international de la Croix-Rouge • Fichier de la Grande Guerre, C_G1_D_15_01_0758, image 0682, Alfred Kroworsch, en-tête KRO
+1 NOTE https://grandeguerre.icrc.org/fr/File/Details/1760210/1/2/
+0 @SICR26@ SOUR
+1 TITL Comité international de la Croix-Rouge • Fichier de la Grande Guerre, C_G1_D_15_01_0758, 0681, verso de la fiche de Joseph Crowoisier, cachet du 24 mars 1919
+1 NOTE https://media.grandeguerre.icrc.org/full-resolution/C/G1/D/15/01/C_G1_D_15_01_0758/C_G1_D_15_01_0758_0681_1.JPG
+0 @SGRM18@ SOUR
+1 TITL Emmanuel Horny • Wikimaginot, 4e légion de garde républicaine mobile, 7e et 12e compagnies, positions de septembre 1939. Note 4, rapport du capitaine Giry du 13 août 1941, à contrôler au SHD
+1 NOTE https://wikimaginot.eu/V70_glossaire_detail.php?id=1001151
+0 @SGRM19@ SOUR
+1 TITL Wikimaginot • Bliesbruck Pont, poste de garde et maison forte, contrôle de la destruction du pont, téléphone GM 223
+1 NOTE https://wikimaginot.eu/V70_construction_detail.php?id=11653
+0 @SGRM20@ SOUR
+1 TITL Wikimaginot • Bliesbruck, photographie 38933 du pont détruit vu du côté allemand. Auteur inconnu, CC BY-NC, image entière
+1 NOTE https://wikimaginot.eu/V70_glossaire_detail.php?id=1001151#imgImg38933
+0 @SGRM21@ SOUR
+1 TITL Wikimaginot • Conditions de réutilisation des photographies, licence CC BY-NC
+1 NOTE https://wikimaginot.eu/V70_glossaire_detail.php?id=1000794
+0 @SGRM22@ SOUR
+1 TITL Wikimaginot • Notice du document 136997, Génie, 11 avril 1939, SHD 33 N 73. Schéma signalé, original non consulté
+1 NOTE https://wikimaginot.eu/V70_glossaire_detail.php?id=100095#D136997
+0 @SBIS29@ SOUR
+1 TITL Marcel Lallement • Monographie de Bisping, transcription de Patrice Labouré. La cure, départ du curé Bertrand en 1741
+1 NOTE http://belles.forets.free.fr/pages/lacurepag.html
+0 @SBIS30@ SOUR
+1 TITL Marcel Lallement • Monographie de Bisping, transcription de Patrice Labouré. Les coutumes, la première gerbe, le battage et les lessives
+1 NOTE http://belles.forets.free.fr/pages/lescoutumespag.html
+0 @SBIS31@ SOUR
+1 TITL Marcel Lallement • Monographie de Bisping, transcription de Patrice Labouré. Les habitants, décès des enfants de moins de 14 ans en 1740
+1 NOTE http://belles.forets.free.fr/pages/leshabitantspag.html
+0 @SBIS32@ SOUR
+1 TITL Marcel Lallement • Monographie de Bisping, transcription de Patrice Labouré. Le village, familles propriétaires de maisons en 1815
+1 NOTE http://belles.forets.free.fr/pages/levillagepag.html
+0 @SJFL8@ SOUR
+1 TITL WW2 US Medical Research Centre • 30th Field Hospital, deuxième unité, Bouzonville puis Freistroff en décembre 1944
+1 NOTE https://www.med-dept.com/unit-histories/30th-field-hospital-second-hospitalization-unit-platoon/
+0 @SJFL9@ SOUR
+1 TITL 790th Ordnance Light Maintenance Company • Historique, vues 18–19, école de Bouzonville, et dédicace, vue 4
+1 NOTE https://www.90thdivisionassoc.org/90thDivisionFolders/mervinbooks/790/790Ord.pdf#page=18
 0 TRLR

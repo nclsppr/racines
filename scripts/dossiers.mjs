@@ -218,6 +218,18 @@ const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,eva
     assert(dossiers.sarrelouis.sections[13][2].includes('LENB6'));
     assert(pieperKopernitz().includes(S.RHB7.url)&&dossiers.sarrelouis.sections[41][2].includes('RHB7'));
     assert(pieperPhotographies().includes('8/78')&&dossiers.sarrelouis.sections[8][2].includes('PLU28'));
+    const caps=placesJoseph();
+    assert.equal(caps.places.length,32);
+    assert.equal(caps.known,28);
+    assert.equal(caps.unique,26);
+    for(const n of [454,455])assert.equal(caps.places.filter(id=>id===n).length,2);
+    assert.equal(P[454].bp,'Bisping');
+    assert.equal(P[455].death,'');
+    assert(article.includes('id="heritage-bisping"')&&article.includes('href="#heritage-bisping"'));
+    assert.equal(article.split('class="caps-gap"').length-1,4);
+    for(const k of ['ICR24','ICR1','ICR25','ICR26'])assert(cartesJoseph().includes(S[k].url));
+    assert(pontBliesbruck().includes(images.pontBliesbruck)&&pontBliesbruck().includes('CC BY-NC'));
+    assert(dossiers.liliane.sections[3][2].includes('JFL8'));
     const maldenBook=dossiers.originesleydinger.sections;
     const pompiers=pompiersSchwarzenholz();
     assert.equal(pompiers.split('<li ').length-1,29);
@@ -327,6 +339,7 @@ for(const [alias,ref] of Object.entries({josefwalter:'HAG1',hagenbach:'HAG3',fra
     christinaboschert:'SWN20',nocesarmbruster:'SWN17',magdalena1845:'SWN15',actearmbruster:'SWN27',mairesuhm:'GSU22',ecoleohlsbach:'GSU24',contratssuhm:'GSU29',permis1866:'GCH2',
     registredomicile:'RXE3',mohr1930:'MND1',neudorf1883:'MND4',dossier23834:'MND2',
     wehrden1738:'JGT1',bousdifferten:'JGT4',lorsong:'JTR11',saintcharles:'JTR5',noceslorson:'JTR4',georgtrunzler:'JGT11',
+    bisping:'BIS1',deuxchemins:'BIS22',louisecaps:'BIS11',fratriecaps:'BIS6',florentin:'BIS19',gerbe:'BIS30',bliesbruck:'GRM18',crowoisier:'ICR1',
     waldstrasse:'SHZJ53',hebams:'SWG28327',manggartner:'SFB283',volontairessarre:'SHZF',noceswolf:'SHZ1758',feexen:'SHZ1829',maisonlauer:'SHZ1728',janvierwolf:'SWG29629',policierohlsbach:'OWA2',
     coffre1798:'RUG5',cahiersrug:'RUGA3',marrainerug:'RUG1',seldefriedrichweiler:'JTR59',lievreslorson:'JTR58',maisonlorson:'JTR50',chevaldifferten:'JTR55',frereslorson:'JTR51',nocesremark:'JTR53',albertlouis:'JTR47',ecoletrunzler:'JTR49',
     veuvesdifferten:'JTR35',retourlorson:'JTR28',placetrunzler:'JTR39',

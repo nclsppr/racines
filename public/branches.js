@@ -152,8 +152,8 @@ const dossiers = {
        'Le 5 mars 1931, à sept heures, Marie-Thérèse Élisabeth naît au quartier Boussat. Joseph déclare sa fille à onze heures. À la suite de son nom, l’officier d’état civil ajoute « garde républicain, peloton 91 ». Le n° 12 nomme aussi Élise Hubsch, née à Riedseltz. Deux étapes de la vie de leur fille se lisent dans la marge. Elle se marie à Nouméa, en Nouvelle-Calédonie, le 19 août 1955 et meurt à Cocheren, en Moselle, le 19 avril 2008.',
        ['CF1','CPR8','CF4','CF20','CRM1','DIE31','GRM4']],
       ['François Laurent Crouvoisier',
-       'Au quartier Boussat, François Laurent naît le 17 novembre 1933 à une heure et demie du matin. Joseph, garde républicain, le déclare à quinze heures. Sa mère est Élise Hubsch. La marge du n° 56 précise le lieu et la date de sa mort, Freistroff, le 19 décembre 1944. Il avait onze ans. La mention est datée du 13 mars 1953. Dans les tables de Bouzonville, on retrouve la référence 12/1953. La fiche de Mémoire des Hommes porte « Froistroff » et le classe parmi les victimes civiles de la guerre. Son dossier AC 21 P 329660 à Caen pourrait éclairer les circonstances de son décès.',
-       ['DEF1','CF2','CPR9','CPR10','GRM1','CF6','CF7','CF8','CRM5','CRM2','CRM1','L3','L5','DIE33','GRM4']],
+       'Au quartier Boussat, François Laurent naît le 17 novembre 1933 à une heure et demie du matin. Joseph, garde républicain, le déclare à quinze heures. Sa mère est Élise Hubsch. La marge du n° 56 précise le lieu et la date de sa mort, Freistroff, le 19 décembre 1944. Il avait onze ans. La mention est datée du 13 mars 1953. Dans les tables de Bouzonville, on retrouve la référence 12/1953. La fiche de Mémoire des Hommes porte « Froistroff » et le classe parmi les victimes civiles de la guerre. Son dossier AC 21 P 329660 à Caen pourrait éclairer les circonstances de son décès. Une piste vient des archives américaines.',
+       ['DEF1','CF2','CPR9','CPR10','GRM1','CF6','CF7','CF8','CRM5','CRM2','CRM1','L3','L5','DIE33','GRM4','JFL8','JFL9']],
       ['Denise Antoinette Crouvoisier',
        'Le fichier des décès situe sa naissance à Dieuze le 21 janvier 1935. La table donne le 22 dans la colonne des actes, un décalage possible entre naissance et déclaration. Décès à Freyming-Merlebach le 4 août 1999, n° 206.',
        ['CF2','CF4']],
@@ -186,8 +186,13 @@ const dossiers = {
   },
   juvelize: {
     title: 'De Juvelize à Riedseltz',
+    paths: [
+      ['Le baptême de Bisping',[[17,'Trois Christophe'],[18,'Deux chemins jusqu’à Joseph'],[19,'La signature de Louise'],[20,'Les onze enfants'],[21,'La date de Catherine'],[22,'La première gerbe']]],
+      ['Autour de Joseph',[[0,'Les noces de 1896'],[1,'Les deux pères'],[2,'La mère de la mariée'],[3,'À deux heures'],[4,'Joseph et Élise'],[5,'La filiation']]],
+      ['Les familles des environs',[[6,'Le charron de Moncourt'],[7,'La ligne de Serres'],[8,'Deux Joseph Robert'],[9,'Les noms d’Élisabeth'],[10,'À Emberménil'],[11,'Les Guépratte'],[12,'Les parents de Barbe'],[13,'Le village sur la carte'],[14,'Les dix ans d’Elisabeth'],[15,'Deux Nicolas'],[16,'Les trois filles de Marguerite']]]
+    ],
     subtitle: 'Des signatures à Juvrecourt, un village écrit de deux façons sur la carte de Cassini et deux naissances à la même heure.',
-    ids: [7,14,15,28,29,30,31,56,57,58,59,116,118,119,112,224,225,232,233,236,237,238,239,450,451,464,465,466,467,472,473,474,475,476,477,900,901,902,903,928,929,932,933,934,935,944,945,946,947,1864,1865,1866,1867,1868,1869,1870,1871,1888,1889,1892,1893,1894,1895,3740,3741,3742,3743,3784,3785,3786,3787,3790,3791],
+    ids: [7,14,15,28,29,30,31,56,57,58,59,116,118,119,112,113,117,226,227,234,235,454,455,908,909,224,225,232,233,236,237,238,239,450,451,464,465,466,467,472,473,474,475,476,477,900,901,902,903,928,929,932,933,934,935,944,945,946,947,1864,1865,1866,1867,1868,1869,1870,1871,1888,1889,1892,1893,1894,1895,3740,3741,3742,3743,3784,3785,3786,3787,3790,3791],
     sections: [
       ['Une noce à Geistkirch',
        'Le 21 janvier 1896, à Juvelize, alors appelée Geistkirch, le registre allemand réunit Johann Baptist Crouvoisier et Marie Félicie Robert. Lui est domestique à Donnelay. Le texte donne Franz Crouvoisier et Viktoria Poste pour ses parents, Alphonse Robert et Marie Sophie Guepratte pour ceux de la mariée. Sur le feuillet suivant, les époux signent Jean Baptiste Crouvoisier et Marie Félicie Robert.',
@@ -217,7 +222,13 @@ const dossiers = {
       ["Le village écrit de deux façons", "Dans une branche possible de Liliane, le 12 février 1754, Elisabeth Barbelin signe son mariage avec Joseph Friche à Juvrecourt. Le curé a publié les bans trois dimanches de suite. Il a aussi reçu un certificat de son confrère de « Gueblanche ». Les deux pères, Jacques Barbelin et André Friche, sont déjà morts. Les mères se nomment Catherine Maldiné et Marguerite Niquel. Au bas de l’acte, on lit aussi Antoine et Louis Friche et François Barbelin. Leur parenté avec les mariés reste à établir.", ["JRF1", "JRF3", "JRF5", "JRF6", "JRF7", "JRF8", "JRF9", "JRF2", "JRF10", "JRF12", "C2"]],
       ["Les dix ans d’Elisabeth", "La mère s’appelle Elisabeth. La septième de ses douze enfants aussi. Dans la lignée présumée de Liliane, c’est la petite fille qui épousera Jean Nicolas Crouvoisier, appelé Croisier dans le livre de Juvrecourt. Le 2 avril 1777, elle a dix ans. Au mois de mai, une petite sœur arrive, Marguerite. Avant son prochain anniversaire, Elisabeth va perdre trois des plus jeunes enfants de la maison, puis sa mère. Ces dates viennent de la reconstitution de Robert Huron. Il reste à relire les actes de sépulture.", ["JRF2", "JRF4", "JRF3", "JRF10", "JRF11", "JRF12", "C1", "C2"]],
       ["Christienne entre deux Nicolas", "Dans une branche possible de Liliane, le foyer 39 de Moncourt donne dix enfants au charron Charles Bagard et à Barbe Boubel. On y trouve deux Nicolas, en 1698 et en 1702. Entre eux se glisse « Christienne », épouse de Gaspard Louis. Le livre la situe vers 1700. Michel Dalloz propose vers 1704 pour Christine. Deux autres enfants, Thomas et Georges, portent exactement la même date, le 2 novembre 1703. Seuls les actes permettront de dire s’ils sont jumeaux.", ["MNC1", "CGPM42", "LRAL1", "LRTE10", "LRTE11", "MNC3", "MNC4"]],
-      ["Les trois filles de Marguerite", "Le foyer 604 de Moncourt cite Marie Sophie Guépratte, épouse d’Alphonse Robert, puis Augustine, née vers 1845, et Marie Joséphine, née le 23 décembre 1849 à Vaucourt. Cette dernière épouse Jean Joseph Barbier selon le même ouvrage. À Juvelize, le mariage de Marie Félicie en 1896 donne bien Marie Sophie et Alphonse pour parents. Où placer Joseph, né à Vaucourt en mars 1837 selon Jean Louis Strauss ? Deux fiches d’un même arbre lui donnent les mêmes parents et la même épouse, Rosalie Devoge. On ne compte qu’un frère possible. Son mariage du 24 novembre 1863 à Xanrey permettrait de vérifier sa filiation.", ["MNC2", "CGPM42", "CJ2", "CJ11", "MNC5", "MNC6", "MNC9", "LRTC40", "LRTC30", "LRTB31", "LRTB32", "LRM681", "C3"]]
+      ["Les trois filles de Marguerite", "Le foyer 604 de Moncourt cite Marie Sophie Guépratte, épouse d’Alphonse Robert, puis Augustine, née vers 1845, et Marie Joséphine, née le 23 décembre 1849 à Vaucourt. Cette dernière épouse Jean Joseph Barbier selon le même ouvrage. À Juvelize, le mariage de Marie Félicie en 1896 donne bien Marie Sophie et Alphonse pour parents. Où placer Joseph, né à Vaucourt en mars 1837 selon Jean Louis Strauss ? Deux fiches d’un même arbre lui donnent les mêmes parents et la même épouse, Rosalie Devoge. On ne compte qu’un frère possible. Son mariage du 24 novembre 1863 à Xanrey permettrait de vérifier sa filiation.", ["MNC2", "CGPM42", "CJ2", "CJ11", "MNC5", "MNC6", "MNC9", "LRTC40", "LRTC30", "LRTB31", "LRTB32", "LRM681", "C3"]],
+      ["Trois Christophe et la signature de Louise", "Dans une branche possible de Liliane, le premier Christophe tient sur une ligne. Il vient de naître. Le deuxième, son père, est manœuvre. Le troisième, son parrain, est fils de laboureur. Le 6 septembre 1740, à Bisping, le curé Bertrand inscrit le baptême du petit garçon le jour même de sa naissance. Sa mère s’appelle Marguerite Pleneurt. Le nom de l’enfant a été repris au-dessus d’une rature. Deux lignes plus bas, celui du père se lit sans peine. Caps.", ["BIS1", "BIS2", "BIS3", "BIS29", "C1", "C3"]],
+      ["Deux chemins jusqu’à Joseph", "Le 21 janvier 1896, à Juvelize, Jean-Baptiste Crouvoisier épouse Marie-Félicie Robert. Leur fils Joseph naît en novembre. Remontons du côté du marié en suivant les mères. Après Marguerite Mercy, voici Marie Caps. Du côté de la mariée, après Luce Humbert, voici Marguerite Caps. Si les deux Caps sont sœurs, leurs arrière-petits-enfants se sont mariés à Juvelize. Il y a deux vérifications à faire avant de retenir cette parenté.", ["CJ1", "CJ2", "CJ3", "C1", "C3", "BIS21", "BIS22", "BIS15", "GTD1", "GTD2"]],
+      ["La marraine et le parrain seraient-ils mère et fils ?", "En 1740, le curé donne au parrain, Christophe Bally, un père prénommé André. La marraine se nomme Louise Caps. Vingt-cinq ans plus tôt, le 5 février 1715, un relevé de Domnom-lès-Dieuze marie justement un André Bailly à une Louise Caps, dite aussi Cappelot. Voilà un nom qui ressemble à la fin du mot rayé sur la ligne de l’enfant. La rature ne suffit pas pour le lire en entier.", ["BIS1", "BIS4", "BIS6", "BIS9", "BIS10", "BIS11", "BIS12", "BIS13"]],
+      ["Vingt-six ans entre Joseph et Françoise", "Dans la fratrie proposée par le relevé de Marie Élisabeth Caps, Christophe arrive huitième sur onze. L’aîné, Joseph, serait né en 1724, la dernière, Françoise, en 1750. Deux garçons s’appellent Jean, l’un en 1728 et l’autre en 1746. Le premier a-t-il vécu assez longtemps pour connaître son frère ? Il faudra chercher sa sépulture. Le baptême de Christophe donne un point fixe pour reprendre les registres un enfant après l’autre.", ["BIS1", "BIS3", "BIS5", "BIS6", "BIS7", "BIS8", "BIS25", "BIS26"]],
+      ["Quelle date pour Catherine Florentin ?", "Les arbres placent la mort de Catherine Florentin les 15 ou 16 juillet 1795. Or le 16 juillet, 28 messidor an III, est aussi le jour attribué aux noces de Christophe Caps et d’Anne Barchat. Dans l’index associatif, Catherine figure parmi les personnes citées dans un mariage. Une mention de veuvage peut faire apparaître une épouse défunte à la date des noces suivantes. Nous avons donc retiré le jour de décès de sa fiche.", ["C1", "C3", "BIS14", "BIS15", "BIS16", "BIS17", "BIS18", "BIS19", "BIS20"]],
+      ["Une couronne sous la première gerbe", "À Bisping, raconte Marcel Lallement, la maîtresse de maison cache une couronne de fleurs des champs sous la première gerbe. On attend la fin du battage. C’est alors au plus jeune batteur de retrouver la couronne et de la rendre à celle qui l’avait glissée là. Elle doit danser avec le premier commis et le plus jeune batteur. La coutume est décrite chez les laboureurs. André, père du parrain, exerçait ce métier. Nous ignorons si sa maison suivait cet usage.", ["BIS1", "BIS23", "BIS24", "BIS27", "BIS28", "BIS30", "BIS32"]]
     ], letters: [6,14]
   }
 };
@@ -229,7 +240,7 @@ dossiers.crouvoisier = {
   warning:'Le mariage de 1896 nomme les parents de Jean-Baptiste. Sa fratrie à Donnelay est proposée par des généalogistes. Le lien entre Joseph et Liliane reste à confirmer.',
   paths:[
     ['Les familles de Juvelize',[[0,'Les cinq enfants'],[1,'Les signatures du père'],[12,'Les mariages de 1895 et 1896'],[19,'Les parents de Jean-Baptiste'],[22,'Trois foyers proposés'],[5,'La table de Mulcey']]],
-    ['Les enfants de Jean-Baptiste et Marie-Félicie',[[2,'Marie'],[60,'Joseph en 1918'],[65,'Les dossiers de Moscou'],[70,'Le polo à Dieuze'],[69,'Noël au mess de Dieuze'],[3,'Alphonse'],[30,'Suzanne à Nancy'],[17,'La brigade de Metz'],[61,'L’arrestation de Woippy'],[4,'Virginie']]],
+    ['Les enfants de Jean-Baptiste et Marie-Félicie',[[2,'Marie'],[60,'Joseph en 1918'],[73,'Le C entre deux K'],[72,'Le pont de Bliesbruck'],[65,'Les dossiers de Moscou'],[70,'Le polo à Dieuze'],[69,'Noël au mess de Dieuze'],[3,'Alphonse'],[30,'Suzanne à Nancy'],[17,'La brigade de Metz'],[61,'L’arrestation de Woippy'],[4,'Virginie']]],
     ['Deux Eugène et la piste d’Adèle',[[6,'Deux Eugène'],[16,'Les deux listes de 1944'],[7,'Adèle']]],
     ['Victor, Appoline et leurs enfants',[[10,'Le travail à la saline'],[21,'La date de Victor'],[35,'Les vélos de la fête'],[23,'Le décès de Marie Lucie'],[9,'Marie et sa fille, deux mariages à Paris'],[71,'Léa, sa nièce et Livier'],[8,'Eugénie et Constance en 1925'],[20,'Les témoins dans les deux actes'],[18,'La mention marginale']]],
     ['De Zoufftgen à Thionville',[[55,'Les noces de 1920'],[56,'Germaine et Hermine'],[57,'Paulette et Marcel'],[58,'Deux mères de famille'],[59,'Trois garçons'],[66,'Le 4, rue Stoll']]],
@@ -333,6 +344,8 @@ dossiers.crouvoisier = {
     ["Les prestidigitateurs de la garde de Dieuze", "Le lendemain de Noël 1938, dans la salle du mess de Dieuze, la 7ᵉ compagnie a réuni les familles. Les enfants chantent, récitent et dansent. On entend les trompettes et l’orchestre. Les gardes chantent, eux aussi, et font des tours de magie. Une collecte est remise au maire pour les habitants dans le besoin. La matinée finit par une distribution de jouets et de friandises à 138 enfants. Le 30 décembre, Le Lorrain et Le Messin racontent la fête presque mot pour mot. Un seul chiffre change le montant de la collecte. À la septième colonne du Lorrain, on lit 135 francs et 35 centimes. À la cinquième du Messin, 139 francs et 35 centimes. Les deux journaux s’accordent sur le nombre d’enfants. Aucun ne donne leurs noms ni celui de Joseph Crouvoisier.", ["GRM9", "GRM8", "GRM3", "GRM1", "CPR9"]],
     ["Des cors de chasse dans la forêt", "En août 1932, pour entrer sur le terrain de manœuvres de Dieuze, au pied de la forêt de Guéblange, les visiteurs passent sous un arc de triomphe. Le capitaine Didiot dirige le carrousel du peloton 91. Après une heure de polo, Dieuze bat le 8ᵉ dragons de Lunéville par 6 à 1. Au coin du bois, les cors de chasse répondent aux fanfares. En juillet 1933, on retrouve les cors dans la forêt et les mêmes équipes sur le terrain. Six gardes du 91ᵉ peloton croisent le sabre à cheval. Les cavaliers de la garde de Dieuze remportent à nouveau le match. Cette fois, le journal ne donne pas le score. Quatre mois plus tard, la naissance d’un fils vaut au garde Crouvoisier quelques lignes dans Le Messin. Les actes de ses enfants établissent que Joseph appartenait au peloton 91 en mars 1931 et qu’il était toujours garde républicain à Dieuze en novembre 1933. Aucun document ne le nomme parmi les cavaliers du concours.", ["GRM11", "GRM10", "CPR9", "GRM1", "GRM4", "DIE31", "DIE33"]],
     ["Léa et sa nièce, 193 jours d’écart", "En 1936, au 148, avenue Jean-Jaurès à Paris, deux vendeuses nées en Moselle se suivent sur le registre. La première est inscrite comme fille du chef de ménage, Léon Genin. Pour la seconde, Léa Crouvoisier, le recenseur se contente de « Par. ». Quatre ans plus tard, une boulangère donne cette même adresse à la mairie du XIXᵉ. Son prénom complet est Apolline Léa. Elle est née à Juvelize le 9 juillet 1914. Le témoin, Léon Genin, boulanger, habite lui aussi au 148. Le mariage nomme les parents de Léa, Victor Crouvoisier et Apolline Demange. Ce sont aussi ceux de Marie Crouvoisier, l’épouse de Léon. Leur fille Marie Amélie est donc la nièce de Léa. Le lien avec Joseph de Dieuze reste à vérifier.", ["GEN36", "LEA40", "APC1", "CJC4", "GEN37M", "LIV16", "PPI00"]],
+      ["GM 223, le téléphone du pont", "Sur la rive de la Blies, un poste de garde commande le dispositif de destruction du pont. Pour le joindre, le réseau militaire a un numéro, GM 223. Le 24 août 1939, l’étude d’Emmanuel Horny situe le peloton 91 du lieutenant Rat à Bliesbruck, avec son poste de commandement à la ferme de Hermeskappel. Le 14 septembre, il tient encore le secteur du Gailbach. Le 23, la compagnie se regroupe à Bassing pour contrôler les routes et garder le quartier général de la 4ᵉ armée.", ["GRM18", "GRM19", "GRM20", "GRM21", "GRM22", "GRM15", "GRM16", "GRM17", "DIE31"]],
+      ["Le C entre deux K", "Dans le fichier de la Croix-Rouge de la Grande Guerre, il faut chercher Joseph parmi les K. En haut de sa fiche, on lit CRO. À gauche et à droite dans le classement, KRO. Sur les trois images qui se suivent, il est le seul des trois à porter un C. Son nom est écrit Crowoisier. Le 3 novembre 1896 et le renvoi à la liste P 53898 permettent de revenir de cette petite fiche à la ligne du prisonnier.", ["ICR1", "ICR24", "ICR25", "ICR26", "ICR2", "ICR3", "ICR14", "CJ1"]]
   ], letters: [15]
 };
 
@@ -2642,6 +2655,7 @@ dossiers.journaux={
 
 function dossierLinks(id) {
   const section=({
+    454:'bisping',455:'florentin',908:'bisping',909:'bisping',113:'deuxchemins',117:'deuxchemins',227:'deuxchemins',235:'deuxchemins',
     25:'schwarzenholz',50:'schwarzenholz',51:'schwarzenholz',101:'schwarzenholz',102:'schwarzenholz',103:'schwarzenholz',
     785:'bubenbach',1570:'bubenbach',1571:'bubenbach',3140:'bubenbach',3141:'bubenbach',6280:'bubenbach',
     393:'forbachschmitt',786:'forbachschmitt',787:'forbachschmitt',
@@ -2772,6 +2786,8 @@ const illustrations={
   FI16:'Voir le résultat du mariage', FI17:'Comparer les autres Walter', LY66:'Voir les naissances Walter', EV22:'Anny à Joussé',
   MH11:'Les Walter dans l’arbre Thisse',LY49:'La table de Freyming',SM1:'Chercher Mohr de 1893 à 1902',SM2:'Chercher Mohr à partir de 1903',AE1:'La liste des incorporés de force', LY51:'Lire l’avis de Robert',LY52:'Lire la fiche militaire',LY53:'Voir la déclaration de Margaretha',LY6:'Lire l’avis d’Herbert',LY4:'Lire l’avis de Patrick',
   EV19:'Les trois photographies de 1946',EV9:'Les Leidinger dans la Vienne',EV8:'Les dossiers Kupper',EV10:'Les deux Pieper',EV7:'Les foyers Breyer',
+  BIS1:'Le baptême du 6 septembre',BIS2:'La marque du 9 septembre',BIS3:'Les films de Bisping',BIS4:'Les films de Domnon',BIS5:'Les anciennes populations',BIS6:'Les onze enfants proposés',BIS7:'Le père de Christophe',BIS8:'Joseph, tisserand',BIS9:'Les noces de 1715',BIS10:'Deux dates pour Louise',BIS11:'La piste Bailly',BIS12:'Un autre Christophe',BIS13:'Le mariage de 1693',BIS14:'Catherine et ses enfants',BIS15:'Thècle et Marguerite',BIS16:'Les trois unions proposées',BIS17:'Nicolas Sébastien',BIS18:'Marie Anne Gubelman',BIS19:'Catherine citée en 1795',BIS20:'Un mariage en 1800',BIS21:'Le frère de Marguerite',BIS22:'Les noces de Donnelay',BIS23:'La maison de 1750',BIS24:'Le parquet et la cuisine',BIS25:'Les archives de Bisping',BIS26:'Les cotes des tutelles',BIS27:'Du bois pour les balais',BIS28:'La maison du Clément',BIS29:'Le curé Bertrand',BIS30:'La couronne et les lessives',BIS31:'Les enfants de Bisping',BIS32:'Les noms des propriétaires',
+  ICR24:'Otto Krowke',ICR25:'Alfred Kroworsch',ICR26:'Le verso de la fiche',GRM18:'Les postes du peloton 91',GRM19:'Le téléphone du pont',GRM20:'La vue du côté allemand',GRM21:'Les droits du cliché',GRM22:'Le schéma de 1939',JFL8:'Le 30ᵉ hôpital à Freistroff',JFL9:'L’école sous les obus',
   GRM15:'Les dates du peloton 91',GRM16:'Comparer les deux compagnies',GRM17:'La compagnie de Sarreguemines à Dunkerque',
   APC23:'Le nom complet d’Alphonse',APC25:'La remise à Metz',CJ9:'Les deux naissances n° 7',
   CF29:'Voir la liste du train n° 55',CF34:'Lire la naissance d’Anne à Riedseltz',PET1:'La table de Petersbach',PET2:'Les deux frères déclarent le décès',PET3:'Lire la première page du mariage',PET4:'Lire la suite du mariage',
@@ -2926,6 +2942,8 @@ const passagesDirects={
   heritagebuch:['originesleydinger',95],
   hubigmainzweiler:['sarre',111],annabuch:['sarre',112],unbehend:['sarre',113],schweitzersinn:['sarre',114],bietschied:['sarre',115],haimann:['sarre',116],
   deuxdatesmohr:['originesleydinger',88],fischbachlebach:['originesleydinger',89],forbachmeyer:['originesleydinger',90],gageschlang:['originesleydinger',91],deuxvelten:['originesleydinger',92],karrenhilschbach:['originesleydinger',93],
+  bisping:['juvelize',17],deuxchemins:['juvelize',18],louisecaps:['juvelize',19],fratriecaps:['juvelize',20],florentin:['juvelize',21],gerbe:['juvelize',22],
+  bliesbruck:['crouvoisier',72],crowoisier:['crouvoisier',73],
   gueblanche:['juvelize',13],enfantsfriche:['juvelize',14],christienne:['juvelize',15],fillesguepratte:['juvelize',16],
   moncourtbagard:['juvelize',6],serresbagard:['juvelize',7],deuxjosephrobert:['juvelize',8],kalpegueblange:['juvelize',9],nocesarnaville:['juvelize',10],deuxguepratte:['juvelize',11],ancyfolliot:['juvelize',12],
   bauerfarebersviller:['originesbreyer',85],laboureurbauer:['originesbreyer',86],meunierjuncker:['originesbreyer',87],
@@ -4927,6 +4945,74 @@ function contratFriedrichweiler(){
     <a class="under" href="${e(S.JTR55.url)}" target="_blank" rel="noopener noreferrer">Comparer les neuf noms chez Tritz, p. 417</a>
   </figure>`;
 }
+// Une case par chemin, même après un manque. Un même identifiant ne compte qu’une fois par personne.
+function placesJoseph(){
+  let places=[14];
+  for(let i=0;i<5;i++)places=places.flatMap(id=>[P[id]?.father,P[id]?.mother]);
+  const named=places.filter(Boolean);
+  return {places,known:named.length,unique:new Set(named).size};
+}
+function cheminsCaps(){
+  const {places,known,unique}=placesJoseph();
+  const half=places.length/2;
+  const rows=[['Par son père',28,56,113,227],['Par sa mère',29,58,117,235]];
+  const person=id=>`<button class="under" data-id="${id}">${e(nameOf(P[id]))}</button>`;
+  return `<figure class="caps-paths">
+    <figcaption>À cinq générations de Joseph Crouvoisier</figcaption>
+    <div class="caps-count"><strong>${unique}</strong> personnes proposées pour <b>${places.length} places</b></div>
+    ${rows.map(([branch,...chain],i)=>`<div class="caps-side">
+      <div>${branch} <b>${e(nameOf(P[chain[0]]))}</b></div>
+      <div aria-hidden="true" class="caps-row">${places.slice(i*half,(i+1)*half).map(id=>`<i class="${id===454?'caps-one':id===455?'caps-two':id?'':'caps-gap'}"></i>`).join('')}</div>
+      <details><summary>Suivre cette branche</summary><ol>${chain.map(id=>`<li>${person(id)}</li>`).join('')}
+        <li>${person(454)} et ${person(455)}</li></ol></details>
+    </div>`).join('')}
+    <div class="caps-key"><span><i class="caps-one"></i>Christophe Caps</span><span><i class="caps-two"></i>Catherine Florentin</span></div>
+    <p>Chaque ligne représente ${half} places. Les deux carrés reviennent sur les deux lignes. ${places.length-known} cercles vides restent à remplir. Les ${known} places renseignées incluent les filiations proposées.</p>
+  </figure>`;
+}
+function pageBisping(i){
+  if(i===17)return deuxSources('Bisping, page 124 du registre paroissial',[
+    ['6 septembre','BIS1','Premier baptême de la page','Le curé nomme la marraine Louise. Il précise que le parrain et la marraine ont signé. On distingue C. Bailly, puis le nom de Caps. La dernière lettre du prénom de Louise est difficile à lire.'],
+    ['9 septembre','BIS2','Deuxième baptême de la page','Trois jours plus tard, une autre marraine fait une marque. Le curé l’entoure et inscrit dans la boucle à qui elle appartient.'],
+    ['23 et 24','BIS31','Le décompte de Marcel Lallement','Plus bas, deux sépultures de tout-petits. L’un avait environ huit mois, l’autre six. Le chroniqueur du village a compté vingt-deux décès avant quatorze ans à Bisping en 1740.']
+  ],'Le curé signe Ch. Bertrand, curé de Bisping. C’est ici qu’il faut chercher le baptême, même si les relevés conduisent ensuite à Juvelize.')+dossierLink('juvelize','Pourquoi le couple revient deux fois',18)+dossierLink('juvelize','Retrouver Louise',19);
+  if(i===18)return cheminsCaps()+deuxSources('Deux mariages à comparer',[
+    ['Donnelay · 1796','BIS22','La famille Mercy','Le 6 septembre, Marie Caps aurait épousé François Mercy. Un relevé donne à leur fille Marguerite un frère tailleur, Joseph. Il faut aussi éclaircir la naissance de François Germain Joseph, placée avant les noces de ses parents en 1834.'],
+    ['Juvelize · 1806','BIS15','La famille Humbert','Le 23 septembre, Marguerite Caps aurait épousé Nicolas Humbert. Leur fille Luce serait la grand-mère maternelle de Joseph Crouvoisier.']
+  ],'Chercher sur les deux actes les parents des mariées, leurs lieux d’origine et les signatures des témoins. Les deux chemins reposent en partie sur les mêmes arbres.')+dossierLink('juvelize','Relire le baptême de Christophe',17)+dossierLink('juvelize','Qu’est devenue Catherine Florentin ?',21);
+  if(i===19)return deuxSources('Le prénom du père est la première piste',[
+    ['Vers 1722','BIS11','Interroger l’index','Avec André Bailly et Louise Caps comme parents, on trouve un Christophe Bailly né vers 1722. Il aurait eu environ dix-huit ans au baptême. Les noms des parents ne sont pas visibles dans le résultat.'],
+    ['Un autre fils','BIS12','Comparer les familles','Jean Christophe Bailly, né en 1726, aurait pour parents Jean Pierre et Catherine Dietsch. Le père ne correspond pas.'],
+    ['Une tante ?','BIS13','Vérifier la chronologie','Un arbre fait de Louise la sœur du père de l’enfant. Mais il donne à leurs parents un mariage en 1693, après les deux naissances proposées, en 1688 et 1692.']
+  ],'Il manque deux pièces. Chercher la signature de Louise au mariage de 1715 et les noms des deux parents au baptême de Christophe Bailly. Les personnes de 1715 et de 1740 gardent des fiches séparées.')+dossierLink('juvelize','Les frères et sœurs de Christophe',20);
+  if(i===20)return deuxSources('Une fratrie à reconstituer',[
+    ['1757','BIS6','Les trois vues indiquées pour Marie Élisabeth','Marie Élisabeth aurait dix-huit ans en épousant Jean Philippe Lapeire le 11 janvier à Bisping. Le même arbre donne à leur fils le nom de Perle. Pour comprendre cet écart, il faut repartir du mariage.'],
+    ['1759','BIS8','Les dates du tisserand','À Donnelay, Joseph, le tisserand, aurait épousé Lucie Lecrivain le 6 février. Le relevé va jusqu’à l’heure de sa mort, sept heures, à Bourdonnay en 1787.'],
+    ['1762','BIS26','Consulter la concordance des cotes','À la mort du père, Françoise n’aurait encore qu’une douzaine d’années. Aux Archives de Meurthe-et-Moselle, les tutelles de 1761 à 1770 portent la cote 56 B 493, anciennement BJ 10468. Les rôles d’imposition de 1728 à 1788, 56 B 491, anciennement BJ 10466, pourraient situer le foyer.']
+  ],'Les dates viennent de relevés. Une tutelle pourrait nommer des parents des deux côtés de la famille.')+dossierLink('juvelize','La première gerbe à Bisping',22);
+  if(i===21)return deuxSources('Trois fois Christophe',[
+    ['1800','BIS20','Refaire la recherche','Avec Jeanne Baltz pour épouse et Christophe Caps et Marguerite Pleneur pour parents, l’index retrouve un marié né en 1740. Lire l’acte du 10 thermidor an VIII, 29 juillet 1800, proposé par les relevés. Qui le marié a-t-il épousé auparavant ?'],
+    ['Mars 1828','BIS16','Comparer les décès','Le père, Christophe, serait mort à Juvelize le 14 ou le 15 mars. Le mois seul est retenu.'],
+    ['Avril 1828','BIS18','Le relevé de Blanche-Église','Le fils présumé, Jean Christophe, aurait perdu sa femme Marie Anne Gubelman le 7 janvier. Le 18 avril, 102 jours plus tard, c’est lui qui serait mort.']
+  ],'Autre coïncidence à contrôler dans les baptêmes, Jean Christophe et sa sœur présumée Thècle seraient nés un 4 mars, en 1772 et 1774.')+dossierLink('juvelize','Les deux chemins de Joseph',18);
+  if(i===22)return deuxSources('Un village au temps de Christophe',[
+    ['1750','BIS23','Le millésime sur le linteau','L’année des dix ans de Christophe est encore gravée au-dessus de la grange de la maison du Clément. Dans la pièce chauffée, le parquet s’est usé partout, sauf sous les meubles.'],
+    ['1764','BIS27','La thèse de Jean-Pierre Husson','Aux archives, des habitants de Bisping sont signalés pour avoir coupé des branches afin de fabriquer des balais. La référence est B 10 691 aux Archives de Meurthe-et-Moselle.'],
+    ['1815','BIS32','Les maisons du village','Caps et Pleneur figurent parmi les noms de propriétaires relevés par Marcel Lallement. Les prénoms manquent.']
+  ],'Ces traces racontent le village. Rien ne permet encore de désigner une maison de la famille.')+dossierLink('juvelize','Revenir à la signature de Louise',17);
+  return '';
+}
+function cartesJoseph(){
+  const cards=[['ICR24','0680','KRO','Otto','Krowke'],['ICR1','0681','CRO','Joseph','Crowoisier'],['ICR25','0682','KRO','Alfred','Kroworsch']];
+  return `<figure class="cro-file"><figcaption>Trois fiches successives du CICR · ouvrir les originaux</figcaption>
+    <div>${cards.map(([id,no,code,first,last])=>`<a href="${e(S[id].url)}" target="_blank" rel="noopener noreferrer"><small>${no}</small><b>${code}</b><span>${first}</span><u>${last}</u></a>`).join('')}</div>
+    <p>Transcription des en-têtes et des noms. Le <a href="${e(S.ICR26.url)}" target="_blank" rel="noopener noreferrer">cachet du 24 mars 1919 au dos</a> ne donne pas la date du retour de Joseph.</p></figure>`;
+}
+function pontBliesbruck(){
+  return `<figure class="blies-picture"><img src="${e(images.pontBliesbruck)}" width="532" height="390" loading="lazy" alt="La chaussée est coupée au-dessus de la Blies. Une arche subsiste à gauche."/>
+    <figcaption>Le pont détruit, vu du côté allemand. Date et auteur inconnus. <a href="${e(S.GRM20.url)}" target="_blank" rel="noopener noreferrer">Wikimaginot, cliché 38933</a> · <a href="${e(S.GRM21.url)}" target="_blank" rel="noopener noreferrer">CC BY-NC</a>, photographie entière sans modification.</figcaption></figure>
+    <p>À Dieuze, un acte de 1931 place Joseph au peloton 91. Huit ans séparent cet acte de la mobilisation. Pour savoir si Joseph était encore au peloton en 1939, il manque son état de services. Le schéma du Génie du 11 avril 1939, signalé au SHD sous la cote 33 N 73, aiderait à situer le poste.</p>`;
+}
 function deuxSources(title,rows,conclusion){
   return `<figure class="local-tree deux-sources">
     <figcaption><strong>${e(title)}</strong></figcaption>
@@ -6801,6 +6887,15 @@ function dossier(key,section) {
        ${key==='juvelize'&&i===2?dossierLink(key,'Marie Sophie et ses sœurs',16):''}
        ${key==='juvelize'&&i===6?dossierLink(key,'Les dix enfants du charron',15):''}
        ${key==='juvelize'&&i===10?dossierLink(key,'Les trois filles de Marguerite',16):''}
+       ${key==='juvelize'&&i===0?dossierLink(key,'Deux chemins jusqu’à Joseph',18):''}
+       ${key==='juvelize'&&i>=17?pageBisping(i):''}
+       ${key==='crouvoisier'&&i===72?pontBliesbruck()+dossierLink('journaux','Le peloton à Dieuze',47):''}
+       ${key==='crouvoisier'&&i===73?cartesJoseph()+'<p>Ces fiches documentent la captivité de la Grande Guerre. Le souvenir familial d’une capture puis d’une déportation à Auschwitz concerne la Seconde Guerre mondiale. Le parcours de Joseph pendant ce second conflit reste à établir.</p>'+dossierLink(key,'Lire la liste des prisonniers',60):''}
+       ${(key==='journaux'&&i===47||key==='crouvoisier'&&i===60)?dossierLink('crouvoisier','Le C entre deux K',73)+dossierLink('crouvoisier','Le poste du pont de Bliesbruck',72):''}
+       ${key==='liliane'&&i===3?deuxSources('Décembre 1944, à quelques kilomètres de distance',[
+         ['Bouzonville','JFL9','L’école, vues 18 et 19','À la mi-décembre, deux unités américaines partagent une ancienne école. Un obus en fait céder une partie. Des hommes de la 790ᵉ compagnie dégagent un des leurs, enseveli sous les gravats.'],
+         ['Freistroff','JFL8','Le récit du 30ᵉ hôpital de campagne','L’équipe chirurgicale raconte avoir continué une opération à quelques mètres de l’effondrement. Le lendemain, l’unité s’installe en plein champ à Freistroff. Elle y reste jusqu’au 23 décembre.']
+       ],'Le 19, l’hôpital se trouvait donc dans la commune où François est mort. Aucun des deux récits ne cite l’enfant. Son dossier ou un registre d’admission pourrait éclairer cette piste.'):''}
        ${key==='juvelize'&&i===13?cartesGueblanche()+`<p>Dans son <a href="${e(S.JRF5.url)}" target="_blank" rel="noopener noreferrer">dictionnaire, page 62</a>, Henri Lepage relève précisément « Gueblanche » pour Guéblange, canton de Dieuze. Le certificat de bans situe Joseph dans cette paroisse au moment du mariage. Pour sa naissance en 1725, il faut encore comparer les baptêmes de Guéblange-lès-Dieuze et de Conthil.</p>`+dossierLink(key,'Les douze enfants du couple',14):''}
        ${key==='juvelize'&&i===14?fricheChronique()+dossierLink(key,'La signature de leur mère en 1754',13):''}
        ${key==='juvelize'&&i===15?deuxSources('Deux sœurs épousent deux Joseph',[

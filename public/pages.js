@@ -200,12 +200,13 @@ function comingBlock(){
 }
 // For readers who come back, newest first: a day, a title, one line, then the story, the person or the page it opens. Add each publication at the top and keep six.
 const news=[
+ ['30 décembre 2026','Trois Christophe et la signature de Louise','Le 6 septembre 1740 à Bisping, le fils, le père et le parrain portent le même prénom. Deux chemins pourraient relier ce baptême à Joseph Crouvoisier.','bisping'],
  ['30 décembre 2026','Le surnom de la sage-femme','En 1858, elle déclare la naissance de Jacob Mohr. Et si sa signature reliait les branches de Lucien et d’Yvette ?','hebams'],
  ['30 décembre 2026','Les grandes lettres au-dessus du marié','Deux fois 1708, puis 1668. Faites l’addition dans le titre du registre où Marcus Mang épouse Maria Löw, sur une piste côté Yvette.','umhausen'],
  ['30 décembre 2026','Quel Ludwig part pour New York ?','Sur une piste côté Willy, le prénom de Meta distingue deux Ludwig Pieper. Son adresse en 1936 nous ramène à la porte du grand magasin de Sarrelouis.','bremen'],
  ['30 décembre 2026','Les deux distinctions de Hans','La chambre de commerce de la Sarre publie le portrait du petit-fils du fondateur du magasin. La parenté avec Willy reste à prouver.','hanspieper'],
  ['30 décembre 2026','Cherchez le clocher','Côté Liliane, le curé de Juvrecourt écrit deux fois « Gueblanche » en 1754. Deux cartes de Cassini permettent de retrouver le village des bans.','gueblanche'],
- ['30 décembre 2026','Le nom de la mère de Julius','Sur le certificat de New York, une autre graphie du nom de Catherine. Le journal de Malden et deux recensements se contredisent sur l’âge du directeur d’hôtel.','royalvictoria'],
+
 ];
 const newsPages={search:'data-act="search"',questions:'data-archive="3"',dossiers:'data-kin="1"',lucien:'data-act="story"'};
 const newsAction=to=>newsPages[to]?newsPages[to]:typeof to==='number'?`data-id="${to}"`:(([file,i])=>`data-dossier="${file}" data-section="${i}"`)(passagesDirects[to]);

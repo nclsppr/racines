@@ -128,6 +128,11 @@ const kinSections={
  lettremartin:[784, 392],
  bubenbach:[392,784,785,1570,1571,3140,3141,6280],
  forbachschmitt:[196,392,393,786,787],
+ bisping:[454,908,909,974451,974452,974450],
+ deuxchemins:[14,28,29,56,58,113,117,227,235,454,455,974474,974475],
+ louisecaps:[974450,974451,974452,974465,974466,974467,908],
+ fratriecaps:[908,909,974453,974464,974454,974455,974456,974457,974458,974459,974463,454,974460,974461,974462],
+ florentin:[455,454,227,235,974468,974469,974470,974471,974472,974473],
  gueblanche:[450,451,900,901,902,903],
  enfantsfriche:[225,451,450,224,974230,974231,974232,974233,974234,974235,974236,974237,974238,974239,974240],
  moncourtbagard:[1870,1871,935,3740,3741,3742,3743],
@@ -986,6 +991,10 @@ const parentReviews=new Map([
  [7,{grade:'Possible',story:'liliane',section:0,why:'Trois arbres proposent Joseph Crouvoisier et Élise Hubsch. Leur mariage est documenté. Il reste à lire un acte nommant Liliane comme leur fille.'}],
  [3078,{grade:'Possible',story:'originesleydinger',section:186,why:'Le mariage de Jean nomme son père Jean Adam. L’étape suivante vers Georges Eblinger et Jeanne Chatel repose sur un arbre dont il reste à retrouver les sources.'}],
  [6156,{grade:'Possible',story:'originesleydinger',section:187,why:'La piste de 1618 est antérieure au début du registre numérisé de Valmunster. Les parents de Georges restent à vérifier.'}],
+ [454,{grade:'Probable',story:'juvelize',section:17,why:'Le registre de Bisping confirme le jour et les parents. Il faut relier cet enfant à l’époux de Catherine Florentin par un mariage filiatif.'}],
+ [227,{grade:'Possible',story:'juvelize',section:18,why:'Lire le mariage Mercy à Donnelay en 1796 et comparer les parents avec ceux du mariage Humbert en 1806.'}],
+ [235,{grade:'Possible',story:'juvelize',section:18,why:'Si les deux actes nomment les mêmes parents, la branche du père et celle de la mère de Joseph se rejoignent ici.'}],
+ [455,{grade:'Possible',story:'juvelize',section:21,why:'Rechercher séparément le décès de Catherine et le mariage de Christophe avec Anne Barchat. Un index de mariage cite Catherine en 1795.'}],
  [12,{grade:'Probable',story:'originesleydinger',section:17,why:'L’index des mariages de Freyming renvoie à Jean Leydinger et Marguerite Mohr. L’acte n° 50 de 1928 permettra de vérifier le nom de leur fils.'}],
  [13,{grade:'Probable',story:'parentsrose',section:2,why:'Les mariages de Rose, Sophie et Anne Marie renvoient à Georges Walter et Anne Wussler dans le même index. La copie du mariage de Rose à Freyming en 1928 doit encore le confirmer.'}]
 ]);

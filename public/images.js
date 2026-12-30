@@ -71,3 +71,4 @@ const banners=[
 if(globalThis.matchMedia?.('(max-width:700px)').matches)for(let n=1;n<banners.length;n++)banners[n]=banners[n].replace(/^assets\/(?!v\/)/,'assets/v/');
 images.source="assets/source.webp";
 images.lichtenthal="assets/lichtenthal-1833.jpg";
+images.pontBliesbruck="assets/bliesbruck-pont.jpg";
