@@ -31678,11 +31678,12 @@
 2 SOUR @SBRR15@
 2 SOUR @SBRP13@
 2 SOUR @SBRP14@
+2 SOUR @SBRP35A@
 1 FAMS @F964003@
 1 FAMC @F10@
 2 STAT challenged
-1 NOTE Le mariage avec Zina Cavallini figure à Freyming en décembre 1934. La presse cite Paul parmi les chanteurs de l’Union chorale et raconte la sérénade de ses camarades. En 1937 et 1939, il figure parmi les assesseurs du comité. Le n
-2 CONC om de la mère dans le relevé concorde avec le travail de Luca Breyer.
+1 NOTE Le mariage avec Zina Cavallini figure à Freyming en décembre 1934. La presse cite Paul parmi les chanteurs de l’Union chorale et raconte la sérénade de ses camarades. En janvier 1935, le journal le donne secrétaire avec Paul Mille
+2 CONC r. En 1937 et 1939, il figure parmi les assesseurs du comité. Le nom de la mère dans le relevé concorde avec le travail de Luca Breyer.
 1 SOUR @SBR37@
 1 SOUR @SLB1@
 1 SOUR @SFI24@
@@ -31693,6 +31694,7 @@
 1 SOUR @SBRR15@
 1 SOUR @SBRP13@
 1 SOUR @SBRP14@
+1 SOUR @SBRP35A@
 0 @I940005@ INDI
 1 NAME Philippe /BREYER/
 2 GIVN Philippe
@@ -83124,6 +83126,12 @@
 2 GIVN Christian Wilhelm
 2 SURN RUG
 1 SEX M
+1 RESI
+2 DATE 1926
+2 PLAC Engelfangen, Sarre, Allemagne
+2 SOUR @SRUG26@
+2 SOUR @SRUG27@
+2 NOTE N° 24 dans l’annuaire de 1927, état de l’automne précédent.
 1 BIRT
 2 DATE 4 FEB 1874
 2 PLAC Völklingen, Sarre, Allemagne
@@ -83145,10 +83153,15 @@
 2 SOUR @SRUG12@
 2 SOUR @SRUG13@
 2 SOUR @SRUGA4@
+2 SOUR @SRUG9@
+2 SOUR @SRUG10@
+2 SOUR @SRUG04@
+2 SOUR @SRUG26@
+2 SOUR @SRUG27@
 1 FAMC @F974300@
 1 FAMS @F974301@
 1 NOTE Christian raconte les visites à sa grand-mère. Sa marraine serait Margaretha Karolina Forster, épouse de Paul Trunzler. Le récit sur la panne à Gerhard et la notice sur son intervention à Victoria pourraient décrire deux épisode
-2 CONC s distincts.
+2 CONC s distincts. Son fils se souvient de l’atelier et des modèles réduits. À Engelfangen, l’annuaire de 1927 donne son métier, Maschinensteiger.
 1 SOUR @SRUGS1@
 1 SOUR @SRUG1@
 1 SOUR @SRUG4@
@@ -83156,6 +83169,11 @@
 1 SOUR @SRUG12@
 1 SOUR @SRUG13@
 1 SOUR @SRUGA4@
+1 SOUR @SRUG9@
+1 SOUR @SRUG10@
+1 SOUR @SRUG04@
+1 SOUR @SRUG26@
+1 SOUR @SRUG27@
 0 @I974203@ INDI
 1 NAME Karoline Sophie /DIENER/
 2 GIVN Karoline Sophie
@@ -83172,16 +83190,24 @@
 2 SOUR @SRUGS1@
 2 SOUR @SRUG1@
 1 FAMS @F974301@
-1 NOTE Karl rapporte que sa mère aidait Christian le soir en calcul et en orthographe.
+1 NOTE Karl rapporte que sa mère aidait Christian le soir en calcul et en orthographe. À Luisenthal, elle aidait aussi son mari à tenir les pièces dans l’atelier.
 1 SOUR @SRUGS1@
 1 SOUR @SRUG1@
 1 SOUR @SRUGA4@
 1 SOUR @SRUG12@
+1 SOUR @SRUG9@
+1 SOUR @SRUG10@
 0 @I974204@ INDI
 1 NAME Karl Ludwig /RUG/
 2 GIVN Karl Ludwig
 2 SURN RUG
 1 SEX M
+1 RESI
+2 DATE 1926
+2 PLAC Engelfangen, Sarre, Allemagne
+2 SOUR @SRUG26@
+2 SOUR @SRUG27@
+2 NOTE N° 24 dans l’annuaire de 1927, état de l’automne précédent.
 1 BIRT
 2 DATE 5 OCT 1901
 2 SOUR @SRUGS1@
@@ -83204,9 +83230,13 @@
 2 SOUR @SRUG5@
 2 SOUR @SRUG13@
 2 SOUR @SRUGC@
+2 SOUR @SRUG9@
+2 SOUR @SRUG10@
+2 SOUR @SRUG26@
+2 SOUR @SRUG27@
 1 FAMC @F974301@
 1 NOTE Né à Obervölklingen selon les archives évangéliques et Schlimm, à Püttlingen selon la ville. Il a dessiné la chambre de son arrière-grand-mère et conservé dans ses souvenirs la voix de son père. Citoyen d’honneur de Püttli
-2 CONC ngen le 11 décembre 1981.
+2 CONC ngen le 11 décembre 1981. Candidat en théologie à l’automne 1926, à la même adresse que Christian. Dans ses souvenirs, il décrit la grande roue fabriquée par son père.
 1 SOUR @SRUGA4@
 1 SOUR @SRUGS1@
 1 SOUR @SRUGP@
@@ -83217,6 +83247,10 @@
 1 SOUR @SRUG5@
 1 SOUR @SRUG13@
 1 SOUR @SRUGC@
+1 SOUR @SRUG9@
+1 SOUR @SRUG10@
+1 SOUR @SRUG26@
+1 SOUR @SRUG27@
 0 @I974205@ INDI
 1 NAME Johann /TRUNZLER/
 2 GIVN Johann
@@ -85045,11 +85079,13 @@
 2 SOUR @SAVF3@
 2 SOUR @SAVF5@
 2 SOUR @SAVF11@
+2 SOUR @SAVE8@
 1 FAMC @F964129@
 2 STAT challenged
 1 FAMS @F974372@
 1 NOTE Philipp dans les relevés allemands. Werbeln dans les extraits, Differten dans l’index. Le mariage avec Ève Bolay à Saint-Rémy est à comparer à celui de sa sœur le même jour. Le décès situe sa naissance à Werbeln mais donne a
-2 CONC pparemment 59 ans, un an de moins que ne le voudrait la date du relevé. Son épouse et ses parents concordent.
+2 CONC pparemment 59 ans, un an de moins que ne le voudrait la date du relevé. Son épouse et ses parents concordent. Le 3 février 1887, Philippe Fritz, horloger à Sarreguemines, assiste comme oncle aux noces d’Héloïse Prudence Frit
+2 CONC z à Saint-Germain-sur-Avre.
 1 SOUR @SAVS3@
 1 SOUR @SAVS7@
 1 SOUR @SAVS1@
@@ -85063,6 +85099,7 @@
 1 SOUR @SAVF3@
 1 SOUR @SAVF5@
 1 SOUR @SAVF11@
+1 SOUR @SAVE8@
 0 @I974491@ INDI
 1 NAME Élisabeth /FRITZ/
 2 GIVN Élisabeth
@@ -85125,16 +85162,48 @@
 2 GIVN Jean
 2 SURN FRITZ
 1 SEX M
+1 RESI
+2 DATE 1891
+2 PLAC Saint-Germain-sur-Avre (Eure)
+2 SOUR @SAVE2@
+2 NOTE Le recenseur signale une demande de naturalisation, sans en donner l’issue.
+1 RESI
+2 DATE 1896
+2 PLAC Saint-Germain-sur-Avre (Eure)
+2 SOUR @SAVE3@
+1 RESI
+2 DATE 1901
+2 PLAC Saint-Germain-sur-Avre (Eure)
+2 SOUR @SAVE4@
 1 BIRT
 2 DATE 28 JUL 1834
 2 PLAC Werbeln, Sarre, Allemagne
 2 SOUR @SAVR1@
 2 SOUR @SAVF6@
+1 OCCU Horloger puis journalier
+2 SOUR @SAVS2@
+2 SOUR @SAVR1@
+2 SOUR @SAVR2@
+2 SOUR @SAVR6@
+2 SOUR @SAVR7@
+2 SOUR @SAVF6@
+2 SOUR @SAVF7@
+2 SOUR @SAVF8@
+2 SOUR @SAVF16@
+2 SOUR @SAVF18@
+2 SOUR @SAVF19@
+2 SOUR @SAVE2@
+2 SOUR @SAVE3@
+2 SOUR @SAVE4@
+2 SOUR @SAVE7@
+2 SOUR @SAVE8@
+2 SOUR @SAVE9@
 1 FAMC @F964129@
 2 STAT challenged
 1 FAMS @F974374@
 1 NOTE Johann dans la liste des enfants de Werbeln. Le mariage de 1854 le distingue de son frère du même prénom mort en 1827. Chercher son ménage dans la liste nominative de Saint-Rémy en 1872. Le témoin homonyme à Saint-Germain-sur-Avr
-2 CONC e en 1884 est une piste. Son métier et sa parenté demandent confirmation avant rapprochement.
+2 CONC e en 1884 est une piste. En 1891 et 1896, le mari d’Amélie est bien horloger à Saint-Germain-sur-Avre. Le rapprochement avec le témoin de 1884 est très probable malgré un an d’écart. Une demande de naturalisation est signalé
+2 CONC e en 1891. Le recenseur le compte parmi les Français en 1901. Rechercher la décision. Le métier et la résidence sont établis dès 1883. En 1887, Philippe est nommé oncle de sa fille Héloïse.
 1 SOUR @SAVS2@
 1 SOUR @SAVR1@
 1 SOUR @SAVR2@
@@ -85146,6 +85215,12 @@
 1 SOUR @SAVF16@
 1 SOUR @SAVF18@
 1 SOUR @SAVF19@
+1 SOUR @SAVE2@
+1 SOUR @SAVE3@
+1 SOUR @SAVE4@
+1 SOUR @SAVE7@
+1 SOUR @SAVE8@
+1 SOUR @SAVE9@
 0 @I974495@ INDI
 1 NAME Michael /FRITZ/
 2 GIVN Michael
@@ -85283,13 +85358,29 @@
 2 GIVN Virginie Amélie
 2 SURN LÉGER
 1 SEX F
+1 RESI
+2 DATE 1891
+2 PLAC Saint-Germain-sur-Avre (Eure)
+2 SOUR @SAVE2@
+1 RESI
+2 DATE 1896
+2 PLAC Saint-Germain-sur-Avre (Eure)
+2 SOUR @SAVE3@
+1 RESI
+2 DATE 1901
+2 PLAC Saint-Germain-sur-Avre (Eure)
+2 SOUR @SAVE4@
 1 BIRT
 2 DATE 8 MAY 1832
 2 PLAC Bois-le-Roi (Eure)
+2 SOUR @SAVE1@
 2 SOUR @SAVR1@
 2 SOUR @SAVF7@
+1 FAMC @F974389@
+2 STAT challenged
 1 FAMS @F974374@
-1 NOTE Fille de Joseph et de Marie Anne Radegonde selon le relevé. Rechercher aussi Amélie tout court. Distinguer Virginie Antoinette Léger dans le recensement.
+1 NOTE Fille de Joseph et de Marie Anne Radegonde selon son acte de naissance. Rechercher aussi Amélie tout court. Distinguer Virginie Antoinette Léger dans le recensement. Le registre de Bois-le-Roi donne le patronyme Brétignière. À Saint
+2 CONC -Germain-sur-Avre en 1891, elle est recensée sous le prénom d’Amélie avec Jean Fritz, son mari. Aux deux mariages de ses filles, Amélie déclare ne pas savoir signer.
 1 SOUR @SAVR1@
 1 SOUR @SAVR5@
 1 SOUR @SAVF6@
@@ -85297,6 +85388,14 @@
 1 SOUR @SAVF17@
 1 SOUR @SAVF20@
 1 SOUR @SAVF27@
+1 SOUR @SAVE1@
+1 SOUR @SAVE2@
+1 SOUR @SAVE3@
+1 SOUR @SAVE4@
+1 SOUR @SAVE5@
+1 SOUR @SAVE6@
+1 SOUR @SAVE7@
+1 SOUR @SAVE8@
 0 @I974503@ INDI
 1 NAME Jean /FRITZ/
 2 GIVN Jean
@@ -85416,13 +85515,20 @@
 2 SURN FRITZ
 1 SEX F
 1 BIRT
-2 DATE 1865
-2 PLAC Essonne, commune à vérifier
+2 DATE 2 FEB 1865
+2 PLAC Corbeil (Essonne)
+2 SOUR @SAVE7@
+2 SOUR @SAVF21@
+2 SOUR @SAVF22@
+1 OCCU Domestique à Dreux
+2 SOUR @SAVE7@
+2 SOUR @SAVF16@
 2 SOUR @SAVF21@
 2 SOUR @SAVF22@
 1 FAMC @F974374@
-2 STAT challenged
-1 NOTE Le mariage dans l’Eure ressort avec les critères Jean et Amélie Léger. Vérifier la commune de naissance et le ménage de 1872 à Saint-Rémy.
+1 FAMS @F974390@
+1 NOTE À dix-huit ans, elle épouse Pierre Maurice Hervé. Ses parents sont présents. On reconnaît sa signature en bas de la page de droite.
+1 SOUR @SAVE7@
 1 SOUR @SAVF16@
 1 SOUR @SAVF21@
 1 SOUR @SAVF22@
@@ -85432,13 +85538,22 @@
 2 SURN FRITZ
 1 SEX F
 1 BIRT
-2 DATE 1868
-2 PLAC Essonne, commune à vérifier
+2 DATE 7 DEC 1868
+2 PLAC Corbeil (Essonne)
+2 SOUR @SAVE8@
+2 SOUR @SAVF21@
+2 SOUR @SAVF23@
+1 OCCU Ouvrière de fabrique
+2 SOUR @SAVE8@
+2 SOUR @SAVE9@
+2 SOUR @SAVF16@
 2 SOUR @SAVF21@
 2 SOUR @SAVF23@
 1 FAMC @F974374@
-2 STAT challenged
-1 NOTE Héloïse dans le recensement de Saint-Rémy. Le mariage dans l’Eure donne aussi Prudence avec Jean et Amélie Léger en critères.
+1 FAMS @F974391@
+1 NOTE Elle épouse Jean Émile Lesueur en présence de ses parents. Le dernier témoin, Philippe Fritz, est dit oncle de la mariée. Elle signe Fritz Héloïse.
+1 SOUR @SAVE8@
+1 SOUR @SAVE9@
 1 SOUR @SAVF16@
 1 SOUR @SAVF21@
 1 SOUR @SAVF23@
@@ -85447,15 +85562,38 @@
 2 GIVN Étienne Victor
 2 SURN FRITZ
 1 SEX M
+1 EVEN
+2 TYPE Appel au service militaire
+2 DATE 13 NOV 1894
+2 NOTE Bureau d’Évreux, classe 1892, matricule 337.
+2 SOUR @SAVE10@
+2 SOUR @SAVE11@
+1 RESI
+2 DATE 1891
+2 PLAC Saint-Germain-sur-Avre (Eure)
+2 SOUR @SAVE2@
 1 BIRT
-2 DATE 1872
+2 DATE 26 DEC 1872
 2 PLAC Saint-Rémy-sur-Avre (Eure-et-Loir)
+2 SOUR @SAVE11@
+2 SOUR @SAVF18@
+2 SOUR @SAVF19@
+2 SOUR @SAVF20@
+1 OCCU Typographe
+2 SOUR @SAVE2@
+2 SOUR @SAVE10@
+2 SOUR @SAVE11@
+2 SOUR @SAVE8@
 2 SOUR @SAVF18@
 2 SOUR @SAVF19@
 2 SOUR @SAVF20@
 1 FAMC @F974374@
-2 STAT challenged
-1 NOTE Son année de naissance figure aussi dans une mention de mariage. Ces deux résultats sont rapprochés dans une seule fiche.
+1 NOTE Le matricule 337 donne les prénoms, les parents et le métier du fils de Jean et Amélie, recensé en 1891. Son beau-frère Jean Émile Lesueur était déjà typographe en 1887. Appelé le 13 novembre 1894. En 1919, Étienne se retire a
+2 CONC u Mans.
+1 SOUR @SAVE2@
+1 SOUR @SAVE10@
+1 SOUR @SAVE11@
+1 SOUR @SAVE8@
 1 SOUR @SAVF18@
 1 SOUR @SAVF19@
 1 SOUR @SAVF20@
@@ -85465,15 +85603,43 @@
 2 SURN MÜLLER
 1 SEX F
 1 BIRT
-2 DATE 1857
-2 PLAC Moselle
+2 DATE 8 NOV 1857
+2 PLAC Puttelange-aux-Lacs (Moselle)
 2 SOUR @SAVS1@
+2 SOUR @SAVS15@
+1 OCCU Commerçante
+2 SOUR @SAVS1@
+2 SOUR @SAVS2@
+2 SOUR @SAVS4@
+2 SOUR @SAVS6@
+2 SOUR @SAVS15@
+2 SOUR @SAVS16@
+2 SOUR @SAVS17@
+2 SOUR @SAVS18@
+2 SOUR @SAVS22@
+2 SOUR @SAVS23@
+2 SOUR @SAVS24@
+2 SOUR @SAVS25@
+2 SOUR @SAVS26@
+1 FAMC @F974386@
+2 STAT challenged
 1 FAMS @F974375@
-1 NOTE À Sarreguemines en 1884, épouse de l’horloger Johann Fritz. Le décès de Johann nomme à nouveau Marie Müller. Année lue sur le mariage, à vérifier sur la naissance.
+1 FAMS @F974388@
+1 NOTE Les deux mariages donnent le même jour de naissance et les mêmes parents. En 1893, la veuve de Johann Fritz tient un commerce. Elle épouse Adam Merker, lui aussi horloger. Les deux dernières naissances donnent Maria Luise au lieu d
+2 CONC e Marie. Vérifier ce second prénom à Puttelange.
 1 SOUR @SAVS1@
 1 SOUR @SAVS2@
 1 SOUR @SAVS4@
 1 SOUR @SAVS6@
+1 SOUR @SAVS15@
+1 SOUR @SAVS16@
+1 SOUR @SAVS17@
+1 SOUR @SAVS18@
+1 SOUR @SAVS22@
+1 SOUR @SAVS23@
+1 SOUR @SAVS24@
+1 SOUR @SAVS25@
+1 SOUR @SAVS26@
 0 @I974512@ INDI
 1 NAME Karl /ROLLAR/
 2 GIVN Karl
@@ -86068,6 +86234,276 @@
 1 NOTE Mère de Marie Rose Félicienne selon les relevés de 1836 et 1862.
 1 SOUR @SBCN16@
 1 SOUR @SBCN18@
+0 @I974547@ INDI
+1 NAME Michel /MÜLLER/
+2 GIVN Michel
+2 SURN MÜLLER
+1 SEX M
+1 DEAT
+2 DATE BEF 22 SEP 1884
+2 PLAC Puttelange-aux-Lacs (Moselle)
+2 SOUR @SAVS1@
+2 SOUR @SAVS15@
+1 OCCU Boulanger
+2 SOUR @SAVS1@
+2 SOUR @SAVS15@
+2 SOUR @SAVS18@
+1 FAMS @F974386@
+1 NOTE Michael en 1884, Michel en 1893. Au décès de Marguerite, deux métiers sont indiqués, Bäcker und Wirt, boulanger et aubergiste.
+1 SOUR @SAVS1@
+1 SOUR @SAVS15@
+1 SOUR @SAVS18@
+0 @I974548@ INDI
+1 NAME Barbe /HOUVIG/
+2 GIVN Barbe
+2 SURN HOUVIG
+1 SEX F
+1 DEAT
+2 DATE BEF 22 SEP 1884
+2 PLAC Puttelange-aux-Lacs (Moselle)
+2 SOUR @SAVS1@
+2 SOUR @SAVS15@
+1 FAMS @F974386@
+1 NOTE Barbara dans les trois actes. Le v de Houvig peut se lire r. Le relevé du décès retrouvé sous Houvig soutient cette lecture. Contrôler à Puttelange.
+1 SOUR @SAVS1@
+1 SOUR @SAVS15@
+1 SOUR @SAVS18@
+1 SOUR @SAVS21@
+0 @I974549@ INDI
+1 NAME Marguerite /MÜLLER/
+2 GIVN Marguerite
+2 SURN MÜLLER
+1 SEX F
+1 BIRT
+2 DATE ABT 1859
+2 PLAC Puttelange-aux-Lacs (Moselle)
+2 SOUR @SAVS18@
+2 SOUR @SAVS21@
+1 DEAT
+2 DATE 26 JAN 1919
+2 PLAC Sarreguemines (Moselle)
+2 SOUR @SAVS18@
+2 SOUR @SAVS19@
+2 SOUR @SAVS20@
+1 OCCU Rentière
+2 SOUR @SAVS18@
+2 SOUR @SAVS19@
+2 SOUR @SAVS20@
+2 SOUR @SAVS13@
+2 SOUR @SAVS21@
+2 SOUR @SAVS15@
+1 FAMC @F974386@
+2 STAT challenged
+1 FAMS @F974387@
+1 NOTE Margaretha dans la rectification du décès de Ferdinand, Margareta dans son propre acte. Veuve du sculpteur, elle meurt à trois heures du matin, à 60 ans. Les noms des deux parents et le lieu de naissance concordent avec ceux de Marie
+2 CONC . Rechercher les deux naissances pour confirmer leur parenté.
+1 SOUR @SAVS18@
+1 SOUR @SAVS19@
+1 SOUR @SAVS20@
+1 SOUR @SAVS13@
+1 SOUR @SAVS21@
+1 SOUR @SAVS15@
+0 @I974550@ INDI
+1 NAME Ferdinand /LAROCHE/
+2 GIVN Ferdinand
+2 SURN LAROCHE
+1 SEX M
+1 BIRT
+2 DATE 1856
+2 PLAC Kédange-sur-Canner (Moselle)
+2 SOUR @SAVS10@
+2 SOUR @SAVS13@
+2 SOUR @SAVS11@
+1 DEAT
+2 DATE 26 APR 1912
+2 PLAC Sarreguemines (Moselle)
+2 SOUR @SAVS13@
+2 SOUR @SAVS14@
+1 OCCU Sculpteur
+2 SOUR @SAVS13@
+2 SOUR @SAVS14@
+2 SOUR @SAVS18@
+2 SOUR @SAVS10@
+2 SOUR @SAVS2@
+2 SOUR @SAVS4@
+2 SOUR @SAVS11@
+1 FAMS @F974387@
+1 NOTE Ferdinand Julien dans le bulletin de Kédange, fils de Pierre et d’Anne Jung. Très probablement le témoin de 1884 et le déclarant de 1892. La rectification de mai 1912 donne le prénom de son épouse.
+1 SOUR @SAVS13@
+1 SOUR @SAVS14@
+1 SOUR @SAVS18@
+1 SOUR @SAVS10@
+1 SOUR @SAVS2@
+1 SOUR @SAVS4@
+1 SOUR @SAVS11@
+0 @I974551@ INDI
+1 NAME Adam /MERKER/
+2 GIVN Adam
+2 SURN MERKER
+1 SEX M
+1 BIRT
+2 DATE FEB 1868
+2 PLAC Unter-Mengelbach (Hesse)
+2 SOUR @SAVS15@
+1 OCCU Horloger
+2 SOUR @SAVS15@
+2 SOUR @SAVS16@
+2 SOUR @SAVS17@
+1 FAMS @F974388@
+1 NOTE Fils de Georg Merker et Margaretha Wolf. Il signe après son mariage avec la veuve de l’horloger Johann Fritz.
+1 SOUR @SAVS15@
+1 SOUR @SAVS16@
+1 SOUR @SAVS17@
+0 @I974552@ INDI
+1 NAME Joseph /LÉGER/
+2 GIVN Joseph
+2 SURN LÉGER
+1 SEX M
+1 BIRT
+2 DATE ABT 1797
+2 SOUR @SAVE1@
+2 SOUR @SAVE5@
+1 OCCU Bûcheron puis journalier
+2 SOUR @SAVE1@
+2 SOUR @SAVE5@
+2 SOUR @SAVE6@
+1 FAMS @F974389@
+1 NOTE Deux Joseph Léger se présentent à la mairie en 1818, puis en 1832. Le fils a vingt ans et dix mois lors des noces et 35 ans quand il déclare Virginie Amélie.
+1 SOUR @SAVE1@
+1 SOUR @SAVE5@
+1 SOUR @SAVE6@
+0 @I974553@ INDI
+1 NAME Marie Anne Radegonde /BRÉTIGNIÈRE/
+2 GIVN Marie Anne Radegonde
+2 SURN BRÉTIGNIÈRE
+1 SEX F
+1 BIRT
+2 DATE ABT 1797
+2 SOUR @SAVE5@
+1 FAMS @F974389@
+1 NOTE Marianne dans le mariage probable de 1818. La mère de la mariée porte le prénom Radegonde. Marie Anne Radegonde en 1832. Le relevé du mariage de sa fille à Saint-Rémy déforme le patronyme.
+1 SOUR @SAVE1@
+1 SOUR @SAVE5@
+1 SOUR @SAVE6@
+1 SOUR @SAVR1@
+0 @I974554@ INDI
+1 NAME Marie Stéphanie /MERKER/
+2 GIVN Marie Stéphanie
+2 SURN MERKER
+1 SEX F
+1 BIRT
+2 DATE 25 JAN 1894
+2 PLAC Sarreguemines (Moselle)
+2 SOUR @SAVS22@
+1 FAMC @F974388@
+1 NOTE Le 1er février, l’horloger déclare sa fille née le 25 janvier à deux heures du matin.
+1 SOUR @SAVS22@
+1 SOUR @SAVS15@
+0 @I974555@ INDI
+1 NAME Anne Victorine /MERKER/
+2 GIVN Anne Victorine
+2 SURN MERKER
+1 SEX F
+1 BIRT
+2 DATE 21 FEB 1895
+2 PLAC Sarreguemines (Moselle)
+2 SOUR @SAVS23@
+2 SOUR @SVS73@
+1 DEAT
+2 DATE 24 JAN 1973
+2 PLAC Strasbourg, Bas-Rhin, France
+2 SOUR @SAVS23@
+2 SOUR @SVS73@
+1 FAMC @F974388@
+1 NOTE Anna Victorine dans le registre. Sa naissance, son mariage à Strasbourg en 1920 et son décès en 1973 figurent sur une seule page. Pourrait être Anna Merker, qui déclare le décès de Marguerite Müller en 1919. La déclarante ne don
+2 CONC ne ni âge ni filiation.
+1 SOUR @SAVS23@
+1 SOUR @SAVS15@
+1 SOUR @SVS73@
+0 @I974556@ INDI
+1 NAME Marguerite Joséphine /MERKER/
+2 GIVN Marguerite Joséphine
+2 SURN MERKER
+1 SEX F
+1 BIRT
+2 DATE 2 APR 1896
+2 PLAC Sarreguemines (Moselle)
+2 SOUR @SAVS24@
+1 DEAT
+2 DATE 25 APR 1982
+2 PLAC Sarreguemines (Moselle)
+2 SOUR @SAVS24@
+1 FAMC @F974388@
+1 NOTE Margaretha Josephine. Décès lu dans la marge de l’acte de naissance.
+1 SOUR @SAVS24@
+1 SOUR @SAVS15@
+0 @I974557@ INDI
+1 NAME Barbe Madeleine Paule /MERKER/
+2 GIVN Barbe Madeleine Paule
+2 SURN MERKER
+1 SEX F
+1 BIRT
+2 DATE 3 AUG 1897
+2 PLAC Sarreguemines (Moselle)
+2 SOUR @SAVS25@
+1 DEAT
+2 DATE 15 AUG 1983
+2 PLAC Sarreguemines (Moselle)
+2 SOUR @SAVS25@
+1 FAMC @F974388@
+2 STAT challenged
+1 NOTE Barbara Magdalena Paula. Sa naissance et son décès sont inscrits sur la même feuille. Le père donne deux prénoms à son épouse, Maria Luise.
+1 SOUR @SAVS25@
+1 SOUR @SAVS15@
+0 @I974558@ INDI
+1 NAME Georges Alfred /MERKER/
+2 GIVN Georges Alfred
+2 SURN MERKER
+1 SEX M
+1 BIRT
+2 DATE 21 AUG 1900
+2 PLAC Sarreguemines (Moselle)
+2 SOUR @SAVS26@
+2 SOUR @SPPI88@
+1 DEAT
+2 DATE 21 JAN 1988
+2 PLAC Strasbourg, Bas-Rhin, France
+2 SOUR @SAVS26@
+2 SOUR @SPPI88@
+1 FAMC @F974388@
+2 STAT challenged
+1 NOTE Georg Alfred. Comme pour Barbe, l’horloger appelle sa femme Maria Luise. Mention en marge du mariage à Strasbourg en 1923 et du décès en 1988.
+1 SOUR @SAVS26@
+1 SOUR @SAVS15@
+1 SOUR @SPPI88@
+0 @I974559@ INDI
+1 NAME Pierre Maurice /HERVÉ/
+2 GIVN Pierre Maurice
+2 SURN HERVÉ
+1 SEX M
+1 BIRT
+2 DATE 1853
+2 SOUR @SAVE7@
+1 OCCU Jardinier
+2 SOUR @SAVE7@
+1 FAMS @F974390@
+1 NOTE Domicilié à Dreux à son mariage avec Rose Fritz.
+1 SOUR @SAVE7@
+0 @I974560@ INDI
+1 NAME Jean Émile /LESUEUR/
+2 GIVN Jean Émile
+2 SURN LESUEUR
+1 SEX M
+1 BIRT
+2 DATE 1860
+2 SOUR @SAVE8@
+1 OCCU Ouvrier typographe
+2 SOUR @SAVE8@
+2 SOUR @SAVE9@
+1 FAMS @F974391@
+1 NOTE Il a 26 ans lors de son mariage avec Héloïse Prudence Fritz.
+1 SOUR @SAVE8@
+1 SOUR @SAVE9@
 0 @I974220@ INDI
 1 NAME Elisabeth /MOHR/
 2 GIVN Elisabeth
@@ -98374,11 +98810,17 @@
 2 SOUR @SAVF6@
 2 SOUR @SAVF7@
 2 SOUR @SAVF8@
+2 SOUR @SAVE7@
+2 SOUR @SAVE8@
+2 SOUR @SAVE2@
 1 SOUR @SAVR1@
 1 SOUR @SAVR5@
 1 SOUR @SAVF6@
 1 SOUR @SAVF7@
 1 SOUR @SAVF8@
+1 SOUR @SAVE7@
+1 SOUR @SAVE8@
+1 SOUR @SAVE2@
 0 @F974375@ FAM
 1 HUSB @I974503@
 1 WIFE @I974511@
@@ -98495,6 +98937,81 @@
 1 CHIL @I974539@
 1 SOUR @SBCN16@
 1 SOUR @SBCN18@
+0 @F974386@ FAM
+1 HUSB @I974547@
+1 WIFE @I974548@
+1 MARR Y
+2 SOUR @SAVS1@
+2 SOUR @SAVS15@
+2 SOUR @SAVS18@
+2 NOTE Époux nommés dans les actes. Date et lieu du mariage à rechercher.
+1 CHIL @I974511@
+1 CHIL @I974549@
+1 SOUR @SAVS1@
+1 SOUR @SAVS15@
+1 SOUR @SAVS18@
+0 @F974387@ FAM
+1 HUSB @I974550@
+1 WIFE @I974549@
+1 MARR Y
+2 SOUR @SAVS13@
+2 SOUR @SAVS18@
+2 SOUR @SAVS19@
+2 SOUR @SAVS20@
+2 NOTE Époux nommés dans les actes. Date et lieu du mariage à rechercher.
+1 SOUR @SAVS13@
+1 SOUR @SAVS18@
+1 SOUR @SAVS19@
+1 SOUR @SAVS20@
+0 @F974388@ FAM
+1 HUSB @I974551@
+1 WIFE @I974511@
+1 CHIL @I974554@
+1 CHIL @I974555@
+1 CHIL @I974556@
+1 CHIL @I974557@
+1 CHIL @I974558@
+1 MARR
+2 DATE 29 JUL 1893
+2 PLAC Sarreguemines (Moselle)
+2 SOUR @SAVS15@
+2 SOUR @SAVS16@
+2 SOUR @SAVS17@
+1 SOUR @SAVS15@
+1 SOUR @SAVS16@
+1 SOUR @SAVS17@
+0 @F974389@ FAM
+1 HUSB @I974552@
+1 WIFE @I974553@
+1 NOTE Rapprochement probable avec le couple de 1832, vérifier les prénoms de la mère.
+1 CHIL @I974502@
+1 MARR
+2 DATE 24 JAN 1818
+2 PLAC Bois-le-Roi (Eure)
+2 SOUR @SAVE5@
+2 SOUR @SAVE6@
+2 SOUR @SAVE1@
+1 SOUR @SAVE5@
+1 SOUR @SAVE6@
+1 SOUR @SAVE1@
+0 @F974390@ FAM
+1 HUSB @I974559@
+1 WIFE @I974508@
+1 MARR
+2 DATE 10 JUL 1883
+2 PLAC Saint-Germain-sur-Avre (Eure)
+2 SOUR @SAVE7@
+1 SOUR @SAVE7@
+0 @F974391@ FAM
+1 HUSB @I974560@
+1 WIFE @I974509@
+1 MARR
+2 DATE 3 FEB 1887
+2 PLAC Saint-Germain-sur-Avre (Eure)
+2 SOUR @SAVE8@
+2 SOUR @SAVE9@
+1 SOUR @SAVE8@
+1 SOUR @SAVE9@
 0 @F974320@ FAM
 1 HUSB @I974221@
 1 WIFE @I974222@
@@ -112126,7 +112643,7 @@
 1 NOTE https://www.nomistoria.com/personne/schmitt-jean-louis-1949-1998-0744ff61/
 0 @SVS73@ SOUR
 1 TITL Insee • Fichier des décès de 1973, Léopold Schmitt, Metz, n° 1425 (fichier texte annuel) • Charles Bechtel, ligne 255 748, Boulay-Moselle n° 16 • Marie Clémentine Mercy, ligne 191 087, Haraucourt-sur-Seille, Vic-sur-Seille n
-2 CONC ° 8
+2 CONC ° 8 • Anne Victorine Merker, ligne 194 513, Strasbourg n° 486
 1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-183046/deces-1973.txt
 0 @SVS75@ SOUR
 1 TITL Insee • Fichier des décès de 1975, François Schmitt, Rosselange, n° 9 (fichier texte annuel)
@@ -130320,7 +130837,7 @@
 1 TITL Insee • Fichier des décès de 1983, ligne 245 705, Madeleine Catherine Babilon, n° 61
 1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-184521/deces-1983.txt
 0 @SPPI88@ SOUR
-1 TITL Insee • Fichier des décès de 1988, ligne 235 206, Friederic Guillaume Nicolas Pieper, n° 301
+1 TITL Insee • Fichier des décès de 1988, ligne 235 206, Friederic Guillaume Nicolas Pieper, n° 301 • Georges Alfred Merker, ligne 237 820, Strasbourg n° 267
 1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-184849/deces-1988.txt
 0 @SPPI90@ SOUR
 1 TITL Insee • Fichier des décès de 1990, ligne 292 130, Pierre Auguste Pieper, n° 204
@@ -132494,4 +133011,97 @@
 0 @SPLU121@ SOUR
 1 TITL SULB • Annuaire de 1905, col. 166, rubrique des confiseries, détail de PADR3
 1 NOTE https://digital.sulb.uni-saarland.de/viewer/api/v1/records/1877460729_1905/files/images/1905-06+Adressbuch+f%C3%BCr+die+Kreise+Forbach%2C+Saarbr%C3%BCcken+und+Saarlouis_Seite_113.tif/775,1240,768,258/768,/0/default.jpg
+0 @SAVS15@ SOUR
+1 TITL Archives municipales de Sarreguemines • 9E/25, 1893, vue 105, mariage n° 53 du 29 juillet, Adam Merker et Marie Müller, veuve de Johann Fritz
+1 NOTE https://archives.sarreguemines.fr/ark:/84138/0xm8kgbclwvz/7f9047bd-bc0f-42d3-a08e-cbfaee1ff2d9
+0 @SAVS16@ SOUR
+1 TITL Archives municipales de Sarreguemines • 9E/25, 1893, vue 106, mariage n° 53, signatures dont A. Merker et M. Müller
+1 NOTE https://archives.sarreguemines.fr/ark:/84138/0xm8kgbclwvz/9da6e0fa-98fa-445b-b5ef-c30b9be175a4
+0 @SAVS17@ SOUR
+1 TITL Archives municipales de Sarreguemines • 9E/25, 1893, vue 188, table des mariages, lignes 103 et 108, Merker et Müller
+1 NOTE https://archives.sarreguemines.fr/ark:/84138/0xm8kgbclwvz/20c5ada0-188f-4c40-8964-764e0c893edb
+0 @SAVS18@ SOUR
+1 TITL Archives municipales de Sarreguemines • 11E, registre des décès en allemand, 1919, vue 43, acte n° 25 du 27 janvier, Margareta Laroche née Müller, morte le 26
+1 NOTE https://archives.sarreguemines.fr/ark:/84138/745bjwtqcf32/47b0e088-8ac3-4fae-9fc1-5c3c091a041d
+0 @SAVS19@ SOUR
+1 TITL Archives municipales de Sarreguemines • 11E, table des décès, 1919, vue 10, ligne 219, veuve Laroche, née Müller
+1 NOTE https://archives.sarreguemines.fr/ark:/84138/6hvw3bd08rf2/e4fc9369-99ad-49ae-b99e-5e4818c67f08
+0 @SAVS20@ SOUR
+1 TITL Archives municipales de Sarreguemines • 11E, table des décès, 1919, vue 12, ligne 276, Marguerite Müller, veuve Laroche
+1 NOTE https://archives.sarreguemines.fr/ark:/84138/6hvw3bd08rf2/29202ec0-8b89-452b-89ef-f4a5ce5d694f
+0 @SAVS21@ SOUR
+1 TITL Filae • Relevés associatifs, Marguerite Müller, père Michel, mère Houvig, naissance indiquée en 1859. Index à contrôler
+1 NOTE https://www.filae.com/search?ln=Muller&mln=Houvig&ffn=Michel&sy=1800&ey=1919&yf=5
+0 @SAVE1@ SOUR
+1 TITL AD Eure • Bois-le-Roi, 8 Mi 568, vue 358, naissance n° 13 du 8 mai 1832, Virginie Amélie Léger
+1 NOTE https://archives.eure.fr/ark:/26335/gnqlw7rxh61s/69f45579-d326-4fd1-ba1c-97b55d46e71d
+0 @SAVE2@ SOUR
+1 TITL AD Eure • Saint-Germain-sur-Avre, dénombrement de 1891, 6 M 335, vue 6, Rue de France, ménage 9, Jean, Amélie et Étienne, observation à droite
+1 NOTE https://archives.eure.fr/ark:/26335/r0qtx2f3l1mh/6059ce24-aee7-46b2-9289-b760291f93f3
+0 @SAVE3@ SOUR
+1 TITL AD Eure • Saint-Germain-sur-Avre, dénombrement de 1896, 6 M 336, vue 6, Rue de France, ménage 12, Jean Fritz horloger et Amélie Léger
+1 NOTE https://archives.eure.fr/ark:/26335/n07mzdsv3clq/768a50c0-bcc2-41a9-8282-d820c4202980
+0 @SAVE4@ SOUR
+1 TITL AD Eure • Saint-Germain-sur-Avre, dénombrement de 1901, 6 M 337, vue 7, Rue de France, ménage 9, Jean journalier et Amélie
+1 NOTE https://archives.eure.fr/ark:/26335/x1tzcmd560g3/adfca5e2-7921-4226-b146-621bb6619eb5
+0 @SRUG9@ SOUR
+1 TITL Karl L. Rug • Völklinger Erinnerungen, p. 9, les ateliers de Christian et les deux faces du fer
+1 NOTE http://www.rschlimm.de/ahnen/VoelklingerErinnerungen.pdf#page=9
+0 @SRUG10@ SOUR
+1 TITL Karl L. Rug • Völklinger Erinnerungen, p. 10, les modèles réduits à Püttlingen, paragraphe B, puis le grenier à l’Aspenschacht, E
+1 NOTE http://www.rschlimm.de/ahnen/VoelklingerErinnerungen.pdf#page=10
+0 @SRUG26@ SOUR
+1 TITL Saarländische Universitäts- und Landesbibliothek • Einwohnerbuch des Saargebietes 1927, page de titre, état de l’automne 1926
+1 NOTE https://digital.sulb.uni-saarland.de/viewer/!image/870582461_1927/5/-/
+0 @SRUG27@ SOUR
+1 TITL Saarländische Universitäts- und Landesbibliothek • Einwohnerbuch des Saargebietes 1927, II, Landkreis Saarbrücken, Engelfangen, p. 261, vue 279, colonne gauche, Christian et Karl Rug
+1 NOTE https://digital.sulb.uni-saarland.de/viewer/!image/870582461_1927/279/-/
+0 @SRUG04@ SOUR
+1 TITL Saarländische Universitäts- und Landesbibliothek • Bericht über Dampfkesselrevisionen, exercice 1904, Saint-Jean 1905, tableau I p. 6, lignes 18 à 25, Gerhard et Viktoria
+1 NOTE https://digital.sulb.uni-saarland.de/viewer/!image/1842055828_1904/8/-/
+0 @SBRP31A@ SOUR
+1 TITL Limédia • Metzer freies Journal, 17 septembre 1931, p. 7, annonce à 130 francs, veuve Breyer, Freyming
+1 NOTE https://kiosque.limedia.fr/ark:/79345/dgpj94r4b1m7mt38/p7
+0 @SBRP35A@ SOUR
+1 TITL Limédia • Metzer freies Journal, 16 janvier 1935, p. 6, Freyming, assemblée de l’Union chorale, bas de la deuxième colonne et haut de la troisième
+1 NOTE https://kiosque.limedia.fr/ark:/79345/dplt5kbw2srxknss/p6
+0 @SBMP35A@ SOUR
+1 TITL Limédia • Metzer freies Journal, 25 juillet 1935, p. 6, Flug Limoges, palmarès du groupe de l’Est, dernière colonne
+1 NOTE https://kiosque.limedia.fr/ark:/79345/dhpd02tk0g3hwnkx/p6
+0 @SAVE5@ SOUR
+1 TITL AD Eure • Bois-le-Roi, 8 Mi 568, vue 116, mariage n° 1 du 24 janvier 1818 de Joseph Léger et Marianne Brétignière, les deux pères
+1 NOTE https://archives.eure.fr/ark:/26335/gnqlw7rxh61s/26c511ae-9158-4716-bcc3-520b5b86167d
+0 @SAVE6@ SOUR
+1 TITL AD Eure • Bois-le-Roi, 8 Mi 568, vue 117, mariage n° 1 du 24 janvier 1818 de Joseph Léger et Marianne Brétignière, les témoins et les signatures
+1 NOTE https://archives.eure.fr/ark:/26335/gnqlw7rxh61s/39152c1b-9628-4dda-a9c9-4cad487713d2
+0 @SAVS22@ SOUR
+1 TITL Archives municipales de Sarreguemines • 8E/26, 1894, vue 30, naissance n° 30, Marie Stéphanie Merker
+1 NOTE https://archives.sarreguemines.fr/ark:/84138/xgls9hm7pkzt/2d126eb7-879f-4bee-8331-77106290997f
+0 @SAVS23@ SOUR
+1 TITL Archives municipales de Sarreguemines • 8E/27, 1895, vue 96, naissance n° 96, Anne Victorine Merker et mentions en marge
+1 NOTE https://archives.sarreguemines.fr/ark:/84138/w3q6b7g108vz/72779bc6-96bb-428a-87fa-60c803c5b2c9
+0 @SAVS24@ SOUR
+1 TITL Archives municipales de Sarreguemines • 8E/28, 1896, vue 124, naissance n° 105, Marguerite Joséphine Merker et mentions en marge
+1 NOTE https://archives.sarreguemines.fr/ark:/84138/gxt4b9pkmv62/20c4a494-ca87-4b5e-9e49-1ce79f1968a0
+0 @SAVS25@ SOUR
+1 TITL Archives municipales de Sarreguemines • 8E/29, 1897, vue 318, naissance n° 296, Barbe Madeleine Paule Merker et mentions en marge
+1 NOTE https://archives.sarreguemines.fr/ark:/84138/bcq87rvf0hk6/f6376837-db8c-4c2a-84cc-2801d1533925
+0 @SAVS26@ SOUR
+1 TITL Archives municipales de Sarreguemines • 8E/32, 1900, vue 354, naissance n° 333, Georges Alfred Merker et mentions en marge
+1 NOTE https://archives.sarreguemines.fr/ark:/84138/hpnb5dvxr9l3/f72c5a7e-fccd-4487-a0f7-aa9c7f846953
+0 @SAVE7@ SOUR
+1 TITL AD Eure • Saint-Germain-sur-Avre, 8 Mi 5034, vue 536, mariage n° 22 du 10 juillet 1883, Pierre Maurice Hervé et Rose Fritz
+1 NOTE https://archives.eure.fr/ark:/26335/hfsdvgk4l128/a01330cf-780c-4837-b7fd-29883d0520cc
+0 @SAVE8@ SOUR
+1 TITL AD Eure • Saint-Germain-sur-Avre, 8 Mi 5034, vue 630, mariage n° 4 du 3 février 1887, Jean Émile Lesueur et Héloïse Prudence Fritz. Philippe Fritz, oncle de la mariée, à droite
+1 NOTE https://archives.eure.fr/ark:/26335/hfsdvgk4l128/008cb163-65dd-4753-b6db-d09eaec57d4f
+0 @SAVE9@ SOUR
+1 TITL AD Eure • Saint-Germain-sur-Avre, 8 Mi 5034, vue 645, publication du 16 janvier 1887, Lesueur et Fritz
+1 NOTE https://archives.eure.fr/ark:/26335/hfsdvgk4l128/e7e75e25-edbc-40a0-bd10-4df775c9be91
+0 @SAVE10@ SOUR
+1 TITL AD Eure • Bureau d’Évreux, classe 1892, 41 R 54-T, vue 5 en haut à droite, Étienne Victor Fritz, matricule 337, tome 1
+1 NOTE https://archives.eure.fr/ark:/26335/7nzfwtslg3rm/83c13203-5e38-4d92-b43c-a5d536b7d925
+0 @SAVE11@ SOUR
+1 TITL AD Eure • Bureau d’Évreux, classe 1892, 41 R 53 tome 1, vue 537, matricule 337, Étienne Victor Fritz, typographe
+1 NOTE https://archives.eure.fr/ark:/26335/gdhkrxlcv685/5f1f426a-f8b2-4221-b37e-ed98954c224d
 0 TRLR

@@ -570,6 +570,10 @@ for(const id of [974490,974491,974494])assert.deepEqual(parentsOf(id),[965386,96
 for(const id of [974500,974501])assert.deepEqual(parentsOf(id),[974498,974499]);
 assert.deepEqual(parentsOf(974503),[974490,974500]);
 assert.deepEqual(parentsOf(974504),[974501,974491]);
+for(const i of [974511,974549])assert.deepEqual(parentsOf(i),[974547,974548]);
+for(const i of [974554,974555,974556,974557,974558])assert.deepEqual(parentsOf(i),[974551,974511]);
+for(const i of [974508,974509])assert.deepEqual(parentsOf(i),[974494,974502]);
+assert.deepEqual(parentsOf(974502),[974552,974553]);
 assert.deepEqual(parentsOf(974510),[974494,974502]);
 assert.deepEqual(parentsOf(974478),[74,75]);
 assert.deepEqual(parentsOf(974484),[974483,901004]);

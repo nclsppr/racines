@@ -273,6 +273,12 @@ const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,eva
     assert(m1936.includes('cinq enfants à 32 femmes, six à 12 et sept à 10'));
     assert(article.includes('href="#heritage-maria"')&&article.includes('id="heritage-maria"'));
     assert.equal((article.match(/<time datetime="(1901-12-10|1921-08-21|1966-12-24)"/g)||[]).length,3);
+    assert(article.includes('href="#heritage-roue"')&&article.includes('id="heritage-roue"'));
+    assert.equal((roueRug().match(/class="balancoire"/g)||[]).length,6);
+    assert.equal((volLimoges().match(/<i[ >]/g)||[]).length,169);
+    assert.equal((volLimoges().match(/class="rentre"/g)||[]).length,16);
+    assert(volLimoges().includes('9,5')&&article.includes(e(S.AVE8.url)));
+    assert(tableLaroche().includes(e(S.AVS19.url))&&tableLaroche().includes(e(S.AVS20.url)));
     const maldenBook=dossiers.originesleydinger.sections;
     const pompiers=pompiersSchwarzenholz();
     assert.equal(pompiers.split('<li ').length-1,29);
@@ -357,6 +363,8 @@ for(const [alias,keys] of Object.entries({
   pereswussler:['MWU1','MWU2'],deuxannamaria:['MWU3'],dixseptans:['HSF10','WHK68'],onclejakob:['MWU1','BLB37'],
   lignequinze:['MLD32','MLD41','MLD42'],frontierescure:['MLD32','MLD1','MLD15'],ethelparker:['MLD11','MLD36'],deuxusines:['MLD23','MLD35'],
   portelance:['SHZMAN','SWG30035'],nocesrollar:['KBT155','KBT405'],dixjoursweis:['SWG8848','SWG19491'],palmareswendel:['EMV39','EMV3'],
+  mariemerker:['AVS15','AVS16','AVS22','AVS26'],soeursmuller:['AVS18','AVS19','AVS20','AVS23'],
+  deuxjosephleger:['AVE1','AVE5','AVE6'],ruedefrance:['AVE2','AVE3','AVE4'],rouerug:['RUG10','RUG26','RUG27'],
   horlogersavre:['AVS1','AVS2'],temoindessin:['AVS2','AVS4','AVS10','AVS13','AVS14'],troiscorbeil:['AVS3','AVS5'],
   nocesavre:['AVR1','AVF1','AVF2'],trouzler:['AVF5','AVF8'],neuffritz:['AVR6','AVR7'],cousinsavre:['AVF11','AVF12'],
   corbeilfritz:['AVF21','AVR12'],amelieleger:['AVF17','AVF27'],parrainmarcus:['SFT61','SFT68'],

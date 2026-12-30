@@ -90,13 +90,14 @@ function heritagePage(){
  <h1 id="h-title">La médaille de papier de Willy Pieper</h1>
  <p>En 1931, un apprenti ferblantier de Merlebach remporte le bronze. Quatre jours après le palmarès, le journal prévient qu’aucune médaille ne sera distribuée.</p>
  <div class="h-tools"><button class="btn" data-tour>Lire l’histoire ${ic('down')}</button><button data-heritage-copy>Partager</button><button data-act="print">Imprimer</button><span role="status" id="h-status"></span></div>
- <div role="navigation" class="h-picks h-digital" aria-label="Vingt histoires à découvrir">
+ <div role="navigation" class="h-picks h-digital" aria-label="Vingt et une histoires à découvrir">
+ <a href="#heritage-roue"><span>1906</span>Le moulin, la grande roue et les poupées, une piste côté Yvette ${ic('arrow')}</a>
+ <a href="#heritage-avre"><span>1884</span>Les horlogers de Marie et le prénom de sa sœur, une piste côté Yvette ${ic('arrow')}</a>
  <a href="#heritage-maria"><span>1901</span>« Lisez Mothern », deux mots pour retrouver le mariage de Maria ${ic('arrow')}</a>
  <a href="#heritage-celina"><span>1898</span>Marie Célina et Charles en tête de deux décrets, une piste côté Liliane ${ic('arrow')}</a>
  <a href="#heritage-mercy"><span>1936</span>La médaille de Marie sous le prénom de Louis, une piste côté Liliane ${ic('arrow')}</a>
  <a href="#heritage-wussler"><span>1815</span>Les deux pères sont témoins, une piste côté Rose ${ic('arrow')}</a>
  <a href="#heritage-catherine"><span>1950</span>La ligne 15 de Catherine, une piste côté Lucien ${ic('arrow')}</a>
- <a href="#heritage-avre"><span>1884</span>Marie signe entre deux horlogers du même nom, une piste côté Yvette ${ic('arrow')}</a>
  <a href="#heritage-noel"><span>1926</span>Combien pèse Noël chez les Pieper&nbsp;? Une piste côté Willy ${ic('arrow')}</a>
  <a href="#heritage-bisping"><span>1740</span>Trois Christophe et une signature sur une piste de Liliane ${ic('arrow')}</a>
  <a href="#heritage-hebams"><span>1858</span>La sage-femme qui relierait Lucien et Yvette ${ic('arrow')}</a>
@@ -178,9 +179,13 @@ function heritagePage(){
  <h3 class="h-digital" id="heritage-avre" tabindex="-1">La signature de Marie entre deux Fritz</h3>
  <p class="h-digital">Dans une branche probable d’Yvette, il y a un mariage à lire en commençant par la fin. Regardez ${heritageLink('AVS2','les quatre signatures')}, tout en bas à gauche. La première et la troisième disent «&nbsp;Fritz&nbsp;». Entre les deux, Marie Müller vient d’écrire son nom.</p>
  <p class="h-digital">Revenez ${heritageLink('AVS1','une page en arrière')}. Nous sommes à Sarreguemines, le 22 septembre 1884. Marie épouse Johann Fritz, horloger comme son père Philippe. Pour retrouver l’autre Fritz, tournez de nouveau la page. C’est le premier témoin. Lui aussi s’appelle Johann. Lui aussi est horloger.</p>
- <p class="h-digital">Un détail les distingue. Le marié est né à Saint-Rémy-sur-Avre et vit à Sarreguemines. Le témoin habite toujours au bord de l’Avre, à Saint-Germain. Serait-ce son oncle Jean&nbsp;? L’âge inscrit paraît décalé d’un an. Et le registre ne dit rien de leur parenté. ${heritagePassage('horlogersavre','Comparer les deux Johann')}.</p>
- <p class="h-digital">Il reste une quatrième signature, celle de Ferdinand Laroche. En 1892, c’est lui, semble-t-il, qui déclare ${heritageLink('AVS4','la mort de Johann')}. Vingt ans plus tard, au jour près, le sculpteur Ferdinand Laroche meurt à son tour. Le registre lui donne pour épouse une certaine Maria Müller. Avant d’en conclure que Marie s’est remariée, regardez ${heritageLink('AVS13','la note ajoutée dans la marge')}. ${heritagePassage('temoindessin','Lire la rectification et retrouver les trois frères sculpteurs')}.</p>
- <p class="h-digital">Le marié est né le 5 juin 1848. En remontant de quarante jours dans ${heritageLink('AVR1','le relevé des actes de Saint-Rémy')}, on trouve le mariage de ses parents. Et, à la même date, les deux mêmes noms de famille dans l’autre sens.</p>
+ <p class="h-digital">Le témoin a fait le voyage depuis Saint-Germain-sur-Avre. Est-ce l’oncle du marié&nbsp;? L’âge diffère d’un an. En 1887, on retrouve Philippe, le père du marié, au bout du chemin inverse. Il a quitté Sarreguemines pour assister aux noces d’Héloïse, fille de Jean, horloger à Saint-Germain. Cette fois, le registre précise ${heritageLink('AVE8','«&nbsp;oncle de la future&nbsp;»')}. ${heritagePassage('corbeilfritz','Regarder comment signent Héloïse et sa sœur Rose')}.</p>
+ <p class="h-digital">Gardez un œil sur le dernier nom de la page de 1884. Ferdinand Laroche, sculpteur. Le 26 avril 1892, c’est très probablement lui qui vient ${heritageLink('AVS4','déclarer la mort de Johann')}. Le 29 juillet de l’année suivante, ${heritageLink('AVS16','Marie signe à nouveau')}. Son deuxième mari s’appelle Adam Merker. Encore un horloger&nbsp;!</p>
+ <p class="h-digital">Cette fois, juste avant le prénom de Marie, le registre dit ${heritageLink('AVS15','<i lang="de">Geschäftsinhaberin</i>')}. Elle tient un commerce. La page ne dit pas ce qu’on y vend.</p>
+ <p class="h-digital">Vingt ans jour pour jour après la déclaration de 1892, Ferdinand meurt à son tour. Dans l’acte, on a donné à sa femme le prénom de Marie. Une ${heritageLink('AVS13','décision du tribunal')} le remplace par Marguerite. Qui est-elle&nbsp;?</p>
+ <div class="h-digital">${tableLaroche()}</div>
+ <p class="h-digital">Les deux lignes mènent à ${heritageLink('AVS18','la même page')}. On y lit les noms de ses parents, Michel Müller et Barbe Houvig. Ce sont aussi ceux de Marie. Même village de naissance, Puttelange. En inscrivant Marie au lieu de Marguerite, on avait très probablement donné à la veuve le prénom de sa sœur. ${heritagePassage('soeursmuller','Comparer les trois actes et retrouver Anna Merker')} · ${heritagePassage('temoindessin','Les trois frères sculpteurs')}.</p>
+ <p class="h-digital">Revenons à Johann, le premier mari de Marie. Il est né le 5 juin 1848. En remontant de quarante jours dans ${heritageLink('AVR1','le relevé des actes de Saint-Rémy')}, on trouve le mariage de ses parents. Et, à la même date, les deux mêmes noms de famille dans l’autre sens.</p>
  ${nocesAvre()}
  <p class="h-digital">${heritagePassage('neuffritz','Les neuf enfants Fritz')} · ${heritagePassage('troiscorbeil','Où sont restés les grands-parents ?')}</p>
  <h3 class="h-digital" id="heritage-marcus" tabindex="-1">Les grandes lettres au-dessus du marié</h3>
@@ -193,6 +198,13 @@ function heritagePage(){
  ${paysageAvre('oetztal')}
  <p class="h-digital">Qu’a-t-il emporté de sa vallée&nbsp;? L’histoire de Werbeln situe son départ en 1664. Ni le baptême ni le mariage ne disent comment il a fait le voyage.</p>
  ${heritageProof('Les deux registres et le récit de Werbeln','MNG68 MNG71 MNG72 SFT68 SFB283 SFB260 SFW1')}
+ <h3 class="h-digital" id="heritage-roue" tabindex="-1">Six balançoires et un tuyau sur le poêle</h3>
+ <p class="h-digital">À Püttlingen, en Sarre, un petit garçon fait tourner une grande roue à la main. Dans les six balançoires, de petites poupées font le tour avec elle. L’enfant s’appelle Karl Rug. Il pourrait être un cousin éloigné d’Yvette.</p>
+ <div class="h-digital">${roueRug()}</div>
+ <p class="h-digital">Dans chacune des six maisons où Christian a vécu depuis son mariage, raconte Karl, son père avait un atelier. Chez les Rug, on garde tout ce qui peut encore servir. Les murs et les coffres suffisent à peine à ranger les outils. Du temps de Luisenthal, sa mère, Karoline, aidait à tenir les pièces.</p>
+ <p class="h-digital">Pour les machines à vapeur, il y a un ennui. Les deux chaudières de Christian ne fournissent pas assez de vapeur. Alors on en pose une autre sur le poêle. Un long tuyau amène la vapeur jusqu’aux machines. Trop compliqué, trop dangereux pour un petit garçon. Karl préfère jouer à la main, surtout avec le moulin et la grande roue. C’est le moulin qu’il date de 1906.</p>
+ <p class="h-digital">Vingt ans plus tard, ${heritagePassage('rouerug','deux lignes de l’annuaire')} les réunissent au numéro 24. Christian s’occupe toujours des machines. Karl, lui, se prépare à devenir pasteur.</p>
+ ${heritageProof('Les souvenirs de Karl et les deux lignes de l’annuaire','RUG10 RUG9 RUG27 RUG26 RUGS1 RUG1 RUGA4')}
  <h3 class="h-digital" id="heritage-coffre" tabindex="-1">Il suffit de dire «&nbsp;du pain de boulanger&nbsp;»</h3>
  <p class="h-digital">Christian Rug, un cousin possible du côté d’Yvette, a gardé un souvenir très précis de sa grand-mère. Chez elle, à Völklingen, les enfants grimpent sur un coffre et soulèvent un coin du rideau du lit. Katharina Elisabeth les attend.</p>
  <p class="h-digital">«&nbsp;Kss, kss&nbsp;!&nbsp;» C’est elle qui leur fait peur. Quand le jeu a assez duré, Katharina Elisabeth demande à sa fille de sortir du pain de boulanger. Aussitôt, les enfants dégagent le couvercle. Chez eux, ils ne mangent que le pain cuit à la maison.</p>
@@ -211,6 +223,7 @@ function heritagePage(){
 
  <section class="h-leaf" id="chapitre-2">
  ${heritageHead(2)}
+ <div class="h-digital">${volLimoges()}</div>
  <p>Pour passer de la famille de Gérard à celle de Chantal, on peut rester à la même page du même journal. Page six, quatrième colonne. Il suffit de changer de numéro.</p>
  <div class="h-news">
  <div><h3>${heritageLink('BMP1','7 août 1936')}</h3><p>Le dimanche précédent, deux pigeons de Merlebach ont pris les deux premières places d’un concours depuis Bordeaux. Le journal donne la distance, 750 kilomètres, et le nom du propriétaire, «&nbsp;Breyer Guill.&nbsp;»</p></div>

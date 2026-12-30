@@ -1747,3 +1747,25 @@ main :focus:not(:focus-visible){outline:none}
 .merc-sarre p,.merc-sarre small{display:block;color:var(--muted);font:400 15px/1.4 Barlow,Arial,sans-serif;text-align:left;margin:10px 0}
 .merc-sarre summary{cursor:pointer;color:var(--link);font-weight:600}
 @media(max-width:540px){.merc-images{grid-template-columns:1fr}.merc-comptes{gap:12px;font-size:14px}}
+
+.roue-rug,.rug-adresse,.vol-limoges,.table-laroche{margin:24px auto;text-align:left;color:var(--ink);font:400 16px/1.45 Barlow,Arial,sans-serif;break-inside:avoid}
+.roue-rug svg,.rug-adresse img{display:block;width:100%;height:auto;margin:0 auto 12px}
+.roue-rug svg{max-width:400px;background:#faf3e6;border-radius:4px}
+.rug-adresse img{max-width:667px}
+.roue-rug figcaption,.rug-adresse figcaption,.table-laroche small,.vol-limoges small{display:block;text-align:left;font:400 15px/1.45 Barlow,Arial,sans-serif;color:var(--muted)}
+.table-laroche,.vol-limoges{padding:18px 0;border-block:1px solid var(--line)}
+.table-laroche figcaption,.vol-limoges figcaption{font:500 22px/1.22 Georgia,serif;text-align:left;color:inherit;margin:0 0 12px;text-wrap:balance}
+.table-laroche a{display:grid;grid-template-columns:31px 1fr auto;align-items:center;gap:8px;font-size:16px;text-decoration:none;padding:12px 0;border-top:1px dotted var(--line)}
+.table-laroche a:hover b{text-decoration:underline}
+.table-laroche a span:last-child{white-space:nowrap;font-size:15px}
+.table-laroche a svg{width:14px;height:14px;vertical-align:middle}
+.vol-limoges>div{display:grid;grid-template-columns:repeat(13,1fr);gap:3px;float:left;width:132px;margin:6px 22px 10px 0}
+.vol-limoges i{background:#e2dacf;aspect-ratio:1;border-radius:50%}
+.vol-limoges .rentre{background:#994127}
+.vol-limoges p,.heritage .vol-limoges p{font:400 17px/1.4 Barlow,Arial,sans-serif;margin:12px 0}
+.vol-limoges p b{display:block;font:600 24px/1.3 Georgia,serif;margin:3px auto 6px;color:#934020}
+.vol-limoges small{clear:both;padding-top:6px}
+@media(max-width:500px){
+ .vol-limoges>div{width:min(100%,170px);float:none;margin:17px auto}
+ .table-laroche a{font-size:15px;gap:4px}
+}

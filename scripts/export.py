@@ -428,7 +428,7 @@ other_children = [
     (940001,10,'Karl Johann','BREYER','M','13 JUN 1903','Falck','BR29 BR30',False,'Déclaré le 19 juin. Le père Christian, mineur, signe.'),
     (940002,10,'Josephina Maria','BREIJER','F','27 FEB 1907','Heerlen, Limbourg, Pays-Bas','MGS0 MGS2 MGS6 NL1 MGS15 MGS10 MGS25 MGS26 MGS27 MGS29 MGS31 MGS32 BR44 BR45 FI29 LB1 LB2',False,'Née à cinq heures du matin à Morgenster, au n° 183. Acte n° 70 de Heerlen, volume 33, vue 127. La cité comptait 24 logements. Le même registre donne pour deux enfants nés à Morgenster le 19 septembre les numéros 181 et 176. Ces numéros sont probablement ceux du quartier. La correspondance avec les adresses ultérieures reste inconnue. Christian, 48 ans, mineur, signe Breyer. Sa femme Josephine Sabine Trunzler est déclarée sans profession. La table de Béning donne le prénom Joséphine lors du mariage avec Jean Muller en 1925. Le relevé du mariage donne Anne et la même date de naissance que Josephina Maria. L’identité de la mariée reste à confirmer.'),
     (940003,10,'Catherine','BREYER','F','15 NOV 1909','Freyming','BR37 LB1 FI24 BR41 BR42 FI31 BRR8 BRR9 BRR20 BRR22 BRR23 BREI2000 BR7',True,'Catharina dans la table des naissances, n° 54. L’année et le nom de sa mère concordent avec les critères du mariage de Catherine à Freyming en décembre 1928. Rattachement à confirmer.'),
-    (940004,10,'Paul','BREYER','M','18 SEP 1911','Freyming','BR37 LB1 FI24 BR31 BRR3 BRR10 BRR11 BRR15 BRP13 BRP14',True,'Le mariage avec Zina Cavallini figure à Freyming en décembre 1934. La presse cite Paul parmi les chanteurs de l’Union chorale et raconte la sérénade de ses camarades. En 1937 et 1939, il figure parmi les assesseurs du comité. Le nom de la mère dans le relevé concorde avec le travail de Luca Breyer.'),
+    (940004,10,'Paul','BREYER','M','18 SEP 1911','Freyming','BR37 LB1 FI24 BR31 BRR3 BRR10 BRR11 BRR15 BRP13 BRP14 BRP35A',True,'Le mariage avec Zina Cavallini figure à Freyming en décembre 1934. La presse cite Paul parmi les chanteurs de l’Union chorale et raconte la sérénade de ses camarades. En janvier 1935, le journal le donne secrétaire avec Paul Miller. En 1937 et 1939, il figure parmi les assesseurs du comité. Le nom de la mère dans le relevé concorde avec le travail de Luca Breyer.'),
     (940005,10,'Philippe','BREYER','M','26 AUG 1915','Freyming','BR38 LB1 FI24 MID1 BR31 BRR4 BRR5 BRR16 BRR17 BR7 BREI1994',True,'Naissance n° 115 dans la table de Freyming. Les deux mariages avec Elfriede Hildegarde Schmitt puis Alphonsine Françoise Martine ressortent avec le nom Trunzler pour sa mère. La filiation reste à contrôler dans les actes.'),
     (940006,13,'Sophie','WALTER','F','19 APR 1913','Merlebach','WUS6 WUS7 FI17 LY66 LY42 LY43 MKP14 SRW1',True,'La presse annonce son mariage avec le mineur Louis Rinner en 1932. Le 30 décembre 1939, le caporal Alfred Rothenmacher cherche à joindre Sophie Rinner née Walter, de Stiring-Wendel. La rubrique des évacués ne précise ni son lieu d’accueil ni le lien entre eux.'),
     (940007,13,'Alfred','WALTER','M','13 JUN 1914','Merlebach','WUS6 FI17 LY66 LY67',True,'Le décès du 10 septembre 1914 au même nom reste à contrôler.'),
@@ -1351,10 +1351,10 @@ relative_birth_refs.update({974478:['BTF6'],974480:['BTF12'],974481:['BTF13'],97
 relative_death_refs.update({974484:['BREI2011','PJE18'],974486:['CRE02','C'],974487:['CRE02','C'],974480:['BTF12']})
 relative_birth_refs.update({
     974490:['AVS3','AVR1','AVR2','AVF2'],974491:['AVR1','AVR7','AVF1'],974494:['AVR1','AVF6'],
-    974500:['AVS5','AVR1','AVF3'],974501:['AVR1','AVF4'],974502:['AVR1','AVF7'],
-    974511:['AVS1'],974503:['AVS1','AVF11','AVR2'],974504:['AVF13','AVR1'],974505:['AVF14','AVR1'],
-    974506:['AVF24','AVF29'],974507:['AVF24','AVF29'],974508:['AVF21','AVF22'],
-    974509:['AVF21','AVF23'],974510:['AVF18','AVF19','AVF20']
+    974500:['AVS5','AVR1','AVF3'],974501:['AVR1','AVF4'],974502:['AVE1','AVR1','AVF7'],
+    974511:['AVS1','AVS15'],974503:['AVS1','AVF11','AVR2'],974504:['AVF13','AVR1'],974505:['AVF14','AVR1'],
+    974506:['AVF24','AVF29'],974507:['AVF24','AVF29'],974508:['AVE7','AVF21','AVF22'],
+    974509:['AVE8','AVF21','AVF23'],974559:['AVE7'],974560:['AVE8'],974510:['AVE11','AVF18','AVF19','AVF20']
 })
 relative_death_refs.update({974490:['AVS3','AVS7'],974503:['AVS4','AVS8'],974500:['AVS5','AVS9'],974504:['AVF13','AVR1'],974505:['AVF15','AVF29']})
 relative_birth_refs.update({
@@ -1370,12 +1370,29 @@ relative_birth_refs.update({
     974520:['BCN2','BCN4','MNC19'],974537:['BCN3','BCN14'],974538:['BCN17'],974539:['BCN16','BCN18'],974528:['MNC20','VS80']
 })
 relative_death_refs.update({965479:['GHC45'],965481:['CIN1984'],974233:['JRF2','JRF12'],974528:['VS80']})
+relative_birth_refs.update({974549: ['AVS18', 'AVS21'], 974550: ['AVS10', 'AVS13', 'AVS11'], 974551: ['AVS15'], 974552: ['AVE1', 'AVE5'], 974553: ['AVE5'], 974554: ['AVS22'], 974555: ['AVS23', 'VS73'], 974556: ['AVS24'], 974557: ['AVS25'], 974558: ['AVS26', 'PPI88']})
+relative_death_refs.update({974547: ['AVS1', 'AVS15'], 974548: ['AVS1', 'AVS15'], 974549: ['AVS18', 'AVS19', 'AVS20'], 974550: ['AVS13', 'AVS14'], 974555: ['AVS23', 'VS73'], 974556: ['AVS24'], 974557: ['AVS25'], 974558: ['AVS26', 'PPI88']})
 relative_birth_refs[965758]=['JTR4']
 relative_birth_refs[969358]=['BAW4','BAW17']
 for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     refs=sources.split()
     person(i,g,s,sex,private=(960025<=i<=960038 or i>=960075 and i!=960160 and not 960443<=i<=960456 and not 960460<=i<=960477 and not 960480<=i<=960526 and not 965081<=i<=965595 and not 965609<=i<=965678 and not 965710<=i<=965761 and not 969300<=i<=969689 and not 969700<=i<=969751 and not 965812<=i<=965948 and not 971500<=i<=971683
             and i not in (960319,967051,967052,974015,974016,974281,974407,974450,974451,974452,974464,974466,974471,974473,974475,974517,974519,974529,974530,974542,974543,974544,974545,974546) and not 970118<=i<=970162 and not birth) and not death)
+    if i==974510:
+        raw('1 EVEN')
+        raw('2 TYPE Appel au service militaire')
+        raw('2 DATE 13 NOV 1894')
+        text_line(2,'NOTE','Bureau d’Évreux, classe 1892, matricule 337.')
+        cite(['AVE10','AVE11'],2)
+    if i in (974494,974502,974510):
+        event('RESI','1891','Saint-Germain-sur-Avre (Eure)',['AVE2'])
+        if i==974494:text_line(2,'NOTE','Le recenseur signale une demande de naturalisation, sans en donner l’issue.')
+        if i!=974510:
+            event('RESI','1896','Saint-Germain-sur-Avre (Eure)',['AVE3'])
+            event('RESI','1901','Saint-Germain-sur-Avre (Eure)',['AVE4'])
+    if i in (974202,974204):
+        event('RESI','1926','Engelfangen (Sarre)',['RUG26','RUG27'])
+        text_line(2,'NOTE','N° 24 dans l’annuaire de 1927, état de l’automne précédent.')
     if i==974520:
         event('RESI','28 FEB 1896','Vandeléville (Meurthe-et-Moselle)',['BCN1','BCN2','BCN7','BCN10'])
         text_line(2,'NOTE','Admission à domicile pour cinq ans. Lecture probable de la commune, Vaudeléville dans le répertoire.')
@@ -1962,6 +1979,10 @@ for f,dad,mum,when,where,ref in parentes.unions:
     if f in (974366,974367,974368,974379,974380,974381):
         event('MARR',refs=ref.split())
         text_line(2,'NOTE','Union proposée à vérifier dans le registre. Jour et lieu non établis.')
+    if f in (974386,974387):
+        event('MARR',refs=ref.split())
+        text_line(2,'NOTE','Époux nommés dans les actes. Date et lieu du mariage à rechercher.')
+    if f==974389:text_line(1,'NOTE','Rapprochement probable avec le couple de 1832, vérifier les prénoms de la mère.')
     if f==974369:text_line(1,'NOTE','Enfants attribués au premier mariage de Jean Jules, mère à rechercher.')
     if f==974333:event('MARR',refs=['MLD14','MLD15'])
     if f==974320:
@@ -2315,6 +2336,10 @@ assert '1 DEAT' not in records['@I974488@']
 assert '2 SOUR @SPSG1@' in records['@F4@'] and '2 SOUR @SPSG2@' in records['@F4@']
 assert records['@F974370@'].count('1 MARR')==1 and '2 DATE 21 AUG 1921' in records['@F974370@']
 assert '2 PLAC Mothern, Bas-Rhin, France' in records['@F974370@'] and '2 SOUR @SPSG5@' in records['@F974370@']
+assert '2 DATE 29 JUL 1893' in records['@F974388@'] and '1 WIFE @I974511@' in records['@F974388@']
+assert '1 WIFE @I974549@' in records['@F974387@'] and '1 WIFE @I974511@' in records['@F974375@']
+assert '1 NATU' not in records['@I974494@'] and '1 RESI' in records['@I974494@']
+assert '2 DATE 7 DEC 1868' in records['@I974509@'] and '2 DATE 2 FEB 1865' in records['@I974508@']
 assert '1 MARR' not in records['@F13@']
 for n in (205,411,412,415,823,824,1648,678,685,694,1389,1390,2710):
     assert '2 STAT challenged' in records[f'@I{n}@']

@@ -85,7 +85,7 @@ function openReference(){
  if(key.startsWith('chercher='))return search(readSearch(key));
  if(key==='heritage')return go(6);
  if(key==='lucien')return go(7);
- if(['heritage-maria','heritage-celina','heritage-mercy','heritage-wussler','heritage-catherine','heritage-avre','heritage-noel','heritage-bisping','heritage-hebams','heritage-marcus','heritage-valentin','heritage-rosa','heritage-coffre','heritage-soeurs','heritage-bremen','heritage-lea','heritage-freres','heritage-jacob','heritage-gueblanche','heritage-august','heritage-lucien','heritage-trevisse'].includes(key)){
+ if(['heritage-roue','heritage-maria','heritage-celina','heritage-mercy','heritage-wussler','heritage-catherine','heritage-avre','heritage-noel','heritage-bisping','heritage-hebams','heritage-marcus','heritage-valentin','heritage-rosa','heritage-coffre','heritage-soeurs','heritage-bremen','heritage-lea','heritage-freres','heritage-jacob','heritage-gueblanche','heritage-august','heritage-lucien','heritage-trevisse'].includes(key)){
    if(tab!==6)go(6);
    A.close();
    address(key);
