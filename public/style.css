@@ -22,6 +22,9 @@ button:disabled{opacity:.35;cursor:default}
 select,summary{cursor:pointer}
 a{color:var(--link);text-underline-offset:3px}
 :is(button,a,select,summary,.tile):focus-visible{outline:2px solid var(--link);outline-offset:3px}
+/* Tapped before the site was ready: the button glows until it is answered. */
+.asked{outline:3px solid var(--accent);outline-offset:3px;animation:asked .7s ease-in-out infinite alternate;cursor:progress}#nav .asked{outline-offset:-3px}
+@keyframes asked{from{outline-color:transparent}}
 input:focus{outline:none}
 h1,h2,h3{font-family:var(--big);font-weight:600;line-height:1.05;text-wrap:balance}
 h1,.timeline h2,.when b,.limb b,.spring h2,.mhead h2,.tile.feature .cap b,.quartet h2{font-family:var(--title)!important;font-weight:600}
@@ -44,6 +47,7 @@ i[data-i]:empty{width:18px;height:18px}
 .under{font-size:14px;font-weight:500;color:var(--link);text-align:left}
 .under:hover{text-decoration:underline;text-underline-offset:4px}
 .under .icon{width:15px}
+a.under.mt{display:flex;align-items:center;gap:8px;width:fit-content}
 .pill,.btn{min-height:42px;padding:0 16px;border-radius:var(--round);font-size:14px;font-weight:500;border:1px solid var(--line)}
 .btn{background:var(--accent);color:var(--on-accent);border-color:var(--accent)}
 a:is(.btn,.pill){display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none}

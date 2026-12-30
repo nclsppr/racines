@@ -180,6 +180,7 @@ if(reading&&A.dataset.dossier){
 }
 document.documentElement.classList.remove('opening');
 removeEventListener('click',window.tap,true);
+window.tapped?.classList.remove('asked');
 if(window.tapped)(window.tapped.isConnected?window.tapped:twinOf(window.tapped))?.click();
 // Everything has arrived: the next lost file gets its own second chance.
 if(!window.again)try{sessionStorage.removeItem('retry')}catch{}
