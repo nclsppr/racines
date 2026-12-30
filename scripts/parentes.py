@@ -2897,3 +2897,12 @@ unions.extend([
  (974301,974202,974203,'29 NOV 1900','Bischmisheim (Sarre)','RUG1 RUGA4'),
  (974302,974205,974206,None,None,'JTR34 JTR30 JTR29'),
 ])
+
+# Deux Elisabeth possibles. Seul l’acte de 1831 attribue des parents à l’enfant.
+people.extend([
+ (974220,974320,False,'Elisabeth','MOHR','F',('16 MAY 1831','Schwarzenholz (Sarre)'),None,'','SM1831','Née à neuf heures du matin, déclarée à quinze heures par son père. Elle aurait eu 27 ans et 18 jours à la naissance de Jacob, dont la mère est dite âgée de 26 ans. Identité possible, à vérifier.'),
+ (974221,None,False,'Peter','MOHR','M',None,None,'Cultivateur','SM1831','Père et déclarant d’Elisabeth, domicilié à Schwarzenholz. Il signe le 16 mai 1831. Le rapprochement avec le Peter né en 1794 reste à vérifier.'),
+ (974222,None,False,'Barbara','WOLF','F',None,None,'','SM1831','Épouse de Peter Mohr et mère d’Elisabeth. Le registre de 1831 lui donne 25 ans et la domicilie à Schwarzenholz. Lecture probable du patronyme Wolf.'),
+])
+unions.append((974320,974221,974222,None,None,'SM1831'))
+relations.append((101,974220,'Identité possible','Identité possible','SM1831 SM1858 SM18821'))

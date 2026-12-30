@@ -16,9 +16,9 @@ const requests=[
  [36,'Holz · Sarre','La naissance de Christian Breyer en 1858','Chercher le mariage de Nikolaus Breyer et de Maria Langenfeld en 1852 et vérifier la naissance de Christian le 31 octobre 1858.','État civil de Heusweiler',S.HSB1.url],
  [37,'Wadgassen · Sarre','Deux mariages et la naissance de Joséphine','Rechercher Joséphine en 1867, son mariage en 1885 et celui de ses parents en 1862. Quel frère Forster était son grand-père ?','État civil de Wadgassen',S.WDB1.url],
  [38,'Creutzwald · Moselle','Les parents et le conjoint de Juliette Breyer','Décès du 3 juillet 2008, n° 90. Comparer les noms à ceux du dossier de naturalisation et du mariage de 1946.','État civil de Creutzwald',S.JULC1.url],
- [33,'Saarwellingen · Sarre','Le mariage de Jakob Mohr et Anna Weis','Comparer la date du registre principal à celle de la certification du double n° 4. Chercher Elisabeth Mohr dans la naissance de Jacob en 1858.','État civil de Saarwellingen',S.SWM1.url],
+ [33,'Saarwellingen · Sarre','Le mariage de Jakob Mohr et Anna Weis','Comparer la date du registre principal à celle de la certification du double n° 4. Comparer la filiation de 1882 avec la naissance n° 52 de 1858 et rechercher le devenir de l’enfant de 1831, n° 46.','État civil de Saarwellingen',S.SWM1.url],
  [34,'Püttlingen · Sarre','La naissance de Margareta Mohr','Vérifier le jour de septembre 1883 et le domicile des parents. Retrouver la table des naissances pour Émile Pierre Leydinger.','État civil de Püttlingen',S.PUM1.url],
- [35,'Pflugscheid · Sarre','Les décès d’Anna Weis et de Jakob Mohr','Chercher les décès de 1933 et 1937, les déclarants et la fiche de résidence du foyer.','État civil de Riegelsberg',S.RIE1.url],
+ [35,'Pflugscheid · Sarre','Les décès d’Anna Weis et de Jakob Mohr','Vérifier le décès n° 64/1937 et celui d’Anna en 1933, puis identifier les déclarants.','État civil de Riegelsberg',S.RIE1.url],
  [32,'Vaudreching · Moselle','La naissance de Christian Breyer','Le 14 avril 1905, n° 5 à Wallerchen. Comparer les noms des parents à ceux de Guillaume et relever les mariages en marge.','Mairie de Vaudreching',S.BRV4.url],
  [31,'Saint-Julien-lès-Metz · Archives de la Moselle','Les sept enfants de Marguerite Mohr','Le fonds 1675 W de la médaille de la Famille française pourrait donner les noms des enfants. Les listes de 1931 et 1949 comptent sept enfants à Freyming.','Archives départementales de la Moselle',S.LF14A.url],
  [30,'Metz · Archives municipales','Emma Louise Marie, le 24 septembre 1926','Naissance sous Walter et Flaus dans la table de Metz. Vérifier le numéro, la filiation et les mentions marginales.','Archives municipales de Metz',S.EMF7.url],
@@ -339,7 +339,7 @@ Sehr geehrte Damen und Herren,
 
 mir liegt eine Kopie des Zweitregisters B, Nr. 4, zur Heirat von Jacob Mohr und Anna Weiß aus Schwarzenholz vor. Am Anfang lese ich den 18. Januar 1882. Die Beglaubigung am Ende der zweiten Seite scheint jedoch auf den 16. Januar datiert zu sein.
 
-Könnten Sie bitte das Datum im Hauptregister prüfen? Jacob wurde am 3. Juni 1858 und Anna am 13. August 1859 in Schwarzenholz geboren. Als Mutter des Bräutigams wird die unverheiratete Elisabeth Mohr genannt. Falls Ihnen der Geburtseintrag von Jacob vorliegt, würde ich mich über einen Hinweis zum Alter oder Geburtsort seiner Mutter freuen.
+Könnten Sie bitte das Datum im Hauptregister prüfen? Jacob wurde am 3. Juni 1858 und Anna am 13. August 1859 in Schwarzenholz geboren. Als Mutter des Bräutigams wird die unverheiratete Elisabeth Mohr genannt. Der Geburtseintrag Nr. 52 von 1858 nennt ihr Alter mit 26 Jahren.
 
 Bitte teilen Sie mir etwaige Kosten vorab mit. Bitte beginnen Sie keine kostenpflichtige Recherche oder Reproduktion ohne meine ausdrückliche Zustimmung.
 
@@ -375,7 +375,7 @@ In einem Stammbaum finde ich folgende Angaben, die ich noch nicht durch die Orig
 
 Anna Weis (auch Weiss oder Weiß), Ehefrau von Jakob Mohr, geboren am 13. August 1859 in Schwarzenholz, soll am 28. April 1933 in Pflugscheid verstorben sein.
 
-Jakob Mohr, Bergmann, geboren am 3. Juni 1858 in Schwarzenholz, soll am 14. Oktober 1937 in Pflugscheid verstorben sein.
+Für Jakob Mohr, Bergmann, geboren am 3. Juni 1858 in Schwarzenholz, verweist der Randvermerk im Geburtseintrag auf den Sterbeeintrag Nr. 64/1937 vom 14. Oktober 1937.
 
 Könnten Sie mir bitte die Registernummern sowie die Angaben zu Geburtsorten, Eltern, Ehepartner und anzeigender Person nennen, soweit sie aus den Einträgen hervorgehen? Falls erhalten, würde mir auch ein Hinweis auf eine historische Familienmeldekarte mit Kindern und Zu- oder Wegzügen helfen. Eine einfache Auskunft oder ein Verweis an das zuständige Archiv genügt mir.
 

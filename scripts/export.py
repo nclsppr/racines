@@ -526,8 +526,9 @@ for n,p in ppl.items():
     if record in p['sources']:
         birth_refs[n]=death_refs[n]=[record]
 death_refs[206]=['SW6','WZG206']
-birth_refs[50]=birth_refs[51]=['SM18821','SM1405']
-death_refs[50]=['SM1405','MV3']
+birth_refs[50]=['SM1858','SM18821']
+birth_refs[51]=['SM18821','SM1405']
+death_refs[50]=['SM1858','SM1405','MV3']
 death_refs[51]=['SM1405','MV4','KBANNAR']
 for n in (786,787,788,789,790,791,1570,1571,3140,3141,6280):
     birth_refs[n]=death_refs[n]=[code for code in ppl[n]['sources'] if code.startswith('DB')][:2]
@@ -670,6 +671,7 @@ for n in sorted(ppl):
     if n==96:occupation('Charpentier',['LF7'],'12 MAY 1856','Falck')
     if n==192:occupation('Charpentier',['LF9'],'13 MAR 1860','Falck')
     if n==194:occupation('Tisserand',['GA1'],'19 MAR 1820','Falck')
+    if n==101:event('RESI','3 JUN 1858','Schwarzenholz (Sarre)',['SM1858'])
     if n in (50,51):
         event('PROP','7 NOV 1910','Pflugscheid (Sarre)',['AMW84','AMW87','AMW88'])
         text_line(2,'NOTE','Le tribunal cite les deux époux au registre de Güchenbach, article 752, 2 Kurzstraße. La date est celle de la première publication.')
@@ -1351,6 +1353,8 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
         text_line(2,'SURN',married)
         cite([{965949:'CIV29P',960263:'FAM4',960268:'FAM5',960283:'BRR25',960284:'BRR32',960287:'BRX6',965596:'BRX6',965598:'BRX6',965601:'YKM13',965700:'YKM36',960242:'BRX1'}.get(i,'FAM2')],2)
     if birth:event('BIRT',*birth,relative_birth_refs.get(i,refs))
+    if i==974220:text_line(2,'NOTE','Naissance à 9 h. Déclaration du père le jour même à 15 h, acte n° 46.')
+    if i in (974221,974222):event('RESI','16 MAY 1831','Schwarzenholz (Sarre)',['SM1831'])
     if i==974202:event('BAPM','22 FEB 1874','Völklingen (Sarre)',['RUG1'])
     if i==965039:text_line(2,'NOTE','Vers 1686 selon l’index de Limbach. Le foyer 2996 de Thalexweiler donne seulement une naissance avant 1700.')
     if i in (965039,965044):
@@ -1396,7 +1400,8 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
         event('EVEN','JUN 1917','Saint-Étienne (Loire)',['ICR4','ICR6'])
         text_line(2,'TYPE','Hospitalisation')
         text_line(2,'NOTE','Hôpital mixte, fracture du troisième orteil droit. P 23019 donne le numéro 25 et P 13806 le 251.')
-    if job:occupation(job,{
+    if i==974221:occupation(job,['SM1831'],'16 MAY 1831','Schwarzenholz (Sarre)')
+    elif job:occupation(job,{
         960138:['PFD26','PFD22'],960156:['PFD23','PFD26','PFD22','PFD47'],960157:['PFD46','PFD22'],
         960223:['PFD47'],975001:['PFD47'],975002:['PFD47'],960168:['PFD26','PFD47'],
         965469:['APC1','GEN37M'],965470:['APC1','GEN36','GEN37M','LEA40'],965471:['GEN36','GEN37M'],
@@ -1807,6 +1812,9 @@ for f,dad,mum,when,where,ref in parentes.unions:
     if f==960474:text_line(1,'NOTE','Date et lieu à vérifier. Le 6 février à Daxlanden selon Badische Heimat, le 6 août à Flaxlanden selon la notice alsacienne.')
     if f==960472:text_line(1,'NOTE','Le père est identifié par son métier et son hameau. Les deux actes de 1667 ne nomment pas la mère. Rien ne permet de déduire une autre union.')
     if f==964308:event('MARR',location=parentes.SEE,refs=ref.split())
+    if f==974320:
+        event('MARR',refs=['SM1831'])
+        text_line(2,'NOTE','Époux lors de la déclaration du 16 mai 1831. Date du mariage inconnue.')
     if f==969127:
         event('MARR',refs=ref.split())
         text_line(1,'NOTE','Première union d’Ebert Schmitt selon l’index de Bous. Date inconnue.')
@@ -2240,7 +2248,10 @@ for child in (930020,965699,965711,965712):
     assert '2 STAT challenged' in records[f'@I{child}@']
 assert '1 CHIL @I965699@' in records['@F930005@']
 assert '1 HUSB @I965710@' not in records['@F964238@']
-for sosa,candidate in [(26,969303),(27,969359)]:
+assert {'1 HUSB @I974221@','1 WIFE @I974222@','1 CHIL @I974220@','1 MARR Y'} <= set(records['@F974320@'])
+assert '2 DATE 16 MAY 1831' in records['@I974220@'] and not any(l.startswith('1 BIRT') for l in records['@I101@'])
+assert records['@I50@'].count('2 SOUR @SSM1858@')>=2
+for sosa,candidate in [(26,969303),(27,969359),(101,974220)]:
     assert f'1 ASSO @I{candidate}@' in records[f'@I{sosa}@']
     assert not any(line.startswith('1 FAMC ') for line in records[f'@I{sosa}@'])
 assert {'1 HUSB @I969006@','1 WIFE @I969300@','1 CHIL @I969303@','2 DATE 10 MAR 1859'} <= set(records['@F969300@'])

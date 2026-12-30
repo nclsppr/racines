@@ -567,6 +567,7 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px}
 .deux-sources dt{font-weight:600;color:var(--link)}
 .deux-sources dd{margin:0}
 .deux-sources dd a{margin-top:5px}
+.deux-sources dd small{display:block;color:var(--muted);margin-top:5px}
 .deux-sources>div{color:var(--muted);font-size:15px;text-align:left}
 @media(max-width:540px){.deux-sources dl>div{grid-template-columns:1fr;gap:4px}}
 .forbach-notice{display:grid;grid-template-columns:52px 1fr;gap:12px;align-items:center;text-align:left;border-top:1px solid var(--line);margin-top:12px;padding:12px 4px 0}

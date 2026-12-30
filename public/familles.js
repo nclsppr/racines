@@ -270,7 +270,7 @@ const kinSections={
  azoudange:[965632,965634,965635,965636,965637,965638],
  troiscatherine:[459,229,965663,965664,965666,965667],
  schwarzenholz:[50,51,101,102,103,25],
- livremohr:[50,51,25,101,102,103,204],
+ livremohr:[50,101,51,25], mohrwolf:[101,974220,974221,974222,50],
  deceslouise:[960275,960276],dottelbach:[13,960275],louisrinner:[960026,940006],pereirene:[920002,920003,12,13,6],
  jeanmarieemile:[960005,960007,965679],
  eugeneley:[960005,960007,965680,965681,965679],
@@ -296,7 +296,7 @@ const kinSections={
  mohr1930:[25,24], neudorf1883:[25,50,51], dossier23834:[25,12], registredomicile:[24,25,12],
  mineuremile:[12,13,6], mohr1931:[24,25], minesbriey:[12,24,25], recensementbriey:[24,25,12],
  ecoleerich:[960005,24,25], dossierthollet:[24,25,940010,960006], evacuationmines:[12,13,6],
- reconnaissancemohr:[966049,966048,966050], deuxmargueritemohr:[24,25], mohr1828:[50], photosleinenbach:[51,103],
+ reconnaissancemohr:[966049,966048,966050], deuxmargueritemohr:[24,25], mohr1828:[974221,974222,974220,101], photosleinenbach:[51,103],
  contratwalter:[26,27,13,960275], georg1951:[26], anna1952:[27], departberghaupten:[26,13,940006],
  cadetskupper:[22, 44, 45, 965717, 965718, 965719, 965720, 965723],
  deuxpierrekupper:[930014, 930021, 965721, 965718, 965722, 44, 45],
@@ -924,6 +924,8 @@ const linked=(id,role)=>[...kinship.get(id)?.values()||[]].filter(l=>l.role===ro
 // An identity is a comparison, never a new generation or a change to the Sosa records.
 // Only reviewed matches can extend a branch. A name match alone is insufficient.
 const identityReviews=new Map([
+ [101,{candidate:974220,book:'originesleydinger',section:153,refs:['SM1831','SM1858','SM18821','KBT382'],
+  explanation:'À Schwarzenholz, une fille de Peter Mohr et de Barbara, probablement née Wolf, reçoit le prénom d’Elisabeth le 16 mai 1831. À la naissance de Jacob, elle aurait eu 27 ans et 18 jours. La sage-femme donne 26 ans à la mère. Les deux fiches restent distinctes. Le lien avec Lucien passe aussi par la filiation probable de son père Émile.'}],
  [26,{candidate:969303,section:172,record:'le décès n° 97 de 1951',refs:['BLB16','BLB1','LY70','BGW1']}],
  [27,{candidate:969359,section:173,record:'le décès n° 61 de 1952',refs:['BLB16','BLB3','WUS1','BAW2']}]
 ]);
@@ -977,8 +979,8 @@ function reviewNote(id){
  if(match){
   const person=kinName(match.candidate);
   return `<div class="alert review"><b>Identité possible</b>
-    <p>La filiation de Rose reste à vérifier. Les parents affichés sont ceux de ${e(nameOf(person))} (Berghaupten, ${yr(person.born)}). Pour vérifier ce rapprochement, il faut comparer ${match.record} à Merlebach avec les registres du pays de Bade.</p>
-    <button class="under" data-dossier="parentsrose" data-section="${match.section}">Examiner cette famille ${ic('next')}</button>
+    <p>${match.explanation?e(match.explanation):`La filiation de Rose reste à vérifier. Les parents affichés sont ceux de ${e(nameOf(person))} (Berghaupten, ${yr(person.born)}). Pour vérifier ce rapprochement, il faut comparer ${match.record} à Merlebach avec les registres du pays de Bade.`}</p>
+    <button class="under" data-dossier="${match.book||'parentsrose'}" data-section="${match.section}">Examiner cette famille ${ic('next')}</button>
     <details><summary>Comparer les documents</summary>${match.refs.map(ref).join('')}</details></div>`;
  }
  const choices=id===13?[...identityReviews.keys()].filter(n=>reviewedIdentity(n)&&P[n].child===id):[];
@@ -997,7 +999,8 @@ function roseCount(){
 function treeReview(id){
  if(!pistes||mode)return '';
  const match=reviewedIdentity(id),info=parentReviews.get(id);
- if(match)return `<button class="review-link" data-dossier="parentsrose" data-section="${match.section}">Identité possible · ${e(short(kinName(match.candidate)))} (${yr(kinName(match.candidate).born)}) ${ic('next')}</button>`;
+ if(match)return `<button class="review-link" data-dossier="${match.book||'parentsrose'}" data-section="${match.section}">Identité possible · ${e(short(kinName(match.candidate)))} (${yr(kinName(match.candidate).born)}) ${ic('next')}</button>`;
+ if(!P[id]&&familyTrail.get(id)?.anchor===101)return `<button class="review-link" data-dossier="originesleydinger" data-section="153">Lien avec la mère de Jacob à vérifier ${ic('next')}</button>`;
  if(!P[id]&&[13,26,27].includes(familyTrail.get(id)?.anchor))return `<button class="review-link" data-branch="13">Lien avec Rose à vérifier · Revenir à son arbre ${ic('arrow')}</button>`;
  if(id===6||id===13){
   const count=roseCount();

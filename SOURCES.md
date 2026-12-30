@@ -6904,7 +6904,7 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | FK154 | [AD Moselle • Falck, mariage d’Henri Schlitter et d’Anne Sackstetter, vers la Chandeleur de 1696, n° 114, en bas à gauche · 9 NUM /208ED/GG1, vue 17](https://www.archives57.com/ark:/23948/1146980.1822197/dao/0/17) | 0 |
 | SM18821 | [Standesamt Saarwellingen • Registre B, mariage de Jacob Mohr et Anna Weiß, n° 4 de 1882, p. 1 · époux, naissances et filiations](https://racines.pieper.fr/assets/actes/saarwellingen-1882-4-1.jpg) | 6 |
 | SM18822 | [Standesamt Saarwellingen • Registre B, mariage de Jacob Mohr et Anna Weiß, n° 4 de 1882, p. 2 · témoins, déclaration et certification](https://racines.pieper.fr/assets/actes/saarwellingen-1882-4-2.jpg) | 3 |
-| SM1405 | Bernd Gauer • Die Einwohner von Schwarzenholz vor 1906, M–Z, p. 684, foyer 1405, lecture communiquée le 27 décembre 2026 par Dieter Kerpen | 6 |
+| SM1405 | Bernd Gauer • Die Einwohner von Schwarzenholz vor 1906, M–Z, p. 684, foyer 1405, Jacob Mohr et Anna Catharina Weis, d’après un relevé | 6 |
 | VKA1908 | Völklingen • Orientation du service de l’état civil vers les archives municipales et accusé de réception du 27 décembre 2026, recherche Walter en 1908 | 1 |
 | BIRCG | Centre généalogique de l’Alsace Bossue • Réponse de décembre 2026 au sujet de Veit Bircker ou Burcker et de Bouquenom | 1 |
 | OBIP27 | [Archives diplomatiques • Formulaire de demande, reprise des démarches en janvier 2027](https://demarche.numerique.gouv.fr/commencer/contacter-les-archives-diplomatiques) | 0 |
@@ -7255,6 +7255,15 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | MNG68 | Wadgassen • Registre paroissial des mariages, première inscription de 1668 sous le titre, Marcus Mang et Maria Löw, février, copie photographique de la page, cote et folio à retrouver | 5 |
 | MNG69 | [Diocèse de Trèves • Als Wadgassen noch kein Ort war, la paroisse d’Oberkirch zu Wadgassen avant la Révolution](https://www.bistum-trier.de/news/aktuell/news/artikel/Als-Wadgassen-noch-kein-Ort-war-00001/) | 0 |
 | MNG70 | [Musée de Wadgassen • Mariae Heimsuchung, die Pfarrkirche von Wadgassen in alter Tradition, l’ancienne église Saint-Nicolas au-dessus de l’abbaye](https://museum.academia-wadegotia.de/index.php?id=art-Mariae_Heimsuchung_die_Pfarrkirche_von_Wadgassen_in_alter_Tradition) | 0 |
+| SM1831 | Saarwellingen • Registre des naissances de 1831, acte n° 46 du 16 mai. Elisabeth Mohr à Schwarzenholz, parents, heures et signatures. Lecture probable du nom Wolf | 1 |
+| SM1858 | Saarwellingen • Registre des naissances de 1858, acte n° 52 du 5 juin. Naissance du 3 juin à Schwarzenholz, mère, sage-femme et renvoi marginal au décès n° 64/1937 | 2 |
+| SWMAI | [Commune de Saarwellingen • Chronologie des maires, p. 1, nos 12 à 14. Georg Antoine, Johann Georg Weismüller et Nikolaus Josef Clemens](https://www.saarwellingen.de/fileadmin/user_upload/4_Politik_und_Wirtschaft/Buergermeisterchronik_1795-2024.pdf#page=1) | 1 |
+| RIE2 | [Commune de Riegelsberg • Histoire de la commune, le changement de nom de la mairie de Sellerbach en 1936 et la réunion de trois communes en 1939](https://www.riegelsberg.eu/verwaltung-geschichte/geschichte) | 1 |
+| SWHEB | [Historischer Verein Lebach • Calendrier de 1998, « Frau Anna Simon, Hebamme zu Lebach », vue 8, rapport de 1862 du cercle de Sarrelouis](https://hv-lebach.de/wp-content/uploads/2008/vor02/kalender/HKL_1998.pdf#page=8) | 0 |
+| SWG28270 | [Geneal-Tree • Roland Schober, Elisabeth Mohr, épouse Martin, morte le 14 avril 1855](https://www.geneal-forum.com/tng/getperson.php?personID=I28270&tree=tree91) | 1 |
+| SWG29629 | [Geneal-Tree • Roland Schober, Peter Mohr et Barbara Wolf, les deux dates de janvier 1828 et les filles citées](https://www.geneal-forum.com/tng/getperson.php?personID=I29629&tree=tree91) | 0 |
+| SWG48982 | [Geneal-Tree • Roland Schober, Mathias Blass, 1802–1864, époux de Katharina Moschini](https://www.geneal-forum.com/tng/getperson.php?personID=I48982&tree=tree91) | 0 |
+| SWG28860 | [Geneal-Tree • Roland Schober, Mathias Blass, 1811–1886, époux de Barbara Mayer](https://www.geneal-forum.com/tng/getperson.php?personID=I28860&tree=tree91) | 0 |
 
 ## Pistes annexes
 

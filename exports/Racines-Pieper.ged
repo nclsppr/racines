@@ -2997,11 +2997,12 @@
 1 BIRT
 2 DATE 3 JUN 1858
 2 PLAC Schwarzenholz, Sarre, Allemagne
+2 SOUR @SSM1858@
 2 SOUR @SSM18821@
-2 SOUR @SSM1405@
 1 DEAT
 2 DATE 14 OCT 1937
 2 PLAC Pflugscheid, Sarre, Allemagne
+2 SOUR @SSM1858@
 2 SOUR @SSM1405@
 2 SOUR @SMV3@
 1 PROP
@@ -3022,10 +3023,12 @@
 1 FAMC @F50@
 1 FAMS @F25@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
-1 NOTE Jacob dans le mariage civil n° 4 du 18 janvier 1882. Né le 3 juin 1858 à Schwarzenholz, il y vit et travaille comme mineur. Sa mère Elisabeth Mohr est célibataire. Le registre ne nomme aucun père. Le baptême du Kb 3 aiderait à id
-2 CONC entifier la famille d’Elisabeth. Mineur à Pflugscheid au mariage de sa fille en 1904. Le foyer 1405 de Gauer donne son décès le 14 octobre 1937, à vérifier à Riegelsberg. Le tribunal de Sarrebruck désigne Jakob Mohr, mineur, e
-2 CONC t Anna née Weiß comme propriétaires du 2 Kurzstraße à Pflugscheidt en 1910. L’annuaire de 1927 donne cette même adresse pour Jakob. Un article paru en 1932 annonce les noces d’or du mineur retraité Jakob Mohr et raconte l’ex
-2 CONC pulsion de sa famille de Lorraine en 1919. Le rapprochement est probable, car le lieu, le métier et l’année du mariage concordent. La femme et les enfants ne sont pas nommés dans l’article.
+1 NOTE Le 5 juin 1858 à neuf heures, la sage-femme de Schwarzenholz déclare à Saarwellingen sa naissance survenue le 3 juin. Elle y a assisté. L’acte n° 52 donne 26 ans à sa mère Elisabeth Mohr. Aucun père n’est nommé. Jacob est mi
+2 CONC neur à Schwarzenholz à son mariage du 18 janvier 1882 avec Anna Weiß, puis à Pflugscheid au mariage de sa fille en 1904. Le renvoi en marge de la naissance confirme le 14 octobre 1937 et indique le décès n° 64/1937, vraisemblablem
+2 CONC ent à l’état civil de Riegelsberg. Le lieu de décès, Pflugscheid, vient du foyer 1405 de Gauer. Le tribunal de Sarrebruck désigne Jakob Mohr, mineur, et Anna née Weiß comme propriétaires du 2 Kurzstraße à Pflugscheidt en 1910
+2 CONC . L’annuaire de 1927 donne cette même adresse pour Jakob. Un article paru en 1932 annonce les noces d’or du mineur retraité Jakob Mohr et raconte l’expulsion de sa famille de Lorraine en 1919. Le rapprochement est probable, car l
+2 CONC e lieu, le métier et l’année du mariage concordent. La femme et les enfants ne sont pas nommés dans l’article.
+1 SOUR @SSM1858@
 1 SOUR @SSM18821@
 1 SOUR @SSM18822@
 1 SOUR @SSM1405@
@@ -3060,6 +3063,8 @@
 1 SOUR @SAMW92@
 1 SOUR @SAMW128@
 1 SOUR @SAMW93@
+1 SOUR @SRIE2@
+1 SOUR @SSWMAI@
 0 @I51@ INDI
 1 NAME Anna /WEIS/
 2 GIVN Anna
@@ -4460,14 +4465,26 @@
 2 GIVN Elisabeth
 2 SURN MOHR
 1 SEX F
+1 RESI
+2 DATE 3 JUN 1858
+2 PLAC Schwarzenholz, Sarre, Allemagne
+2 SOUR @SSM1858@
+1 ASSO @I974220@
+2 RELA Identité possible
+2 SOUR @SSM1831@
+2 SOUR @SSM1858@
+2 SOUR @SSM18821@
 1 FAMS @F50@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
-1 NOTE L’acte de mariage n° 4 de 1882 désigne Elisabeth Mohr comme mère de Jacob. Célibataire et sans profession indiquée, elle réside à Schwarzenholz. Aucun père ne figure dans la filiation du marié. La naissance civile du 3 juin 18
-2 CONC 58 et le baptême dans le Kb 3 restent à retrouver. Écarter l’épouse de Nikolaus Martin, une homonyme donnée pour morte en avril 1855, trois ans avant la naissance de Jacob.
+1 NOTE En juin 1858, Elisabeth réside à Schwarzenholz. Sa profession n’est pas précisée. En 1882, le mariage de son fils Jacob la dit célibataire et la situe dans le même village. Aucun des deux actes ne nomme ses parents ni le père d
+2 CONC e Jacob. La fille de Peter Mohr et de Barbara, probablement née Wolf, reste une candidate. Chercher son éventuelle sépulture avant juin 1858 et les parrain et marraine de Jacob. L’épouse de Nikolaus Martin serait morte dès 1855.
+1 SOUR @SSM1858@
 1 SOUR @SSM18821@
+1 SOUR @SSM1831@
 1 SOUR @SSM1405@
 1 SOUR @SKBT382@
 1 SOUR @SEM1855@
+1 SOUR @SSWG28270@
 0 @I102@ INDI
 1 NAME Peter /WEIS/
 2 GIVN Peter
@@ -82667,6 +82684,54 @@
 2 STAT challenged
 1 NOTE Le plus jeune des trois enfants du foyer Remark et Trunzler. Son père meurt moins de deux mois plus tard selon le même relevé.
 1 SOUR @SJTR4@
+0 @I974220@ INDI
+1 NAME Elisabeth /MOHR/
+2 GIVN Elisabeth
+2 SURN MOHR
+1 SEX F
+1 BIRT
+2 DATE 16 MAY 1831
+2 PLAC Schwarzenholz, Sarre, Allemagne
+2 SOUR @SSM1831@
+2 NOTE Naissance à 9 h. Déclaration du père le jour même à 15 h, acte n° 46.
+1 FAMC @F974320@
+1 ASSO @I101@
+2 RELA Identité possible
+2 SOUR @SSM1831@
+2 SOUR @SSM1858@
+2 SOUR @SSM18821@
+1 NOTE Née à neuf heures du matin, déclarée à quinze heures par son père. Elle aurait eu 27 ans et 18 jours à la naissance de Jacob, dont la mère est dite âgée de 26 ans. Identité possible, à vérifier.
+1 SOUR @SSM1831@
+0 @I974221@ INDI
+1 RESN privacy
+1 NAME Peter /MOHR/
+2 GIVN Peter
+2 SURN MOHR
+1 SEX M
+1 RESI
+2 DATE 16 MAY 1831
+2 PLAC Schwarzenholz, Sarre, Allemagne
+2 SOUR @SSM1831@
+1 OCCU Cultivateur
+2 DATE 16 MAY 1831
+2 PLAC Schwarzenholz, Sarre, Allemagne
+2 SOUR @SSM1831@
+1 FAMS @F974320@
+1 NOTE Père et déclarant d’Elisabeth, domicilié à Schwarzenholz. Il signe le 16 mai 1831. Le rapprochement avec le Peter né en 1794 reste à vérifier.
+1 SOUR @SSM1831@
+0 @I974222@ INDI
+1 RESN privacy
+1 NAME Barbara /WOLF/
+2 GIVN Barbara
+2 SURN WOLF
+1 SEX F
+1 RESI
+2 DATE 16 MAY 1831
+2 PLAC Schwarzenholz, Sarre, Allemagne
+2 SOUR @SSM1831@
+1 FAMS @F974320@
+1 NOTE Épouse de Peter Mohr et mère d’Elisabeth. Le registre de 1831 lui donne 25 ans et la domicilie à Schwarzenholz. Lecture probable du patronyme Wolf.
+1 SOUR @SSM1831@
 0 @I940026@ INDI
 1 NAME Thomas /ANDRES/
 2 GIVN Thomas
@@ -93738,6 +93803,14 @@
 1 SOUR @SJTR34@
 1 SOUR @SJTR30@
 1 SOUR @SJTR29@
+0 @F974320@ FAM
+1 HUSB @I974221@
+1 WIFE @I974222@
+1 MARR Y
+2 SOUR @SSM1831@
+2 NOTE Époux lors de la déclaration du 16 mai 1831. Date du mariage inconnue.
+1 CHIL @I974220@
+1 SOUR @SSM1831@
 0 @F940036@ FAM
 1 HUSB @I940036@
 1 WIFE @I197@
@@ -94759,6 +94832,7 @@
 2 PLAC Schwarzenholz, Sarre, Allemagne
 2 SOUR @SSM1405@
 2 NOTE À confirmer au registre paroissial Kb 7 de Saint-Barthélemy.
+1 SOUR @SSM1858@
 1 SOUR @SSM18821@
 1 SOUR @SSM18822@
 1 SOUR @SSM1405@
@@ -94793,6 +94867,8 @@
 1 SOUR @SAMW92@
 1 SOUR @SAMW128@
 1 SOUR @SAMW93@
+1 SOUR @SRIE2@
+1 SOUR @SSWMAI@
 1 SOUR @SSW2@
 1 SOUR @SSW3@
 1 SOUR @SSW4@
@@ -95364,10 +95440,13 @@
 1 NOTE La filiation du marié nomme sa mère célibataire Elisabeth Mohr. Aucun père n’est indiqué.
 1 SOUR @SSM18821@
 1 SOUR @SSM1405@
+1 SOUR @SSM1858@
 1 SOUR @SSM18821@
+1 SOUR @SSM1831@
 1 SOUR @SSM1405@
 1 SOUR @SKBT382@
 1 SOUR @SEM1855@
+1 SOUR @SSWG28270@
 0 @F51@ FAM
 1 HUSB @I102@
 1 WIFE @I103@
@@ -125055,7 +125134,7 @@
 1 TITL Standesamt Saarwellingen • Registre B, mariage de Jacob Mohr et Anna Weiß, n° 4 de 1882, p. 2 · témoins, déclaration et certification
 1 NOTE https://racines.pieper.fr/assets/actes/saarwellingen-1882-4-2.jpg
 0 @SSM1405@ SOUR
-1 TITL Bernd Gauer • Die Einwohner von Schwarzenholz vor 1906, M–Z, p. 684, foyer 1405, lecture communiquée le 27 décembre 2026 par Dieter Kerpen
+1 TITL Bernd Gauer • Die Einwohner von Schwarzenholz vor 1906, M–Z, p. 684, foyer 1405, Jacob Mohr et Anna Catharina Weis, d’après un relevé
 0 @SVKA1908@ SOUR
 1 TITL Völklingen • Orientation du service de l’état civil vers les archives municipales et accusé de réception du 27 décembre 2026, recherche Walter en 1908
 0 @SBIRCG@ SOUR
@@ -126100,4 +126179,29 @@
 0 @SMNG70@ SOUR
 1 TITL Musée de Wadgassen • Mariae Heimsuchung, die Pfarrkirche von Wadgassen in alter Tradition, l’ancienne église Saint-Nicolas au-dessus de l’abbaye
 1 NOTE https://museum.academia-wadegotia.de/index.php?id=art-Mariae_Heimsuchung_die_Pfarrkirche_von_Wadgassen_in_alter_Tradition
+0 @SSM1831@ SOUR
+1 TITL Saarwellingen • Registre des naissances de 1831, acte n° 46 du 16 mai. Elisabeth Mohr à Schwarzenholz, parents, heures et signatures. Lecture probable du nom Wolf
+0 @SSM1858@ SOUR
+1 TITL Saarwellingen • Registre des naissances de 1858, acte n° 52 du 5 juin. Naissance du 3 juin à Schwarzenholz, mère, sage-femme et renvoi marginal au décès n° 64/1937
+0 @SSWMAI@ SOUR
+1 TITL Commune de Saarwellingen • Chronologie des maires, p. 1, nos 12 à 14. Georg Antoine, Johann Georg Weismüller et Nikolaus Josef Clemens
+1 NOTE https://www.saarwellingen.de/fileadmin/user_upload/4_Politik_und_Wirtschaft/Buergermeisterchronik_1795-2024.pdf#page=1
+0 @SRIE2@ SOUR
+1 TITL Commune de Riegelsberg • Histoire de la commune, le changement de nom de la mairie de Sellerbach en 1936 et la réunion de trois communes en 1939
+1 NOTE https://www.riegelsberg.eu/verwaltung-geschichte/geschichte
+0 @SSWHEB@ SOUR
+1 TITL Historischer Verein Lebach • Calendrier de 1998, « Frau Anna Simon, Hebamme zu Lebach », vue 8, rapport de 1862 du cercle de Sarrelouis
+1 NOTE https://hv-lebach.de/wp-content/uploads/2008/vor02/kalender/HKL_1998.pdf#page=8
+0 @SSWG28270@ SOUR
+1 TITL Geneal-Tree • Roland Schober, Elisabeth Mohr, épouse Martin, morte le 14 avril 1855
+1 NOTE https://www.geneal-forum.com/tng/getperson.php?personID=I28270&tree=tree91
+0 @SSWG29629@ SOUR
+1 TITL Geneal-Tree • Roland Schober, Peter Mohr et Barbara Wolf, les deux dates de janvier 1828 et les filles citées
+1 NOTE https://www.geneal-forum.com/tng/getperson.php?personID=I29629&tree=tree91
+0 @SSWG48982@ SOUR
+1 TITL Geneal-Tree • Roland Schober, Mathias Blass, 1802–1864, époux de Katharina Moschini
+1 NOTE https://www.geneal-forum.com/tng/getperson.php?personID=I48982&tree=tree91
+0 @SSWG28860@ SOUR
+1 TITL Geneal-Tree • Roland Schober, Mathias Blass, 1811–1886, époux de Barbara Mayer
+1 NOTE https://www.geneal-forum.com/tng/getperson.php?personID=I28860&tree=tree91
 0 TRLR

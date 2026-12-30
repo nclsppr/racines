@@ -603,6 +603,12 @@ assert.equal(people[51].birth,'13 AUG 1859');
 assert.match(people[51].note,/13 août.*5 août/);
 assert.match(letters[33],/13\. August 1859/);
 assert.equal(people[101].given,'Elisabeth');
+assert(!people[101].birth&&people[101].sources.includes('SM1831'));
+for(const id of [50,101])assert(people[id].sources.includes('SM1858'));
+for(const [slug,refs] of [['livremohr',['SM1858','SM18821','RIE2']],['mohrwolf',['SM1831','SM1858','SM18821','KBT382']]]){
+ const [book,index]=passagesDirects[slug];
+ for(const ref of refs)assert(dossiers[book].sections[index][2].includes(ref));
+}
 assert.equal(people[50].mother,101);
 assert.equal(people[50].father,null);
 for(const id of [50,51,101,102,103])assert(people[id].sources.includes('SM18821'));
