@@ -44654,7 +44654,8 @@
 2 CONC nd. Il mentionne le mariage avec Madeleine Schwartz à Zoufftgen en novembre 1920, n° 6. Les deux époux sont domiciliés à Wallisfurth. Jules meurt à onze heures à l’hôpital Scheibe de Glatz. Dossier de Caen AC 21 P 439 648. Le r
 2 CONC etour du corps à Thionville est annoncé en septembre 1951. La médaille de 1928 est une attribution probable. Le 11 octobre 1940, le Journal officiel publie une pension avec effet au 16 mars 1938 au nom de Jules Joseph Crouvoisier, pr
 2 CONC éposé des douanes. Les deux prénoms et la profession concordent. Vérifier la naissance sur le dossier de pension. La liste du 16 juin 1928 donne pour J.-J. Crouvoisier le recrutement de Sarrebourg et le grade de soldat de réserve da
-2 CONC ns l’artillerie. La section de Thionville annonce la remise de la médaille à un J. Crouvoisier pour le 14 juillet. Les initiales seules ne suffisent pas à établir qu’il s’agit de Jules Joseph.
+2 CONC ns l’artillerie. La section de Thionville annonce la remise de la médaille à un J. Crouvoisier pour le 14 juillet. Les initiales seules ne suffisent pas à établir qu’il s’agit de Jules Joseph. Le réserviste Julius Grouvoisie
+2 CONC r de Donnelay porté prisonnier à Lihons en octobre 1914 pourrait être Jules Joseph. La liste ne donne ni âge ni filiation. Comparer les deux candidats de 1890 et 1894 avant attribution.
 1 SOUR @SGHC40@
 1 SOUR @SGHC40_39@
 1 SOUR @SAPC19@
@@ -44675,6 +44676,10 @@
 1 SOUR @SEVD3@
 1 SOUR @SEVD4@
 1 SOUR @SEVD5@
+1 SOUR @SLIH1@
+1 SOUR @SLIH2@
+1 SOUR @SLIH3@
+1 SOUR @SLIH4@
 0 @I965454@ INDI
 1 NAME Louis /CROUVOISIER/
 2 GIVN Louis
@@ -44772,21 +44777,23 @@
 1 BIRT
 2 DATE 4 MAY 1894
 2 PLAC Donnelay
-2 SOUR @SGHC41@
-2 SOUR @SCF4@
+2 SOUR @SCIN1974@
 2 SOUR @SGHC41_41@
 1 DEAT
 2 DATE 28 JAN 1974
 2 PLAC Saint-Dizier
-2 SOUR @SGHC41@
-2 SOUR @SCF4@
-2 SOUR @SGHC41_41@
+2 SOUR @SCIN1974@
 1 FAMC @F964142@
 2 STAT challenged
-1 NOTE Décès n° 50.
+1 NOTE Décès n° 50. Le prénom Jules et la classe de 1914 justifient le contrôle de la vue 663 à Sarrebourg. Il n’avait que vingt ans lors des combats de Lihons. Un autre Jules de Donnelay avait vingt-quatre ans.
 1 SOUR @SGHC41@
 1 SOUR @SCF4@
 1 SOUR @SGHC41_41@
+1 SOUR @SCIN1974@
+1 SOUR @SLIH1@
+1 SOUR @SLIH2@
+1 SOUR @SLIH3@
+1 SOUR @SLIH5@
 0 @I965460@ INDI
 1 NAME Louis Nicolas /CROUVOISIER/
 2 GIVN Louis Nicolas
@@ -44797,10 +44804,13 @@
 2 PLAC Donnelay
 2 SOUR @SGHC41@
 2 SOUR @SGHC41_42@
+2 SOUR @SLIH8@
 1 FAMC @F964142@
 2 STAT challenged
+1 NOTE L’index de la classe 1921 à Sarrebourg indique un Louis. Vérifier son état civil à la vue 1162.
 1 SOUR @SGHC41@
 1 SOUR @SGHC41_42@
+1 SOUR @SLIH8@
 0 @I965461@ INDI
 1 NAME Marie Louise Joséphine /CROUVOISIER/
 2 GIVN Marie Louise Joséphine
@@ -44809,21 +44819,22 @@
 1 BIRT
 2 DATE 15 MAY 1907
 2 PLAC Donnelay
-2 SOUR @SGHC41@
-2 SOUR @SCF4@
-2 SOUR @SGHC41_43@
+2 SOUR @SEG8@
+2 SOUR @SRHO7@
 1 DEAT
 2 DATE 17 FEB 2008
 2 PLAC Givors
-2 SOUR @SGHC41@
-2 SOUR @SCF4@
-2 SOUR @SGHC41_43@
+2 SOUR @SEG8@
 1 FAMC @F964142@
 2 STAT challenged
-1 NOTE L’arbre indique Marie-Louise. À la même date et dans la même commune, le fichier des décès donne trois prénoms. Elle est morte à cent ans à Givors, acte n° 46.
+1 NOTE L’arbre indique Marie-Louise. À la même date et dans la même commune, le fichier des décès donne trois prénoms. Elle est morte à cent ans à Givors, acte n° 46. Le relevé de naissance de 1907 répond aux prénoms de Louis et d
+2 CONC e Marie et au nom Chamant. Le lieu de décès ne permet pas de dater son arrivée dans le Rhône.
 1 SOUR @SGHC41@
 1 SOUR @SCF4@
 1 SOUR @SGHC41_43@
+1 SOUR @SEG8@
+1 SOUR @SRHO7@
+1 SOUR @SRHO4@
 0 @I965462@ INDI
 1 NAME François /CROUVOISIER/
 2 GIVN François
@@ -44915,10 +44926,12 @@
 2 SOUR @SCIN1977@
 2 SOUR @SJCR12@
 2 SOUR @SJCR13@
+2 SOUR @SLIH6@
 1 FAMC @F964143@
 1 FAMS @F964312@
 1 NOTE L’acte de décès n° 308 le dit fils de François Crouvoisier et de Marie Louise Gissel, époux d’Appoline Deprez et domicilié à Guéblange-lès-Dieuze. Mariage n° 4 dans ce village. Charles François, né en 1897, est son voisi
-2 CONC n de ligne dans le fichier de 1977. Candidat probable pour le tireur Paul Crouvoisier de Guéblange en juillet 1932. Son second prénom manque au classement provisoire.
+2 CONC n de ligne dans le fichier de 1977. Candidat probable pour le tireur Paul Crouvoisier de Guéblange en juillet 1932. Son second prénom manque au classement provisoire. L’index des militaires de Sarrebourg signale un Paul pour la class
+2 CONC e 1919, année correspondant à sa naissance. Vérifier la vue 682 avant de l’identifier.
 1 SOUR @SCIV29P@
 1 SOUR @SCIV29G@
 1 SOUR @SGHC42@
@@ -44927,6 +44940,7 @@
 1 SOUR @SCIN1977@
 1 SOUR @SJCR12@
 1 SOUR @SJCR13@
+1 SOUR @SLIH6@
 0 @I965949@ INDI
 1 NAME Appoline /DEPREZ/
 2 GIVN Appoline
@@ -45394,12 +45408,23 @@
 2 SOUR @SCJC1@
 2 SOUR @SGHC44@
 2 SOUR @SFTD2@
+2 SOUR @SDNE3@
+2 SOUR @SDNE4@
+2 SOUR @SRHO1@
+2 SOUR @SRHO11@
+2 SOUR @SRHO12@
 1 FAMC @F28@
 2 STAT challenged
 1 FAMS @F964147@
+1 NOTE Charles, décédé dans le Rhône en 1977, a bien un père nommé Émile. Le nom de la mère ne concorde pas exactement. Le rattachement de Charles passe par l’identité encore proposée avec Paul François.
 1 SOUR @SCJC1@
 1 SOUR @SGHC44@
 1 SOUR @SFTD2@
+1 SOUR @SDNE3@
+1 SOUR @SDNE4@
+1 SOUR @SRHO1@
+1 SOUR @SRHO11@
+1 SOUR @SRHO12@
 0 @I965476@ INDI
 1 NAME Anne-Marie Adèle /NICLAUS/
 2 GIVN Anne-Marie Adèle
@@ -45410,10 +45435,18 @@
 2 PLAC Donnelay
 2 SOUR @SGHC44@
 2 SOUR @SGHC44_36@
+2 SOUR @SDNE3@
+2 SOUR @SDNE4@
+2 SOUR @SRHO1@
+2 SOUR @SRHO12@
 1 FAMS @F964147@
-1 NOTE Autre graphie du relevé, Niclas.
+1 NOTE Autre graphie du relevé, Niclas. Le décès de Charles fait apparaître Maria Nicolas. La différence de prénoms et de nom reste à expliquer avant de conclure.
 1 SOUR @SGHC44@
 1 SOUR @SGHC44_36@
+1 SOUR @SDNE3@
+1 SOUR @SDNE4@
+1 SOUR @SRHO1@
+1 SOUR @SRHO12@
 0 @I965477@ INDI
 1 NAME Paul François /CROUVOISIER/
 2 GIVN Paul François
@@ -45422,20 +45455,25 @@
 1 BIRT
 2 DATE 20 SEP 1897
 2 PLAC Donnelay
-2 SOUR @SGHC44@
 2 SOUR @SGHC44_37@
 2 SOUR @SDNE3@
-2 SOUR @SDNE4@
-2 SOUR @SCIN1977@
-2 SOUR @SCIN1982@
-2 SOUR @SDNE5@
-2 SOUR @SCIN2022@
-2 SOUR @SDNE6@
 1 FAMC @F964147@
 2 STAT challenged
+1 ASSO @I974780@
+2 RELA Identité possible
+2 SOUR @SCIN1977@
+2 SOUR @SRHO1@
+2 SOUR @SRHO2@
+2 SOUR @SRHO3@
+2 SOUR @SDNE3@
+2 SOUR @SDNE4@
+2 SOUR @SRHO9@
+2 SOUR @SRHO10@
+2 SOUR @SRHO11@
 1 NOTE L’arbre propose un mariage le 10 septembre 1919 à Donnelay avec Anne Claire Romac. Le relevé du mariage répond au prénom Paul. Pourtant, à la même date de naissance et dans le même village, l’Insee donne Charles François. I
-2 CONC l meurt à Saint-Laurent-de-Chamousset en 1977, Anne Claire en 1982 et Claire Mathilde Crouvoisier en 2022. Cette concordance rend probable un seul homme sous deux prénoms. Vérifier les parents et le conjoint dans l’acte de décès n
-2 CONC ° 8 de 1977 avant de retenir cette identité.
+2 CONC l meurt à Saint-Laurent-de-Chamousset en 1977, Anne Claire en 1982 et Claire Mathilde Crouvoisier en 2022. Cette concordance rend probable un seul homme sous deux prénoms. Le décès n° 8 nomme le père Émile mais donne Maria Nicola
+2 CONC s pour la mère. Les trois actes de décès rapprochent le couple et sa fille sous le prénom Charles pour le père. En 1919 le relevé du mariage donne Paul. La naissance de 1897 et ses mentions marginales doivent départager les préno
+2 CONC ms.
 1 SOUR @SGHC44@
 1 SOUR @SGHC44_37@
 1 SOUR @SDNE3@
@@ -45445,6 +45483,13 @@
 1 SOUR @SDNE5@
 1 SOUR @SCIN2022@
 1 SOUR @SDNE6@
+1 SOUR @SRHO1@
+1 SOUR @SRHO2@
+1 SOUR @SRHO3@
+1 SOUR @SRHO9@
+1 SOUR @SRHO10@
+1 SOUR @SRHO11@
+1 SOUR @SRHO12@
 0 @I965478@ INDI
 1 NAME Émile Paul /CROUVOISIER/
 2 GIVN Émile Paul
@@ -74322,7 +74367,8 @@
 2 SOUR @SKLS8@
 1 FAMC @F969432@
 1 FAMS @F969430@
-1 NOTE Carolina au baptême, Caroline dans la table des mariages et Karoline dans l’acte de 1869. Le baptême et le mariage concordent sur sa naissance en 1835 et sur ses parents. Le relevé du mariage donne 1845 à tort.
+1 NOTE Carolina au baptême, Caroline dans la table des mariages et Karoline dans l’acte de 1869. Le baptême et le mariage concordent sur sa naissance en 1835 et sur ses parents. Le relevé du mariage donne 1845 à tort. Le nom de Benedict S
+2 CONC uhm revient au mariage de ses parents et aux baptêmes de Martin, de Valentin et de Carolina.
 1 SOUR @SKLS1@
 1 SOUR @SKLS3@
 1 SOUR @SKLS8@
@@ -74334,6 +74380,8 @@
 1 SOUR @SKLS15@
 1 SOUR @SKLS16@
 1 SOUR @SKLS17@
+1 SOUR @SSHT1@
+1 SOUR @SSHT2@
 0 @I969754@ INDI
 1 NAME Ambros /LEHMANN/
 2 GIVN Ambros
@@ -74372,25 +74420,136 @@
 2 SOUR @SKLS13@
 2 SOUR @SKLS8@
 2 SOUR @SKLS1@
+2 SOUR @SSHT1@
+2 SOUR @SSHT2@
+2 SOUR @SSHT3@
+2 SOUR @SSHT4@
+1 FAMC @F969433@
 1 FAMS @F969432@
-1 NOTE Époux de M. Eva Braig en 1829. Son prénom figure au baptême de Carolina en 1835 et au mariage de sa fille en 1869.
+1 NOTE Époux de M. Eva Braig en 1829. Son prénom figure au baptême de Carolina en 1835 et au mariage de sa fille en 1869. L’acte de mariage le dit fils de Martin Suhm et de Magdalena Schönle. Le registre de 1829 lui donne un fils Martin e
+2 CONC t celui de 1833 un fils Valentin. Les dates de naissance du père et du fils ne doivent pas être confondues.
 1 SOUR @SKLS10@
 1 SOUR @SKLS11@
 1 SOUR @SKLS13@
 1 SOUR @SKLS8@
 1 SOUR @SKLS1@
+1 SOUR @SSHT1@
+1 SOUR @SSHT2@
+1 SOUR @SSHT3@
+1 SOUR @SSHT4@
 0 @I969757@ INDI
 1 NAME Maria Eva /BRAIG/
 2 GIVN Maria Eva
 2 SURN BRAIG
 1 SEX F
+1 FAMC @F969434@
 1 FAMS @F969432@
-1 NOTE La table des mariages de 1829 abrège son premier prénom en M. Le mariage de sa fille Karoline donne les deux prénoms de sa mère.
+1 NOTE La table des mariages de 1829 abrège son premier prénom en M. Le mariage de sa fille Karoline donne les deux prénoms de sa mère. La suite du mariage, en haut de la page 2, nomme son père Joseph Braig, déjà décédé. Le relevé do
+2 CONC nne A. Maria Himppele pour sa mère. Il reste à comparer ce nom au baptême de la mariée.
 1 SOUR @SKLS10@
 1 SOUR @SKLS11@
 1 SOUR @SKLS12@
 1 SOUR @SKLS8@
 1 SOUR @SKLS1@
+1 SOUR @SSHT1@
+1 SOUR @SSHT2@
+1 SOUR @SSHT6@
+1 SOUR @SSHT7@
+0 @I969758@ INDI
+1 NAME Martin /SUHM/
+2 GIVN Martin
+2 SURN SUHM
+1 SEX M
+1 FAMS @F969433@
+1 NOTE Père de Valentin au mariage de 1829. Le nom de son épouse et Oberdorf concordent avec le décès de Magdalena en 1823. À distinguer du petit Martin né en 1829.
+1 SOUR @SKLS10@
+1 SOUR @SSHT3@
+1 SOUR @SSHT4@
+1 SOUR @SSHT5@
+0 @I969759@ INDI
+1 NAME Magdalena /SCHÖNLE/
+2 GIVN Magdalena
+2 SURN SCHÖNLE
+1 SEX F
+1 BIRT
+2 DATE ABT 1758
+2 SOUR @SSHT3@
+2 SOUR @SSHT5@
+1 DEAT
+2 DATE 25 OCT 1823
+2 PLAC Oberdorf, Gengenbach, Bade, Allemagne
+2 SOUR @SSHT3@
+2 SOUR @SBGE23@
+1 FAMS @F969433@
+1 NOTE La table renvoie à la page 38. Le registre lui donne 65 ans et nomme son mari Martin Suhm. L’année de naissance est déduite de l’âge au décès. Il reste à retrouver le baptême.
+1 SOUR @SSHT3@
+1 SOUR @SBGE23@
+1 SOUR @SKLS10@
+1 SOUR @SSHT4@
+1 SOUR @SSHT5@
+0 @I969760@ INDI
+1 NAME Joseph /BRAIG/
+2 GIVN Joseph
+2 SURN BRAIG
+1 SEX M
+1 DEAT
+2 DATE BEF 15 JAN 1829
+2 SOUR @SKLS11@
+1 FAMS @F969434@
+1 NOTE Au mariage de sa fille M. Eva, la mention seligen indique que Joseph est déjà décédé.
+1 SOUR @SKLS11@
+1 SOUR @SKLS10@
+1 SOUR @SSHT6@
+1 SOUR @SSHT7@
+0 @I969761@ INDI
+1 NAME A. Maria /HIMPPELE/
+2 GIVN A. Maria
+2 SURN HIMPPELE
+1 SEX F
+1 FAMS @F969434@
+1 NOTE Mère de M. Eva Braig, citée à la page 2 du registre de 1829. L’index permet de proposer la lecture Himppele, encore à contrôler sur un second acte. On conserve l’initiale du premier prénom.
+1 SOUR @SKLS11@
+1 SOUR @SKLS10@
+1 SOUR @SSHT6@
+1 SOUR @SSHT7@
+0 @I969762@ INDI
+1 NAME Martin /SUHM/
+2 GIVN Martin
+2 SURN SUHM
+1 SEX M
+1 BIRT
+2 DATE 27 SEP 1829
+2 PLAC Oberdorf, Gengenbach, Bade, Allemagne
+2 SOUR @SSHT1@
+1 BAPM
+2 DATE 27 SEP 1829
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SSHT1@
+1 FAMC @F969432@
+1 NOTE Il porte le prénom de son grand-père paternel. Le registre place son baptême à cinq heures du soir le jour de sa naissance.
+1 SOUR @SSHT1@
+1 SOUR @SRHG119@
+1 SOUR @SKLS10@
+1 SOUR @SKLS11@
+0 @I969763@ INDI
+1 NAME Valentin /SUHM/
+2 GIVN Valentin
+2 SURN SUHM
+1 SEX M
+1 BIRT
+2 DATE 10 FEB 1833
+2 PLAC Oberdorf, Gengenbach, Bade, Allemagne
+2 SOUR @SSHT2@
+1 BAPM
+2 DATE 11 FEB 1833
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SSHT2@
+1 FAMC @F969432@
+1 NOTE Il porte le prénom de son père. Le curé distingue sa naissance le 10 février du baptême le 11.
+1 SOUR @SSHT2@
+1 SOUR @SHGA2@
+1 SOUR @SKLS10@
+1 SOUR @SKLS11@
 0 @I965812@ INDI
 1 NAME Pierre /MANCK/
 2 GIVN Pierre
@@ -90987,6 +91146,118 @@
 1 FAMS @F974570@
 1 NOTE 26 ans à la naissance de Louis Gustave. Graphie du patronyme à contrôler dans son mariage.
 1 SOUR @SCHMZ1@
+0 @I974780@ INDI
+1 NAME Charles François /CROUVOISIER/
+2 GIVN Charles François
+2 SURN CROUVOISIER
+1 SEX M
+1 BIRT
+2 DATE 20 SEP 1897
+2 PLAC Donnelay
+2 SOUR @SCIN1977@
+1 DEAT
+2 DATE 1 MAR 1977
+2 PLAC Saint-Laurent-de-Chamousset (Rhône)
+2 SOUR @SCIN1977@
+2 SOUR @SRHO1@
+1 ASSO @I965477@
+2 RELA Identité possible
+2 SOUR @SCIN1977@
+2 SOUR @SRHO1@
+2 SOUR @SRHO2@
+2 SOUR @SRHO3@
+2 SOUR @SDNE3@
+2 SOUR @SDNE4@
+2 SOUR @SRHO9@
+2 SOUR @SRHO10@
+2 SOUR @SRHO11@
+1 FAMS @F974572@
+1 NOTE Le fichier des décès donne Charles François Crouvoisier. Le relevé du n° 8 porte Charles Crouvisier, fils d’Émile Crouvoisier et de Maria Nicolas, époux de Claire Romac. Au décès de son épouse et de sa fille, il est nommé Ch
+2 CONC arles Crouvoisier. Même date de naissance que Paul François de Donnelay. Identité probable, à contrôler sur la naissance et le mariage. Aucun lien démontré avec la décoration de 1933.
+1 SOUR @SCIN1977@
+1 SOUR @SRHO1@
+1 SOUR @SRHO2@
+1 SOUR @SRHO3@
+1 SOUR @SRHO11@
+1 SOUR @SRHO12@
+1 SOUR @SDNE3@
+1 SOUR @SDNE4@
+1 SOUR @SRHO9@
+0 @I974781@ INDI
+1 NAME Anne Claire /ROMAC/
+2 GIVN Anne Claire
+2 SURN ROMAC
+1 SEX F
+1 BIRT
+2 DATE 26 JUL 1895
+2 PLAC Donnelay
+2 SOUR @SCIN1982@
+2 SOUR @SRHO8@
+1 DEAT
+2 DATE 30 JUN 1982
+2 PLAC Saint-Laurent-de-Chamousset (Rhône)
+2 SOUR @SCIN1982@
+2 SOUR @SRHO2@
+1 FAMC @F974571@
+1 FAMS @F974572@
+1 NOTE Veuve de Charles Crouvoisier, fille de Joseph Romac et d’Hortense François, décès n° 17. Claire au décès de son mari, Clara à celui de sa fille. Le relevé de mariage avec Paul en 1919 répond aux noms de ses deux parents. En no
+2 CONC vembre 1940, elle aurait 45 ans. Sa présence dans le train n° 34 reste à établir.
+1 SOUR @SCIN1982@
+1 SOUR @SRHO1@
+1 SOUR @SRHO2@
+1 SOUR @SRHO3@
+1 SOUR @SRHO8@
+1 SOUR @SRHO9@
+1 SOUR @SRHO10@
+1 SOUR @SDNE4@
+1 SOUR @SRHO13@
+0 @I974782@ INDI
+1 NAME Claire Mathilde /CROUVOISIER/
+2 GIVN Claire Mathilde
+2 SURN CROUVOISIER
+1 SEX F
+1 BIRT
+2 DATE 19 APR 1922
+2 PLAC Donnelay
+2 SOUR @SCIN2022@
+2 SOUR @SRHO10@
+1 DEAT
+2 DATE 23 APR 2022
+2 PLAC Saint-Laurent-de-Chamousset (Rhône)
+2 SOUR @SCIN2022@
+2 SOUR @SRHO3@
+2 SOUR @SDNE6@
+2 SOUR @SRHO6@
+1 FAMC @F974572@
+1 NOTE Veuve Poncet, fille de Charles Crouvoisier et de Clara Romac selon le décès n° 21. Le relevé de naissance répond aux filtres Paul et Anne Romac. Elle aurait eu 18 ans en novembre 1940. Le seul nom de Claire Crouvoisier sur une list
+2 CONC e de voyageurs ne permet pas de l’identifier. Elle a vécu quatre jours au-delà de son centième anniversaire.
+1 SOUR @SCIN2022@
+1 SOUR @SDNE6@
+1 SOUR @SRHO3@
+1 SOUR @SRHO6@
+1 SOUR @SDNE5@
+1 SOUR @SRHO10@
+1 SOUR @SRHO13@
+0 @I974783@ INDI
+1 NAME Joseph /ROMAC/
+2 GIVN Joseph
+2 SURN ROMAC
+1 SEX M
+1 FAMS @F974571@
+1 NOTE Père d’Anne Claire selon le décès de sa fille, née à Donnelay en 1895. Le relevé du mariage de 1919 concorde sur son prénom.
+1 SOUR @SRHO2@
+1 SOUR @SRHO8@
+1 SOUR @SRHO9@
+0 @I974784@ INDI
+1 NAME Hortense /FRANÇOIS/
+2 GIVN Hortense
+2 SURN FRANÇOIS
+1 SEX F
+1 FAMS @F974571@
+1 NOTE Mère d’Anne Claire Romac. Son nom et son prénom permettent de retrouver les relevés de naissance et de mariage de sa fille.
+1 SOUR @SRHO2@
+1 SOUR @SRHO8@
+1 SOUR @SRHO9@
 0 @I940026@ INDI
 1 NAME Thomas /ANDRES/
 2 GIVN Thomas
@@ -100525,6 +100796,8 @@
 1 HUSB @I969756@
 1 WIFE @I969757@
 1 CHIL @I969753@
+1 CHIL @I969762@
+1 CHIL @I969763@
 1 MARR
 2 DATE 15 JAN 1829
 2 PLAC Gengenbach, Bade, Allemagne
@@ -100536,6 +100809,20 @@
 1 SOUR @SKLS11@
 1 SOUR @SKLS12@
 1 SOUR @SKLS13@
+0 @F969433@ FAM
+1 HUSB @I969758@
+1 WIFE @I969759@
+1 CHIL @I969756@
+1 SOUR @SKLS10@
+1 SOUR @SSHT3@
+1 SOUR @SSHT4@
+0 @F969434@ FAM
+1 HUSB @I969760@
+1 WIFE @I969761@
+1 CHIL @I969757@
+1 SOUR @SKLS11@
+1 SOUR @SSHT6@
+1 SOUR @SSHT7@
 0 @F964276@ FAM
 1 HUSB @I965815@
 1 WIFE @I965818@
@@ -103328,6 +103615,24 @@
 2 NOTE Époux dans l’acte de naissance de Louis Gustave. Mariage à retrouver.
 1 CHIL @I974730@
 1 SOUR @SCHMZ1@
+0 @F974571@ FAM
+1 HUSB @I974783@
+1 WIFE @I974784@
+1 CHIL @I974781@
+1 SOUR @SRHO2@
+1 SOUR @SRHO8@
+1 SOUR @SRHO9@
+0 @F974572@ FAM
+1 HUSB @I974780@
+1 WIFE @I974781@
+1 MARR Y
+2 SOUR @SRHO1@
+2 SOUR @SRHO2@
+2 NOTE Époux selon les décès de 1977 et 1982. L’attribution du mariage de 1919 à ce couple dépend encore de la vérification des prénoms.
+1 CHIL @I974782@
+1 SOUR @SRHO1@
+1 SOUR @SRHO2@
+1 SOUR @SRHO3@
 0 @F940036@ FAM
 1 HUSB @I940036@
 1 WIFE @I197@
@@ -117376,7 +117681,7 @@
 1 TITL Insee et IGN • Petersbach, commune 67370, coordonnées du centre communal
 1 NOTE https://geo.api.gouv.fr/communes/67370?fields=nom,code,centre
 0 @SEG8@ SOUR
-1 TITL Insee • Fichier des décès de 2008, Juliette Breyer n° 90 et Alfred Georges Walter n° 361
+1 TITL Insee • Fichier des décès de 2008, Juliette Breyer n° 90 et Alfred Georges Walter n° 361 • Marie Louise Joséphine Crouvoisier, Givors n° 46, ligne 85 517
 1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-191225/deces-2008.txt
 0 @SEG9@ SOUR
 1 TITL Insee • Fichier des décès de 1989, Louis Leydinger n° 142
@@ -121042,7 +121347,7 @@
 1 TITL Staatsarchiv Freiburg • L 10 n° 1627, Gengenbach, décès de 1823, p. 33, n° 82 · M. Anna Späth, épouse de Benedikt Wüßler, en haut à droite
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482259-259
 0 @SBGE23@ SOUR
-1 TITL Staatsarchiv Freiburg • L 10 n° 1627, Gengenbach, table des décès de 1823 · Späth M. Anna, renvoi à la page 33
+1 TITL Staatsarchiv Freiburg • L 10 n° 1627, Gengenbach, table des décès de 1823 · Späth M. Anna, renvoi à la page 33 • Schönle Magdalena, p. 38
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482259-269
 0 @SBGE24@ SOUR
 1 TITL Staatsarchiv Freiburg • L 10 n° 1632, Gengenbach, décès de 1858, p. 336, n° 36 · Benedikt Wüßler, veuf d’Anna Maria Späth, en haut à droite
@@ -121141,7 +121446,7 @@
 1 TITL Le Messin, 22 janvier 1925, p. 2 • Publications du 20 janvier, Alphonse Edmond Crouvoisier, gendarme à pied, et Suzanne Marie Adam
 1 NOTE https://kiosque.limedia.fr/ark:/79345/dxc84vhjmsbmmkcb/p2
 0 @SCIN1974@ SOUR
-1 TITL Insee • Fichier des décès de 1974, CROUVOISIER*MARIE HERMINE GERMAINE, Dieuze, n° 8
+1 TITL Insee • Fichier des décès de 1974, CROUVOISIER*MARIE HERMINE GERMAINE, Dieuze, n° 8 • André Jules Crouvoisier, Saint-Dizier n° 50, ligne 195 230
 1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-183125/deces-1974.txt
 0 @SCIN1984@ SOUR
 1 TITL Insee • Fichier des décès de 1984, CROUVOISIER*ALPHONSE EDMOND, Nancy, n° 1074 • Marguerite Mercy, ligne 238 989, née le 6 décembre 1903 à Haraucourt-sur-Seille, Château-Salins n° 35
@@ -121153,7 +121458,7 @@
 1 TITL Insee • Fichier des décès de 1995, CROUVOISIER*EUGENE, Metz, n° 1289
 1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-185755/deces-1995.txt
 0 @SCIN1999@ SOUR
-1 TITL Insee • Fichier des décès de 1999, CROUVOISIER*DENISE ANTOINETTE, Freyming-Merlebach, n° 206
+1 TITL Insee • Fichier des décès de 1999, CROUVOISIER*DENISE ANTOINETTE, Freyming-Merlebach, n° 206 • Léa Crouvoisier, Dieuze, ligne 89 070, décès de 1998
 1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-190038/deces-1999.txt
 0 @SSF3590@ SOUR
 1 TITL Geneanet • rzender, Hans Valentin Karrenbauer
@@ -131163,7 +131468,7 @@
 1 TITL Staatsarchiv Freiburg • L 10 n° 1625, Gengenbach, naissances de 1833, p. 28, n° 88 · Laurentius Späth, de Haigerach, en bas à gauche
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482257-103
 0 @SHGA2@ SOUR
-1 TITL Staatsarchiv Freiburg • L 10 n° 1625, Gengenbach, table de 1833, à droite · Späth Lorenz, renvoi à la page 28
+1 TITL Staatsarchiv Freiburg • L 10 n° 1625, Gengenbach, table de 1833, à droite · Späth Lorenz, renvoi à la page 28 • Suhm Valentin, p. 5
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482257-121
 0 @SHGA3@ SOUR
 1 TITL Staatsarchiv Freiburg • L 10 n° 1625, Gengenbach, naissances de 1835, p. 25, n° 75 · Jakobina Späth, de Haigerach, en bas à droite
@@ -131961,7 +132266,7 @@
 1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1624, fin du baptême de Franz Xaver Walter, 14 décembre 1829, p. 42
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482256-575
 0 @SRHG119@ SOUR
-1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1624, table des naissances de 1829, Franz Xaver Walter
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1624, table des naissances de 1829, Franz Xaver Walter • Suhm Martin, p. 31
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482256-577
 0 @SRHG120@ SOUR
 1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1625, Josef Walter, 9 avril 1839, n° 66 p. 338
@@ -135120,7 +135425,7 @@
 1 TITL Insee • Fichier des décès de 1988, ligne 235 206, Friederic Guillaume Nicolas Pieper, n° 301 • Georges Alfred Merker, ligne 237 820, Strasbourg n° 267
 1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-184849/deces-1988.txt
 0 @SPPI90@ SOUR
-1 TITL Insee • Fichier des décès de 1990, ligne 292 130, Pierre Auguste Pieper, n° 204 • André Pierre Piron, ligne 94 267, Rennes n° 192
+1 TITL Insee • Fichier des décès de 1990, ligne 292 130, Pierre Auguste Pieper, n° 204 • André Pierre Piron, ligne 94 267, Rennes n° 192 • Émile Paul Crouvoisier, Donnelay n° 1, ligne 135 564
 1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-185413/deces-1990.txt
 0 @SPPI97@ SOUR
 1 TITL Insee • Fichier des décès de 1997, ligne 464 088, Pauline Marie Pieper, n° 296
@@ -135129,7 +135434,8 @@
 1 TITL Insee • Fichier des décès de 1999, ligne 8 106, Marie Marguerite Michel, décédée le 1ᵉʳ octobre 1998, n° 34
 1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-190038/deces-1999.txt
 0 @SPPI00@ SOUR
-1 TITL Insee • Décès de 2000, Mallemort, Apolline Léa Crouvoisier n° 4 (ligne 242829), Livier Courteau n° 10 (ligne 263101), ligne 84 912, Adrien Victor Raymond Thomas, décédé le 30 décembre 1999, n° 363
+1 TITL Insee • Décès de 2000, Mallemort, Apolline Léa Crouvoisier n° 4 (ligne 242829), Livier Courteau n° 10 (ligne 263101), ligne 84 912, Adrien Victor Raymond Thomas, décédé le 30 décembre 1999, n° 363 • Yvonne Marguerite Crouvo
+2 CONC isier, Dieuze, ligne 162 587
 1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-190504/deces-2000.txt
 0 @SPPI06@ SOUR
 1 TITL Insee • Fichier des décès de 2006, ligne 79 640, Paula Jeanne Pieper, n° 61
@@ -135235,7 +135541,7 @@
 1 NOTE https://digital.sulb.uni-saarland.de/viewer/!image/1843356074_1911/37/-/
 0 @SCRE02@ SOUR
 1 TITL Insee • Fichier des décès de 2002, ligne 258 633, Jean Marie Crouvoisier, Freyming-Merlebach, n° 146 • Jean Jacques Alexandre Meneghetti, ligne 157 549, Freyming-Merlebach n° 88 et Liliane Brigitte Jeanne Meneghetti, ligne 444 51
-2 CONC 3, Cocheren n° 44
+2 CONC 3, Cocheren n° 44 • Justine Marie Marguerite Bientz, née à Donnelay, décès à Sarrebourg n° 92, ligne 147 590
 1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-190702/deces-2002.txt
 0 @SCIV29P@ SOUR
 1 TITL Vandœuvre-lès-Nancy • Décès de Paul Victor Crouvoisier, 10 mars 1977, n° 308, épouse et parents
@@ -139374,4 +139680,129 @@
 0 @SLYG11@ SOUR
 1 TITL Archives départementales de la Vienne, évacués de Moselle, 22 W, index 1939 et 1940, p. 420. Deux Jeanne Scholl à Joussé, cartons 43 et 49
 1 NOTE https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=420
+0 @SRHO1@ SOUR
+1 TITL Saint-Laurent-de-Chamousset, décès n° 8, 1er mars 1977, Charles. Relevé indirect du registre, variantes du patronyme
+1 NOTE https://github.com/nclsppr/racines/blob/main/archives/Donnelay.md#charles
+0 @SRHO2@ SOUR
+1 TITL Saint-Laurent-de-Chamousset, décès n° 17, 30 juin 1982, Anne Claire Romac. Relevé indirect du registre, parents et époux
+1 NOTE https://github.com/nclsppr/racines/blob/main/archives/Donnelay.md#anne-claire
+0 @SRHO3@ SOUR
+1 TITL Saint-Laurent-de-Chamousset, décès n° 21, 23 avril 2022, Claire Crouvoisier veuve Poncet. Relevé indirect du registre, filiation
+1 NOTE https://github.com/nclsppr/racines/blob/main/archives/Donnelay.md#claire-mathilde
+0 @SRHO4@ SOUR
+1 TITL Les huit naissances à Donnelay dans le relevé des décès. Lignes des fichiers annuels, âges et méthode de comptage
+1 NOTE https://github.com/nclsppr/racines/blob/main/archives/Donnelay.md#huit-naissances
+0 @SRHO5@ SOUR
+1 TITL Insee via MatchID • Recherche Crouvoisier, vérifiée le 31 décembre 2026. 51 résultats dont un patronyme composé exclu. Fichiers 1972 à 2025
+1 NOTE https://deces.matchid.io/deces/api/v1/search?lastName=Crouvoisier&size=100&fuzzy=false
+0 @SRHO6@ SOUR
+1 TITL Le Progrès, 26 avril 2022 • Avis de décès de Claire Poncet née Crouvoisier, 100 ans, Bron, Donnelay et Saint-Laurent-de-Chamousset. Libra Memoria
+1 NOTE https://www.libramemoria.com/defunts/poncet-claire/6f09d29ec1834736a5197460d79ee984
+0 @SRHO7@ SOUR
+1 TITL Filae • Relevé de naissance en Moselle, 1907. Marie Louise Joséphine Crouvoisier avec les filtres Louis et Marie Chamant
+1 NOTE https://www.filae.com/search?ln=Crouvoisier&fn=Marie&ffn=Louis&mln=Chamant&mfn=Marie&sy=1907&ey=1907&yf=5
+0 @SRHO8@ SOUR
+1 TITL Filae • Relevé de naissance en Moselle, 1895. Anne Claire Romac avec les filtres Joseph et Hortense François
+1 NOTE https://www.filae.com/search?ln=Romac&fn=Anne&ffn=Joseph&mln=Francois&mfn=Hortense&sy=1895&ey=1895&yf=5
+0 @SRHO9@ SOUR
+1 TITL Filae • Relevé de mariage en Moselle, 1919. Anne Claire Romac, filtres Joseph, Hortense François et Paul Crouvoisier
+1 NOTE https://www.filae.com/search?ln=Romac&fn=Anne&ffn=Joseph&mln=Francois&mfn=Hortense&pln=Crouvoisier&pfn=Paul&sy=1919&ey=1919&yf=5
+0 @SRHO10@ SOUR
+1 TITL Filae • Relevé de naissance en Moselle, 1922. Claire Mathilde Crouvoisier avec les filtres Paul et Anne Romac
+1 NOTE https://www.filae.com/search?ln=Crouvoisier&fn=Claire&mln=Romac&mfn=Anne&ffn=Paul&sy=1922&ey=1922&yf=5
+0 @SRHO11@ SOUR
+1 TITL Filae • Arbres de particuliers, Charles François Crouvoisier né en 1897. Filtres Émile et Niclas, deux résultats, aucun acte visible
+1 NOTE https://www.filae.com/search?ln=Crouvoisier&fn=Charles&mln=Niclas&ffn=Emile&sy=1897&ey=1897&yf=5
+0 @SRHO12@ SOUR
+1 TITL Filae • Ensemble des résultats sous les filtres Émile et Niclas, 1890 à 1925. Distinguer arbres privés et relevés associatifs
+1 NOTE https://www.filae.com/search?ln=Crouvoisier&ffn=Emile&mln=Niclas&sy=1890&ey=1925&yf=5
+0 @SRHO13@ SOUR
+1 TITL AD Moselle, NUM/3W70/35 • Train n° 34, 18 novembre 1940, Haute-Vienne. Index Geneanet, recherche de Claire Crouvoisier. Image à vérifier
+1 NOTE https://en.geneanet.org/archival-registers/view/2187508/6?individu_filter=54927608
+0 @SRHO14@ SOUR
+1 TITL AD Moselle, NUM/3W70/35 • Même index du train n° 34, entrées successives. Vérifier les lignes sur la liste manuscrite
+1 NOTE https://pt.geneanet.org/registos/view/2187508/6
+0 @SRHO15@ SOUR
+1 TITL IPNS, 1er décembre 2023 • Récit de Roger Lefevre sur l’exode de Ley, recueilli en 1993. Note de la rédaction sur les trois communes d’accueil de Donnelay
+1 NOTE https://www.journal-ipns.org/les-articles/les-articles/1738-lexode-des-lorrains-de-ley-a-peyrat-le-chateau-de-1940-a-1945-raconte-par-lun-deux
+0 @SRHO16@ SOUR
+1 TITL Philippe Wilmouth, thèse de l’université de Lorraine, 2014, vol. 2, vue 3. Statistiques paroissiales, en-têtes et code couleur
+1 NOTE https://docnum.univ-lorraine.fr/public/DDOC_T_2014_0349_WILMOUTH_vol2.pdf#page=3
+0 @SRHO17@ SOUR
+1 TITL Philippe Wilmouth, thèse de l’université de Lorraine, 2014, vol. 2, vue 9. Statistiques paroissiales, ligne Donnelay, district de Vic
+1 NOTE https://docnum.univ-lorraine.fr/public/DDOC_T_2014_0349_WILMOUTH_vol2.pdf#page=9
+0 @SRHO18@ SOUR
+1 TITL Filae • Relevé de naissance de Justine Marie Marguerite Bientz en 1922, filtres Camille et Marie. Pour le contrôle du lieu de départ
+1 NOTE https://www.filae.com/search?ln=Bientz&fn=Justine&ffn=Camille&mfn=Marie&sy=1922&ey=1922&yf=5
+0 @SLIH1@ SOUR
+1 TITL Deutsche Verlustlisten • N° 209, 20 novembre 1914, Preußen n° 81, p. 2752, col. de droite. Lihons, 138ᵉ régiment, 6ᵉ compagnie, 5ᵉ ligne, Julius Grouvoisier
+1 NOTE https://files.genealogy.net/verlustlisten/02752.jpeg
+0 @SLIH2@ SOUR
+1 TITL CompGen, index de la même liste de pertes, entrée 789935, Grouvoisier Julius, Donnelay, Château-Salins
+1 NOTE https://des.genealogy.net/search/show/789935
+0 @SLIH3@ SOUR
+1 TITL Wiesbadener Tagblatt, 19 janvier 1904, n° 29, rubrique de renseignements, vue 16 en haut à droite. Rappel de la durée normale du service, article 59
+1 NOTE https://hlbrm.digitale-sammlungen.hebis.de/download/pdf/3183140.pdf#page=16
+0 @SLIH4@ SOUR
+1 TITL AD Moselle, Sarrebourg, classe 1910, 2 R 315, vue 34. Piste d’index Neogenea, Jules Crouvoisier. Image à contrôler
+1 NOTE https://www.archives57.com/ark:/23948/1231863.1916780/img:FRAD057_2R_315_0034
+0 @SLIH5@ SOUR
+1 TITL AD Moselle, Sarrebourg, classe 1914, 2 R 379, vue 663. Piste d’index Neogenea, Jules Andre Crowvoisier, graphie à vérifier. Image à contrôler
+1 NOTE https://www.archives57.com/ark:/23948/1233163.1916860/img:FRAD057_2R_379_0663
+0 @SLIH6@ SOUR
+1 TITL AD Moselle, Sarrebourg, classe 1919, 2 R 485, vue 682. Piste d’index Neogenea, Paul Crouvoisier. Image à contrôler
+1 NOTE https://www.archives57.com/ark:/23948/1231881.1916998/img:FRAD057_2R_485_0682
+0 @SLIH7@ SOUR
+1 TITL AD Moselle, Sarrebourg, classe 1920, 2 R 505, vue 792. Piste d’index Neogenea, Alphonse Edmond Crouvoisier. Image à contrôler
+1 NOTE https://www.archives57.com/ark:/23948/1231393.1917021/img:FRAD057_2R_505_0792
+0 @SLIH8@ SOUR
+1 TITL AD Moselle, Sarrebourg, classe 1921, 2 R 524, vue 1162. Piste d’index Neogenea, Louis Crouvoisier. Image à contrôler
+1 NOTE https://www.archives57.com/ark:/23948/1231728.1917041/img:FRAD057_2R_524_1162
+0 @SLIH9@ SOUR
+1 TITL CICR • Fiche Paul Crovisier, 1er régiment de la Garde, 12ᵉ compagnie. Classement D 15/01, boîte 758, carte 678, sans lieu de naissance
+1 NOTE https://media.grandeguerre.icrc.org/small-resolution/C/G1/D/15/01/C_G1_D_15_01_0758/C_G1_D_15_01_0758_0678_0.JPG
+0 @SLIH10@ SOUR
+1 TITL CICR • P 31582, liste n° 441 du 3 janvier 1918, Rouen-Croisset, 6ᵉ ligne. Paul Crovisier, captures du 16 au 20 novembre 1917
+1 NOTE https://media.grandeguerre.icrc.org/small-resolution/C/G1/D/02/01/C_G1_D_02_01_0158/C_G1_D_02_01_0158_0184.JPG
+0 @SSHT1@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1624, naissance et baptême de Martin Suhm, 27 septembre 1829, n° 155, p. 31 à droite
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482256-568
+0 @SSHT2@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1625, naissance le 10 et baptême le 11 février 1833 de Valentin Suhm, n° 14, p. 5 en bas à droite
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482257-91
+0 @SSHT3@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1627, décès de Magdalena Schönle, épouse de Martin Suhm, le 25 octobre 1823, n° 95, p. 38 en haut à gauche
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482259-262
+0 @SSHT4@ SOUR
+1 TITL Filae • Gengenbach, registres de Bade, mariage de Valentin Suhm en 1829, filtres Martin Suhm et Magdalena Schönle
+1 NOTE https://www.filae.com/search?ln=Suhm&fn=Valentin&mln=Schönle&ffn=Martin&mfn=Magdalena&sy=1829&ey=1829&yf=0&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach%2C+District+de+Fribourg%2C+Bade-Wurtemberg%2C+All
+2 CONC emagne&pf=1
+0 @SSHT5@ SOUR
+1 TITL Filae • Gengenbach, registres de Bade, décès de Magdalena Schönle en 1823, filtre conjoint Martin Suhm, naissance estimée vers 1758
+1 NOTE https://www.filae.com/search?ln=Schönle&fn=Magdalena&pln=Suhm&pfn=Martin&sy=1823&ey=1823&yf=0&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach%2C+District+de+Fribourg%2C+Bade-Wurtemberg%2C+Allemagne&pf=1
+0 @SSHT6@ SOUR
+1 TITL Filae • Gengenbach, registres de Bade, A. Maria Himppele, mère citée à un mariage, filtre conjoint Joseph Braig
+1 NOTE https://www.filae.com/search?ln=Himppele&fn=Maria&pln=Braig&pfn=Joseph&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach%2C+District+de+Fribourg%2C+Bade-Wurtemberg%2C+Allemagne&pf=1
+0 @SSHT7@ SOUR
+1 TITL Filae • Gengenbach, registres de Bade, mariage de M. Eva Braig en 1829, filtres Joseph et Maria Himppele
+1 NOTE https://www.filae.com/search?ln=Braig&fn=Eva&ffn=Joseph&mln=Himppele&mfn=Maria&sy=1829&ey=1829&yf=0&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach%2C+District+de+Fribourg%2C+Bade-Wurtemberg%2C+Allemagne&
+2 CONC pf=1
+0 @SRHO19@ SOUR
+1 TITL Donnelay, paysage avec croix. Photographie de Havang(nl), 8 juin 2017, Wikimedia Commons, CC0 1.0
+1 NOTE https://commons.wikimedia.org/wiki/File:Donnelay_(Moselle)_paysage_avec_croix.jpg
+0 @SLIH11@ SOUR
+1 TITL CICR • Prisonniers de 1914–1918, P 2130. Liste du 6 février 1915, Paul Provot du 138ᵉ, première ligne, Fontgombault
+1 NOTE https://grandeguerre.icrc.org/fr/List/1341580/897/2130/
+0 @SLIH12@ SOUR
+1 TITL CICR • Prisonniers de 1914–1918, P 3851. Auguste Humbert du 138ᵉ au dépôt de Fontgombault, 31 décembre 1914
+1 NOTE https://grandeguerre.icrc.org/fr/List/1341580/897/3851/
+0 @SLIH13@ SOUR
+1 TITL CICR • Prisonniers de 1914–1918, P 3853. Aimé Husson du 138ᵉ au dépôt de Fontgombault, 31 décembre 1914
+1 NOTE https://grandeguerre.icrc.org/fr/List/1341580/897/3853/
+0 @SLIH14@ SOUR
+1 TITL CICR • Prisonniers de 1914–1918, P 5086. De Fontgombault à Issoudun. Auguste Humbert et Aimé Husson, lignes 8 et 9
+1 NOTE https://grandeguerre.icrc.org/fr/List/1341580/897/5086/
+0 @SLIH15@ SOUR
+1 TITL CICR • Prisonniers de 1914–1918, P 5743. Contre-épreuve. Un autre Paul Provot du 158ᵉ à Bressuire
+1 NOTE https://grandeguerre.icrc.org/fr/List/1341580/897/5743/
 0 TRLR

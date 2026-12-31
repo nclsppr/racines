@@ -23,6 +23,14 @@ const heritagePassage=(key,label)=>{
 };
 
 // Les deux extraits montrent les mêmes sept lignes du recensement de Malden.
+function agesDonnelay(){
+ const rows=[['André',1894,79],['Charles',1897,79],['Paul',1899,77],['Émile',1904,85],['Marie',1907,100],['Léa',1914,84],['Claire',1922,100],['Yvonne',1924,76]];
+ return `<figure class="h-digital h-donnelay">
+  <figcaption>Huit naissances à Donnelay <span>Premier prénom, année de naissance et âge au décès</span></figcaption>
+  <ol>${rows.map(([name,year,age])=>`<li${age===100?' class="centenaire"':''}><span>${name} <small>${year}</small></span><i aria-hidden="true"><b style="width:${age}%"></b></i><strong>${age} ans</strong></li>`).join('')}</ol>
+  <p>Sur ${heritageLink('RHO5','50 décès au nom exact de Crouvoisier')} entre 1972 et 2025, huit personnes sont nées à Donnelay. Les deux seules centenaires du relevé y sont nées. Un nom commun ne suffit pas à prouver une parenté. ${heritageLink('RHO4','Vérifier les huit lignes et le calcul')}.</p>
+ </figure>`;
+}
 function atelierDeFrances(){
  const feuille=(src,key,alt)=>`<a class="h-broadway-feuille" href="${e(S[src].url)}" target="_blank" rel="noopener noreferrer">${img(key,alt,'width="1510" height="570" loading="lazy"')}</a>`;
  return `<figure class="h-digital h-broadway">
@@ -304,7 +312,8 @@ function heritagePage(){
  <h1 id="h-title">La médaille de papier de Willy Pieper</h1>
  <p>En 1931, un apprenti ferblantier de Merlebach remporte le bronze. Quatre jours après le palmarès, le journal prévient qu’aucune médaille ne sera distribuée.</p>
  <div class="h-tools"><button class="btn" data-tour>Lire l’histoire ${ic('down')}</button><button data-heritage-copy>Partager</button><button data-act="print">Imprimer</button><span role="status" id="h-status"></span></div>
- <div role="navigation" class="h-picks h-digital" aria-label="Quarante-cinq histoires à découvrir">
+ <div role="navigation" class="h-picks h-digital" aria-label="Quarante-six histoires à découvrir">
+ <a href="#heritage-donnelay"><span>2022</span>Les deux centenaires de Donnelay · piste côté Liliane ${ic('arrow')}</a>
  <a href="#heritage-westernland"><span>1886</span>Les deux vagues du Westernland · piste côté Lucien ${ic('arrow')}</a>
  <a href="#heritage-maykemper"><span>1926</span>La voiture qui repliait ses ailes · piste côté Yvette ${ic('arrow')}</a>
  <a href="#heritage-gobelets"><span>1784</span>Deux verres gravés, un mariage entre les deux · piste côté Willy ${ic('arrow')}</a>
@@ -942,6 +951,17 @@ function heritagePage(){
  <p class="h-digital">Trois ans plus tard, le même adjoint, Joseph Revol, marie ${heritageLink('LEA40','Apolline Léa')}. Elle donne le même numéro, le 148, et le même métier, boulangère. Le témoin, Léon Genin, est le père de Marie Amélie. C’est aussi le mari de la grande sœur de Léa. Voilà ce que cachaient les trois lettres. ${heritagePassage('leacourteau','Léa était la tante de Marie Amélie')}. Elles étaient nées dans le même village, à 193 jours d’intervalle.</p>
  <p class="h-digital">Le marié s’appelle Livier Courteau. Sur le registre de la mairie, il est maréchal des logis aux armées. Dans ${heritageLink('LIV16','l’inventaire de la Résistance')}, à la cinquième ligne de la page 844, il faut suivre son nom jusqu’à la colonne FFI. On y lit «&nbsp;Homologué&nbsp;». Son dossier pourrait nous dire où il a servi.</p>
  <p class="h-digital">On les retrouve près de soixante ans plus tard en Provence. En février 2000, le fichier des décès porte à Mallemort les noms de ${heritageLink('PPI00','Léa et Livier')}. Elle le 3, lui le 26, vingt-trois jours plus tard.</p>
+ <h3 class="h-digital" id="heritage-donnelay" tabindex="-1">Les deux centenaires de Donnelay</h3>
+ <p class="h-digital">Sur une branche probable de Liliane, Claire Mathilde Crouvoisier a eu cent ans le 19 avril 2022. Elle est morte ${heritageLink('CIN2022','quatre jours plus tard')}. En tête de son ${heritageLink('RHO6','avis de décès dans <i>Le Progrès</i>')}, à côté de deux communes du Rhône, on retrouve le petit village mosellan où elle est née. Donnelay.</p>
+ <figure class="h-digital h-paquebot h-chemin">
+  <a href="${e(S.RHO19.url)}" target="_blank" rel="noopener noreferrer"><img src="${e(images.cheminDonnelay)}" loading="lazy" width="3648" height="2736" alt="À Donnelay, une route se divise sous les arbres."/></a>
+  <figcaption>À Donnelay, le 8 juin 2017. ${heritageLink('RHO19','Photographie de Havang(nl)')}, Wikimedia Commons, CC0.</figcaption>
+ </figure>
+ <p class="h-digital">Quinze ans avant Claire, une autre petite fille du village avait déjà franchi le cap. Même nom de naissance, Crouvoisier. Même département à la fin de sa vie, le Rhône. Marie Louise Joséphine, née le 15 mai 1907, a vécu 278 jours au-delà de ses cent ans. Elle est morte à ${heritageLink('EG8','Givors le 17 février 2008')}.</p>
+ <p class="h-digital">Pour savoir si Marie était la cousine germaine du père de Claire, il faut d’abord résoudre ${heritagePassage('pauloucharles','une énigme de prénom')}. Le père s’appelle Paul dans les relevés de Moselle et Charles dans le Rhône. Ce qui nous met sur sa trace, c’est que sa femme et sa fille s’appellent toutes les deux Claire.</p>
+ ${agesDonnelay()}
+ <p class="h-digital">Voici le détail qui nous a fait revenir aux listes d’expulsés de 1940. Dans ${heritageLink('RHO14','l’index du train n° 34')}, cherchez entre Lucie Farjon et Clément Deplanche. Vous lirez «&nbsp;Crouvoisier Claire&nbsp;». Puis, juste au-dessous, encore «&nbsp;Crouvoisier Claire&nbsp;». La mère et la fille auraient eu 45 et 18 ans. Deux passagères ou une ligne comptée deux fois&nbsp;? ${heritagePassage('train34','Il nous manque les âges sur la liste du 18 novembre')}.</p>
+ <p class="h-digital">${heritagePassage('deuxclaire','Les trois actes de Saint-Laurent-de-Chamousset')} · ${heritagePassage('deuxcentenaires','La parenté à vérifier')}</p>
  <p class="h-digital">Le 14 juillet 1928 se prépare à Thionville. Rendez-vous à ${heritageLink('EVD5','huit heures et quart précises au café Marty')}. Les anciens combattants doivent se ranger derrière le drapeau de la section pour la revue de la garnison. Sur ${heritageLink('EVD4','les sept noms annoncés')}, six doivent recevoir la Médaille des Évadés. Le quatrième, J. Crouvoisier, pourrait bien être ${heritagePassage('evade1928','Jules Joseph, le douanier')}, un cousin possible de Joseph, le garde de Dieuze.</p>
  <p class="h-digital">Quinze ans plus tard, c’est en Silésie que l’on retrouve Jules Joseph. Sur ${heritageLink('GLZ1','son acte de décès')}, le même village revient deux fois. Wallisfurth, le domicile de Jules, puis celui de ${heritagePassage('julesthionville','sa femme Madeleine')}.</p>
  <p class="h-digital">À Juvelize est aussi né un autre ${heritagePassage('maquislasalle','Eugène Crouvoisier')}, en 1911. Sa parenté avec Joseph reste à établir. Pour le retrouver parmi les résistants, cherchez la onzième ligne de la liste du maquis Max et Vivay. À droite de son nom, la période reconnue s’achève le 13 septembre 1944. Remontez la colonne, puis redescendez-la. Sur cette seule page, neuf autres lignes finissent le même jour.</p>

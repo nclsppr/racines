@@ -1066,11 +1066,11 @@ birth_refs[969751]=['WHK70','WHK71']
 # La filiation de Valentin reste conditionnelle. Les trois mariages sont documentés.
 people.extend([
     (969752,969431,False,'Karl','LEHMANN','M',('18 JUL 1845',G),None,'Journalier','KLS1 KLS2 KLS4 SWN16 KLS5 KLS6 KLS7 KLS14 KLS15','Baptisé sous le nom de Carl Müller, fils de Magdalena. La marge donne son nouveau nom, Lehmann. Son mariage indique le 18 juillet 1845 et nomme ses deux parents. Un autre Carl Lehmann est baptisé en mai de la même année.'),
-    (969753,969432,False,'Karoline','SUHM','F',('17 OCT 1835','Oberdorf, Gengenbach, Bade, Allemagne'),None,'','KLS1 KLS3 KLS8 WHK52 KLS9 KLS10 KLS11 KLS14 KLS15 KLS16 KLS17','Carolina au baptême, Caroline dans la table des mariages et Karoline dans l’acte de 1869. Le baptême et le mariage concordent sur sa naissance en 1835 et sur ses parents. Le relevé du mariage donne 1845 à tort.'),
+    (969753,969432,False,'Karoline','SUHM','F',('17 OCT 1835','Oberdorf, Gengenbach, Bade, Allemagne'),None,'','KLS1 KLS3 KLS8 WHK52 KLS9 KLS10 KLS11 KLS14 KLS15 KLS16 KLS17 SHT1 SHT2 KLS11','Carolina au baptême, Caroline dans la table des mariages et Karoline dans l’acte de 1869. Le baptême et le mariage concordent sur sa naissance en 1835 et sur ses parents. Le relevé du mariage donne 1845 à tort. Le nom de Benedict Suhm revient au mariage de ses parents et aux baptêmes de Martin, de Valentin et de Carolina.'),
     (969754,None,False,'Ambros','LEHMANN','M',None,None,'Journalier','KLS6 KLS7 KLS4 KLS1','Il épouse Magdalena Müller le 3 juillet 1848. Son nom apparaît en marge du baptême de Carl, puis dans le mariage de son fils en 1869.'),
     (969755,None,False,'Magdalena','MÜLLER','F',None,None,'','KLS4 KLS6 KLS7 KLS1','En 1845, son fils Carl est inscrit sous son nom à elle. Trois ans plus tard, elle épouse Ambros Lehmann.'),
-    (969756,None,False,'Valentin','SUHM','M',None,None,'Journalier','KLS10 KLS11 KLS13 KLS8 KLS1','Époux de M. Eva Braig en 1829. Son prénom figure au baptême de Carolina en 1835 et au mariage de sa fille en 1869.'),
-    (969757,None,False,'Maria Eva','BRAIG','F',None,None,'','KLS10 KLS11 KLS12 KLS8 KLS1','La table des mariages de 1829 abrège son premier prénom en M. Le mariage de sa fille Karoline donne les deux prénoms de sa mère.')
+    (969756,969433,False,'Valentin','SUHM','M',None,None,'Journalier','KLS10 KLS11 KLS13 KLS8 KLS1 SHT1 SHT2 SHT3 SHT4','Époux de M. Eva Braig en 1829. Son prénom figure au baptême de Carolina en 1835 et au mariage de sa fille en 1869. L’acte de mariage le dit fils de Martin Suhm et de Magdalena Schönle. Le registre de 1829 lui donne un fils Martin et celui de 1833 un fils Valentin. Les dates de naissance du père et du fils ne doivent pas être confondues.'),
+    (969757,969434,False,'Maria Eva','BRAIG','F',None,None,'','KLS10 KLS11 KLS12 KLS8 KLS1 SHT1 SHT2 SHT6 SHT7','La table des mariages de 1829 abrège son premier prénom en M. Le mariage de sa fille Karoline donne les deux prénoms de sa mère. La suite du mariage, en haut de la page 2, nomme son père Joseph Braig, déjà décédé. Le relevé donne A. Maria Himppele pour sa mère. Il reste à comparer ce nom au baptême de la mariée.')
 ])
 unions.extend([
     (969430,969752,969753,'20 MAY 1869',G,'KLS1 KLS2 KLS3'),
@@ -1079,3 +1079,20 @@ unions.extend([
 ])
 birth_refs.update({969752:['KLS4','KLS1'],969753:['KLS8','KLS1']})
 events.update({969752:[('BAPM','18 JUL 1845',G,['KLS4'])],969753:[('BAPM','18 OCT 1835',G,['KLS8'])]})
+
+# Les parents de Valentin Suhm et de M. Eva Braig et deux autres enfants du couple.
+people.extend([
+    (969758,None,False,'Martin','SUHM','M',None,None,'','KLS10 SHT3 SHT4 SHT5','Père de Valentin au mariage de 1829. Le nom de son épouse et Oberdorf concordent avec le décès de Magdalena en 1823. À distinguer du petit Martin né en 1829.'),
+    (969759,None,False,'Magdalena','SCHÖNLE','F',('ABT 1758',''),('25 OCT 1823','Oberdorf, Gengenbach, Bade, Allemagne'),'','SHT3 BGE23 KLS10 SHT4 SHT5','La table renvoie à la page 38. Le registre lui donne 65 ans et nomme son mari Martin Suhm. L’année de naissance est déduite de l’âge au décès. Il reste à retrouver le baptême.'),
+    (969760,None,False,'Joseph','BRAIG','M',None,('BEF 15 JAN 1829',''),'','KLS11 KLS10 SHT6 SHT7','Au mariage de sa fille M. Eva, la mention seligen indique que Joseph est déjà décédé.'),
+    (969761,None,False,'A. Maria','HIMPPELE','F',None,None,'','KLS11 KLS10 SHT6 SHT7','Mère de M. Eva Braig, citée à la page 2 du registre de 1829. L’index permet de proposer la lecture Himppele, encore à contrôler sur un second acte. On conserve l’initiale du premier prénom.'),
+    (969762,969432,False,'Martin','SUHM','M',('27 SEP 1829','Oberdorf, Gengenbach, Bade, Allemagne'),None,'','SHT1 RHG119 KLS10 KLS11','Il porte le prénom de son grand-père paternel. Le registre place son baptême à cinq heures du soir le jour de sa naissance.'),
+    (969763,969432,False,'Valentin','SUHM','M',('10 FEB 1833','Oberdorf, Gengenbach, Bade, Allemagne'),None,'','SHT2 HGA2 KLS10 KLS11','Il porte le prénom de son père. Le curé distingue sa naissance le 10 février du baptême le 11.')
+])
+unions.extend([
+    (969433,969758,969759,None,None,'KLS10 SHT3 SHT4'),
+    (969434,969760,969761,None,None,'KLS11 SHT6 SHT7')
+])
+birth_refs.update({969759:['SHT3','SHT5'],969762:['SHT1'],969763:['SHT2']})
+death_refs.update({969759:['SHT3','BGE23'],969760:['KLS11']})
+events.update({969762:[('BAPM','27 SEP 1829',G,['SHT1'])],969763:[('BAPM','11 FEB 1833',G,['SHT2'])]})

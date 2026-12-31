@@ -2107,3 +2107,16 @@ main :focus:not(:focus-visible){outline:none}
 .h-traversee li:nth-child(2)::before{background:#254941}
 .h-traversee li:nth-child(3)::before{background:#ae792e}
 @media(max-width:620px){.h-paquebot{float:none;width:100%;margin:1.5em auto}}
+
+.h-donnelay{clear:both;margin:1.75em 0;padding:1.2em 0;border-block:1px solid #b5905366;font-variant-numeric:tabular-nums}
+figure.h-donnelay figcaption{font:600 1.15em/1.2 Georgia,serif;color:inherit;text-align:left;margin:0}
+figure.h-donnelay figcaption span,figure.h-donnelay p{display:block;color:var(--muted);font:400 15px/1.5 Barlow,Arial,sans-serif;margin:6px 0 0;text-align:left}
+.h-donnelay ol{font:500 16px/1.3 Barlow,Arial,sans-serif;margin:18px 0;padding:0;list-style:none}
+.h-donnelay ol li{display:grid;grid-template-columns:6.25em 1fr 3.75em;gap:.65em;align-items:center;margin:.45em 0}
+.h-donnelay small{float:right;color:var(--muted);font-size:.875em}
+.h-donnelay i,.h-donnelay b{display:block;height:8px;border-radius:4px;background:#76938930}
+.h-donnelay b{background:#66887e}
+.h-donnelay strong{text-align:right;font-size:1em;font-weight:500;white-space:nowrap}
+.h-donnelay .centenaire b{background:#be8636}
+.h-donnelay .centenaire strong,.h-donnelay .centenaire span{font-weight:700;color:var(--link)}
+@media(max-width:420px){.h-donnelay ol{font-size:14px}.h-donnelay ol li{gap:.4em}}

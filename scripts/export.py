@@ -1460,11 +1460,13 @@ relative_birth_refs[960067]=['CF54']
 relative_death_refs[960067]=['CF54','CF33','BER25','BER26','BER28']
 relative_birth_refs.update({974701:['MEL1','MZ25'],974702:['MZ46','MEL5'],974704:['MEL2'],974705:['MEL2'],974706:['MEL11','MEL14']})
 relative_death_refs.update({974701:['MEL1'],974702:['MEL5','MEL6'],974703:['MEL8'],974704:['MEL8'],974705:['MEL8'],974706:['MEL12']})
+relative_birth_refs.update({965461:['EG8','RHO7'],965459:['CIN1974','GHC41_41'],965477:['GHC44_37','DNE3'],974780:['CIN1977'],974781:['CIN1982','RHO8'],974782:['CIN2022','RHO10']})
+relative_death_refs.update({965461:['EG8'],965459:['CIN1974'],974780:['CIN1977','RHO1'],974781:['CIN1982','RHO2'],974782:['CIN2022','RHO3','DNE6','RHO6']})
 relative_birth_refs[969358]=['BAW4','BAW17']
 for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     refs=sources.split()
-    person(i,g,s,sex,private=(960025<=i<=960038 or i>=960075 and i!=960160 and not 960443<=i<=960456 and not 960460<=i<=960477 and not 960480<=i<=960526 and not 965081<=i<=965595 and not 965609<=i<=965678 and not 965710<=i<=965761 and not 969300<=i<=969689 and not 969700<=i<=969757 and not 965812<=i<=965948 and not 971500<=i<=971683
-            and i not in (974740,974741,960319,967051,967052,974015,974016,974281,974407,974450,974451,974452,974464,974466,974471,974473,974475,974517,974519,974529,974530,974542,974543,974544,974545,974546,974575,974595,974598,974599,974600,974601,974603) and not 970118<=i<=970162 and not birth) and not death)
+    person(i,g,s,sex,private=(960025<=i<=960038 or i>=960075 and i!=960160 and not 960443<=i<=960456 and not 960460<=i<=960477 and not 960480<=i<=960526 and not 965081<=i<=965595 and not 965609<=i<=965678 and not 965710<=i<=965761 and not 969300<=i<=969689 and not 969700<=i<=969763 and not 965812<=i<=965948 and not 971500<=i<=971683
+            and i not in (974783,974784,974740,974741,960319,967051,967052,974015,974016,974281,974407,974450,974451,974452,974464,974466,974471,974473,974475,974517,974519,974529,974530,974542,974543,974544,974545,974546,974575,974595,974598,974599,974600,974601,974603) and not 970118<=i<=970162 and not birth) and not death)
     if i in (974591,974554):
         event('RESI','1937','Francfort-sur-le-Main (Allemagne)',['MYT6','MYT7','MYT8'])
         text_line(2,'NOTE','Dernière résidence indiquée sur les documents de passage en Amérique du Nord.')
@@ -2339,6 +2341,9 @@ for f,dad,mum,when,where,ref in parentes.unions:
     if f in (974460,974472):
         event('MARR',refs=ref.split())
         text_line(2,'NOTE','Épouse dans le recensement de 1936. Date et lieu du mariage à retrouver.' if f==974460 else 'Époux dans l’acte de mariage de leur fille en 1819. Date et lieu de leur mariage à retrouver.')
+    if f==974572:
+        event('MARR',refs=['RHO1','RHO2'])
+        text_line(2,'NOTE','Époux selon les décès de 1977 et 1982. L’attribution du mariage de 1919 à ce couple dépend encore de la vérification des prénoms.')
     if f==974570:
         event('MARR',refs=ref.split())
         text_line(2,'NOTE','Époux dans l’acte de naissance de Louis Gustave. Mariage à retrouver.')
@@ -2729,6 +2734,9 @@ assert '1 MARR Y' in records['@F974398@'] and '1 CHIL @I974574@' in records['@F9
 assert '2 DATE 5 APR 1884' in records['@I974608@'] and '1 CHIL @I974608@' in records['@F974390@']
 assert '2 DATE 11 AUG 1903' in records['@F974530@'] and records['@F974530@'].count('1 MARR')==1
 assert '2 DATE 4 MAR 1878' in records['@I974730@']
+assert '1 MARR Y' in records['@F974572@'] and '1 CHIL @I974782@' in records['@F974572@']
+assert '1 DEAT' not in records['@I965477@'] and '2 DATE 1 MAR 1977' in records['@I974780@']
+assert '2 DATE 26 JUL 1895' in records['@I974781@'] and '2 DATE 19 APR 1922' in records['@I974782@']
 assert '1 CHIL @I974770@' in records['@F974510@'] and '1 CHIL @I974771@' in records['@F974510@']
 assert '2 DATE 15 JUN 1891' in records['@I974609@'] and '1 CHIL @I974609@' in records['@F974391@']
 assert '2 DATE 1 AUG 1902' in records['@I974509@'] and '1 OCCU Brocheuse' in records['@I974509@']

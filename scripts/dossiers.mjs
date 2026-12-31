@@ -186,7 +186,13 @@ const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,eva
     for(const id of ['heritage-coldharbor','heritage-relais'])assert(article.includes('id="'+id+'"')&&article.includes('href="#'+id+'"'));
     for(const photo of ['browner','coldHarbor','coldCamp'])assert(images[photo]&&article.includes(images[photo]));
     assert(article.includes(e(S.PCH7.url))&&article.includes('≈ 7 s')&&article.includes('25 s'));
-    assert.equal((article.match(/<a href="#heritage-/g)||[]).length,45);
+    assert.equal((article.match(/<a href="#heritage-/g)||[]).length,46);
+    assert(article.includes('id="heritage-donnelay"')&&article.includes('href="#heritage-donnelay"'));
+    for(const k of ['RHO4','RHO5','RHO6','RHO14','RHO19','EG8','CIN2022'])assert(article.includes(e(S[k].url)));
+    assert(images.cheminDonnelay&&article.includes(images.cheminDonnelay));
+    assert.equal((agesDonnelay().match(/<li[ >]/g)||[]).length,8);
+    assert.equal((agesDonnelay().match(/class="centenaire"/g)||[]).length,2);
+    assert.equal((Date.UTC(2008,1,17)-Date.UTC(2007,4,15))/86400000,278);
     assert(article.includes('id="heritage-westernland"')&&article.includes('href="#heritage-westernland"'));
     for(const k of ['NYB2','NYB3','NYB6','NYB7','NYB8','NYB10','NYB11','NYB12','MLD27','BFL1','BFL4','BFL6'])assert(article.includes(e(S[k].url)));
     for(const photo of ['paquebot','manifeste1886','valleeLyngdal'])assert(images[photo]&&article.includes(images[photo]));
@@ -533,6 +539,13 @@ for(const [alias,keys] of Object.entries({
   enfantsfalck:['MLD15', 'BFL1', 'BFL2', 'BFL3', 'BFL4', 'BFL5', 'BFL6', 'BFL7', 'BFL8', 'BFL9', 'BFL10', 'BFL11', 'BFL12', 'MLD14', 'MV29', 'MV32', 'NYB2'],
   carlmuller:['VWL8', 'VWL9', 'KLS14', 'KLS15', 'KLS1', 'KLS2', 'SWN16', 'KLS5', 'KLS4', 'KLS6', 'KLS7'],
   carolinasuhm:['KLS17', 'KLS9', 'SWN16', 'KLS1', 'KLS3', 'KLS8', 'WHK52', 'KLS16', 'KLS10', 'KLS11', 'KLS12', 'KLS13'],
+  benedictsuhm:['KLS10', 'KLS11', 'SHT1', 'RHG119', 'SHT2', 'HGA2', 'KLS8', 'KLS14', 'KLS15'],
+  magdalenaschonle:['SHT1', 'SHT3', 'BGE23', 'SHT4', 'SHT5', 'KLS10', 'KLS11', 'SHT6', 'SHT7'],
+  deuxclaire:['RHO1', 'RHO2', 'RHO3', 'RHO6', 'RHO8', 'RHO9', 'RHO10', 'DNE6', 'CIN1982', 'CIN2022', 'CIN1977', 'DNE4', 'DNE5'],
+  train34:['RHO13', 'RHO14', 'RHO15', 'RHO16', 'RHO17', 'RHO18', 'CRE02', 'RHO2', 'RHO3', 'RHO4', 'CIN1982', 'CIN2022'],
+  deuxcentenaires:['RHO4', 'RHO5', 'RHO6', 'RHO7', 'RHO9', 'RHO10', 'RHO19', 'EG8', 'CIN2022', 'DNE6', 'FTD2', 'GHC41', 'GHC41_43', 'GHC44', 'GHC44_37', 'CJC1', 'CF4', 'CIN1974', 'CIN1977', 'CIN1999', 'PPI00', 'PPI90'],
+  lihons:['LIH1', 'LIH2', 'LIH3', 'LIH4', 'LIH5', 'LIH11', 'LIH12', 'LIH13', 'LIH14', 'LIH15', 'GHC40_39', 'GHC41_41', 'CIN1974', 'GLZ1'],
+  paulcrovisier:['LIH9', 'LIH10', 'LIH6', 'LIH7', 'LIH8', 'ICR1', 'ICR2', 'ICR3', 'CIN1977', 'CIV29P', 'GHC44_37'],
   troiswilliam:['MLD18', 'MLD1', 'MLD89', 'MLD92', 'MLD93', 'MLD94', 'MLD95', 'MLD96', 'MLD97', 'MLD98'],
   billprince:['MLD109', 'MLD108', 'MLD98', 'MLD101', 'MLD18', 'MLD92', 'MLD99'],
   plongeurs:['MLD102', 'MLD103', 'MLD104', 'MLD107', 'MLD98', 'MLD110'],
@@ -666,7 +679,7 @@ for(const [alias,ref] of Object.entries({josefwalter:'HAG1',hagenbach:'HAG3',fra
     quatreousix:'AMW68', michaeldohlsbach:'AMW307',
     sepulturesholling:'HEL12', trou1685:'HEL8', andre1684:'HEL8', ottonville1693:'HEL13', enfantseblinger:'HEL1', valmunster1618:'HEL3',
     holling1676:'HEL10', sophie1939:'SRW1', departs1913:'MGB1', entredeuxlettres:'LY66', peter1913:'WSM12', serafineouvriere:'VWL9',
-    feuille1890:'WSM1', carlmuller:'VWL8',carolinasuhm:'KLS17',valentinjanvier:'WSM3', valentinscies:'WSM9', katharinawussler:'WSM14', fanfare1955:'WSM17', cartonnerie1950:'WSM20',
+    deuxclaire:'RHO1',train34:'RHO13',deuxcentenaires:'RHO4',lihons:'LIH1',paulcrovisier:'LIH9',feuille1890:'WSM1', benedictsuhm:'KLS10',magdalenaschonle:'SHT1',carlmuller:'VWL8',carolinasuhm:'KLS17',valentinjanvier:'WSM3', valentinscies:'WSM9', katharinawussler:'WSM14', fanfare1955:'WSM17', cartonnerie1950:'WSM20',
     joseph1861:'JWO15', partageohlsbach:'JWO17', mateus1558:'SAE1', apollonia1601:'VRG23', deuxmattheus:'VRG23', saanen1640:'VRG23',
     saaneverssarre:'SAE2', huitreutler:'VRG23', mereetfille1749:'VRG44', cousines1731:'VRG44', deuxfoisleber:'VRG44', annabarbara1735:'VRG44',
     stiringcharente:'SRW2', rinner1937:'SRW4',

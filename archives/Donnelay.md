@@ -1,0 +1,52 @@
+# Deux Claire, deux prénoms pour le père
+
+[Lire le récit de Donnelay](https://racines.pieper.fr/recits/crouvoisier#deuxclaire) · [Comparer Paul et Charles](https://racines.pieper.fr/recits/crouvoisier#pauloucharles)
+
+## Trois actes dans le Rhône
+
+Les références sont celles des registres des décès de Saint-Laurent-de-Chamousset, commune 69220. Le service d’état civil a contrôlé les trois actes. Nous n’avons pas vu les originaux. Les liens vers les fichiers nationaux permettent de vérifier les noms, lieux, dates et numéros. Ces fichiers ne donnent ni les parents ni les conjoints. Les divergences d’orthographe ci-dessous peuvent donc aussi venir du relevé.
+
+### Charles
+
+**Décès n° 8, 1er mars 1977.** Le relevé du registre donne Charles Crouvisier, fils d’Émile Crouvoisier et de Maria Nicolas, époux de Claire Romac. Le [fichier de 1977](https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-183343/deces-1977.txt), ligne 207 741, le nomme Charles François Crouvoisier et donne sa naissance à Donnelay le 20 septembre 1897. La ligne suivante est celle de Paul Victor Crouvoisier, né le 14 juillet 1899, mort à Vandœuvre-lès-Nancy le 10 mars 1977. Ce Paul Victor est un autre homme.
+
+### Anne Claire
+
+**Décès n° 17, 30 juin 1982.** Anne Claire Romac est veuve de Charles Crouvoisier. Les noms de ses parents, Joseph Romac et Hortense François, concordent avec les recherches sur les relevés de naissance et de mariage. Le [fichier de 1982](https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-184439/deces-1982.txt), ligne 232 205, la donne née à Donnelay le 26 juillet 1895.
+
+### Claire Mathilde
+
+**Décès n° 21, 23 avril 2022.** Claire Crouvoisier, veuve Poncet, est fille de Charles Crouvoisier et de Clara Romac. Le [fichier de 2022](https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20230209-094802/deces-2022.txt), ligne 224 252, donne les prénoms Claire Mathilde et la naissance du 19 avril 1922 à Donnelay. Le [faire-part du 26 avril dans Le Progrès](https://www.libramemoria.com/defunts/poncet-claire/6f09d29ec1834736a5197460d79ee984) permet de recouper le nom d’épouse et l’âge.
+
+### Ce qui reste à prouver
+
+Le [mariage de 1919](https://www.filae.com/search?ln=Romac&fn=Anne&ffn=Joseph&mln=Francois&mfn=Hortense&pln=Crouvoisier&pfn=Paul&sy=1919&ey=1919&yf=5) ressort avec Paul Crouvoisier et les noms des deux parents d’Anne Claire. Le [relevé de naissance de Claire Mathilde](https://www.filae.com/search?ln=Crouvoisier&fn=Claire&mln=Romac&mfn=Anne&ffn=Paul&sy=1922&ey=1922&yf=5) répond également à Paul. Ces filtres servent à repérer des actes. Leur résultat ne constitue pas une transcription intégrale. Une même entrée affichée par plusieurs recherches n’apporte pas plusieurs preuves.
+
+La concordance des deux conjoints, de l’enfant, de la date et du lieu de naissance du père rend très probable une seule identité pour Paul François et Charles François. Mais le relevé lorrain renvoie à Niclas, le décès à Nicolas. Les deux fiches restent distinctes et liées par une hypothèse. Comparer à Donnelay la naissance du 20 septembre 1897, ses mentions marginales, le mariage proposé le 10 septembre 1919 et la naissance du 19 avril 1922. Aucune de ces concordances ne suffit à identifier le médaillé de 1933.
+
+## Huit naissances
+
+[Requête sur le fichier national des décès via MatchID](https://deces.matchid.io/deces/api/v1/search?lastName=Crouvoisier&size=100&fuzzy=false) consultée le 31 décembre 2026. La requête a rendu 51 entrées. Après exclusion d’un nom composé, il reste 50 décès sous le nom exact Crouvoisier, du 31 janvier 1972 au 30 mai 2025. Les 50 couples de dates de naissance et de décès sont distincts. Aucune date ne manque. Les personnes de l’arbre ne sont pas ajoutées à ce décompte.
+
+Huit de ces 50 lignes portent le code **57183** à la naissance. Les numéros ci-dessous commencent à 1, dans les fichiers annuels de l’[Insee](https://www.data.gouv.fr/datasets/fichier-des-personnes-decedees). Le millésime d’un fichier peut différer de l’année du décès.
+
+| Naissance à Donnelay | Commune du décès | Âge révolu | Fichier | Ligne |
+|---|---|---:|---:|---:|
+| 4 mai 1894 | Saint-Dizier | 79 | 1974 | 195 230 |
+| 20 septembre 1897 | Saint-Laurent-de-Chamousset | 79 | 1977 | 207 741 |
+| 14 juillet 1899 | Vandœuvre-lès-Nancy | 77 | 1977 | 207 742 |
+| 4 août 1904 | Donnelay | 85 | 1990 | 135 564 |
+| 15 mai 1907 | Givors | 100 | 2008 | 85 517 |
+| 5 février 1914 | Dieuze | 84 | 1999 | 89 070 |
+| 19 avril 1922 | Saint-Laurent-de-Chamousset | 100 | 2022 | 224 252 |
+| 25 janvier 1924 | Dieuze | 76 | 2000 | 162 587 |
+
+Marie Louise Joséphine a vécu 36 803 jours, dont 278 après ses cent ans. Pour Claire Mathilde, 36 529 jours, dont quatre après ses cent ans. Ce sont les deux seules centenaires de ces 50 lignes. Le fichier ne couvre ni toutes les générations ni les personnes toujours en vie. Un lieu de décès n’établit pas le lieu de résidence. Ces chiffres ne mesurent ni une espérance de vie ni une parenté.
+
+## Deux mentions dans un train
+
+Dans l’[index du train 34](https://en.geneanet.org/archival-registers/view/2187508/6?individu_filter=54927608) du 18 novembre 1940, AD Moselle NUM/3W70/35, les deux mentions Claire Crouvoisier apparaissent entre Lucie Farjon et Clément Deplanche. En comptant à partir de Jean Lavaux, ce sont les entrées 139 et 140 de l’index. Ce repère ne numérote pas les places dans le train. Deux autres couples de mentions consécutives identiques apparaissent déjà avant celles-ci. Impossible de déduire deux personnes de deux entrées.
+
+Un contrôle du village est possible. L’index place Camille, Marie puis Justine Bientz à la suite. Une Justine Marie Marguerite Bientz, née à Donnelay le 20 octobre 1922, est morte à Sarrebourg le 14 mars 2002, n° 92, fichier de 2002 ligne 147 590. Le [relevé de naissance](https://www.filae.com/search?ln=Bientz&fn=Justine&ffn=Camille&mfn=Marie&sy=1922&ey=1922&yf=5) répond aux prénoms de Camille et Marie. C’est un indice du passage d’habitants de Donnelay dans ce convoi.
+
+Le [récit de Roger Lefevre sur le village voisin de Ley](https://www.journal-ipns.org/les-articles/les-articles/1738-lexode-des-lorrains-de-ley-a-peyrat-le-chateau-de-1940-a-1945-raconte-par-lun-deux) comporte une note sur les trois communes d’accueil de Donnelay. L’auteur raconte son propre trajet. La note ne donne pas celui des Claire. Il reste à comparer les âges et les foyers sur la liste originale ou dans les archives d’accueil de Haute-Vienne.

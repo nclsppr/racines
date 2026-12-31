@@ -118,3 +118,4 @@ images.avionPhoto="assets/maykemper-1926.jpg";
 images.paquebot="assets/westernland.jpg";
 images.manifeste1886="assets/westernland-1886.jpg";
 images.valleeLyngdal="assets/lyngdal.jpg";
+images.cheminDonnelay="assets/donnelay-2017.jpg";
