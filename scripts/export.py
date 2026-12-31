@@ -2234,7 +2234,7 @@ for f,dad,mum,when,where,ref in parentes.unions:
         text_line(2,'NOTE','Mariage à confirmer sur le registre. Date donnée par les relevés de Sarre.')
     if when and (968101<=f<=968112 and f!=968107 or f in (968302,968305,968306,968311) or 969421<=f<=969423):
         text_line(2,'NOTE','Mariage à confirmer sur le registre. Date proposée par les arbres en ligne.')
-    if when and 970047<=f<=970065:
+    if when and (f==970011 or 970047<=f<=970065):
         text_line(2,'NOTE','Mariage à confirmer sur le registre. Date proposée d’après l’index de l’état civil belge.')
     if 970047<=f<=970065:
         text_line(1,'NOTE','Parenté proposée d’après les index belges. Contrôler les actes originaux.')
@@ -2845,6 +2845,10 @@ assert not any(item.startswith(('1 WIFE','1 MARR')) for item in records['@F96001
 assert '2 DATE 23 DEC 1873' in records['@F970001@'] and '2 SOUR @SBEX13@' in records['@F970001@']
 assert '2 DATE NOV 1847' in records['@I970001@'] and '1 WIFE @I960019@' in records['@F970001@']
 assert '2 DATE 27 SEP 1851' in records['@I960019@'] and '1 OCCU Ouvrière d’usine' in records['@I960019@']
+assert {'2 DATE 1947','2 SOUR @SBWX1@','2 SOUR @SBWX2@','1 HUSB @I970037@','1 WIFE @I970017@'} <= set(records['@F970011@'])
+assert '1 RESN privacy' in records['@I970045@']
+assert not any(r.startswith('1 FAMS') for r in records['@I970144@'])
+assert {'2 DATE MAR 1950','2 DATE MAR 1951','2 DATE MAR 1952','2 DATE 10 MAR 1874'} <= set(records['@I969304@'])
 for fid,expected in [(970001,4),(970002,10),(970003,3),(970017,5)]:
     assert sum(x.startswith('1 CHIL ') for x in records[f'@F{fid}@'])==expected
 # Les liens locaux prouvés et les rapprochements d’index ne portent pas le même statut.

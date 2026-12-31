@@ -1226,6 +1226,19 @@ main :focus:not(:focus-visible){outline:none}
 .h-lace li{display:grid;grid-template-columns:2ch 1fr auto;align-items:baseline;gap:clamp(10px,2vw,24px);padding:10px 0;border-bottom:1px solid var(--line)}
 .h-lace li span{color:var(--muted);font:500 15px/1.3 Barlow,Arial,sans-serif;font-variant-numeric:tabular-nums}
 .h-lace em{color:var(--muted)}
+.h-mars{margin:1.75em 0;border-block:1px solid var(--line);padding:22px 0 0;break-inside:avoid}
+.h-mars-head{font:500 25px/1.2 var(--read)}
+.h-mars-head span,.h-mars-jours span{display:block;color:var(--link);font:600 14px/1.35 Barlow,Arial,sans-serif;letter-spacing:.04em;margin-bottom:6px}
+.h-mars-jours{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:19px 0 8px;text-align:center;font:500 clamp(15px,2.4vw,20px)/1.2 var(--read)}
+.h-mars-jours div{padding:14px 0;border-block:1px solid var(--line)}
+.h-mars-jours b{display:block;font:500 24px/1.1 var(--read);margin-top:7px;font-variant-numeric:tabular-nums}
+.h-mars-jours div:nth-child(2){background:#184e48;color:#fff;border-color:#184e48}
+.h-mars-jours div:nth-child(2) span{color:#f7d8a6}
+.h-mars-scan{text-align:center;padding:6px 0 16px;font:500 17px/1.35 Barlow,Arial,sans-serif}
+.h-mars details{border-top:1px solid var(--line)}
+.h-mars summary{font:600 17px/1.4 Barlow,Arial,sans-serif;color:var(--link);padding:14px 0;cursor:pointer}
+.heritage .h-mars details p{margin:0 0 16px;font:400 19px/1.4 var(--read)}
+@media(max-width:370px){.h-mars-jours{font-size:13px}.h-mars-jours b{font-size:21px}}
 .h-mesnil{margin:2em 0;border-block:1px solid var(--line);padding:22px 0}
 .h-mesnil-titre{font:500 25px/1.2 var(--read)}
 .h-mesnil-titre span{display:block;color:var(--link);font:600 14px/1.4 Barlow,Arial,sans-serif;letter-spacing:.045em;margin-bottom:7px}

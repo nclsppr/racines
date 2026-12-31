@@ -373,6 +373,15 @@ const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,eva
     for(const k of ['MLD56','MLD57','MLD58','MLD61','MLD62','MLD65','MLD69'])assert(article.includes(e(S[k].url)));
     assert.deepEqual(passagesDirects.semainehoffman,['originesleydinger',220]);
     for(const k of [images.janetFoyer,images.heuresHoffman,images.henryBoutique])assert(article.includes(k)&&semaineHoffman().includes(k));
+    assert.deepEqual(passagesDirects.dixmars,['parentsrose',431]);
+    assert.deepEqual(passagesDirects.julesbeauraing,['beauraing',22]);
+    assert.deepEqual(passagesDirects.deuxpaul,['beauraing',23]);
+    for(const id of ['heritage-beauraing','heritage-serafine']){
+      assert(article.includes('id="'+id+'"')&&article.includes('href="#'+id+'"'));
+    }
+    for(const k of ['VWS13','VWS14','VWS16','VWS17','VWS19','VWS21','VWS23','BJD1','BJD2','BJD3','BJD5'])assert(article.includes(e(S[k].url)));
+    assert(article.includes('sept annonces pour cinq anniversaires')&&article.includes('On ignore encore si c’était bien lui'));
+    assert(dossiers.beauraing.sections[22][1].includes('18 ans')&&dossiers.beauraing.sections[23][1].includes('Si l’acte'));
     assert.deepEqual(passagesDirects.deuxserafine,['parentsrose',429]);
     assert(dossiers.parentsrose.sections[429][1].includes('75 ans et demi'));
     assert(maldenBook[219][1].includes('Le nombre de matchs')&&maldenBook[220][1].includes('37 ans'));
@@ -461,11 +470,13 @@ for(const [alias,keys] of Object.entries({
   pereswussler:['MWU1','MWU2'],deuxannamaria:['MWU3'],dixseptans:['HSF10','WHK68'],onclejakob:['MWU1','BLB37'],
   ecolehatley:['MLD72','MLD73','MLD74','MLD78'],soeursparker:['MLD49','MLD76','MLD72','MLD77','MLD79','MLD80','MLD81'],
   janetbasket:['MLD56','MLD57','MLD58','MLD20'],semainehoffman:['MLD65','MLD66','MLD67','MLD69','MLD20'],deuxjoe:['MLD59','MLD60','MLD61','MLD62','MLD63','MLD64'],
+  dixmars:['VWS12','VWS13','VWS14','VWS15','VWS16','VWS17','VWS18','VWS19','VWS20','VWS21','VWS22','VWS23','VWL8','VWS3'],
+  julesbeauraing:['BJD1','BJD2','BJD3','BJD4','BJD5','BE2','BEX1'],deuxpaul:['BWX1','BWX4','BWX5','BEN21','BEN22'],
   deuxserafine:['VWS2','VWS3','VWS4','VWS5','VWS6','VWS7','VWL8','VWS8','VWS9','VWS10','VWS11'],
   magdalenaruf:['RWM4','RWM5','RWM6'],deuxleidinger:['BEX13','BEX4','GA2','BE1'],
   registredefesche:['BEX13','BEX14','BEX15','BEX16','BEX17','BEX18','BEX19','BEX20','BEX21','BEX22','BEX23'],
   tramwayken:['MLD43','MLD44','MLD45','MLD46','MLD55'],deuxateliers:['MLD19','MLD20','MLD43','MLD47'],ruedejakob:['RUG26','MO1','RUE286','RUE287'],
-  lignequinze:['MLD32','MLD41','MLD42'],frontierescure:['MLD32','MLD1','MLD15'],ethelparker:['MLD11','MLD36'],deuxusines:['MLD23','MLD35'],
+  lignequinze:['MLD32','MLD41','MLD42'],frontierescure:['MLD32','MLD1','MLD15'],ethelparker:['MLD11','MLD36'],deuxusines:['MLD23','MLD35','MLD82','MLD83','MLD84','MLD85','MLD86','MLD87','MLD88'],
   portelance:['SHZMAN','SWG30035'],nocesrollar:['KBT155','KBT405'],dixjoursweis:['SWG8848','SWG19491'],palmareswendel:['EMV39','EMV3'],
   deuxhorlogers:['AVS27','AVS28','AVS29','AVS31','AVS32'],paulinebund:['AVS33','AVS25','AVS24','AVS36','MLE18','ROS57'],
   imprimeriemesnil:['AVP1', 'AVP6', 'AVP5', 'AVE8', 'AVE9'],

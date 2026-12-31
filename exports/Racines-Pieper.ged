@@ -54360,7 +54360,8 @@
 2 STAT challenged
 1 FAMS @F970001@
 1 NOTE Le relevé de Beauraing distingue la graphie Defeche pour son père et Defesche pour lui. Son mariage avec Élisabeth Leidinger est établi par l’acte n° 78 du 23 décembre 1873. À Sarreguemines, en 1873, il signe « Defesche Henr
-2 CONC i » et le registre donne Heinrich Johann Joseph. Il est ouvrier en faïencerie. Le mariage indique le 29 novembre 1847, le relevé belge le 28. Chercher à Beauraing les dates de naissance et de déclaration.
+2 CONC i » et le registre donne Heinrich Johann Joseph. Il est ouvrier en faïencerie. Le mariage indique le 29 novembre 1847, le relevé belge le 28. Chercher à Beauraing les dates de naissance et de déclaration. La table des décès de Bea
+2 CONC uraing donne les trois prénoms en 1926.
 1 SOUR @SBEX5@
 1 SOUR @SBEX6@
 1 SOUR @SBEX7@
@@ -54371,6 +54372,7 @@
 1 SOUR @SBEX13@
 1 SOUR @SBEX14@
 1 SOUR @SBEX15@
+1 SOUR @SBWX6@
 0 @I970003@ INDI
 1 NAME Ernest Léon Henri /DEFESCHE/
 2 GIVN Ernest Léon Henri
@@ -54608,16 +54610,32 @@
 2 PLAC Beauraing, Belgique
 2 SOUR @SBE2@
 2 SOUR @SBEX1@
+2 SOUR @SBJD1@
+2 SOUR @SBJD2@
+2 SOUR @SBJD3@
+2 SOUR @SBJD4@
+2 SOUR @SBJD5@
 1 DEAT
 2 DATE 17 AUG 2002
 2 PLAC Vouziers (Ardennes, France)
 2 SOUR @SBE2@
 2 SOUR @SBEX1@
+2 SOUR @SBJD1@
+2 SOUR @SBJD2@
+2 SOUR @SBJD3@
+2 SOUR @SBJD4@
+2 SOUR @SBJD5@
 1 FAMC @F970002@
 2 STAT challenged
-1 NOTE Le décès n° 107 de Vouziers donne le 9 avril 1914 et le 17 août 2002. Les deux dates concordent avec la fiche familiale de Beauraing.
+1 NOTE Le décès n° 107 de Vouziers donne le 9 avril 1914 et le 17 août 2002. Les deux dates concordent avec la fiche familiale de Beauraing. Un Jules Defesche est cité chez les Degeimbre à Beauraing le soir du 29 novembre 1932. Le fils d
+2 CONC ’Ernest et de Laure a alors 18 ans. Le prénom et le lieu concordent, mais le récit ne précise ni l’âge ni les parents du visiteur. Identification ouverte.
 1 SOUR @SBE2@
 1 SOUR @SBEX1@
+1 SOUR @SBJD1@
+1 SOUR @SBJD2@
+1 SOUR @SBJD3@
+1 SOUR @SBJD4@
+1 SOUR @SBJD5@
 0 @I970014@ INDI
 1 NAME Marius /DEFESCHE/
 2 GIVN Marius
@@ -54687,18 +54705,28 @@
 2 PLAC Beauraing, Belgique
 2 SOUR @SBE2@
 2 SOUR @SBE10@
+2 SOUR @SBWX1@
+2 SOUR @SBWX2@
+2 SOUR @SBWX3@
 1 DEAT
 2 DATE 4 AUG 2006
 2 PLAC Dinant, Belgique
 2 SOUR @SBE2@
 2 SOUR @SBE10@
+2 SOUR @SBWX1@
+2 SOUR @SBWX2@
+2 SOUR @SBWX3@
 1 FAMC @F970002@
 2 STAT challenged
 1 FAMS @F970010@
 1 FAMS @F970011@
-1 NOTE Deux foyers figurent dans la généalogie. Le prénom composé Ernest Joseph Albert Ghislain apparaît sous deux noms. Le lien avec cet enfant reste en attente.
+1 NOTE Deux foyers figurent dans la généalogie. Le prénom composé Ernest Joseph Albert Ghislain apparaît sous deux noms. Le lien avec cet enfant reste en attente. À Beauraing, la table des mariages la nomme en 1943 avec Joseph Jules Ferna
+2 CONC nd Jaspard, puis en 1947 avec Gérard Victor Raymond Joine. Les circonstances de la fin de la première union restent inconnues.
 1 SOUR @SBE2@
 1 SOUR @SBE10@
+1 SOUR @SBWX1@
+1 SOUR @SBWX2@
+1 SOUR @SBWX3@
 0 @I970018@ INDI
 1 NAME Irma Elise Joseph /DELISÉE/
 2 GIVN Irma Elise Joseph
@@ -54838,13 +54866,17 @@
 1 BIRT
 2 DATE ABT 1930
 2 SOUR @SBE5@
+2 SOUR @SBWX7@
 1 DEAT
 2 DATE 20 APR 1931
 2 PLAC Beauraing, Belgique
 2 SOUR @SBE5@
+2 SOUR @SBWX7@
 1 FAMC @F970005@
 2 STAT challenged
+1 NOTE Les trois prénoms figurent dans la table des décès de Beauraing en 1931.
 1 SOUR @SBE5@
+1 SOUR @SBWX7@
 0 @I970026@ INDI
 1 RESN privacy
 1 NAME Renée Juliette Ghislaine /DENEFFE/
@@ -55012,16 +55044,23 @@
 2 PLAC Wiesme, Belgique
 2 SOUR @SBE10@
 2 SOUR @SBE43@
+2 SOUR @SBWX1@
+2 SOUR @SBWX2@
 1 DEAT
 2 DATE 3 FEB 1964
 2 PLAC Fays-les-Veneurs, Belgique
 2 SOUR @SBE10@
 2 SOUR @SBE43@
+2 SOUR @SBWX1@
+2 SOUR @SBWX2@
 1 FAMC @F970045@
 2 STAT challenged
 1 FAMS @F970011@
+1 NOTE Mariage avec Maria Alberte en 1947 selon la table de Beauraing.
 1 SOUR @SBE10@
 1 SOUR @SBE43@
+1 SOUR @SBWX1@
+1 SOUR @SBWX2@
 0 @I970038@ INDI
 1 RESN privacy
 1 NAME Francis Marius Marcel Ghislain /JOINE/
@@ -55091,10 +55130,12 @@
 1 FAMC @F970041@
 2 STAT challenged
 1 FAMS @F970012@
-1 NOTE Le relevé familial donne le 9 mars. L’index de naissance au nom de Godfroid porte le 10, peut-être le jour de la déclaration.
+1 NOTE Le relevé familial donne le 9 mars. L’index de naissance au nom de Godfroid porte le 10, peut-être le jour de la déclaration. La table des mariages de Beauraing donne en 1934 les prénoms du couple, les derniers abrégés.
 1 SOUR @SBE11@
 1 SOUR @SBE39@
 1 SOUR @SBEN21@
+1 SOUR @SBWX1@
+1 SOUR @SBWX4@
 0 @I970044@ INDI
 1 NAME Paul Joseph Ghislain /LAFONTAINE/
 2 GIVN Paul Joseph Ghislain
@@ -55683,10 +55724,12 @@
 1 FAMC @F970037@
 2 STAT challenged
 1 FAMS @F970036@
-1 NOTE Au mariage de son fils, François Joseph est nommé Franz Joseph Defesche, charron à Beauraing. Son consentement et celui de Marie Joseph Nicaise ont été reçus devant notaire.
+1 NOTE Au mariage de son fils, François Joseph est nommé Franz Joseph Defesche, charron à Beauraing. Son consentement et celui de Marie Joseph Nicaise ont été reçus devant notaire. Au mariage de son fils en décembre 1873, on lit 62 ans
+2 CONC . La naissance du 21 mars 1812 donnée par le relevé conduirait à 61 ans révolus.
 1 SOUR @SBE34@
 1 SOUR @SBE35@
 1 SOUR @SBEX13@
+1 SOUR @SBE1@
 0 @I970097@ INDI
 1 NAME Marie Joseph /NICAISE/
 2 GIVN Marie Joseph
@@ -55709,10 +55752,12 @@
 1 FAMC @F970038@
 2 STAT challenged
 1 FAMS @F970036@
-1 NOTE En 1873, au mariage de son fils Henri, Marie Joseph Nicaise est dite domiciliée à Beauraing avec François Joseph. Les deux parents y ont fait enregistrer leur consentement le 20 novembre.
+1 NOTE En 1873, au mariage de son fils Henri, Marie Joseph Nicaise est dite domiciliée à Beauraing avec François Joseph. Les deux parents y ont fait enregistrer leur consentement le 20 novembre. Au mariage de son fils en décembre 1873, on l
+2 CONC it 58 ans. La naissance du 3 septembre 1821 donnée par le relevé conduirait à 52 ans révolus. Vérifier le registre de Beauraing et le consentement notarié.
 1 SOUR @SBE34@
 1 SOUR @SBE36@
 1 SOUR @SBEX13@
+1 SOUR @SBE1@
 0 @I970098@ INDI
 1 NAME Jacques Joseph /DEFECHE/
 2 GIVN Jacques Joseph
@@ -56297,10 +56342,14 @@
 2 DATE 1908
 2 PLAC Beauraing, Belgique
 2 SOUR @SBEN22@
+2 SOUR @SBWX4@
+2 SOUR @SBWX5@
 1 FAMC @F970041@
 2 STAT challenged
-1 NOTE Naissance dans l’index du 2 mai 1908.
+1 NOTE Naissance dans l’index du 2 mai 1908. Les mêmes prénoms, le dernier abrégé, reparaissent au mariage d’un Paul Godefroid avec Éliane Marguerite Pierard en 1934. Vérifier la filiation sur l’acte avant de rattacher cette union.
 1 SOUR @SBEN22@
+1 SOUR @SBWX4@
+1 SOUR @SBWX5@
 0 @I970145@ INDI
 1 NAME Emilia Julienne /DELISÉE/
 2 GIVN Emilia Julienne
@@ -65473,6 +65522,11 @@
 2 SOUR @SVWL8@
 2 SOUR @SVWL6@
 2 SOUR @SVWS3@
+2 SOUR @SVWS13@
+2 SOUR @SVWS16@
+2 SOUR @SVWS19@
+2 SOUR @SVWS21@
+2 SOUR @SVWS23@
 1 OCCU Ouvrière à la fabrique de cigares de Gengenbach
 2 SOUR @SVWL8@
 2 SOUR @SVWL9@
@@ -65494,6 +65548,32 @@
 2 SOUR @SVWS9@
 2 SOUR @SVWS10@
 2 SOUR @SVWS11@
+2 SOUR @SVWS12@
+2 SOUR @SVWS13@
+2 SOUR @SVWS14@
+2 SOUR @SVWS15@
+2 SOUR @SVWS16@
+2 SOUR @SVWS17@
+2 SOUR @SVWS18@
+2 SOUR @SVWS19@
+2 SOUR @SVWS20@
+2 SOUR @SVWS21@
+2 SOUR @SVWS22@
+2 SOUR @SVWS23@
+1 RESI
+2 DATE MAR 1950
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SVWS12@
+2 SOUR @SVWS20@
+1 RESI
+2 DATE MAR 1951
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SVWS15@
+1 RESI
+2 DATE MAR 1952
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SVWS18@
+2 SOUR @SVWS22@
 1 RESI
 2 DATE MAR 1954
 2 PLAC Gengenbach, Bade, Allemagne
@@ -65509,7 +65589,8 @@
 1 NOTE Serafine dans le journal qui annonce ses 80 ans, Seraphina dans le relevé de baptême. En 1954, elle habite Brückenhäuser 28 à Gengenbach. Le 13 mars, elle fait publier ses remerciements pour les vœux et les cadeaux reçus. Le journ
 2 CONC al annonce ses 81 ans le 10 mars 1955. Mariée à Valentin Lehmann, elle a un fils marié dans la ville. La filiation repose sur les filtres des deux index. Elle entre à treize ans à la fabrique de cigares de Gengenbach. Son portrait d
 2 CONC ’anniversaire précise qu’elle y a travaillé pendant des décennies. À distinguer de Serafine Walter née Walter. Cette dernière apparaît dans les décès de mars 1954 de Berghaupten à 75 ans et demi, puis dans les offices du mo
-2 CONC is suivant. La date du 20 septembre 1878, déduite du journal de 1953, concerne son homonyme de Heiligenreute.
+2 CONC is suivant. La date du 20 septembre 1878, déduite du journal de 1953, concerne son homonyme de Heiligenreute. Dans les originaux de 1950, 1951 et 1952, elle fête 76, 77 puis 78 ans le 10 mars. Le texte automatique du Kinzig-Bote se tro
+2 CONC mpe sur l’âge en 1950 et sur le jour en 1951. Les annonces de deux journaux peuvent provenir d’une même liste.
 1 SOUR @SVWL8@
 1 SOUR @SVWL9@
 1 SOUR @SVWL2@
@@ -65530,6 +65611,18 @@
 1 SOUR @SVWS9@
 1 SOUR @SVWS10@
 1 SOUR @SVWS11@
+1 SOUR @SVWS12@
+1 SOUR @SVWS13@
+1 SOUR @SVWS14@
+1 SOUR @SVWS15@
+1 SOUR @SVWS16@
+1 SOUR @SVWS17@
+1 SOUR @SVWS18@
+1 SOUR @SVWS19@
+1 SOUR @SVWS20@
+1 SOUR @SVWS21@
+1 SOUR @SVWS22@
+1 SOUR @SVWS23@
 0 @I969305@ INDI
 1 NAME Louise /WALTER/
 2 GIVN Louise
@@ -65670,9 +65763,12 @@
 2 SOUR @SWSM8@
 2 SOUR @SWSM9@
 2 SOUR @SWSM10@
+2 SOUR @SVWS24@
+2 SOUR @SVWS25@
 1 FAMS @F969333@
 1 NOTE Le portrait publié pour les 80 ans de Serafine donne le 8 octobre 1899 pour date de leur mariage et cite un fils à Gengenbach. Les rubriques d’anniversaires situent la naissance du Valentin Lehmann des Brückenhäuser le 7 janvier 18
-2 CONC 77. Le quartier est celui de Serafine. Il manque le nom de son épouse dans les annonces pour retenir cette date.
+2 CONC 77. Le quartier est celui de Serafine. Il manque le nom de son épouse dans les annonces pour retenir cette date. Le baptême indexé en 1877 et le mariage de 1899 avec Seraphine Walter ressortent tous deux avec Karl comme prénom du pè
+2 CONC re et Suhm comme nom de la mère. Les filtres ne donnent pas la date complète ni la transcription des actes.
 1 SOUR @SVWL8@
 1 SOUR @SVWL9@
 1 SOUR @SVWL4@
@@ -65684,6 +65780,8 @@
 1 SOUR @SWSM8@
 1 SOUR @SWSM9@
 1 SOUR @SWSM10@
+1 SOUR @SVWS24@
+1 SOUR @SVWS25@
 0 @I969346@ INDI
 1 NAME Johann Paul /VOLLMER/
 2 GIVN Johann Paul
@@ -88793,10 +88891,17 @@
 2 SOUR @SMLD35@
 2 SOUR @SMLD36@
 2 SOUR @SMLD39@
+2 SOUR @SMLD82@
+2 SOUR @SMLD83@
+2 SOUR @SMLD84@
+2 SOUR @SMLD85@
+2 SOUR @SMLD86@
+2 SOUR @SMLD87@
+2 SOUR @SMLD88@
 1 FAMC @F974333@
 1 FAMS @F974378@
 1 NOTE La nécrologie de Sherbrooke le présente comme directeur d’une fabrique de tuyaux d’incendie à Coaticook. Novembre 1880 en Alsace-Lorraine selon le journal. Son emploi et ses liens familiaux sont documentés, la date d’installati
-2 CONC on à Coaticook reste à établir.
+2 CONC on à Coaticook reste à établir. Dans les annuaires textiles, la maison de Malden renvoie à Montréal en 1913 et 1914, puis à Coaticook en 1915. Ces notices décrivent la fabrique sans nommer son directeur local.
 1 SOUR @SMLD6@
 1 SOUR @SMLD10@
 1 SOUR @SMLD11@
@@ -88805,6 +88910,13 @@
 1 SOUR @SMLD35@
 1 SOUR @SMLD36@
 1 SOUR @SMLD39@
+1 SOUR @SMLD82@
+1 SOUR @SMLD83@
+1 SOUR @SMLD84@
+1 SOUR @SMLD85@
+1 SOUR @SMLD86@
+1 SOUR @SMLD87@
+1 SOUR @SMLD88@
 0 @I974266@ INDI
 1 RESN privacy
 1 NAME Jacob /BRUHMULLER/
@@ -95289,7 +95401,11 @@
 2 DATE 12 DEC 1925
 2 PLAC Beauraing, Belgique
 2 SOUR @SBE5@
+2 SOUR @SBWX1@
+2 SOUR @SBWX8@
 1 SOUR @SBE5@
+1 SOUR @SBWX1@
+1 SOUR @SBWX8@
 0 @F970006@ FAM
 1 HUSB @I970011@
 1 WIFE @I970027@
@@ -95308,7 +95424,11 @@
 2 DATE 13 SEP 1930
 2 PLAC Beauraing, Belgique
 2 SOUR @SBE7@
+2 SOUR @SBWX1@
+2 SOUR @SBWX9@
 1 SOUR @SBE7@
+1 SOUR @SBWX1@
+1 SOUR @SBWX9@
 0 @F970008@ FAM
 1 HUSB @I970014@
 1 WIFE @I970032@
@@ -95326,7 +95446,11 @@
 2 DATE 6 DEC 1943
 2 PLAC Beauraing, Belgique
 2 SOUR @SBE10@
+2 SOUR @SBWX1@
+2 SOUR @SBWX3@
 1 SOUR @SBE10@
+1 SOUR @SBWX1@
+1 SOUR @SBWX3@
 0 @F970011@ FAM
 1 HUSB @I970037@
 1 WIFE @I970017@
@@ -95335,7 +95459,16 @@
 1 CHIL @I970040@
 1 CHIL @I970041@
 1 CHIL @I970042@
+1 MARR
+2 DATE 1947
+2 PLAC Beauraing, Belgique
+2 SOUR @SBE10@
+2 SOUR @SBWX1@
+2 SOUR @SBWX2@
+2 NOTE Mariage à confirmer sur le registre. Date proposée d’après l’index de l’état civil belge.
 1 SOUR @SBE10@
+1 SOUR @SBWX1@
+1 SOUR @SBWX2@
 0 @F970012@ FAM
 1 HUSB @I970019@
 1 WIFE @I970043@
@@ -95343,7 +95476,11 @@
 2 DATE 8 AUG 1934
 2 PLAC Beauraing, Belgique
 2 SOUR @SBE11@
+2 SOUR @SBWX1@
+2 SOUR @SBWX4@
 1 SOUR @SBE11@
+1 SOUR @SBWX1@
+1 SOUR @SBWX4@
 0 @F970013@ FAM
 1 HUSB @I970044@
 1 WIFE @I970020@
@@ -95351,7 +95488,11 @@
 2 DATE 9 SEP 1939
 2 PLAC Beauraing, Belgique
 2 SOUR @SBE12@
+2 SOUR @SBWX1@
+2 SOUR @SBWX10@
 1 SOUR @SBE12@
+1 SOUR @SBWX1@
+1 SOUR @SBWX10@
 0 @F970014@ FAM
 1 HUSB @I970021@
 1 WIFE @I970045@
@@ -136189,4 +136330,113 @@
 0 @SAVP14@ SOUR
 1 TITL Gwladys Longeard • Les femmes de l’Imprimerie nationale, Actes du 131ᵉ Congrès national des sociétés historiques et scientifiques, 2010, p. 95-106. Le travail des brocheuses, pour le contexte du métier
 1 NOTE https://www.persee.fr/doc/acths_1764-7355_2010_act_131_4_1746?pageId=T8_97
+0 @SVWS12@ SOUR
+1 TITL Der Kinzig-Bote • 7 mars 1950, n° 27, vue 4, col. 1, en bas, Geburtstage, Serafine Lehmann aux Brückenhäuser
+1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pageview/9193555
+0 @SVWS13@ SOUR
+1 TITL Badische Landesbibliothek • Der Kinzig-Bote, 7 mars 1950, n° 27, vue 4, détail de la chronique de Gengenbach, Serafine Lehmann a 76 ans le 10 mars
+1 NOTE https://digital.blb-karlsruhe.de/i3f/v20/9193555/530,4154,1192,322/full/0/default.jpg
+0 @SVWS14@ SOUR
+1 TITL Badische Landesbibliothek • Der Kinzig-Bote, 7 mars 1950, n° 27, vue 4, transcription automatique de la rubrique Geburtstage, 75 au lieu de 76
+1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pagetext/9193555
+0 @SVWS15@ SOUR
+1 TITL Der Kinzig-Bote • 6 mars 1951, n° 27, vue 4, col. 1, en haut, Geburtstage, Seraphine Lehmann aux Brückenhäuser
+1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pageview/9194836
+0 @SVWS16@ SOUR
+1 TITL Badische Landesbibliothek • Der Kinzig-Bote, 6 mars 1951, n° 27, vue 4, détail de la chronique de Gengenbach, Seraphine Lehmann a 77 ans le 10 mars
+1 NOTE https://digital.blb-karlsruhe.de/i3f/v20/9194836/546,632,1178,447/full/0/default.jpg
+0 @SVWS17@ SOUR
+1 TITL Badische Landesbibliothek • Der Kinzig-Bote, 6 mars 1951, n° 27, vue 4, transcription automatique de la rubrique Geburtstage, 19 au lieu du 10
+1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pagetext/9194836
+0 @SVWS18@ SOUR
+1 TITL Der Kinzig-Bote • 11 mars 1952, n° 30, vue 4, col. 1, sous le tableau électoral, Geburtstage, Serafine Lehmann aux Brückenhäuser
+1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pageview/9196243
+0 @SVWS19@ SOUR
+1 TITL Badische Landesbibliothek • Der Kinzig-Bote, 11 mars 1952, n° 30, vue 4, détail de la chronique de Gengenbach, Serafine Lehmann a 78 ans le 10 mars
+1 NOTE https://digital.blb-karlsruhe.de/i3f/v20/9196243/488,1451,1160,485/full/0/default.jpg
+0 @SVWS20@ SOUR
+1 TITL Offenburger Tageblatt • 7 mars 1950, n° 28, p. 7, col. 1, Aus Gengenbachs Familienchronik, Serafine Lehmann aux Brückenhäuser
+1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pageview/6364329
+0 @SVWS21@ SOUR
+1 TITL Badische Landesbibliothek • Offenburger Tageblatt, 7 mars 1950, n° 28, p. 7, détail de la chronique de Gengenbach, Serafine Lehmann a 76 ans le 10 mars
+1 NOTE https://digital.blb-karlsruhe.de/i3f/v20/6364329/428,1188,847,338/full/0/default.jpg
+0 @SVWS22@ SOUR
+1 TITL Offenburger Tageblatt • 11 mars 1952, n° 40, vue 7, col. 2, Aus Gengenbachs Familienchronik, Serafine Lehmann aux Brückenhäuser
+1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pageview/6402154
+0 @SVWS23@ SOUR
+1 TITL Badische Landesbibliothek • Offenburger Tageblatt, 11 mars 1952, n° 40, vue 7, détail de la chronique de Gengenbach, Serafine Lehmann a 78 ans le 10 mars
+1 NOTE https://digital.blb-karlsruhe.de/i3f/v20/6402154/1280,2553,862,471/full/0/default.jpg
+0 @SBWX1@ SOUR
+1 TITL Wallonia • Beauraing, table des mariages, sept entrées du patronyme Defesche entre 1925 et 1947, Maria Alberte aux lignes 5 et 7
+1 NOTE https://www.wallonia-asbl.be/actes/tab_mari.php/Beauraing+%5BNamur%5D/DEFESCHE
+0 @SBWX2@ SOUR
+1 TITL Wallonia • Beauraing, table des mariages, ligne 4, Gérard Victor Raymond Joine et Maria Alberte Defesche, 1947
+1 NOTE https://www.wallonia-asbl.be/actes/tab_mari.php/Beauraing+%5BNamur%5D/JOINE
+0 @SBWX3@ SOUR
+1 TITL Wallonia • Beauraing, table des mariages, ligne 1, Joseph Jules Fernand Jaspard et Maria Alberte Defesche, 1943
+1 NOTE https://www.wallonia-asbl.be/actes/tab_mari.php/Beauraing+%5BNamur%5D/JASPARD
+0 @SBWX4@ SOUR
+1 TITL Wallonia • Beauraing, table des mariages, lignes 2 et 3, Paul Godefroid et Madeleine Godefroid en 1934
+1 NOTE https://www.wallonia-asbl.be/actes/tab_mari.php/Beauraing+%5BNamur%5D/GODEFROID
+0 @SBWX5@ SOUR
+1 TITL Wallonia • Beauraing, table des mariages, ligne 3, Paul Henri Eugène Godefroid et Éliane Marguerite Pierard, 1934
+1 NOTE https://www.wallonia-asbl.be/actes/tab_mari.php/Beauraing+%5BNamur%5D/PIERARD
+0 @SBWX6@ SOUR
+1 TITL Wallonia • Beauraing, table des décès, lignes 2 et 3, Henri Jean Joseph en 1926, Joseph en 1930
+1 NOTE https://www.wallonia-asbl.be/actes/tab_deces.php/Beauraing+%5BNamur%5D/DEFESCHE
+0 @SBWX7@ SOUR
+1 TITL Wallonia • Beauraing, table des décès, René Halin Gilles Deneffe, 1931
+1 NOTE https://www.wallonia-asbl.be/actes/tab_deces.php/Beauraing+%5BNamur%5D/DENEFFE
+0 @SBWX8@ SOUR
+1 TITL Wallonia • Beauraing, table des mariages, ligne 1, Albert Louis Gilles Deneffe et Hélène Defesche, 1925
+1 NOTE https://www.wallonia-asbl.be/actes/tab_mari.php/Beauraing+%5BNamur%5D/DENEFFE
+0 @SBWX9@ SOUR
+1 TITL Wallonia • Beauraing, table des mariages, ligne 1, Joseph Auguste Marteau et Justine Defesche, 1930
+1 NOTE https://www.wallonia-asbl.be/actes/tab_mari.php/Beauraing+%5BNamur%5D/MARTEAU
+0 @SBWX10@ SOUR
+1 TITL Wallonia • Beauraing, table des mariages, ligne 1, Paul Jh Gh Lafontaine et Andrée Defesche, 1939
+1 NOTE https://www.wallonia-asbl.be/actes/tab_mari.php/Beauraing+%5BNamur%5D/LAFONTAINE
+0 @SBJD1@ SOUR
+1 TITL Sanctuaire de Beauraing • Récit des apparitions, mardi 29 novembre 1932, les cinq enfants et le retour à la maison
+1 NOTE https://sanctuairedebeauraing.be/recit-des-apparitions/
+0 @SBJD2@ SOUR
+1 TITL Promaria • Sœur Albert-Marie, De jongeren in de verschijningen van Beauraing, passage « De eerste avond verteld door Gilberte », la remarque de Jules Defesche et la réaction d’Andrée
+1 NOTE https://www.promaria.nl/de-jongeren-in-de-verschijningen-van-beauraing/
+0 @SBJD3@ SOUR
+1 TITL Journeys of Faith • Our Lady of the Golden Heart, Beauraing, Belgium, retour des enfants, Raymond Gobert et Jules Defesche à table
+1 NOTE https://journeysoffaith.com/blogs/news/our-lady-of-the-golden-heart-beauraing-belgium
+0 @SBJD4@ SOUR
+1 TITL Archives de l’évêché de Namur • Inventaire L, vicariat judiciaire, p. 1 et 2, commission de 1933 à 1951 (L. 1–5) et fonds Louis Wilmet (L. 42–43), piste de recherche
+1 NOTE https://diocesedenamur.be/wp-content/uploads/2026/02/L.-2-fev-2026.pdf
+0 @SBJD5@ SOUR
+1 TITL Généalogie Demoulin et Mormont • Index D, entrées Defeche et Defesche, renvoi à la famille d’Ernest pour Jules né en 1914
+1 NOTE http://www.deulin.be/gen/idx440.htm
+0 @SVWS24@ SOUR
+1 TITL Filae • Gengenbach, Valentin Lehmann, baptême de 1877, filtres sur le prénom Karl du père et le nom Suhm de la mère
+1 NOTE https://www.filae.com/search?ln=Lehmann&fn=Valentin&ffn=Karl&sy=1877&ey=1877&yf=0&mln=Suhm&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach%2C+District+de+Fribourg%2C+Bade-Wurtemberg%2C+Allemagne&pf=1
+0 @SVWS25@ SOUR
+1 TITL Filae • Gengenbach, Valentin Lehmann, mariage avec Seraphine Walter en 1899, filtres sur le prénom Karl du père et le nom Suhm de la mère
+1 NOTE https://www.filae.com/search?ln=Lehmann&fn=Valentin&ffn=Karl&pln=Walter&pfn=Seraphine&sy=1899&ey=1899&yf=0&mln=Suhm&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach%2C+District+de+Fribourg%2C+Bade-Wurtembe
+2 CONC rg%2C+Allemagne&pf=1
+0 @SMLD82@ SOUR
+1 TITL Official American Textile Directory • Boston, édition 1913, p. 159, Malden, col. 2, maison Niedner, succursale à Montréal
+1 NOTE https://archive.org/download/officialamerican1913bost/page/159.jpg
+0 @SMLD83@ SOUR
+1 TITL Official American Textile Directory • Boston, édition 1914, p. 162, Malden, col. 2, 10–20 James Street, renvoi à Montréal
+1 NOTE https://archive.org/download/officialamerican1914bost/page/162.jpg
+0 @SMLD84@ SOUR
+1 TITL Official American Textile Directory • Boston, édition 1914, p. 378, Montréal, col. 2 en bas, Niedner, 22 métiers à tisser
+1 NOTE https://archive.org/download/officialamerican1914bost/page/378.jpg
+0 @SMLD85@ SOUR
+1 TITL Official American Textile Directory • Boston, édition 1915, p. 162, Malden, col. 2, 10–20 James Street, renvoi à Coaticook
+1 NOTE https://archive.org/download/officialamerican1915bost/page/162.jpg
+0 @SMLD86@ SOUR
+1 TITL Official American Textile Directory • Boston, édition 1915, p. 378, Coaticook, col. 1, Niedner, 28 métiers pour les tuyaux d’incendie en lin
+1 NOTE https://archive.org/download/officialamerican1915bost/page/378.jpg
+0 @SMLD87@ SOUR
+1 TITL Official American Textile Directory • Boston, édition 1916, p. 386, Coaticook, col. 1, Niedner, 28 métiers à tisser
+1 NOTE https://archive.org/download/officialamerican1916bost/page/386.jpg
+0 @SMLD88@ SOUR
+1 TITL Official American Textile Directory • Boston, édition 1917, p. 395, Coaticook, col. 1, Niedner, 34 métiers à tisser
+1 NOTE https://archive.org/download/officialamerican1917bost/page/395.jpg
 0 TRLR

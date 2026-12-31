@@ -200,12 +200,12 @@ function comingBlock(){
 }
 // For readers who come back, newest first: a day, a title, one line, then the story, the person or the page it opens. Add each publication at the top and keep six.
 const news=[
+ ['31 décembre 2026','Les trois anniversaires de Gengenbach','Sur la piste de Rose Walter, un chiffre change l’âge de Serafine, un autre déplace son anniversaire de neuf jours. Les deux journaux sont ouverts à la bonne page.','dixmars'],
+ ['31 décembre 2026','Était-ce notre Jules à la table des Degeimbre ?','À Beauraing, deux récits du soir du 29 novembre 1932 nomment un Jules Defesche. Celui de la famille avait dix-huit ans. Un homonyme reste possible.','julesbeauraing'],
  ['31 décembre 2026','Héloïse et le témoin de la ligne 100','Une signature sur l’acte de naissance de Cécile nous ramène au recensement de 1891. Le témoin figure probablement juste sous le nom de la mère. Tous deux travaillent dans l’imprimerie.','imprimeriemesnil'],
  ['31 décembre 2026','Les quatre-vingts diamants de Hatice','À Constantinople, une princesse confie quatre-vingts diamants au neveu du peintre Joseph Melling. Elle veut les faire coudre sur un étui à peigne. Une piste du côté de Willy.','hatice'],
  ['31 décembre 2026','Le futur peintre de la ligne 917','En 1906, le nom du patron d’Émile, jeune clerc d’huissier, mène chez les Driesbach. Leur fils Jean a quatre mois. Une piste du côté de Liliane.','clercemile'],
  ['31 décembre 2026','Le père d’Élisabeth est à la page suivante','Sur une branche probable de Lucien, la table des mariages envoie au mauvais couple. Au n° 78, une ouvrière de vingt-deux ans signe juste au-dessus de son père.','deuxleidinger'],
- ['31 décembre 2026','Les quatre prénoms de la mariée','Sur une branche possible d’Yvette, cherchez la signature de la mariée à côté de celle de Charles. L’officier a écrit Paula. Quel prénom a-t-elle choisi pour signer ?','paulinebund'],
- ['31 décembre 2026','Deux Marguerite, une signature','Sur une piste de la famille de Willy, la mère déclare ne pas savoir signer. Juste en dessous, sa fille écrit son prénom. Voici la page du mariage, en 1889 à Paris.','nocehector'],
 
 
 ];
