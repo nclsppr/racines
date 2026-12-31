@@ -1426,6 +1426,8 @@ relative_birth_refs[974573]=['AVE13','AVM1','AVF30']
 relative_birth_refs[974574]=relative_death_refs[974574]=['AVM1']
 relative_birth_refs.update({974730:['AVM4','AVT1','AVT2'],974731:['AVM4','AVT1','AVT2'],974732:['AVT1'],974733:['AVT2']})
 relative_death_refs.update({974732:['AVT4'],974733:['AVT2','AVT5']})
+relative_birth_refs.update({974750:['MLD1'],974751:['MLD1','MLD93'],974752:['MLD98']})
+relative_death_refs[974752]=['MLD98','MLD99','MLD101']
 relative_birth_refs.update({974710:['AVC11','AVC15'],974711:['AVC8'],974712:['AVC1'],974714:['AVC19'],974715:['AVC21']})
 relative_death_refs.update({974502:['AVC2'],974560:['AVC4','AVC5','AVC2'],974710:['AVC11','AVC14','AVC15'],974713:['AVC1'],974714:['AVC19','AVC6','AVC1']})
 relative_birth_refs[974608]=['AVP9','AVP10']
@@ -1609,8 +1611,14 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
         text_line(2,'NOTE','Holy Cross. Le certificat donne le 23 novembre, le journal annonce les obsèques le jeudi 24. Vérifier le registre du cimetière.')
         event('RESI','NOV 1938',parentes.MALDEN_MA,['MLD30'])
         text_line(2,'ADDR','198 Broadway')
+    if i in (974267,974263,974750,974751):
+        event('RESI','5 JAN 1920',parentes.MALDEN_MA,['MLD1','MLD89'])
+    if i==974267:occupation('Repasseuse dans un atelier de cravates',['MLD1','MLD90'],'5 JAN 1920',parentes.MALDEN_MA)
     if i==974263:
+        occupation('Vendeur',['MLD1','MLD90','MLD91'],'5 JAN 1920',parentes.MALDEN_MA)
         occupation('Conducteur de tramway',['MLD15'],'22 APR 1910',parentes.MALDEN_MA)
+        event('RESI','10 APR 1940','Boston, Massachusetts, États-Unis',['MLD111','MLD18'])
+        occupation('Concierge de pension',['MLD111','MLD112'],'10 APR 1940','Boston, Massachusetts, États-Unis')
         occupation('Vendeur de combustible',['MLD18'])
         event('EVEN',location='Camp Hancock, États-Unis',refs=['MLD18'])
         text_line(2,'TYPE','Service militaire')
@@ -1741,6 +1749,19 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
         event('EVEN','17 SEP 1918','Provins (Seine-et-Marne)',['AVC11','AVC15'])
         text_line(2,'TYPE','Mort pour la France')
         text_line(2,'NOTE','Brigadier au 6ᵉ régiment de dragons. Hôpital complémentaire n° 3. Classe 1911, n° 542 au recrutement de Dreux.')
+    elif i==974750:occupation(job,['MLD1','MLD90','MLD91'],'5 JAN 1920',parentes.MALDEN_MA)
+    elif i==974752:
+        occupation(job,['MLD98','MLD99','MLD108'])
+        event('EVEN','1958','Wright-Patterson, Ohio, États-Unis',['MLD102','MLD103','MLD107','MLD98'])
+        text_line(2,'TYPE','Essais préalables au programme Mercury')
+        text_line(2,'NOTE','Premier groupe de quatre plongeurs selon Norm Olson. Le rapport de 1959 confirme le nombre total de douze sans donner les noms.')
+        event('EVEN','1962','États-Unis',['MLD100','MLD99','MLD101'])
+        text_line(2,'TYPE','Membre de la SEAL Team Two dès sa création')
+        event('EVEN','JUN 1967','Little Creek, Virginie, États-Unis',['MLD108','MLD109'])
+        text_line(2,'TYPE','Retour avec Prince')
+        text_line(2,'NOTE','Bill joue avec son berger allemand sur la photographie publiée par DogMan, page 7.')
+        event('EVEN',refs=['MLD98','MLD99'])
+        text_line(2,'TYPE','Deux Purple Hearts')
     elif i==974715:occupation(job,['AVC21'],'25 JUL 1903','Le Mesnil-sur-l’Estrée (Eure)')
     elif i==974711:occupation(job,['AVC8'],'1906','Saint-Rémy-sur-Avre (Eure-et-Loir)')
     elif i==974511:occupation(job,['AVS15'],'29 JUL 1893','Sarreguemines (Moselle)')

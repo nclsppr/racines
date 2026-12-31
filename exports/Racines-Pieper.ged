@@ -89106,10 +89106,31 @@
 2 DATE 1891
 2 PLAC Michigan, États-Unis
 2 SOUR @SMLD14@
+1 RESI
+2 DATE 5 JAN 1920
+2 PLAC Malden, Massachusetts, États-Unis
+2 SOUR @SMLD1@
+2 SOUR @SMLD89@
+1 OCCU Vendeur
+2 DATE 5 JAN 1920
+2 PLAC Malden, Massachusetts, États-Unis
+2 SOUR @SMLD1@
+2 SOUR @SMLD90@
+2 SOUR @SMLD91@
 1 OCCU Conducteur de tramway
 2 DATE 22 APR 1910
 2 PLAC Malden, Massachusetts, États-Unis
 2 SOUR @SMLD15@
+1 RESI
+2 DATE 10 APR 1940
+2 PLAC Boston, Massachusetts, États-Unis
+2 SOUR @SMLD111@
+2 SOUR @SMLD18@
+1 OCCU Concierge de pension
+2 DATE 10 APR 1940
+2 PLAC Boston, Massachusetts, États-Unis
+2 SOUR @SMLD111@
+2 SOUR @SMLD112@
 1 OCCU Vendeur de combustible
 2 SOUR @SMLD18@
 1 EVEN
@@ -89122,13 +89143,22 @@
 2 PLAC Boston, Massachusetts, États-Unis
 2 SOUR @SMLD18@
 1 FAMC @F974333@
+1 FAMS @F974550@
 1 NOTE Le journal du 8 avril 1941 le dit né à Au Sable et mort la veille à Boston. Ancien soldat du 3ᵉ régiment provisoire à Camp Hancock, il a été conducteur de tramway puis vendeur de combustible. Au verso du certificat de Julius e
-2 CONC n 1938, William N. est désigné comme son frère, au 198 Broadway à Malden.
+2 CONC n 1938, William N. est désigné comme son frère, au 198 Broadway à Malden. En 1920, entre Anna et Frances, le vendeur de la ligne 22 a 28 ans. Son avis de décès distingue son fils William N. Jr et un petit-fils William N. III. Au 7
+2 CONC 2 Commonwealth Avenue, William se déclare concierge de pension en avril 1940. L’adresse de Boston et la naissance au Michigan concordent avec le journal de 1941. L’âge diffère d’environ un an.
 1 SOUR @SMLD14@
 1 SOUR @SMLD15@
 1 SOUR @SMLD17@
 1 SOUR @SMLD18@
 1 SOUR @SMLD30@
+1 SOUR @SMLD1@
+1 SOUR @SMLD89@
+1 SOUR @SMLD90@
+1 SOUR @SMLD91@
+1 SOUR @SMLD111@
+1 SOUR @SMLD112@
+1 SOUR @SMLD113@
 0 @I974264@ INDI
 1 NAME August Joseph /BRUHMULLER/
 2 GIVN August Joseph
@@ -89228,12 +89258,26 @@
 2 GIVN Josephine
 2 SURN BRUHMULLER
 1 SEX F
+1 RESI
+2 DATE 5 JAN 1920
+2 PLAC Malden, Massachusetts, États-Unis
+2 SOUR @SMLD1@
+2 SOUR @SMLD89@
+1 OCCU Repasseuse dans un atelier de cravates
+2 DATE 5 JAN 1920
+2 PLAC Malden, Massachusetts, États-Unis
+2 SOUR @SMLD1@
+2 SOUR @SMLD90@
 1 FAMC @F974333@
-1 NOTE Écolière en 1900, repasseuse en 1920. Le journal de 1938 la nomme Josephine Masters.
+1 NOTE Écolière en 1900, repasseuse en 1920. Le journal de 1938 la nomme Josephine Masters. À la ligne 20, Josephine repasse des cravates. Trois lignes plus bas, Frances est contremaîtresse dans la même branche. Le recenseur ne nomme aucun
+2 CONC e entreprise.
 1 SOUR @SMLD14@
 1 SOUR @SMLD15@
 1 SOUR @SMLD1@
 1 SOUR @SMLD17@
+1 SOUR @SMLD89@
+1 SOUR @SMLD90@
+1 SOUR @SMLD91@
 0 @I974268@ INDI
 1 RESN privacy
 1 NAME Mary /BRUHMULLER/
@@ -90018,6 +90062,125 @@
 1 SOUR @SAVC22@
 1 SOUR @SAVC4@
 1 SOUR @SAVC5@
+0 @I974750@ INDI
+1 NAME Frances
+2 GIVN Frances
+1 SEX F
+1 BIRT
+2 DATE ABT 1891
+2 PLAC Massachusetts, États-Unis
+2 SOUR @SMLD1@
+1 RESI
+2 DATE 5 JAN 1920
+2 PLAC Malden, Massachusetts, États-Unis
+2 SOUR @SMLD1@
+2 SOUR @SMLD89@
+1 OCCU Contremaîtresse dans un atelier de cravates
+2 DATE 5 JAN 1920
+2 PLAC Malden, Massachusetts, États-Unis
+2 SOUR @SMLD1@
+2 SOUR @SMLD90@
+2 SOUR @SMLD91@
+1 FAMS @F974550@
+1 NOTE Belle-fille de Catherine, 28 ans en janvier 1920. Entre les deux William, la même main a écrit Frances à la ligne 23 et Fore-lady dans la colonne du métier. Un arbre propose Frances G. Whall. Retrouver la naissance de William en 191
+2 CONC 4 pour vérifier son nom.
+1 SOUR @SMLD1@
+1 SOUR @SMLD89@
+1 SOUR @SMLD90@
+1 SOUR @SMLD91@
+1 SOUR @SMLD92@
+0 @I974751@ INDI
+1 NAME William N. Jr /BRUHMULLER/
+2 GIVN William N. Jr
+2 SURN BRUHMULLER
+1 SEX M
+1 BIRT
+2 DATE ABT 1914
+2 PLAC Massachusetts, États-Unis
+2 SOUR @SMLD1@
+2 SOUR @SMLD93@
+1 RESI
+2 DATE 5 JAN 1920
+2 PLAC Malden, Massachusetts, États-Unis
+2 SOUR @SMLD1@
+2 SOUR @SMLD89@
+1 FAMC @F974550@
+2 STAT challenged
+1 FAMS @F974551@
+1 NOTE Le journal de 1941 donne le fils et le petit-fils de William N. Le garçon de cinq ans qui suit Frances en 1920 est très probablement ce fils. Un soldat du même nom est inscrit à Boston le 2 novembre 1942. Ni sa femme ni ses parents n
+2 CONC e sont nommés sur cette fiche. L’arbre partagé propose une naissance le 27 août 1914 à Boston et un décès le 13 octobre 1974 à Medford. À vérifier par les actes.
+1 SOUR @SMLD1@
+1 SOUR @SMLD89@
+1 SOUR @SMLD18@
+1 SOUR @SMLD93@
+1 SOUR @SMLD94@
+1 SOUR @SMLD95@
+1 SOUR @SMLD96@
+1 SOUR @SMLD97@
+1 SOUR @SMLD92@
+0 @I974752@ INDI
+1 NAME William N. III /BRUHMULLER/
+2 GIVN William N. III
+2 SURN BRUHMULLER
+1 SEX M
+1 BIRT
+2 DATE 10 AUG 1935
+2 PLAC Malden, Massachusetts, États-Unis
+2 SOUR @SMLD98@
+1 DEAT
+2 DATE 23 SEP 2016
+2 PLAC Atlanta, Géorgie, États-Unis
+2 SOUR @SMLD98@
+2 SOUR @SMLD99@
+2 SOUR @SMLD101@
+1 OCCU Nageur de combat et maître-chien dans la marine américaine
+2 SOUR @SMLD98@
+2 SOUR @SMLD99@
+2 SOUR @SMLD108@
+1 EVEN
+2 DATE 1958
+2 PLAC Wright-Patterson, Ohio, États-Unis
+2 SOUR @SMLD102@
+2 SOUR @SMLD103@
+2 SOUR @SMLD107@
+2 SOUR @SMLD98@
+2 TYPE Essais préalables au programme Mercury
+2 NOTE Premier groupe de quatre plongeurs selon Norm Olson. Le rapport de 1959 confirme le nombre total de douze sans donner les noms.
+1 EVEN
+2 DATE 1962
+2 PLAC États-Unis
+2 SOUR @SMLD100@
+2 SOUR @SMLD99@
+2 SOUR @SMLD101@
+2 TYPE Membre de la SEAL Team Two dès sa création
+1 EVEN
+2 DATE JUN 1967
+2 PLAC Little Creek, Virginie, États-Unis
+2 SOUR @SMLD108@
+2 SOUR @SMLD109@
+2 TYPE Retour avec Prince
+2 NOTE Bill joue avec son berger allemand sur la photographie publiée par DogMan, page 7.
+1 EVEN Y
+2 SOUR @SMLD98@
+2 SOUR @SMLD99@
+2 TYPE Deux Purple Hearts
+1 FAMC @F974551@
+2 STAT challenged
+1 NOTE Bill est très probablement le petit-fils nommé dans le journal de Malden en 1941. Le lieu de naissance, le nom avec son initiale et le suffixe III concordent. Vérifier la filiation sur l’acte de naissance. Le lien de son arrière-gr
+2 CONC and-mère présumée, Catherine de Malden, avec les Leidinger de Falck reste une autre question.
+1 SOUR @SMLD98@
+1 SOUR @SMLD99@
+1 SOUR @SMLD101@
+1 SOUR @SMLD18@
+1 SOUR @SMLD92@
+1 SOUR @SMLD100@
+1 SOUR @SMLD102@
+1 SOUR @SMLD103@
+1 SOUR @SMLD104@
+1 SOUR @SMLD105@
+1 SOUR @SMLD107@
+1 SOUR @SMLD108@
+1 SOUR @SMLD109@
 0 @I940026@ INDI
 1 NAME Thomas /ANDRES/
 2 GIVN Thomas
@@ -102252,6 +102415,21 @@
 1 SOUR @SAVC21@
 1 SOUR @SAVC22@
 1 SOUR @SAVC6@
+0 @F974550@ FAM
+1 HUSB @I974263@
+1 WIFE @I974750@
+1 CHIL @I974751@
+1 SOUR @SMLD1@
+1 SOUR @SMLD89@
+1 SOUR @SMLD18@
+1 SOUR @SMLD92@
+0 @F974551@ FAM
+1 HUSB @I974751@
+1 CHIL @I974752@
+1 SOUR @SMLD18@
+1 SOUR @SMLD98@
+1 SOUR @SMLD101@
+1 SOUR @SMLD92@
 0 @F940036@ FAM
 1 HUSB @I940036@
 1 WIFE @I197@
@@ -137656,4 +137834,132 @@
 0 @SAVK12@ SOUR
 1 TITL Landesbibliothekszentrum Rheinland-Pfalz • Annuaire de Kreuznach, 1943, p. 233, col. 2, les deux entrées au 39 de la Salinenstraße
 1 NOTE https://www.dilibri.de/rlb/periodical/pageview/1060223
+0 @SMLD89@ SOUR
+1 TITL NARA • Malden, T625/713, district 282, feuille 4A, famille 62, lignes 18–24, noms et liens avec Catherine, détail de MLD1
+1 NOTE https://iiif.archive.org/image/iiif/3/14thcensusofpopu713unit%2f14thcensusofpopu713unit_jp2.zip%2f14thcensusofpopu713unit_jp2%2f14thcensusofpopu713unit_0781.jp2/963,2608,1510,570/max/0/default.jpg
+0 @SMLD90@ SOUR
+1 TITL NARA • Malden, même feuille de janvier 1920, lignes 18–24, colonnes des métiers et codes en marge, détail de MLD1
+1 NOTE https://iiif.archive.org/image/iiif/3/14thcensusofpopu713unit%2f14thcensusofpopu713unit_jp2.zip%2f14thcensusofpopu713unit_jp2%2f14thcensusofpopu713unit_0781.jp2/6144,2620,1510,570/max/0/default.jpg
+0 @SMLD91@ SOUR
+1 TITL IPUMS USA • 1920 Occupation Codes, 178 pour l’encadrement en manufacture, 448 pour les autres fabriques de vêtements, 791 pour la vente en magasin
+1 NOTE https://usa.ipums.org/usa/volii/occ1920.shtml
+0 @SMLD92@ SOUR
+1 TITL FamilySearch • Arbre partagé, William Nicholas Bruhmuller, G4XT-S3T, 1914–1974, Frances G Whall et Marion Schmidt à vérifier
+1 NOTE https://ancestors.familysearch.org/en/G4XT-S3T/william-nicholas-bruhmuller-1914-1974
+0 @SMLD93@ SOUR
+1 TITL National Archives, RG 64 • World War II Army Enlistment Records, NAID 1263923, ASNEF.FIN.DAT, enregistrement 461 945, William N. Bruhmuller
+1 NOTE https://catalog.archives.gov/id/1263923
+0 @SMLD94@ SOUR
+1 TITL NARA • Structure du fichier des engagements, champs 9 à 47, 64 à 67 et 73, vues 44–45
+1 NOTE https://catalog.archives.gov/medialz/electronic-records/rg-064/asnf/100.1ND_NC.pdf#page=45
+0 @SMLD95@ SOUR
+1 TITL NARA • Répertoire des codes de l’armée, vue 28, 13 017, comté de Middlesex dans le Massachusetts
+1 NOTE https://catalog.archives.gov/medialz/electronic-records/rg-064/asnf/100.1CL_SD.pdf#page=28
+0 @SMLD96@ SOUR
+1 TITL NARA • Répertoire des codes de l’armée, vue 97, 1306, Boston
+1 NOTE https://catalog.archives.gov/medialz/electronic-records/rg-064/asnf/100.1CL_SD.pdf#page=97
+0 @SMLD97@ SOUR
+1 TITL NARA • Répertoire des codes de l’armée, vue 307, situation matrimoniale, code 2
+1 NOTE https://catalog.archives.gov/medialz/electronic-records/rg-064/asnf/100.1CL_SD.pdf#page=307
+0 @SMLD98@ SOUR
+1 TITL Panama City News Herald • William « Bill » Bruhmuller III, avis des 28 et 29 septembre 2016, de Malden à Atlanta
+1 NOTE https://www.legacy.com/us/obituaries/newsherald/name/william-bruhmuller-obituary?id=10729951
+0 @SMLD99@ SOUR
+1 TITL Navy Divers Association • Departed Divers, lettre B, William « Bill/Bruh » Bruhmuller, SEAL Team Two, deux Purple Hearts, 23 septembre 2016
+1 NOTE https://navydiversassociation.com/pages/departed-divers
+0 @SMLD100@ SOUR
+1 TITL National Navy UDT-SEAL Museum • Tom Hawkins, The Teams Korea and Early 1960s, relève de 1964, République dominicaine et liste finale des membres de la première heure
+1 NOTE https://www.navysealmuseum.org/outside-the-wire/article-6
+0 @SMLD101@ SOUR
+1 TITL SOFREP • Frumentarius, 29 septembre 2016, Navy SEAL Community loses a Titan, Bill Bruhmuller, promotion 13 et distinction entre les générations III et IV
+1 NOTE https://sofrep.com/news/navy-seal-community-loses-titan-bill-bruhmuller/
+0 @SMLD102@ SOUR
+1 TITL Navy SEAL Museum San Diego • Capitaine Norm Olson, Before the First Mercury Splashdown, liste du groupe I, CS3 William Bruhmuller, puis Cold Pressor Test
+1 NOTE https://navysealmuseumsd.org/seal-history-first-mercury-splashdown/
+0 @SMLD103@ SOUR
+1 TITL US Air Force • C. L. Wilson, Project Mercury Candidate Evaluation Program, WADC TR 59-505, décembre 1959, p. 1, History, les douze plongeurs de Little Creek
+1 NOTE https://www.collectspace.com/review/wadctechnicalreport59-505.pdf#page=12
+0 @SMLD104@ SOUR
+1 TITL NASA, Historical Reference Collection, dossier 18674 • Exploring the Unknown, vol. VII, document I-29, p. 151–152, réédition du rapport 59-505
+1 NOTE https://www.nasa.gov/wp-content/uploads/2023/03/sp-4407-etuv7.pdf#page=180
+0 @SMLD105@ SOUR
+1 TITL US Air Force • WADC TR 59-505, p. 56–57, Cold Pressor Test, épreuve des candidats et photographie du dispositif, figure 6.3
+1 NOTE https://www.collectspace.com/review/wadctechnicalreport59-505.pdf#page=64
+0 @SMLD106@ SOUR
+1 TITL NASA • Space Medicine in Project Mercury, SP-4003, p. 55, épreuves des candidats, dont les tests n° 3 et 9
+1 NOTE https://www.nasa.gov/wp-content/uploads/2023/04/sp-4003.pdf#page=65
+0 @SMLD107@ SOUR
+1 TITL USSOCOM • Richard Green, Tip of the Spear, décembre 2016, p. 34, Leonard Waugh et trois autres plongeurs à Wright-Patterson, photographie légendée
+1 NOTE https://media-cdn.dvidshub.net/pubs/pdf_31388.pdf#page=34
+0 @SMLD108@ SOUR
+1 TITL University of Florida • DogMan, vol. 24, n° 4, décembre 2017, p. 6, Jakon Hays et Maureen Watts, First SEAL Team Scout Dog, Prince, récit de Bill recueilli par Orr Kelly
+1 NOTE https://ufdcimages.uflib.ufl.edu/AA/00/04/72/20/00127/12-2017.pdf#page=6
+0 @SMLD109@ SOUR
+1 TITL University of Florida • DogMan, même article p. 7, deux photographies de Bill et Prince, Little Creek en juin 1967 en bas de page, puis la relève par Mike Bailey p. 6
+1 NOTE https://ufdcimages.uflib.ufl.edu/AA/00/04/72/20/00127/12-2017.pdf#page=7
+0 @SMLD110@ SOUR
+1 TITL NASA • Project Mercury Overview, Astronaut Selection, les candidats aux épreuves de l’Ohio et les sept pilotes sélectionnés
+1 NOTE https://www.nasa.gov/missions/project-mercury/project-mercury-overview-astronaut-selection/
+0 @SMLD111@ SOUR
+1 TITL NARA • Recensement de 1940, T627/1663, Boston, district 15-222, feuille 4B, 10 avril, vue 949, ménage 79, ligne 52, William Bruhmuller
+1 NOTE https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ma/suffolk-county/ed/15-222/m-t0627-01663-00949.jpg
+0 @SMLD112@ SOUR
+1 TITL National Archives • Recensement de 1940, le X entouré après le prénom, colonnes 17, 26 et 30, semaine du 24 au 30 mars
+1 NOTE https://www.archives.gov/research/census/1940/research/census/1940/general-info
+0 @SMLD113@ SOUR
+1 TITL Back Bay Houses • 72 Commonwealth, Fannie Brewer en 1936 et la pension d’Ella Haig en 1940
+1 NOTE https://backbayhouses.org/72-commonwealth/
+0 @SHVE1@ SOUR
+1 TITL Archives de Paris • DQ8 1115, 1ᵉʳ bureau, table des décès et successions, vue 11, f. 12, janvier 1881, ligne 8, Leidinger
+1 NOTE https://archives.paris.fr/_recherche-images/show/2967/image/2897/10?size=!3000,3000
+0 @SHVE2@ SOUR
+1 TITL Archives de Paris • DQ7 13098, fichier alphabétique des successions déclarées 1885–1897, vue 9, Christian Leidinger, 1ᵉʳ bureau n° 1198
+1 NOTE https://archives.paris.fr/_recherche-images/show/93411/image/87946/8?size=!3000,3000
+0 @SHVE3@ SOUR
+1 TITL Le Moniteur de la Moselle • AA 227, n° 8, 19 janvier 1881, p. 3, col. 2, sous la notice Bernard Grégoire, obsèques du vétérinaire Leydinger à Féy
+1 NOTE https://kiosque.limedia.fr/ark:/79345/d7qh2kp3lfljn5sw/p3
+0 @SHVE4@ SOUR
+1 TITL Filae • Relevé associatif filtré, secteur de Coin-lès-Cuvry en 1881, décès de Christian, avec Rouyer Marchand, Nicolas et Suzanne Barre
+1 NOTE https://www.filae.com/search?ln=Leidinger&pln=Rouyer+Marchand&fn=Christian&ffn=Nicolas&mfn=Suzanne&mln=Barre&sy=1881&ey=1881&lon=6.15647&lat=49.03399&gid=3024390&fc=PPL&di=2991627&ri=11071622&pn=Coin-l%C3%A8s-Cuvry%2C+Moselle%2C+Grand+E
+2 CONC st%2C+France&pf=1&yf=5
+0 @SHVE5@ SOUR
+1 TITL Filae • Relevé associatif filtré, secteur de Bouxières-sous-Froidmont en 1847, mariage avec Rouyer, noms des deux parents
+1 NOTE https://www.filae.com/search?ln=Leidinger&pln=Rouyer&fn=Christian&ffn=Nicolas&mfn=Suzanne&mln=Bare&sy=1847&ey=1847&lon=6.09137&lat=48.95534&gid=3030712&fc=PPL&di=2994111&ri=11071622&pn=Bouxi%C3%A8res-sous-Froidmont%2C+Meurthe-et-Moselle
+2 CONC %2C+Grand+Est%2C+France&pf=1&yf=5
+0 @SHVE6@ SOUR
+1 TITL Archives de Paris • Fichiers des successions déclarées de 1858 à 1899, classement par date de déclaration
+1 NOTE https://archives.paris.fr/archives-numerisees/archives-fiscales/successions/fichiers-des-successions-declarees-1858-1899
+0 @SWZE1@ SOUR
+1 TITL Archives de l’État en Belgique • Beauraing, décès de Léonard Jules Édouard Warzée, index du 9 avril 1902, FSI 007481795_00190_0, via Open Archives
+1 NOTE https://www.openarchieven.nl/abb:f0ca96df-bee0-356c-de2c-e46af7215be7/fr
+0 @SWZE2@ SOUR
+1 TITL Ville d’Andenne, Bibliotheca Andana • Décès de Léon Joseph Warzée, n° 128 du 20 décembre 1907, en haut de page, Émile Warzée signataire
+1 NOTE https://www.bibliotheca-andana.be/wp-content/uploads/2021/10/D1907Andenne-65.pdf
+0 @SWZE3@ SOUR
+1 TITL Archives de l’État en Belgique • Andenne, Léon Joseph Warzée, relevé du 20 décembre 1907, via Open Archives
+1 NOTE https://www.openarchieven.nl/abb:641536a6-07de-c00b-8de2-cbbe16a37af3/fr
+0 @SWZE4@ SOUR
+1 TITL Archives municipales de Sarreguemines • 13E/8, p. 130, vue 132, trois naissances Warzée, 1873–1882
+1 NOTE https://archives.sarreguemines.fr/ark:/84138/2t5jdzk0c9hg/a0f93d69-8269-40d6-8ed9-c672e336c09f
+0 @SWZE5@ SOUR
+1 TITL Archives municipales de Sarreguemines • 8E/14, n° 61, vue 74, Emil Heinrich Warzée né le 2 mars 1882 et les trois croix de Léon
+1 NOTE https://archives.sarreguemines.fr/ark:/84138/mn6kfh825qb4/27fee622-decc-4e2d-aef9-d58bf204f900
+0 @SWZE6@ SOUR
+1 TITL Archives municipales de Sarreguemines • 8E/6, n° 99, vue 53, Emil Heinrich Guillain Warzée né le 23 avril 1874
+1 NOTE https://archives.sarreguemines.fr/ark:/84138/g3f27v0lqc8d/4e5502f0-2e44-4dd5-92dd-2a137c3fa131
+0 @SWZE7@ SOUR
+1 TITL Ville d’Andenne • Bibliotheca Andana, mariage n° 47 du 7 octobre 1905, Alfred Warzée et Léonie Françoise Daffe, deux pages, signatures des époux
+1 NOTE https://www.bibliotheca-andana.be/wp-content/uploads/2012/11/2009.03.09-Mariages-Andenne-1905-47.pdf
+0 @SWZE8@ SOUR
+1 TITL Archives municipales de Sarreguemines • 8E/16, n° 14, vue 29, Alfred Warzée, 13 janvier 1884, déclaration du 14
+1 NOTE https://archives.sarreguemines.fr/ark:/84138/26kj435xmvbt/057a552b-cca1-47bd-8cdd-165f1d9934c4
+0 @SWZE9@ SOUR
+1 TITL Archives municipales de Sarreguemines • 13E/9, table décennale, vue 143, Alfred Warzée
+1 NOTE https://archives.sarreguemines.fr/ark:/84138/htl60b5kmcwj/ab4d3b40-7fec-466d-9c82-be8e2a3d5ef4
+0 @SMLD114@ SOUR
+1 TITL National Archives • U.S. Coast Guard, 26-G-04-16-43(2), Purple Heart, planche du 16 avril 1943, NAID 205583425
+1 NOTE https://catalog.archives.gov/id/205583425
+0 @SMLD115@ SOUR
+1 TITL National Archives • Thomas Richardson, 5 août 2021, For Wounds Received in Action, The History of the Purple Heart Medal, reproduction de la planche de 1943
+1 NOTE https://prologue.blogs.archives.gov/2021/08/05/for-wounds-received-in-action-the-history-of-the-purple-heart-medal/
 0 TRLR

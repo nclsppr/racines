@@ -10,6 +10,36 @@ const heritagePassage=(key,label)=>{
  return `<button class="h-link" data-dossier="${book}" data-section="${i}">${label}</button>`;
 };
 
+// Les deux extraits montrent les mêmes sept lignes du recensement de Malden.
+function atelierDeFrances(){
+ const feuille=(src,key,alt)=>`<a class="h-broadway-feuille" href="${e(S[src].url)}" target="_blank" rel="noopener noreferrer">${img(key,alt,'width="1510" height="570" loading="lazy"')}</a>`;
+ return `<figure class="h-digital h-broadway">
+  <fieldset>
+   <legend>Malden · 5 janvier 1920</legend>
+   <input type="radio" name="h-broadway" id="h-frances" checked><label for="h-frances">Frances · 23</label>
+   <input type="radio" name="h-broadway" id="h-josephine"><label for="h-josephine">Josephine · 20</label>
+   <div class="h-broadway-registre">
+    ${feuille('MLD89','broadwayNoms','Lignes 18 à 24. Josephine est la fille de Catherine Bruhmuller, Frances sa belle-fille.')}
+    ${feuille('MLD90','broadwayAtelier','Ligne 20, Ironer, repasseuse. Ligne 23, Fore-lady, contremaîtresse. Toutes deux dans la fabrication des cravates.')}
+   </div>
+   <div class="h-metier-frances"><b>Frances, la belle-fille</b> · <i>Fore-lady</i>, contremaîtresse. Dans la marge, le nombre 178 désigne le personnel d’encadrement.</div>
+   <div class="h-metier-josephine"><b>Josephine, la fille</b> · <i>Ironer</i>, repasseuse. À droite, le code 448 classe son emploi dans la confection.</div>
+  </fieldset>
+  <figcaption>${heritageLink('MLD1','Voir la feuille entière')} · Archives nationales des États-Unis, T625/713, feuille 4A, famille 62, lignes 18 à 24. ${heritageLink('MLD91','Lire les codes de 1920')}.</figcaption>
+ </figure>`;
+}
+
+// Les effectifs viennent de l’avis de 2016, repris dans la presse spécialisée.
+function promotionDeBill(){
+ const effectif=156,diplomes=21;
+ const taux=(100*diplomes/effectif).toFixed(1).replace('.',',');
+ return `<figure class="h-digital h-promotion">
+   <strong>${diplomes} diplômés sur ${effectif} au départ</strong>
+   <div aria-hidden="true">${'<i></i>'.repeat(diplomes)}${'<span></span>'.repeat(effectif-diplomes)}</div>
+   <figcaption>Environ ${taux}&nbsp;% de la promotion n°&nbsp;13, d’après ${heritageLink('MLD98','l’avis de décès de Bill')}. Chaque point représente un homme. Les points pleins figurent les diplômés. Il reste à vérifier ces nombres dans le registre de la promotion.</figcaption>
+ </figure>`;
+}
+
 function pageDuMesnil(){
  // Page de droite de la vue 3, 6 M 335. Uniquement les mentions en toutes lettres.
  const typographes=[[92,'Louise','fille'],[96,'Adèle Eugénie','épouse'],[98,'Jean Émile','chef de ménage'],[101,'Eugénie','épouse']];
@@ -182,7 +212,9 @@ function heritagePage(){
  <h1 id="h-title">La médaille de papier de Willy Pieper</h1>
  <p>En 1931, un apprenti ferblantier de Merlebach remporte le bronze. Quatre jours après le palmarès, le journal prévient qu’aucune médaille ne sera distribuée.</p>
  <div class="h-tools"><button class="btn" data-tour>Lire l’histoire ${ic('down')}</button><button data-heritage-copy>Partager</button><button data-act="print">Imprimer</button><span role="status" id="h-status"></span></div>
- <div role="navigation" class="h-picks h-digital" aria-label="Trente-huit histoires à découvrir">
+ <div role="navigation" class="h-picks h-digital" aria-label="Quarante histoires à découvrir">
+ <a href="#heritage-prince"><span>1967</span>Bill et son chien parachutiste · piste côté Lucien ${ic('arrow')}</a>
+ <a href="#heritage-cravates"><span>1920</span>Qui repassait les cravates à Malden ? · piste côté Lucien ${ic('arrow')}</a>
  <a href="#heritage-cecile"><span>1907</span>Un grand-père à la noce de Cécile · piste côté Yvette ${ic('arrow')}</a>
  <a href="#heritage-provins"><span>1918</span>Georges et les cinq noms de Provins · piste côté Yvette ${ic('arrow')}</a>
  <a href="#heritage-adele"><span>1876</span>La peintre et le neveu qui a enroulé les éléments · piste côté Willy ${ic('arrow')}</a>
@@ -496,6 +528,28 @@ function heritagePage(){
  <p class="h-digital">Et son frère Julius&nbsp;? En 1910, il est bijoutier. On le retrouve des années plus tard à la tête d’un ${heritagePassage('royalvictoria','hôtel aux Bahamas')}. Sur son certificat de décès à New York, à la case 15, le nom de sa mère est tapé à la machine. <strong>Catherine Lidenger.</strong> Et qui a fourni les renseignements&nbsp;? Deux cases plus bas, un mot, «&nbsp;Patient&nbsp;». C’est Julius lui-même que le document désigne.</p>
  <p class="h-digital">Trois ans plus tard, dans le journal de Malden, pour le décès de William, le frère de Julius, on lit ${heritagePassage('malden','«&nbsp;Ledinger&nbsp;»')}. Il manque encore le mariage de Catherine pour savoir si elle est bien la jeune Leidinger de Falck.</p>
  ${heritageProof('La famille de Malden, la commande de l’arsenal et l’hôtel de Nassau','MLD19 MLD20 MLD17 MLD22 MLD18 MLD14 MLD15 MLD16 MLD24 MV32')}
+ <h3 class="h-digital" id="heritage-cravates" tabindex="-1">Qui repassait les cravates à Malden&nbsp;?</h3>
+ <p class="h-digital">À Malden, sur une branche possible de Lucien, ouvrez le recensement de janvier 1920. Entre deux William, vous trouverez Frances. Elle a vingt-huit ans. Le premier William est vraisemblablement son mari, le second a cinq ans. Et elle, que fait-elle de ses journées&nbsp;?</p>
+ <p class="h-digital">Choisissez une des deux femmes pour suivre sa ligne d’un bout à l’autre de la page. À gauche, le recenseur note le lien avec Catherine, qui tient la maison. À droite, il écrit le métier.</p>
+ ${atelierDeFrances()}
+ <p class="h-digital">Deux fois, la même mention, <i>Necktie shop</i>. ${heritagePassage('ateliercravates','Frances et Josephine')} connaissent les cravates par cœur. On aimerait savoir si l’une dirigeait l’atelier où l’autre tenait le fer. La feuille ne donne aucun nom d’entreprise.</p>
+ <p class="h-digital">Vingt ans plus tard, ${heritagePassage('pensionboston','une croix minuscule après William')} nous apprend qui a répondu aux questions du recenseur à Boston.</p>
+ ${heritageProof('Les deux femmes de Broadway et la petite croix de Boston','MLD1 MLD89 MLD90 MLD91 MLD111 MLD112 MLD113 MLD18 MLD30 MV32')}
+ <h3 class="h-digital" id="heritage-prince" tabindex="-1">Le marin qui sautait en parachute avec son chien</h3>
+ <p class="h-digital">Si ${heritagePassage('malden','Catherine de Malden')} est bien Anne Catherine Leidinger de Falck, on tient peut-être un cousin de Lucien aux États-Unis. Il s’appelle Bill. ${heritageLink('MLD109','Ouvrez la page 7 et regardez la photo du bas')}. Juin 1967, à Little Creek. Un berger allemand galope dans l’herbe. À l’autre bout de la laisse, un homme en treillis, penché en avant, sourit. Ils rentrent de six mois dans le delta du Mékong.</p>
+ <p class="h-digital">Prince a quatre ans. La police de Norfolk l’a confié aux nageurs de combat de la marine américaine. Il suit Bill à peu près partout. Mais pour sauter d’un avion, le berger a ses réserves. Bill ${heritageLink('MLD108','raconte au journaliste Orr Kelly')} qu’il fallait lui mettre une muselière. Une fois dans les airs, il lui parlait. Prince se calmait.</p>
+ <p class="h-digital">Comment passe-t-on de Catherine à Bill&nbsp;? Dans ${heritageLink('MLD18','le journal de Malden du 8 avril 1941')}, à la mort du fils de Catherine, quelques lignes suffisent pour réunir ${heritagePassage('troiswilliam','trois William N. Bruhmuller')}. Le défunt, son fils <i>Jr</i> et un petit-fils <i>3rd</i>. Le nom complet de ${heritagePassage('billprince','Bill')} est William N. Bruhmuller III. Né à Malden le 10 août 1935, il avait alors cinq ans. Il nous manque son acte de naissance pour confirmer le nom de ses parents.</p>
+ <p class="h-digital">À dix-sept ans, Bill s’engage dans la marine. En novembre 1954, il reçoit son diplôme de nageur de combat. Il est l’un des rares à avoir terminé la formation.</p>
+ ${promotionDeBill()}
+ <p class="h-digital">En 1958, la marine prête ${heritageLink('MLD103','douze plongeurs à un laboratoire de l’armée de l’air')}. Dans la ${heritageLink('MLD102','liste du capitaine Olson')}, le quatrième nom du premier groupe est celui de Bill. Parmi les épreuves, les deux pieds dans une bassine d’eau glacée pendant ${heritagePassage('septminutes','sept minutes')}. À quoi bon éprouver ainsi des hommes qui passent leur vie dans l’eau&nbsp;?</p>
+ <p class="h-digital">Sur la couverture du rapport de 1959, on lit <i>Project Mercury</i>. Les ${heritagePassage('plongeurs','trois groupes de quatre plongeurs')} ont aidé à mettre au point les épreuves de sélection des premiers astronautes américains. En avril 1959, la NASA présente les ${heritageLink('MLD110','sept pilotes retenus')}.</p>
+ <p class="h-digital">En 1962, Bill fait partie des tout premiers membres de la SEAL Team Two. Sur la liste de la Navy Divers Association, on lit ${heritagePassage('deuxpurplehearts','deux Purple Hearts')} à côté de son nom. Cette décoration distingue les militaires blessés au combat.</p>
+ <figure class="h-digital h-pourpre">
+  <a href="${e(S.MLD115.url)}" target="_blank" rel="noopener noreferrer">${img('purpleHeart1943','Deux photographies de la Purple Heart et de son ruban, sur une même planche datée du 16 avril 1943.','width="1024" height="864" loading="lazy"')}</a>
+  <figcaption>Le modèle de la décoration, photographié en 1943. Les deux vues précèdent de vingt-quatre ans le retour de Bill et Prince. ${heritageLink('MLD114','Archives nationales des États-Unis, Coast Guard, 26-G-04-16-43(2)')}.</figcaption>
+ </figure>
+ <p class="h-digital">Revenez ${heritageLink('MLD109','à la photographie du haut de la page 7')}. Cette fois, Bill est en uniforme, casquette blanche. Il tient la laisse de Prince à deux mains, avec des gants blancs.</p>
+ ${heritageProof('Du journal de Malden aux deux photographies de Little Creek','MLD18 MLD92 MLD98 MLD101 MLD99 MLD100 MLD102 MLD103 MLD104 MLD105 MLD106 MLD107 MLD110 MLD108 MLD109 MLD114 MLD115')}
  <h3 class="h-digital" id="heritage-janet" tabindex="-1">Les six invaincues de Malden</h3>
  <p class="h-digital">Sur la piste américaine de Lucien, encore à confirmer, voici Jan. Pour faire connaissance, ouvrez ${heritageLink('MLD56','l’album du lycée de Malden de 1931')}. C’est elle, en bas à gauche. Sous le nom de Janet Anne Bruhmuller, ses camarades ont trouvé le moyen de la décrire en une ligne. «&nbsp;Janet et le basket sont inséparables.&nbsp;»</p>
  <p class="h-digital">Le lycée vient de lancer des matchs entre les classes. Chez les filles de dernière année, ${heritageLink('MLD57','le compte rendu sportif')} tient en quelques lignes. Six noms, dont celui de Janet, et une équipe qui a gagné tous ses matchs jusque-là. Pas un score. Six pages plus loin, on retrouve Janet au cercle En Ka. Avec les autres filles, elle a économisé pour donner ${heritageLink('MLD58','un bal le lendemain de Noël')}.</p>

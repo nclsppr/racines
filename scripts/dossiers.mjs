@@ -175,6 +175,14 @@ const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,eva
     for(const id of ['heritage-cecile','heritage-provins'])assert(article.includes('id="'+id+'"')&&article.includes('href="#'+id+'"'));
     for(const k of ['AVC1','AVC2','AVC3','AVC8','AVC9','AVC11','AVC12','AVC15'])assert(article.includes(e(S[k].url)));
     assert(article.includes(images.provins1918));
+    for(const id of ['heritage-prince','heritage-cravates'])assert(article.includes('id="'+id+'"')&&article.includes('href="#'+id+'"'));
+    const promotion=promotionDeBill();
+    assert.equal(promotion.split('<i></i>').length-1,21);
+    assert.equal(promotion.split('<span></span>').length-1,135);
+    assert(promotion.includes('13,5')&&promotion.includes('156'));
+    for(const k of ['MLD89','MLD90','MLD99','MLD102','MLD103','MLD105','MLD108','MLD109','MLD111'])assert(article.includes(e(S[k].url)));
+    assert(article.includes(images.purpleHeart1943)&&article.includes(e(S.MLD114.url)));
+    assert(article.includes(images.broadwayNoms)&&article.includes(images.broadwayAtelier));
     const provins=registreProvins();
     assert.deepEqual([...provins.matchAll(/data-acte="(\\d+)"/g)].map(m=>+m[1]),[253,254,255,256,257,254,253,255,256,257]);
     assert(provins.includes('32 heures')&&provins.includes('27 heures'));
@@ -496,6 +504,16 @@ for(const [alias,keys] of Object.entries({
   magdalenaruf:['RWM4','RWM5','RWM6'],deuxleidinger:['BEX13','BEX4','GA2','BE1'],
   registredefesche:['BEX13','BEX14','BEX15','BEX16','BEX17','BEX18','BEX19','BEX20','BEX21','BEX22','BEX23'],
   tramwayken:['MLD43','MLD44','MLD45','MLD46','MLD55'],deuxateliers:['MLD19','MLD20','MLD43','MLD47'],ruedejakob:['RUG26','MO1','RUE286','RUE287'],
+  ateliercravates:['MLD1', 'MLD89', 'MLD90', 'MLD91', 'MLD18', 'MV32'],
+  pensionboston:['MLD111', 'MLD112', 'MLD113', 'MLD18', 'MLD14'],
+  troiswilliam:['MLD18', 'MLD1', 'MLD89', 'MLD92', 'MLD93', 'MLD94', 'MLD95', 'MLD96', 'MLD97', 'MLD98'],
+  billprince:['MLD109', 'MLD108', 'MLD98', 'MLD101', 'MLD18', 'MLD92', 'MLD99'],
+  plongeurs:['MLD102', 'MLD103', 'MLD104', 'MLD107', 'MLD98', 'MLD110'],
+  septminutes:['MLD102', 'MLD105', 'MLD106', 'MLD110'],
+  deuxpurplehearts:['MLD99', 'MLD100', 'MLD98', 'MLD101'],
+  veterinaire:['HVE3', 'HVE1', 'HVE4', 'HVE5', 'HEL12', 'HEL11'],
+  succession1887:['HVE2', 'HVE1', 'HVE6'],
+  alfredwarzee:['WZE7','WZE8','WZE9','WZE5','WZE2'],cousinwarzee:['BEX13','WZE1','WZE4','WZE5'],emilewarzee:['WZE2','WZE3','WZE5','WZE6'],
   lignequinze:['MLD32','MLD41','MLD42'],frontierescure:['MLD32','MLD1','MLD15'],ethelparker:['MLD11','MLD36'],deuxusines:['MLD23','MLD35','MLD82','MLD83','MLD84','MLD85','MLD86','MLD87','MLD88'],
   portelance:['SHZMAN','SWG30035'],nocesrollar:['KBT155','KBT405'],dixjoursweis:['SWG8848','SWG19491'],palmareswendel:['EMV39','EMV3'],
   deuxhorlogers:['AVS27','AVS28','AVS29','AVS31','AVS32','AVK1','AVK2','AVK3','AVK4','AVK5','AVK6','AVK7','AVK8','AVK9','AVK10','AVK11','AVK12'],paulinebund:['AVS33','AVS25','AVS24','AVS36','MLE18','ROS57'],

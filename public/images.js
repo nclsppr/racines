@@ -106,3 +106,6 @@ images.adeleGaube="assets/adele-gaube.jpg";
 images.clerget1813="assets/clerget-1813.jpg";
 images.clerget1819="assets/clerget-1819.jpg";
 images.provins1918="assets/provins-1918.jpg";
+images.broadwayNoms="assets/malden-noms.jpg";
+images.broadwayAtelier="assets/malden-cravates.jpg";
+images.purpleHeart1943="assets/purple-heart-1943.jpg";
