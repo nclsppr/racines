@@ -92534,7 +92534,7 @@
 2 CONC egistre confirme la naissance et le baptême ce jour-là. Cela donne 44 ans au lieu des 45 annoncés en 1826, et bien 37 à la déclaration de Félicité en 1819. Père de Marie et de Félicité, puis de Magdelaine Ursule et de Victor C
 2 CONC éleste. Cultivateur à Badonvilliers en 1819, garde forestier à Luméville puis à Horville, coquetier en 1844 et 1847, manouvrier au mariage de Victor en 1849. Son père et sa mère, Jean Hubert Garnier et Catherine Caboret, sont nomm
 2 CONC és au baptême. La marraine porte le même nom que la mère. Les publications du mariage de Marie le disent déjà garde forestier en 1823. Le 11 mars 1823, il signe au mariage de Marie. L’acte distingue son poste à Luméville du dom
-2 CONC icile à Badonvilliers.
+2 CONC icile à Badonvilliers. Lors de ses premières noces, à dix-sept ans, son père donne son consentement. La lecture du 7 mars dans cet acte est en conflit avec le registre du baptême et le second mariage. On retient le 6.
 1 SOUR @SPMTV25@
 1 SOUR @SPMTV26@
 1 SOUR @SHLG1@
@@ -92554,6 +92554,10 @@
 1 SOUR @SHLG24@
 1 SOUR @SHLG25@
 1 SOUR @SHLG26@
+1 SOUR @SHLG27@
+1 SOUR @SHLG28@
+1 SOUR @SHLG29@
+1 SOUR @SHLG31@
 0 @I974787@ INDI
 1 NAME Madelaine /COURTOIS/
 2 GIVN Madelaine
@@ -93680,12 +93684,14 @@
 1 FAMC @F974611@
 1 FAMS @F974592@
 1 NOTE À sa naissance, son père précise ne pas savoir signer. Julien signe à son mariage avec Eugénie Richez, le 7 août 1915. Un témoin du mariage de Jeanne en 1920 porte le même nom, exerce le même métier et habite la même rue. Le
-2 CONC s signatures se ressemblent. Il s’agit très probablement de lui.
+2 CONC s signatures se ressemblent. Il s’agit très probablement de lui. Le 2 mars 1907, Un témoin du mariage de son frère Jean Paul Alphonse se nomme Julien Jouve, étireur au 26 rue Duris. Le témoin se voit donner 29 ans deux mois avan
+2 CONC t son anniversaire.
 1 SOUR @SJGA3@
 1 SOUR @SJGA1@
 1 SOUR @SJVR3@
 1 SOUR @SJVR1@
 1 SOUR @SJVR2@
+1 SOUR @SJVR9@
 0 @I974841@ INDI
 1 NAME Marie Emélie /GARNIER/
 2 GIVN Marie Emélie
@@ -93708,6 +93714,11 @@
 2 GIVN Marie Anne
 2 SURN PESEY
 1 SEX F
+1 BIRT
+2 DATE 4 NOV 1775
+2 PLAC Badonvilliers (Meuse)
+2 SOUR @SHLG30@
+2 SOUR @SHLG29@
 1 DEAT
 2 DATE 27 AUG 1825
 2 PLAC Luméville-en-Ornois (Meuse)
@@ -93716,10 +93727,16 @@
 2 SOUR @SHLG16@
 2 SOUR @SHLG9@
 2 SOUR @SHLG20@
+1 BAPM
+2 DATE 4 NOV 1775
+2 PLAC Badonvilliers (Meuse)
+2 SOUR @SHLG30@
+1 FAMC @F974624@
 1 FAMS @F974595@
 1 NOTE Marie Anne à la naissance de Félicité, Marianne au remariage de Joseph. Son nom se lit Pesey dans les tables de Luméville, Peset ou Pezet dans les actes de mariage. Le garde forestier déclare son décès rue de l’Église le 27 ao
-2 CONC ût 1825. À Dainville, il est à nouveau question du 27 août 1825 et de sa première femme. Les bans de 1823 nomment Marie Anne Pezet comme mère de Marie Garnier. Nicolas Pezet, qui signe au mariage de sa fille en 1823, y est dit oncl
-2 CONC e de la mariée. En 1826, un témoin du même nom est beau-frère de Joseph Garnier.
+2 CONC ût 1825. À Dainville, il est à nouveau question du 27 août 1825 et de sa première femme. Les bans de 1823 nomment Marie Anne Pezet comme mère de Marie Garnier. Nicolas Pezet, qui signe au mariage de Marie Garnier en 1823, y est di
+2 CONC t oncle de la mariée. En 1826, un témoin du même nom est beau-frère de Joseph Garnier. Au baptême, elle porte les mêmes prénoms que sa mère et sa marraine. Le 21 décembre 1799 à Demange-aux-Eaux, Marianne Pezet épouse Joseph G
+2 CONC arnier. L’acte rappelle son jour de naissance et ses parents.
 1 SOUR @SHLG8@
 1 SOUR @SHLG9@
 1 SOUR @SHLG13@
@@ -93730,6 +93747,11 @@
 1 SOUR @SHLG24@
 1 SOUR @SHLG25@
 1 SOUR @SHLG26@
+1 SOUR @SHLG27@
+1 SOUR @SHLG28@
+1 SOUR @SHLG29@
+1 SOUR @SHLG30@
+1 SOUR @SHLG31@
 0 @I974843@ INDI
 1 NAME Marie Félicité /GARNIER/
 2 GIVN Marie Félicité
@@ -94872,16 +94894,19 @@
 2 SURN GARNIER
 1 SEX M
 1 FAMS @F974609@
-1 NOTE Nommé avec Catherine Caboret au baptême de leur fils Joseph à Badonvilliers.
+1 NOTE Nommé avec Catherine Caboret au baptême de leur fils Joseph à Badonvilliers. En 1799 à Demange-aux-Eaux, il est présent au mariage de son fils Joseph, dix-sept ans, et donne son consentement.
 1 SOUR @SHLG23@
+1 SOUR @SHLG28@
+1 SOUR @SHLG29@
 0 @I974903@ INDI
 1 NAME Catherine /CABORET/
 2 GIVN Catherine
 2 SURN CABORET
 1 SEX F
 1 FAMS @F974609@
-1 NOTE Épouse de Jean Hubert Garnier. La marraine qui signe le baptême de Joseph est son homonyme.
+1 NOTE Épouse de Jean Hubert Garnier. La marraine qui signe le baptême de Joseph est son homonyme. L’acte de mariage de Joseph et Marianne à Demange-aux-Eaux confirme le nom de la mère du marié.
 1 SOUR @SHLG23@
+1 SOUR @SHLG28@
 0 @I974904@ INDI
 1 NAME Oscar /GAVÉRIAUX/
 2 GIVN Oscar
@@ -94932,14 +94957,24 @@
 2 SURN JOUVE
 1 SEX M
 1 DEAT
-2 DATE BEF 7 AUG 1915
-2 SOUR @SJVR1@
+2 DATE 13 MAY 1896
+2 PLAC Paris 20ᵉ
+2 SOUR @SJVR12@
+2 SOUR @SJVR9@
+1 OCCU Rémouleur
+2 DATE 13 MAY 1896
+2 PLAC Paris 20ᵉ
+2 SOUR @SJVR12@
 1 FAMS @F974611@
 1 NOTE Le 9 mai 1878 il déclare la naissance de son fils Julien. L’acte lui donne soixante-dix ans. Il dit ne pas savoir signer. Deux ans plus tard, la déclaration de naissance de Jean Paul Alphonse lui donne encore 70 ans. Les deux actes p
-2 CONC ortent la même adresse.
+2 CONC ortent la même adresse. En 1896 son fils Jean, rémouleur comme lui, déclare son décès au 26 rue Duris. Né à Condat dans le Cantal selon cet acte, il aurait alors 79 ans. Il était veuf de Jeanne Bernard avant son mariage avec Ann
+2 CONC e Parent. Le n° 1639 est rappelé au mariage de Jean Paul Alphonse.
 1 SOUR @SJVR3@
 1 SOUR @SJVR1@
 1 SOUR @SJVR8@
+1 SOUR @SJVR12@
+1 SOUR @SJVR9@
+1 SOUR @SJVR13@
 0 @I974908@ INDI
 1 NAME Anne /PARENT/
 2 GIVN Anne
@@ -94947,30 +94982,41 @@
 1 SEX F
 1 DEAT
 2 DATE BEF 7 AUG 1915
+2 PLAC Blanchisseuse
 2 SOUR @SJVR1@
+2 DATE 2 MAR 1907
+2 PLAC Paris 20ᵉ
+2 SOUR @SJVR9@
 1 FAMS @F974611@
-1 NOTE Âgée de 36 ans selon l’acte de naissance de son fils Julien en 1878. Les deux parents sont morts avant le mariage de 1915. À la naissance de Jean Paul Alphonse en 1880, le registre lui en donne 41. Son âge exact reste à vérifier.
+1 NOTE Âgée de 36 ans selon l’acte de naissance de son fils Julien en 1878. Les deux parents sont morts avant le mariage de 1915. À la naissance de Jean Paul Alphonse en 1880, le registre lui en donne 41. Son âge exact reste à vérifier
+2 CONC . En 1907, blanchisseuse et veuve, elle vit au 26 rue Duris avec Jean Paul Alphonse. Elle assiste à son mariage et déclare ne pas savoir signer.
 1 SOUR @SJVR3@
 1 SOUR @SJVR1@
 1 SOUR @SJVR8@
+1 SOUR @SJVR9@
+1 SOUR @SJVR12@
+1 SOUR @SJVR13@
 0 @I974909@ INDI
 1 NAME Marie /GARNIER/
 2 GIVN Marie
 2 SURN GARNIER
 1 SEX F
 1 BIRT
-2 DATE 24 MAR 1801
+2 DATE 18 APR 1801
 2 PLAC Badonvilliers (Meuse)
-2 SOUR @SHLG26@
+2 SOUR @SHLG31@
+2 SOUR @SHLG32@
 1 FAMC @F974595@
 1 FAMS @F974612@
-1 NOTE Pour sa naissance à Badonvilliers, on lit dans son mariage le 3 germinal an IX, soit le 24 mars 1801. Les 22 ans annoncés anticipent de treize jours son anniversaire. Marie signe avec son père. Sa sœur Félicité a alors trois ans e
-2 CONC t huit mois.
+1 NOTE Le vingt-huit germinal an IX à deux heures de l’après-midi, soit le 18 avril 1801. Son père la déclare le lendemain. Cette indication directe corrige la lecture incertaine du jour dans le mariage. Quand Marie signe le 11 mars 1823
+2 CONC , il lui reste trente-huit jours avant ses vingt-deux ans.
 1 SOUR @SHLG24@
 1 SOUR @SHLG25@
 1 SOUR @SHLG20@
 1 SOUR @SHLG13@
 1 SOUR @SHLG26@
+1 SOUR @SHLG31@
+1 SOUR @SHLG32@
 0 @I974910@ INDI
 1 NAME Claude François /AURY/
 2 GIVN Claude François
@@ -94979,25 +95025,34 @@
 1 BIRT
 2 DATE 23 OCT 1799
 2 PLAC Montigny-lès-Vaucouleurs (Meuse)
+2 SOUR @SHLG33@
 2 SOUR @SHLG26@
 1 FAMC @F974613@
 1 FAMS @F974612@
-1 NOTE Le mariage indique une naissance le premier brumaire an VIII à Montigny-lès-Vaucouleurs. Les deux actes de 1823 et 1826 concordent sur le prénom, le lieu et la parenté. La forme Ory figure dans le remariage de son beau-père.
+1 NOTE Le mariage indique une naissance le premier brumaire an VIII à Montigny-lès-Vaucouleurs. Les deux actes de 1823 et 1826 concordent sur le prénom, le lieu et la parenté. La forme Ory figure dans le remariage de son beau-père. À sa n
+2 CONC aissance, le second prénom est ajouté entre les lignes. Le 1ᵉʳ brumaire an VIII est confirmé.
 1 SOUR @SHLG24@
 1 SOUR @SHLG25@
 1 SOUR @SHLG20@
 1 SOUR @SHLG21@
 1 SOUR @SHLG26@
+1 SOUR @SHLG33@
 0 @I974911@ INDI
 1 NAME François /AURY/
 2 GIVN François
 2 SURN AURY
 1 SEX M
+1 OCCU Cabaretier
+2 DATE 23 OCT 1799
+2 PLAC Montigny-lès-Vaucouleurs (Meuse)
+2 SOUR @SHLG33@
 1 OCCU Manœuvre
+2 DATE 2 MAR 1823
 2 SOUR @SHLG24@
 1 FAMS @F974613@
-1 NOTE Les deux publications de mars 1823 le disent père de Claude François.
+1 NOTE Les deux publications de mars 1823 le disent père de Claude François. À la naissance de son fils, François a 36 ans et tient un cabaret à Montigny.
 1 SOUR @SHLG24@
+1 SOUR @SHLG33@
 0 @I974912@ INDI
 1 NAME Élisabeth /GÉRARD/
 2 GIVN Élisabeth
@@ -95007,8 +95062,9 @@
 2 DATE BEF 2 MAR 1823
 2 SOUR @SHLG24@
 1 FAMS @F974613@
-1 NOTE Déjà décédée à la première publication du mariage de son fils.
+1 NOTE Déjà décédée à la première publication du mariage de son fils. L’acte de naissance de Claude François lui donne trente-quatre ans.
 1 SOUR @SHLG24@
+1 SOUR @SHLG33@
 0 @I974913@ INDI
 1 NAME Jean Paul Alphonse /JOUVE/
 2 GIVN Jean Paul Alphonse
@@ -95018,10 +95074,39 @@
 2 DATE 8 SEP 1880
 2 PLAC Paris 11ᵉ
 2 SOUR @SJVR8@
+1 DEAT
+2 DATE 7 JUN 1916
+2 PLAC Vaux-Chapitre (Meuse)
+2 SOUR @SJVR17@
+2 SOUR @SJVR18@
+2 SOUR @SJVR13@
+2 SOUR @SJVR26@
+1 OCCU Maroquinier
+2 DATE 2 MAR 1907
+2 PLAC Paris 20ᵉ
+2 SOUR @SJVR9@
+2 SOUR @SJVR15@
+1 BURI
+2 PLAC Nécropole nationale de Douaumont, Fleury-devant-Douaumont (Meuse)
+2 SOUR @SJVR13@
+2 SOUR @SJVR27@
+2 NOTE Transfert depuis le bois Fumin après identification par la plaque.
 1 FAMC @F974611@
-1 NOTE Né à quatre heures du matin au 16 passage de Ménilmontant. Son frère Julien est né à la même adresse deux ans plus tôt. Un mariage avec Gabrielle Émilie Thomas est porté en marge.
+1 FAMS @F974622@
+1 NOTE Né au 16 passage de Ménilmontant, comme son frère Julien. Le registre de recrutement a été indexé sous « Jena ». Le 2 mars 1907, il épouse Gabrielle Émilie Thomas. Il déclare Jeanne Henriette en 1908. Soldat du 320ᵉ régimen
+2 CONC t d’infanterie, mort pour la France à Vaux-Chapitre. En 1918, une rectification rétablit le 11ᵉ arrondissement de naissance, le nom de sa femme et le 56 rue des Panoyaux. Sa fiche militaire précise comment son corps a été identi
+2 CONC fié et transféré à Douaumont.
 1 SOUR @SJVR8@
 1 SOUR @SJVR3@
+1 SOUR @SJVR9@
+1 SOUR @SJVR13@
+1 SOUR @SJVR15@
+1 SOUR @SJVR16@
+1 SOUR @SJVR17@
+1 SOUR @SJVR18@
+1 SOUR @SJVR26@
+1 SOUR @SJVR27@
+1 SOUR @SJVR28@
 0 @I974914@ INDI
 1 NAME Jean Georges /WAGNER/
 2 GIVN Jean Georges
@@ -95299,6 +95384,169 @@
 1 SOUR @SMCT4@
 1 SOUR @SMCT5@
 1 SOUR @SRHO14@
+0 @I974934@ INDI
+1 NAME Gabrielle Émilie /THOMAS/
+2 GIVN Gabrielle Émilie
+2 SURN THOMAS
+1 SEX F
+1 BIRT
+2 DATE 27 APR 1883
+2 PLAC Paris 11ᵉ
+2 SOUR @SJVR10@
+2 SOUR @SJVR9@
+2 SOUR @SJVR14@
+1 DEAT
+2 DATE 2 OCT 1950
+2 PLAC Paris 20ᵉ
+2 SOUR @SJVR14@
+2 SOUR @SJVR10@
+1 OCCU Blanchisseuse
+2 DATE 2 MAR 1907
+2 PLAC Paris 20ᵉ
+2 SOUR @SJVR9@
+1 OCCU Employée des PTT
+2 DATE 1931
+2 PLAC Paris 20ᵉ
+2 SOUR @SJVR20@
+1 FAMC @F974623@
+1 FAMS @F974622@
+1 NOTE Le 30 avril est le jour de la déclaration. Le 2 mars 1907, elle épouse Jean Paul Alphonse Jouve. Très probablement la blanchisseuse Émilie Jouve qui signe aux noces de Julien en 1915. La rectification de 1918 et trois recensements l
+2 CONC a relient au 56 rue des Panoyaux. Elle y meurt à soixante-sept ans.
+1 SOUR @SJVR10@
+1 SOUR @SJVR11@
+1 SOUR @SJVR9@
+1 SOUR @SJVR15@
+1 SOUR @SJVR1@
+1 SOUR @SJVR17@
+1 SOUR @SJVR18@
+1 SOUR @SJVR19@
+1 SOUR @SJVR20@
+1 SOUR @SJVR21@
+1 SOUR @SJVR14@
+0 @I974935@ INDI
+1 NAME Jeanne Henriette /JOUVE/
+2 GIVN Jeanne Henriette
+2 SURN JOUVE
+1 SEX F
+1 BIRT
+2 DATE 12 JAN 1908
+2 PLAC Paris 20ᵉ
+2 SOUR @SJVR15@
+2 SOUR @SJVR25@
+1 DEAT
+2 DATE 14 FEB 2002
+2 PLAC Lannion (Côtes-d’Armor)
+2 SOUR @SJVR25@
+2 SOUR @SJVR15@
+1 OCCU Comptable
+2 DATE 1931
+2 PLAC Paris 20ᵉ
+2 SOUR @SJVR20@
+2 SOUR @SJVR21@
+1 EVEN
+2 DATE 12 APR 1918
+2 PLAC Tribunal civil de la Seine
+2 SOUR @SJVR15@
+2 TYPE Adoption par la Nation
+1 FAMC @F974622@
+1 NOTE Née à onze heures du matin au 53 rue des Panoyaux. Elle a huit ans quand son père meurt devant Verdun. L’adoption par la Nation du 12 avril 1918 est portée en marge de la naissance. À vingt-trois ans on la trouve comptable au 56
+2 CONC , avec sa mère. Son décès est inscrit à Lannion sous le n° 92.
+1 SOUR @SJVR15@
+1 SOUR @SJVR17@
+1 SOUR @SJVR19@
+1 SOUR @SJVR20@
+1 SOUR @SJVR21@
+1 SOUR @SJVR25@
+0 @I974936@ INDI
+1 NAME Édouard Armand Antoine /THOMAS/
+2 GIVN Édouard Armand Antoine
+2 SURN THOMAS
+1 SEX M
+1 DEAT
+2 DATE BEF 2 MAR 1907
+2 SOUR @SJVR9@
+1 OCCU Tourneur en cuivre
+2 DATE 30 APR 1883
+2 PLAC Paris 11ᵉ
+2 SOUR @SJVR10@
+1 FAMS @F974623@
+1 NOTE En avril 1883, à trente-quatre ans, il déclare la naissance de sa fille Gabrielle Émilie.
+1 SOUR @SJVR10@
+1 SOUR @SJVR9@
+1 SOUR @SJVR14@
+0 @I974937@ INDI
+1 NAME Gabrielle /ROBINEAU/
+2 GIVN Gabrielle
+2 SURN ROBINEAU
+1 SEX F
+1 DEAT
+2 DATE BEF 2 MAR 1907
+2 PLAC Paris 20ᵉ
+2 SOUR @SJVR9@
+1 FAMS @F974623@
+1 NOTE Elle a vingt-deux ans à la naissance de sa fille. Le mariage de 1907 mentionne son décès dans le 20ᵉ.
+1 SOUR @SJVR10@
+1 SOUR @SJVR9@
+1 SOUR @SJVR14@
+0 @I974938@ INDI
+1 RESN privacy
+1 NAME Éloy /PEZET/
+2 GIVN Éloy
+2 SURN PEZET
+1 SEX M
+1 OCCU Propriétaire
+2 DATE 21 DEC 1799
+2 PLAC Demange-aux-Eaux (Meuse)
+2 SOUR @SHLG28@
+1 FAMS @F974624@
+1 NOTE Au mariage de sa fille en décembre 1799 à Demange-aux-Eaux, il signe au bas de l’acte.
+1 SOUR @SHLG30@
+1 SOUR @SHLG28@
+1 SOUR @SHLG29@
+0 @I974939@ INDI
+1 NAME Marie Anne /ÉTIENNE/
+2 GIVN Marie Anne
+2 SURN ÉTIENNE
+1 SEX F
+1 DEAT
+2 DATE BEF 21 DEC 1799
+2 SOUR @SHLG28@
+1 FAMS @F974624@
+1 NOTE La mère de Marie Anne Pezet porte les mêmes prénoms que sa fille. Elle est déjà décédée au mariage de celle-ci en 1799.
+1 SOUR @SHLG30@
+1 SOUR @SHLG28@
+1 SOUR @SHLG29@
+0 @I974940@ INDI
+1 NAME Albert Michel Joseph /BABILON/
+2 GIVN Albert Michel Joseph
+2 SURN BABILON
+1 SEX M
+1 BIRT
+2 DATE 1 FEB 1907
+2 PLAC Merlebach
+2 SOUR @SVS73@
+2 SOUR @SPJB4@
+1 DEAT
+2 DATE 29 NOV 1973
+2 PLAC Freyming-Merlebach
+2 SOUR @SVS73@
+1 ASSO @I901007@
+2 RELA Sœur probable
+2 SOUR @SPJB4@
+2 SOUR @SPJB5@
+2 SOUR @SPJB1@
+2 SOUR @SVS73@
+2 SOUR @SPPM39@
+1 NOTE Le relevé de naissance sous Babillon et les trois prénoms conduisent très probablement au frère de Madeleine Catherine, épouse Pieper. Il partage ses deux premiers prénoms avec Albert Michel Auguste Pieper. Vérifier les parents su
+2 CONC r les actes de naissance de 1904 et de 1907 à Merlebach.
+1 SOUR @SVS73@
+1 SOUR @SPJB4@
+1 SOUR @SPJB5@
+1 SOUR @SPJB6@
+1 SOUR @SPJB7@
+1 SOUR @SPJB1@
+1 SOUR @SPPM39@
+1 SOUR @SPPI21A@
 0 @I940026@ INDI
 1 NAME Thomas /ANDRES/
 2 GIVN Thomas
@@ -96520,15 +96768,23 @@
 2 PLAC Merlebach
 2 SOUR @SBR9@
 2 SOUR @SPPI83@
+2 SOUR @SPJB5@
 1 DEAT
 2 DATE 21 FEB 1983
 2 PLAC Freyming-Merlebach
-2 SOUR @SBR9@
 2 SOUR @SPPI83@
+1 ASSO @I974940@
+2 RELA Frère probable
+2 SOUR @SPJB4@
+2 SOUR @SPJB5@
+2 SOUR @SPJB1@
+2 SOUR @SVS73@
+2 SOUR @SPPM39@
 1 FAMS @F901020@
 1 NOTE En 1933, Auguste est dit gendre d’un cheminot Babilon. Michel Babilon, facteur enregistrant à Merlebach, figure au palmarès de 1932. Dans le relevé du mariage de 1927, on trouve Madeleine Catherine Babillon avec deux l. Les entrée
 2 CONC s du père et de la mère donnent Michel Babillon et Marie Catherine Bernecker. La presse cite le même couple en 1937. Filiation très probable à vérifier sur l’acte n° 19 ou la naissance de 1904. Le 11 août 1937, la nécrologie d
-2 CONC onne 58 ans au cheminot retraité, un an de moins que le relevé. Elle mentionne trois enfants adultes sans les nommer.
+2 CONC onne 58 ans au cheminot retraité, un an de moins que le relevé. Elle mentionne trois enfants adultes sans les nommer. Le relevé de 1904 et celui de 1907 donnent à Madeleine un frère très probable, Albert Michel Joseph. Les actes d
+2 CONC e naissance permettraient de le vérifier.
 1 SOUR @SBR9@
 1 SOUR @SPP2@
 1 SOUR @SPP3@
@@ -96542,6 +96798,10 @@
 1 SOUR @SPJB1@
 1 SOUR @SPJB2@
 1 SOUR @SPJB3@
+1 SOUR @SPJB5@
+1 SOUR @SPJB7@
+1 SOUR @SPJB4@
+1 SOUR @SVS73@
 0 @I901008@ INDI
 1 NAME Micheline Catherine Madeleine Augustine /PIEPER/
 2 GIVN Micheline Catherine Madeleine Augustine
@@ -108121,13 +108381,23 @@
 0 @F974595@ FAM
 1 HUSB @I974786@
 1 WIFE @I974842@
-1 MARR Y
-2 SOUR @SHLG13@
-2 SOUR @SHLG14@
-2 SOUR @SHLG20@
-2 NOTE Joseph est veuf de sa première épouse, décédée le 27 août 1825, à son remariage. Date et lieu des premières noces à retrouver.
 1 CHIL @I974843@
 1 CHIL @I974909@
+1 MARR
+2 DATE 21 DEC 1799
+2 PLAC Demange-aux-Eaux (Meuse)
+2 SOUR @SHLG9@
+2 SOUR @SHLG8@
+2 SOUR @SHLG2@
+2 SOUR @SHLG13@
+2 SOUR @SHLG14@
+2 SOUR @SHLG15@
+2 SOUR @SHLG16@
+2 SOUR @SHLG20@
+2 SOUR @SHLG27@
+2 SOUR @SHLG28@
+2 SOUR @SHLG29@
+2 SOUR @SHLG31@
 1 SOUR @SHLG9@
 1 SOUR @SHLG8@
 1 SOUR @SHLG2@
@@ -108136,6 +108406,10 @@
 1 SOUR @SHLG15@
 1 SOUR @SHLG16@
 1 SOUR @SHLG20@
+1 SOUR @SHLG27@
+1 SOUR @SHLG28@
+1 SOUR @SHLG29@
+1 SOUR @SHLG31@
 0 @F974596@ FAM
 1 HUSB @I974844@
 1 WIFE @I974843@
@@ -108321,8 +108595,12 @@
 1 WIFE @I974903@
 1 MARR Y
 2 SOUR @SHLG23@
+2 SOUR @SHLG28@
+2 SOUR @SHLG29@
 1 CHIL @I974786@
 1 SOUR @SHLG23@
+1 SOUR @SHLG28@
+1 SOUR @SHLG29@
 0 @F974610@ FAM
 1 HUSB @I974905@
 1 WIFE @I974906@
@@ -108335,10 +108613,14 @@
 1 MARR Y
 2 SOUR @SJVR3@
 2 SOUR @SJVR1@
+2 SOUR @SJVR9@
+2 SOUR @SJVR12@
 1 CHIL @I974840@
 1 CHIL @I974913@
 1 SOUR @SJVR3@
 1 SOUR @SJVR1@
+1 SOUR @SJVR9@
+1 SOUR @SJVR12@
 0 @F974612@ FAM
 1 HUSB @I974910@
 1 WIFE @I974909@
@@ -108366,6 +108648,7 @@
 1 CHIL @I974910@
 1 SOUR @SHLG24@
 1 SOUR @SHLG26@
+1 SOUR @SHLG33@
 0 @F974614@ FAM
 1 HUSB @I974914@
 1 WIFE @I974915@
@@ -108432,6 +108715,37 @@
 1 SOUR @SMCT1@
 1 SOUR @SMCT5@
 1 SOUR @SMCT6@
+0 @F974622@ FAM
+1 HUSB @I974913@
+1 WIFE @I974934@
+1 CHIL @I974935@
+1 MARR
+2 DATE 2 MAR 1907
+2 PLAC Paris 20ᵉ
+2 SOUR @SJVR9@
+2 SOUR @SJVR8@
+2 SOUR @SJVR10@
+2 SOUR @SJVR15@
+2 SOUR @SJVR18@
+1 SOUR @SJVR9@
+1 SOUR @SJVR8@
+1 SOUR @SJVR10@
+1 SOUR @SJVR15@
+1 SOUR @SJVR18@
+0 @F974623@ FAM
+1 HUSB @I974936@
+1 WIFE @I974937@
+1 CHIL @I974934@
+1 SOUR @SJVR10@
+1 SOUR @SJVR9@
+1 SOUR @SJVR14@
+0 @F974624@ FAM
+1 HUSB @I974938@
+1 WIFE @I974939@
+1 CHIL @I974842@
+1 SOUR @SHLG30@
+1 SOUR @SHLG28@
+1 SOUR @SHLG29@
 0 @F940036@ FAM
 1 HUSB @I940036@
 1 WIFE @I197@
@@ -122048,7 +122362,7 @@
 1 NOTE https://www.nomistoria.com/personne/schmitt-jean-louis-1949-1998-0744ff61/
 0 @SVS73@ SOUR
 1 TITL Insee • Fichier des décès de 1973, Léopold Schmitt, Metz, n° 1425 (fichier texte annuel) • Charles Bechtel, ligne 255 748, Boulay-Moselle n° 16 • Marie Clémentine Mercy, ligne 191 087, Haraucourt-sur-Seille, Vic-sur-Seille n
-2 CONC ° 8 • Anne Victorine Merker, ligne 194 513, Strasbourg n° 486
+2 CONC ° 8 • Anne Victorine Merker, ligne 194 512, Strasbourg n° 486 • Albert Michel Joseph Babilon, ligne 192 171, Freyming-Merlebach n° 390
 1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-183046/deces-1973.txt
 0 @SVS75@ SOUR
 1 TITL Insee • Fichier des décès de 1975, François Schmitt, Rosselange, n° 9 (fichier texte annuel)
@@ -145893,4 +146207,110 @@
 0 @SFNY9@ SOUR
 1 TITL PeopleLegacy • Elizabeth Fontaine, 1838–1930, Saint Marys Cemetery à Strykersville. Relevé sans filiation, identité à vérifier
 1 NOTE https://peoplelegacy.com/elizabeth_fontaine-563W3o
+0 @SJVR9@ SOUR
+1 TITL Archives de Paris • XXᵉ, 20M 243, vue 7 à droite, n° 274 du 2 mars 1907. Jean Paul Alphonse Jouve et Gabrielle Émilie Thomas, Julien témoin
+1 NOTE https://archives.paris.fr/_recherche-images/show/448312/image/325433/6/full/3510,/0/default.jpg
+0 @SJVR10@ SOUR
+1 TITL Archives de Paris • XIᵉ, V4E 6480, vue 24 en bas à gauche, n° 2229 du 30 avril 1883. Naissance de Gabrielle Émilie Thomas le 27, mariage et décès en marge
+1 NOTE https://archives.paris.fr/_recherche-images/show/389326/image/266447/23/full/3510,/0/default.jpg
+0 @SJVR11@ SOUR
+1 TITL Archives de Paris • XIᵉ, D1M9 143, vue 16 à droite. Thomas Gabrielle Émilie au 30 avril, date de la déclaration
+1 NOTE https://archives.paris.fr/_recherche-images/show/7516/image/7446/15/full/2020,/0/default.jpg
+0 @SJVR12@ SOUR
+1 TITL Archives de Paris • XXᵉ, V4E 10720, vue 21 en haut à gauche, décès n° 1639, Jean Jouve le 13 mai 1896 au 26 rue Duris
+1 NOTE https://archives.paris.fr/_recherche-images/show/410942/image/288063/20/full/3350,/0/default.jpg
+0 @SJVR13@ SOUR
+1 TITL Archives de Paris • Seine, 1ᵉʳ bureau, classe 1900, D4R1 1061, matricule 3333. Jean Paul Alphonse Jouve, indexé « Jena ». Domiciles à droite et identification par la plaque en bas à gauche
+1 NOTE https://archives.paris.fr/_recherche-images/show/2062149/image/10739890/0/full/2052,/0/default.jpg
+0 @SJVR14@ SOUR
+1 TITL Archives de Paris • XXᵉ, 20D 402, vue 19 en bas à droite, n° 2174, Gabrielle Émilie Thomas, veuve Jouve, le 2 octobre 1950
+1 NOTE https://archives.paris.fr/_recherche-images/show/427650/image/304771/18/full/3116,/0/default.jpg
+0 @SJVR15@ SOUR
+1 TITL Archives de Paris • XXᵉ, 20N 262, n° 154, vue 28 en haut à gauche. Jeanne Henriette Jouve, née le 12 janvier 1908. Adoption par la Nation, mariage et décès en marge
+1 NOTE https://archives.paris.fr/_recherche-images/show/433671/image/310792/27/full/2380,/0/default.jpg
+0 @SJVR16@ SOUR
+1 TITL Archives de Paris • XXᵉ, V11E 719, table des décès 1913–1922, vue 18, deux transcriptions pour Jean Paul Alphonse Jouve en bas à droite
+1 NOTE https://archives.paris.fr/_recherche-images/show/96800/image/91335/17/full/2750,/0/default.jpg
+0 @SJVR17@ SOUR
+1 TITL Archives de Paris • XXᵉ, 20D 260 bis, n° 906 bis, vue 13 en bas à droite. Décès devant Verdun le 7 juin 1916, acte de Landrecourt du 19 juin, transcription du 19 septembre et rectification en marge
+1 NOTE https://archives.paris.fr/_recherche-images/show/421016/image/298137/12/full/3580,/0/default.jpg
+0 @SJVR18@ SOUR
+1 TITL Archives de Paris • XXᵉ, 20D 269 bis, deuxième partie, vue 3 à droite, n° 325 bis, rectification transcrite le 19 juin 1918. Arrondissement, épouse et dernier domicile
+1 NOTE https://archives.paris.fr/_recherche-images/show/421066/image/298187/2/full/2160,/0/default.jpg
+0 @SJVR19@ SOUR
+1 TITL Archives de Paris • XXᵉ, recensement de 1926, D2M8 312, vue 176 en bas à gauche, Gabrielle et Jeanne Jouve, 56 rue des Panoyaux
+1 NOTE https://archives.paris.fr/_recherche-images/show/20987/image/20917/175/full/full/0/default.jpg
+0 @SJVR22@ SOUR
+1 TITL Archives de Paris • XXᵉ, recensement de 1926, D2M8 312, vue 176 en bas à gauche, Gabrielle et Jeanne Jouve, 56 rue des Panoyaux • détail des deux lignes
+1 NOTE https://archives.paris.fr/_recherche-images/show/20987/image/20917/175/444,1925,1014,118/full/0/default.jpg
+0 @SJVR20@ SOUR
+1 TITL Archives de Paris • XXᵉ, recensement de 1931, D2M8 462, vue 217 à droite, Émilie et Jeanne Jouve, 56 rue des Panoyaux
+1 NOTE https://archives.paris.fr/_recherche-images/show/21343/image/21273/216/full/full/0/default.jpg
+0 @SJVR23@ SOUR
+1 TITL Archives de Paris • XXᵉ, recensement de 1931, D2M8 462, vue 217 à droite, Émilie et Jeanne Jouve, 56 rue des Panoyaux • détail des deux lignes
+1 NOTE https://archives.paris.fr/_recherche-images/show/21343/image/21273/216/1806,1610,1085,136/full/0/default.jpg
+0 @SJVR21@ SOUR
+1 TITL Archives de Paris • XXᵉ, recensement de 1936, D2M8 704, vue 167 à gauche, Émilie et Jeanne Jouve, 56 rue des Panoyaux
+1 NOTE https://archives.paris.fr/_recherche-images/show/21742/image/21673/166/full/full/0/default.jpg
+0 @SJVR24@ SOUR
+1 TITL Archives de Paris • XXᵉ, recensement de 1936, D2M8 704, vue 167 à gauche, Émilie et Jeanne Jouve, 56 rue des Panoyaux • détail des deux lignes
+1 NOTE https://archives.paris.fr/_recherche-images/show/21742/image/21673/166/535,1081,1007,118/full/0/default.jpg
+0 @SJVR25@ SOUR
+1 TITL Insee via MatchID • Jeanne Henriette Jouve, née à Paris le 12 janvier 1908, décès à Lannion le 14 février 2002, n° 92
+1 NOTE https://deces.matchid.io/id/LB949wSbVj5S
+0 @SJVR26@ SOUR
+1 TITL Mémoire des hommes via GénéaFrance • Jean Paul Alphonse Jouve, Mort pour la France, 320ᵉ régiment d’infanterie, matricule 3333
+1 NOTE https://geneafrance.net/france/mplf/?mplf=2626824
+0 @SJVR27@ SOUR
+1 TITL Mémoire des hommes via GénéaFrance • Sépultures de guerre, Vaux Chapitre et nécropole nationale de Douaumont, Fleury-devant-Douaumont
+1 NOTE https://geneafrance.net/france/mplf/?mplf=981042
+0 @SJVR28@ SOUR
+1 TITL Archives de Paris • D4R1 1061, matricule 3333, détail des dernières lignes. De Vaux-Chapitre à Douaumont
+1 NOTE https://archives.paris.fr/_recherche-images/show/2062149/image/10739890/0/279,2191,910,237/full/0/default.jpg
+0 @SHLG27@ SOUR
+1 TITL AD Meuse • Badonvilliers, 1 E 637, vue 8 à gauche, n° 13. Table des mariages, 30 frimaire an VIII
+1 NOTE https://archives.meuse.fr/ark:/52669/qmcgb6f478nl/c6859e84-6b6a-4859-b3fc-ff90df4a5a3c
+0 @SHLG28@ SOUR
+1 TITL AD Meuse • Demange-aux-Eaux, 2 E 154 (2), f. 3 recto, vue 251, deuxième acte à droite. Joseph Garnier et Marianne Pezet, 21 décembre 1799
+1 NOTE https://archives.meuse.fr/ark:/52669/vb85437ml062/b43fd545-f0dc-421c-a553-5a41d1aad2e7
+0 @SHLG29@ SOUR
+1 TITL AD Meuse • Demange-aux-Eaux, 2 E 154 (2), f. 3 verso et 4 recto, vue 252. Extraits de naissance, consentement et signatures
+1 NOTE https://archives.meuse.fr/ark:/52669/vb85437ml062/3e3a9ddf-d49e-4b62-bf6e-1891f1e06d21
+0 @SHLG30@ SOUR
+1 TITL AD Meuse • Badonvilliers, E dépôt 18 (1 E 7), vue 26, premier acte entier à gauche, baptême de Marie Anne Pezet le 4 novembre 1775
+1 NOTE https://archives.meuse.fr/ark:/52669/084snbfgrxh7/4fde9422-6ee3-4858-856f-ecb329c34136
+0 @SHLG31@ SOUR
+1 TITL AD Meuse • Badonvilliers, 2 E 26 (3), vue 133 en bas à gauche. Marie Garnier, née le 28 germinal an IX, déclarée le lendemain
+1 NOTE https://archives.meuse.fr/ark:/52669/g60n4q7p13zc/7c738409-5e50-4ccb-af11-d7238fa1c37c
+0 @SHLG32@ SOUR
+1 TITL AD Meuse • Badonvilliers, 2 E 26 (3), vue 135 à gauche, table de l’an IX, Marie Garnier, septième entrée sur neuf naissances
+1 NOTE https://archives.meuse.fr/ark:/52669/g60n4q7p13zc/8ce1acf1-d455-4b5b-b69c-457f24e4bcaa
+0 @SHLG33@ SOUR
+1 TITL AD Meuse • Montigny-lès-Vaucouleurs, 2 E 359 (4), vue 136, au milieu à droite. Claude François Aury, 1ᵉʳ brumaire an VIII
+1 NOTE https://archives.meuse.fr/ark:/52669/d3c0mfq1x27v/ead54066-3b46-4d4f-850a-b4dcd21dfd16
+0 @SPJB4@ SOUR
+1 TITL Filae • Freyming-Merlebach, relevés associatifs, 1907, naissance d’Albert Michel Joseph Babillon, recherche par Michel et Marie Catherine Bernecker
+1 NOTE https://www.filae.com/search?ln=Babillon&fn=Albert+Michel+Joseph&ffn=Michel&mln=Bernecker&mfn=Marie+Catherine&sy=1907&ey=1907&yf=0&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand
+2 CONC +Est%2C+France&pf=1
+0 @SPJB5@ SOUR
+1 TITL Filae • Freyming-Merlebach, relevés associatifs, 1904, naissance de Madeleine Catherine Babillon, mêmes filtres parentaux
+1 NOTE https://www.filae.com/search?ln=Babillon&fn=Madeleine+Catherine&ffn=Michel&mln=Bernecker&mfn=Marie+Catherine&sy=1904&ey=1904&yf=0&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+
+2 CONC Est%2C+France&pf=1
+0 @SPJB6@ SOUR
+1 TITL Filae • Freyming-Merlebach, relevés associatifs, 1907, même naissance, entrée du père, Michel Babillon
+1 NOTE https://www.filae.com/search?ln=Babillon&fn=Michel&pln=Bernecker&pfn=Marie+Catherine&sy=1907&ey=1907&yf=0&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SPJB7@ SOUR
+1 TITL Filae • Freyming-Merlebach, relevés associatifs, 1904, même naissance, entrée du père, Michel Babillon
+1 NOTE https://www.filae.com/search?ln=Babillon&fn=Michel&pln=Bernecker&pfn=Marie+Catherine&sy=1904&ey=1904&yf=0&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SPJB8@ SOUR
+1 TITL Filae • Freyming-Merlebach, relevés associatifs, 1925, mariage de Marie Léonie Babilon, née en 1903 selon le relevé, filtres Michel et Marie Catherine Bernecker
+1 NOTE https://www.filae.com/search?ln=Babilon&fn=Leonie&ffn=Michel&mln=Bernecker&mfn=Marie+Catherine&sy=1925&ey=1925&yf=0&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&
+2 CONC pf=1
+0 @SPJB9@ SOUR
+1 TITL Filae • Freyming-Merlebach, arbre MounDMH, piste Marie Louise Babilon, née en 1903, filtre sur le mariage en 1923 et les parents, à vérifier
+1 NOTE https://www.filae.com/search?ln=Babilon&fn=Louise&ffn=Michel&mln=Bernecker&mfn=Marie+Catherine&sy=1923&ey=1923&yf=0&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&
+2 CONC pf=1
+0 @SPJB10@ SOUR
+1 TITL Insee • Fichier des décès de 1979, ligne 290 236, Marie Louise Babilon, née à Lembach le 20 février 1903, morte à Creutzwald le 30 août 1979, n° 101
+1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-183455/deces-1979.txt
 0 TRLR

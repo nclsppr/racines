@@ -148,3 +148,11 @@ images.outilsMalden="assets/malden-outils-1950.jpg";
 images.tulleJacquet="assets/tulle-babsy-2012.jpg";
 
 images.barbaraSheldon="assets/sheldon-trois-lignes-1870.jpg";
+
+images.panoyaux1926="assets/panoyaux-1926.jpg";
+
+images.panoyaux1931="assets/panoyaux-1931.jpg";
+
+images.panoyaux1936="assets/panoyaux-1936.jpg";
+
+images.plaqueJouve="assets/jouve-douaumont.jpg";

@@ -314,7 +314,7 @@ pieper = [
     (901005,'Joséphine Élisabeth','PIEPER','F','12 DEC 1907','Merlebach','1954','','C D PPM17 PJE20 PJE21','Dite Élise. Le relevé de naissance de 1907 et celui du décès en 1954 donnent Joséphine Elisabeth avec les mêmes filtres sur les parents. Le jour de naissance vient de la famille. Au 26 janvier annoncé dans le journal du 28, elle aurait 46 ans révolus, dans sa 47ᵉ année. Jour du décès à vérifier.'),
     (901006,'Paula Jeanne','PIEPER','F','22 SEP 1917','Merlebach','16 FEB 2006','Freyming-Merlebach','C D PP8 PPI06',
      'Dite Jeanne ou Jeannelé. W06 nomme son mari Jean Jules Meneghetti, W12 l’appelle Hans. Les relevés du mariage recoupent les prénoms. Les deux enfants du premier mariage de son époux ont un foyer séparé. Pour le marchand du 11, rue de Forbach, il reste à établir le métier de Jean Jules.'),
-    (901007,'Madeleine Catherine','BABILON','F','5 JUN 1904','Merlebach','21 FEB 1983','Freyming-Merlebach','BR9 PP2 PP3 PP9 PPM16 PPI83 PPM37 PPM38 YKM7 PPM39 PJB1 PJB2 PJB3','En 1933, Auguste est dit gendre d’un cheminot Babilon. Michel Babilon, facteur enregistrant à Merlebach, figure au palmarès de 1932. Dans le relevé du mariage de 1927, on trouve Madeleine Catherine Babillon avec deux l. Les entrées du père et de la mère donnent Michel Babillon et Marie Catherine Bernecker. La presse cite le même couple en 1937. Filiation très probable à vérifier sur l’acte n° 19 ou la naissance de 1904. Le 11 août 1937, la nécrologie donne 58 ans au cheminot retraité, un an de moins que le relevé. Elle mentionne trois enfants adultes sans les nommer.'),
+    (901007,'Madeleine Catherine','BABILON','F','5 JUN 1904','Merlebach','21 FEB 1983','Freyming-Merlebach','BR9 PP2 PP3 PP9 PPM16 PPI83 PPM37 PPM38 YKM7 PPM39 PJB1 PJB2 PJB3 PJB5 PJB7 PJB4 VS73','En 1933, Auguste est dit gendre d’un cheminot Babilon. Michel Babilon, facteur enregistrant à Merlebach, figure au palmarès de 1932. Dans le relevé du mariage de 1927, on trouve Madeleine Catherine Babillon avec deux l. Les entrées du père et de la mère donnent Michel Babillon et Marie Catherine Bernecker. La presse cite le même couple en 1937. Filiation très probable à vérifier sur l’acte n° 19 ou la naissance de 1904. Le 11 août 1937, la nécrologie donne 58 ans au cheminot retraité, un an de moins que le relevé. Elle mentionne trois enfants adultes sans les nommer. Le relevé de 1904 et celui de 1907 donnent à Madeleine un frère très probable, Albert Michel Joseph. Les actes de naissance permettraient de le vérifier.'),
     (901008,'Micheline Catherine Madeleine Augustine','PIEPER','F','18 MAR 1928','Merlebach','6 MAY 2026','Freyming-Merlebach','PP4 PP8 PP12 BR9 D2 ECO1 ECO2 PPI26 PPV26',
      'Camarade de classe puis nièce par alliance d’Yvette Breyer. Naissance n° 66 et décès n° 87.'),
     (901009,'Albert Michel Auguste','PIEPER','M','18 MAR 1933','Merlebach','3 MAY 2021','Sarreguemines','BR9 PP8 PP9 PPM16 BUC3 PPI21A',
@@ -1524,12 +1524,12 @@ relative_birth_refs[974904]=['JVR4', 'JVR5']
 relative_death_refs[974904]=['JVR4', 'JVR5']
 relative_death_refs[974905]=['JVR1']
 relative_death_refs[974906]=['JVR1']
-relative_death_refs[974907]=['JVR1']
+relative_death_refs[974907]=['JVR12','JVR9']
 relative_death_refs[974908]=['JVR1']
 relative_birth_refs[974913]=['JVR8']
 relative_death_refs[974912]=['HLG24']
-relative_birth_refs[974909]=['HLG26']
-relative_birth_refs[974910]=['HLG26']
+relative_birth_refs[974909]=['HLG31','HLG32']
+relative_birth_refs[974910]=['HLG33','HLG26']
 relative_birth_refs[974929]=['EG4']
 relative_birth_refs[974930]=['MCT1']
 relative_birth_refs[974931]=['MCT1']
@@ -1551,6 +1551,17 @@ relative_death_refs[965486]=['APC8', 'APC17']
 relative_death_refs[965518]=['PTD4', 'PTD5']
 relative_death_refs[965523]=['EG4', 'CF4']
 relative_death_refs[965525]=['CF4']
+relative_birth_refs[974842]=['HLG30', 'HLG29']
+relative_birth_refs[974934]=['JVR10', 'JVR9', 'JVR14']
+relative_birth_refs[974935]=['JVR15', 'JVR25']
+relative_birth_refs[974940]=['VS73', 'PJB4']
+relative_death_refs[974913]=['JVR17', 'JVR18', 'JVR13', 'JVR26']
+relative_death_refs[974934]=['JVR14', 'JVR10']
+relative_death_refs[974935]=['JVR25', 'JVR15']
+relative_death_refs[974936]=['JVR9']
+relative_death_refs[974937]=['JVR9']
+relative_death_refs[974939]=['HLG28']
+relative_death_refs[974940]=['VS73']
 relative_birth_refs[974882]=['VNT10','MLD21']
 relative_death_refs[974882]=['MLD21','VNT10']
 relative_birth_refs[974828]=['SHB18']
@@ -1909,6 +1920,18 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
         occupation(job,['JGA1'],'14 AUG 1920','Paris 20ᵉ')
     elif i==974797:occupation(job,['PMTV42'],'12 AUG 1916','Paris 20ᵉ')
     elif i in (974796,974839):occupation(job,['JGA1'],'14 AUG 1920','Paris 20ᵉ')
+    elif i==974907:occupation(job,['JVR12'],'13 MAY 1896','Paris 20ᵉ')
+    elif i==974908:occupation(job,['JVR9'],'2 MAR 1907','Paris 20ᵉ')
+    elif i==974911:
+        occupation('Cabaretier',['HLG33'],'23 OCT 1799','Montigny-lès-Vaucouleurs (Meuse)')
+        occupation('Manœuvre',['HLG24'],'2 MAR 1823')
+    elif i==974913:occupation(job,['JVR9','JVR15'],'2 MAR 1907','Paris 20ᵉ')
+    elif i==974934:
+        occupation('Blanchisseuse',['JVR9'],'2 MAR 1907','Paris 20ᵉ')
+        occupation('Employée des PTT',['JVR20'],'1931','Paris 20ᵉ')
+    elif i==974935:occupation(job,['JVR20','JVR21'],'1931','Paris 20ᵉ')
+    elif i==974936:occupation(job,['JVR10'],'30 APR 1883','Paris 11ᵉ')
+    elif i==974938:occupation(job,['HLG28'],'21 DEC 1799','Demange-aux-Eaux (Meuse)')
     elif i==974840:occupation(job,['JVR1'],'7 AUG 1915','Paris 20ᵉ')
     elif i==974837:
         occupation(job,['JGA2'],'23 OCT 1896','Paris 11ᵉ')
@@ -2205,6 +2228,13 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     if i in baptisms_nalbach:event('BAPM',baptisms_nalbach[i],'Nalbach (Sarre)',[f'NAB{i-969199}'])
     if i==969213:event('BAPM','24 MAR 1691','Sarrelouis (Saarlouis)',['PAU23'])
     if i==969212:event('BURI',None,'Lisdorf (Sarre)',['PAU22'])
+    if i==974842:event('BAPM','4 NOV 1775','Badonvilliers (Meuse)',['HLG30'])
+    if i==974913:
+        event('BURI',location='Nécropole nationale de Douaumont, Fleury-devant-Douaumont (Meuse)',refs=['JVR13','JVR27'])
+        text_line(2,'NOTE','Transfert depuis le bois Fumin après identification par la plaque.')
+    if i==974935:
+        event('EVEN','12 APR 1918','Tribunal civil de la Seine',['JVR15'])
+        text_line(2,'TYPE','Adoption par la Nation')
     if i==965098:event('BAPM','11 OCT 1742','Köllerbach (Sarre)',['SF3692'])
     if i==965150:event('BAPM','24 FEB 1747',parentes.PU,['SFK161'])
     if i==960457:event('BAPM',birth[0],birth[1],['HAR7'])
@@ -2439,7 +2469,7 @@ for i,first,last,sex,birth,town,death,where,refs,note in pieper:
     dates=[c for c in codes if not c.startswith(('ECO','PPV','PPMOUS'))]
     if i==901001:dates=['PSG5','PSG6']
     if i==901005:dates=['C','D','PJE20']
-    if i==901007:dates=['BR9','PPI83']
+    if i==901007:dates=['BR9','PPI83','PJB5']
     event('BIRT',birth,town,dates)
     if i==901005:
         event('DEAT',death,where,['PPM17','PJE10'])
@@ -2447,6 +2477,7 @@ for i,first,last,sex,birth,town,death,where,refs,note in pieper:
     elif i==901001:
         event('DEAT',death,where,['PSG5'])
         text_line(2,'NOTE','Mention portée le 29 décembre 1966 en marge de la naissance.')
+    elif i==901007:event('DEAT',death,where,['PPI83'])
     elif death:event('DEAT',death,where,dates+[c for c in codes if c.startswith('PPV')])
     if i==901008:
         raw('1 EVEN')
@@ -2454,6 +2485,7 @@ for i,first,last,sex,birth,town,death,where,refs,note in pieper:
         raw('2 DATE 9 JUN 1941')
         raw('2 PLAC Merlebach')
         cite(['ECO2'],2)
+    if i==901007:extra_unions(i)
     if i==901009:occupation('Couverture, plomberie et zinguerie',['ENT3','ENT7','PP9'])
     if i==901011:occupation('Viticulture',['ENT4','PP13','PPMOUS'],'1991','Moussy (Marne)')
     if i==901001:cite(['PJE8','PJE9','PJE16','PJE17','PJE19'])
@@ -2597,9 +2629,6 @@ for f,dad,mum,when,where,ref in parentes.unions:
     if f==974577:
         event('MARR',refs=ref.split())
         text_line(2,'NOTE','Époux aux naissances de 1885 et 1886. Vérifier leur identité au mariage de Falck.')
-    if f==974595:
-        event('MARR',refs=['HLG13','HLG14','HLG20'])
-        text_line(2,'NOTE','Joseph est veuf de sa première épouse, décédée le 27 août 1825, à son remariage. Date et lieu des premières noces à retrouver.')
     if f==974591:event('MARR',refs=['JVR4','JVR1','JGA3'])
     if f in (974609,974611):event('MARR',refs=ref.split())
     if f==974593:text_line(1,'NOTE','À dix heures quarante, sans contrat de mariage. Les témoins sont Alexandre Ribemont, machiniste, et Julien Jouve, limonadier.')
@@ -3389,6 +3418,14 @@ assert '1 OCCU Affûteur d’outils' in records['@I974516@']
 assert all('1 DEAT' not in records['@I%d@'%i] for i in (974267,974928,969777))
 assert '2 DATE 15 JAN 1907' in records['@F974621@']
 assert '2 DATE 3 JUN 1972' in records['@I974929@']
+assert {'1 MARR','2 DATE 21 DEC 1799','2 SOUR @SHLG28@'}<=set(records['@F974595@'])
+assert records['@F974595@'].count('1 MARR')==1
+assert {'1 BAPM','1 FAMC @F974624@','2 DATE 4 NOV 1775'}<=set(records['@I974842@'])
+assert {'2 DATE 18 APR 1801','2 SOUR @SHLG31@'}<=set(records['@I974909@'])
+assert {'2 DATE 7 JUN 1916','1 BURI','2 SOUR @SJVR18@'}<=set(records['@I974913@'])
+assert records['@I974913@'].count('1 DEAT')==1
+assert {'2 DATE 12 APR 1918','2 TYPE Adoption par la Nation','1 FAMC @F974622@'}<=set(records['@I974935@'])
+assert {'1 ASSO @I974940@','2 RELA Frère probable'}<=set(records['@I901007@'])
 assert '2 DATE 21 OCT 1998' in records['@I974932@']
 assert '1 DEAT' not in records['@I974933@']
 assert '2 DATE 30 JUN 1831' in records['@I969776@']

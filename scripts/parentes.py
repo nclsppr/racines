@@ -3505,7 +3505,7 @@ relations.append((965477,974780,'Identité possible','Identité possible','CIN19
 people.append((974785,968302,False,'Jean Charles Simon','GOUSSIER','M',('8 DEC 1736','Châlons-en-Champagne (Marne)'),None,'','CHAL4 CHAL5 CHAL1 CHAL2','Baptisé à Saint-Alpin le 9 décembre. Une tache masque une partie des prénoms, lisibles en marge. Son parrain Simon Goussier est dit son oncle.'))
 
 people.extend([
- (974786,974609,False,'Joseph','GARNIER','M',('6 MAR 1782','Badonvilliers (Meuse)'),None,'Garde forestier, coquetier puis manouvrier','PMTV25 PMTV26 HLG1 HLG2 HLG3 HLG9 HLG10 HLG12 HLG13 HLG14 HLG15 HLG17 HLG20 HLG21 HLG22 HLG23 HLG24 HLG25 HLG26', 'Sa première femme, Marie Anne Pesey, meurt le 27 août 1825 à Luméville. Le 29 mars 1826, le garde forestier se remarie à Dainville avec Magdelaine Courtois. L’extrait lu à ce mariage renvoie au 6 mars 1782. À Badonvilliers, le registre confirme la naissance et le baptême ce jour-là. Cela donne 44 ans au lieu des 45 annoncés en 1826, et bien 37 à la déclaration de Félicité en 1819. Père de Marie et de Félicité, puis de Magdelaine Ursule et de Victor Céleste. Cultivateur à Badonvilliers en 1819, garde forestier à Luméville puis à Horville, coquetier en 1844 et 1847, manouvrier au mariage de Victor en 1849. Son père et sa mère, Jean Hubert Garnier et Catherine Caboret, sont nommés au baptême. La marraine porte le même nom que la mère. Les publications du mariage de Marie le disent déjà garde forestier en 1823. Le 11 mars 1823, il signe au mariage de Marie. L’acte distingue son poste à Luméville du domicile à Badonvilliers.'),
+ (974786,974609,False,'Joseph','GARNIER','M',('6 MAR 1782','Badonvilliers (Meuse)'),None,'Garde forestier, coquetier puis manouvrier','PMTV25 PMTV26 HLG1 HLG2 HLG3 HLG9 HLG10 HLG12 HLG13 HLG14 HLG15 HLG17 HLG20 HLG21 HLG22 HLG23 HLG24 HLG25 HLG26 HLG27 HLG28 HLG29 HLG31', 'Sa première femme, Marie Anne Pesey, meurt le 27 août 1825 à Luméville. Le 29 mars 1826, le garde forestier se remarie à Dainville avec Magdelaine Courtois. L’extrait lu à ce mariage renvoie au 6 mars 1782. À Badonvilliers, le registre confirme la naissance et le baptême ce jour-là. Cela donne 44 ans au lieu des 45 annoncés en 1826, et bien 37 à la déclaration de Félicité en 1819. Père de Marie et de Félicité, puis de Magdelaine Ursule et de Victor Céleste. Cultivateur à Badonvilliers en 1819, garde forestier à Luméville puis à Horville, coquetier en 1844 et 1847, manouvrier au mariage de Victor en 1849. Son père et sa mère, Jean Hubert Garnier et Catherine Caboret, sont nommés au baptême. La marraine porte le même nom que la mère. Les publications du mariage de Marie le disent déjà garde forestier en 1823. Le 11 mars 1823, il signe au mariage de Marie. L’acte distingue son poste à Luméville du domicile à Badonvilliers. Lors de ses premières noces, à dix-sept ans, son père donne son consentement. La lecture du 7 mars dans cet acte est en conflit avec le registre du baptême et le second mariage. On retient le 6.'),
  (974787,974594,False,'Madelaine','COURTOIS','F',('20 FEB 1790','Dainville-aux-Forges (Meuse)'),('10 MAR 1847','Luméville-en-Ornois (Meuse)'),'','PMTV25 PMTV26 HLG1 HLG2 HLG6 HLG17 HLG20 HLG21 HLG22', 'Sa naissance et son baptême à Dainville sont du 20 février 1790. À son mariage, le 29 mars 1826, on lit la même date et les mêmes parents. Son père Nicolas, son frère Pierre et son cousin Nicolas Henry sont présents. Elle déclare ne pas savoir signer. Sa fille Magdelaine Ursule porte son prénom et celui de sa propre mère, Ursule Parmentier. Le décès à Luméville, le 10 mars 1847 à trois heures du matin, est aussi cité au mariage de son fils Victor.'),
  (974788,None,False,'Nicolas','SALME','M',None,None,'Cloutier','PMTV22 PMTV25 PMTV26 PMTV27','Il déclare la naissance de Marguerite Victoire en 1825 et signe au mariage en 1849.'),
  (974789,None,False,'Jeanne','BUSSY','F',None,None,'Cloutière','PMTV22 PMTV25 PMTV26 PMTV27','Âgée de 28 ans à la naissance de sa fille en 1825. Au mariage de 1849, le mot cloutiers s’applique aux deux parents. Elle signe Jeanne Bussy.'),
@@ -3629,7 +3629,7 @@ people.extend([
  (974837,None,False,'Oscar','GAVÉRIAUX','M',None,('BEF 7 AUG 1915',''),'Tisseur','JGA2 JGA3 JGA1 JVR4 JVR1', 'Il signe à la naissance de Jeanne en 1896 et à celle de son fils Oscar en 1901. Il a alors respectivement 27 et 32 ans. Eugénie est dite veuve à son remariage le 7 août 1915.'),
  (974838,974610,False,'Eugénie Adolphine','RICHEZ','F',('23 FEB 1877','Bohain (Aisne)'),('20 MAY 1920','Paris 20ᵉ'),'Ourdisseuse, tisseuse puis passementière','JGA3 JGA2 JGA1 JGA5 JVR1 JVR2 JVR3 JVR4', 'Les actes de mariage et de décès se lisent tous deux « vingt trois » pour le jour de sa naissance à Bohain. Rue Moret en 1896, rue des Partants en 1901, elle se remarie le 7 août 1915 avec Julien Jouve. Les deux époux donnent le 43 rue des Panoyaux. Elle y meurt à quatre heures du matin. Jeanne donne cette adresse 86 jours plus tard.'),
  (974839,974591,False,'Jeanne','GAVÉRIAUX','F',('21 OCT 1896','Paris 11ᵉ'),('1 NOV 1980','Quimper (Finistère)'),'Brunisseuse','JGA2 JGA1 JGA3 VS80 JGA6 JGA8 JVR4 JVR1', 'Née à quinze heures, avenue Parmentier. L’acte de naissance n° 4643 renvoie au mariage du 14 août 1920 et au décès à Quimper. Le fichier national donne le même jour et le même arrondissement de naissance. Le Georges Gavériaux né en 1902 dans le 20ᵉ a d’autres parents. En 1901, son père déclare son frère Oscar. À son mariage, le témoin Julien Jouve est très probablement le second mari de sa mère.'),
- (974840,974611,False,'Julien','JOUVE','M',('7 MAY 1878','Paris 11ᵉ'),None,'Limonadier','JGA3 JGA1 JVR3 JVR1 JVR2', 'À sa naissance, son père précise ne pas savoir signer. Julien signe à son mariage avec Eugénie Richez, le 7 août 1915. Un témoin du mariage de Jeanne en 1920 porte le même nom, exerce le même métier et habite la même rue. Les signatures se ressemblent. Il s’agit très probablement de lui.')
+ (974840,974611,False,'Julien','JOUVE','M',('7 MAY 1878','Paris 11ᵉ'),None,'Limonadier','JGA3 JGA1 JVR3 JVR1 JVR2 JVR9', 'À sa naissance, son père précise ne pas savoir signer. Julien signe à son mariage avec Eugénie Richez, le 7 août 1915. Un témoin du mariage de Jeanne en 1920 porte le même nom, exerce le même métier et habite la même rue. Les signatures se ressemblent. Il s’agit très probablement de lui. Le 2 mars 1907, Un témoin du mariage de son frère Jean Paul Alphonse se nomme Julien Jouve, étireur au 26 rue Duris. Le témoin se voit donner 29 ans deux mois avant son anniversaire.')
 ])
 unions.extend([
  (974591,974837,974838,None,None,'JGA2 JGA3 JGA1 JVR4 JVR1'),
@@ -3640,7 +3640,7 @@ unions.extend([
 # Luméville. Le second mariage de Joseph à Dainville identifie sa première épouse.
 people.extend([
  (974841,974410,False,'Marie Emélie','GARNIER','F',('16 MAR 1850','Luméville-en-Ornois (Meuse)'),None,'','HLG3 HLG4 HLG5 PMTV27','Née à vingt heures et déclarée le lendemain. Acte n° 2 sur cinq naissances de l’année. Son nom aux deux tables ne désigne qu’une enfant. Rien n’indique si elle vit encore au décès de sa mère.'),
- (974842,None,False,'Marie Anne','PESEY','F',None,('27 AUG 1825','Luméville-en-Ornois (Meuse)'),'','HLG8 HLG9 HLG13 HLG14 HLG15 HLG16 HLG20 HLG24 HLG25 HLG26', 'Marie Anne à la naissance de Félicité, Marianne au remariage de Joseph. Son nom se lit Pesey dans les tables de Luméville, Peset ou Pezet dans les actes de mariage. Le garde forestier déclare son décès rue de l’Église le 27 août 1825. À Dainville, il est à nouveau question du 27 août 1825 et de sa première femme. Les bans de 1823 nomment Marie Anne Pezet comme mère de Marie Garnier. Nicolas Pezet, qui signe au mariage de sa fille en 1823, y est dit oncle de la mariée. En 1826, un témoin du même nom est beau-frère de Joseph Garnier.'),
+ (974842,974624,False,'Marie Anne','PESEY','F',('4 NOV 1775','Badonvilliers (Meuse)'),('27 AUG 1825','Luméville-en-Ornois (Meuse)'),'','HLG8 HLG9 HLG13 HLG14 HLG15 HLG16 HLG20 HLG24 HLG25 HLG26 HLG27 HLG28 HLG29 HLG30 HLG31', 'Marie Anne à la naissance de Félicité, Marianne au remariage de Joseph. Son nom se lit Pesey dans les tables de Luméville, Peset ou Pezet dans les actes de mariage. Le garde forestier déclare son décès rue de l’Église le 27 août 1825. À Dainville, il est à nouveau question du 27 août 1825 et de sa première femme. Les bans de 1823 nomment Marie Anne Pezet comme mère de Marie Garnier. Nicolas Pezet, qui signe au mariage de Marie Garnier en 1823, y est dit oncle de la mariée. En 1826, un témoin du même nom est beau-frère de Joseph Garnier. Au baptême, elle porte les mêmes prénoms que sa mère et sa marraine. Le 21 décembre 1799 à Demange-aux-Eaux, Marianne Pezet épouse Joseph Garnier. L’acte rappelle son jour de naissance et ses parents.'),
  (974843,974595,False,'Marie Félicité','GARNIER','F',('1 JUL 1819','Badonvilliers (Meuse)'),None,'Lingère','HLG7 HLG8 HLG9 HLG10 PMTV24 HLG2 HLG13 HLG14 HLG15 HLG16 HLG20 HLG24 HLG25', 'Déclarée par son père à Badonvilliers le 2 juillet 1819, le lendemain de sa naissance. Elle signe avec lui au mariage du 23 juillet 1844. Cet acte et celui du remariage de Joseph à Dainville renvoient tous deux au décès de sa mère le 27 août 1825. Victor Céleste et Magdelaine Ursule sont ses demi-frère et demi-sœur. Sa sœur Marie se marie en 1823, quand Félicité a trois ans.'),
  (974844,None,False,'Jean Baptiste','MILLET','M',None,None,'Scieur de long','HLG9 HLG10 PMTV24 HLG2 HLG3 HLG20', 'Il épouse Marie Félicité Garnier, le 23 juillet 1844 à dix heures. Un homonyme figure sous une autre date dans la table. Gendre par alliance de Magdelaine Courtois en 1847 et probablement témoin à la naissance de Marie Emélie. Le remariage de Joseph explique le lien par alliance. Félicité est née de son premier mariage.'),
  (974845,None,False,'Nicolas','COURTOIS','M',None,None,'Cultivateur','HLG6 HLG2 HLG20', 'Nicolas le jeune au baptême de Magdelaine le 20 février 1790. Cultivateur, présent au mariage de sa fille en 1826 avec Pierre, le frère de la mariée.'),
@@ -3648,7 +3648,7 @@ people.extend([
 ])
 unions.extend([
  (974594,974845,974846,None,None,'HLG6 HLG20'),
- (974595,974786,974842,None,None,'HLG9 HLG8 HLG2 HLG13 HLG14 HLG15 HLG16 HLG20'),
+ (974595,974786,974842,'21 DEC 1799','Demange-aux-Eaux (Meuse)','HLG9 HLG8 HLG2 HLG13 HLG14 HLG15 HLG16 HLG20 HLG27 HLG28 HLG29 HLG31'),
  (974596,974844,974843,'23 JUL 1844','Luméville-en-Ornois (Meuse)','HLG9 HLG10 HLG8 PMTV24')
 ])
 
@@ -3751,32 +3751,32 @@ unions.extend([
 ])
 
 people.extend([
- (974902, None, False, 'Jean Hubert', 'GARNIER', 'M', None, None, '', 'HLG23', 'Nommé avec Catherine Caboret au baptême de leur fils Joseph à Badonvilliers.'),
- (974903, None, False, 'Catherine', 'CABORET', 'F', None, None, '', 'HLG23', 'Épouse de Jean Hubert Garnier. La marraine qui signe le baptême de Joseph est son homonyme.'),
+ (974902, None, False, 'Jean Hubert', 'GARNIER', 'M', None, None, '', 'HLG23 HLG28 HLG29', 'Nommé avec Catherine Caboret au baptême de leur fils Joseph à Badonvilliers. En 1799 à Demange-aux-Eaux, il est présent au mariage de son fils Joseph, dix-sept ans, et donne son consentement.'),
+ (974903, None, False, 'Catherine', 'CABORET', 'F', None, None, '', 'HLG23 HLG28', 'Épouse de Jean Hubert Garnier. La marraine qui signe le baptême de Joseph est son homonyme. L’acte de mariage de Joseph et Marianne à Demange-aux-Eaux confirme le nom de la mère du marié.'),
  (974904, 974591, False, 'Oscar', 'GAVÉRIAUX', 'M', ('7 OCT 1901', 'Paris 20ᵉ'), ('4 NOV 1971', 'Paris 13ᵉ'), '', 'JVR4 JVR5 JGA2', 'Né à neuf heures du soir au 19 rue des Partants. Son père, également nommé Oscar, le déclare trois jours plus tard. Deux mariages et le décès figurent en marge. Le 16 novembre est la date de la mention.'),
  (974905, None, False, 'Eugène', 'RICHEZ', 'M', None, ('BEF 7 AUG 1915', ''), '', 'JVR1 JGA3', 'Déjà décédé au second mariage de sa fille Eugénie.'),
  (974906, None, False, 'Julia', 'PRÉAT', 'F', None, ('BEF 7 AUG 1915', ''), '', 'JVR1 JGA3', 'Le remariage et le décès de sa fille Eugénie donnent son nom.'),
- (974907, None, False, 'Jean', 'JOUVE', 'M', None, ('BEF 7 AUG 1915', ''), '', 'JVR3 JVR1 JVR8', 'Le 9 mai 1878 il déclare la naissance de son fils Julien. L’acte lui donne soixante-dix ans. Il dit ne pas savoir signer. Deux ans plus tard, la déclaration de naissance de Jean Paul Alphonse lui donne encore 70 ans. Les deux actes portent la même adresse.'),
- (974908, None, False, 'Anne', 'PARENT', 'F', None, ('BEF 7 AUG 1915', ''), '', 'JVR3 JVR1 JVR8', 'Âgée de 36 ans selon l’acte de naissance de son fils Julien en 1878. Les deux parents sont morts avant le mariage de 1915. À la naissance de Jean Paul Alphonse en 1880, le registre lui en donne 41. Son âge exact reste à vérifier.'),
+ (974907, None, False, 'Jean', 'JOUVE', 'M', None, ('13 MAY 1896', 'Paris 20ᵉ'), 'Rémouleur', 'JVR3 JVR1 JVR8 JVR12 JVR9 JVR13', 'Le 9 mai 1878 il déclare la naissance de son fils Julien. L’acte lui donne soixante-dix ans. Il dit ne pas savoir signer. Deux ans plus tard, la déclaration de naissance de Jean Paul Alphonse lui donne encore 70 ans. Les deux actes portent la même adresse. En 1896 son fils Jean, rémouleur comme lui, déclare son décès au 26 rue Duris. Né à Condat dans le Cantal selon cet acte, il aurait alors 79 ans. Il était veuf de Jeanne Bernard avant son mariage avec Anne Parent. Le n° 1639 est rappelé au mariage de Jean Paul Alphonse.'),
+ (974908, None, False, 'Anne', 'PARENT', 'F', None, ('BEF 7 AUG 1915', 'Blanchisseuse'), '', 'JVR3 JVR1 JVR8 JVR9 JVR12 JVR13', 'Âgée de 36 ans selon l’acte de naissance de son fils Julien en 1878. Les deux parents sont morts avant le mariage de 1915. À la naissance de Jean Paul Alphonse en 1880, le registre lui en donne 41. Son âge exact reste à vérifier. En 1907, blanchisseuse et veuve, elle vit au 26 rue Duris avec Jean Paul Alphonse. Elle assiste à son mariage et déclare ne pas savoir signer.'),
 ])
 
 unions.extend([
- (974609, 974902, 974903, None, None, 'HLG23'),
+ (974609, 974902, 974903, None, None, 'HLG23 HLG28 HLG29'),
  (974610, 974905, 974906, None, None, 'JVR1 JGA3'),
- (974611, 974907, 974908, None, None, 'JVR3 JVR1'),
+ (974611, 974907, 974908, None, None, 'JVR3 JVR1 JVR9 JVR12'),
 ])
 
 people.extend([
- (974909, 974595, False, 'Marie', 'GARNIER', 'F', ('24 MAR 1801', 'Badonvilliers (Meuse)'), None, '', 'HLG24 HLG25 HLG20 HLG13 HLG26', 'Pour sa naissance à Badonvilliers, on lit dans son mariage le 3 germinal an IX, soit le 24 mars 1801. Les 22 ans annoncés anticipent de treize jours son anniversaire. Marie signe avec son père. Sa sœur Félicité a alors trois ans et huit mois.'),
- (974910, 974613, False, 'Claude François', 'AURY', 'M', ('23 OCT 1799', 'Montigny-lès-Vaucouleurs (Meuse)'), None, '', 'HLG24 HLG25 HLG20 HLG21 HLG26', 'Le mariage indique une naissance le premier brumaire an VIII à Montigny-lès-Vaucouleurs. Les deux actes de 1823 et 1826 concordent sur le prénom, le lieu et la parenté. La forme Ory figure dans le remariage de son beau-père.'),
- (974911, None, False, 'François', 'AURY', 'M', None, None, 'Manœuvre', 'HLG24', 'Les deux publications de mars 1823 le disent père de Claude François.'),
- (974912, None, False, 'Élisabeth', 'GÉRARD', 'F', None, ('BEF 2 MAR 1823', ''), '', 'HLG24', 'Déjà décédée à la première publication du mariage de son fils.'),
- (974913, 974611, False, 'Jean Paul Alphonse', 'JOUVE', 'M', ('8 SEP 1880', 'Paris 11ᵉ'), None, '', 'JVR8 JVR3', 'Né à quatre heures du matin au 16 passage de Ménilmontant. Son frère Julien est né à la même adresse deux ans plus tôt. Un mariage avec Gabrielle Émilie Thomas est porté en marge.'),
+ (974909, 974595, False, 'Marie', 'GARNIER', 'F', ('18 APR 1801', 'Badonvilliers (Meuse)'), None, '', 'HLG24 HLG25 HLG20 HLG13 HLG26 HLG31 HLG32', 'Le vingt-huit germinal an IX à deux heures de l’après-midi, soit le 18 avril 1801. Son père la déclare le lendemain. Cette indication directe corrige la lecture incertaine du jour dans le mariage. Quand Marie signe le 11 mars 1823, il lui reste trente-huit jours avant ses vingt-deux ans.'),
+ (974910, 974613, False, 'Claude François', 'AURY', 'M', ('23 OCT 1799', 'Montigny-lès-Vaucouleurs (Meuse)'), None, '', 'HLG24 HLG25 HLG20 HLG21 HLG26 HLG33', 'Le mariage indique une naissance le premier brumaire an VIII à Montigny-lès-Vaucouleurs. Les deux actes de 1823 et 1826 concordent sur le prénom, le lieu et la parenté. La forme Ory figure dans le remariage de son beau-père. À sa naissance, le second prénom est ajouté entre les lignes. Le 1ᵉʳ brumaire an VIII est confirmé.'),
+ (974911, None, False, 'François', 'AURY', 'M', None, None, 'Cabaretier puis manœuvre', 'HLG24 HLG33', 'Les deux publications de mars 1823 le disent père de Claude François. À la naissance de son fils, François a 36 ans et tient un cabaret à Montigny.'),
+ (974912, None, False, 'Élisabeth', 'GÉRARD', 'F', None, ('BEF 2 MAR 1823', ''), '', 'HLG24 HLG33', 'Déjà décédée à la première publication du mariage de son fils. L’acte de naissance de Claude François lui donne trente-quatre ans.'),
+ (974913, 974611, False, 'Jean Paul Alphonse', 'JOUVE', 'M', ('8 SEP 1880', 'Paris 11ᵉ'), ('7 JUN 1916', 'Vaux-Chapitre (Meuse)'), 'Maroquinier', 'JVR8 JVR3 JVR9 JVR13 JVR15 JVR16 JVR17 JVR18 JVR26 JVR27 JVR28', 'Né au 16 passage de Ménilmontant, comme son frère Julien. Le registre de recrutement a été indexé sous « Jena ». Le 2 mars 1907, il épouse Gabrielle Émilie Thomas. Il déclare Jeanne Henriette en 1908. Soldat du 320ᵉ régiment d’infanterie, mort pour la France à Vaux-Chapitre. En 1918, une rectification rétablit le 11ᵉ arrondissement de naissance, le nom de sa femme et le 56 rue des Panoyaux. Sa fiche militaire précise comment son corps a été identifié et transféré à Douaumont.'),
 ])
 
 unions.extend([
  (974612, 974910, 974909, '11 MAR 1823', 'Badonvilliers (Meuse)', 'HLG25 HLG24 HLG26'),
- (974613, 974911, 974912, None, None, 'HLG24 HLG26'),
+ (974613, 974911, 974912, None, None, 'HLG24 HLG26 HLG33'),
 ])
 
 people.extend([
@@ -3837,4 +3837,24 @@ unions.extend([
 relations.extend([
  (965524, 974929, 'Épouse possible', 'Époux possible', 'PTD9 TSC18 TSC19 EG4'),
  (974900, 974933, 'Épouse possible', 'Époux possible', 'MCT1 MCT3 MCT4'),
+])
+
+people.extend([
+ (974934, 974623, False, 'Gabrielle Émilie', 'THOMAS', 'F', ('27 APR 1883', 'Paris 11ᵉ'), ('2 OCT 1950', 'Paris 20ᵉ'), 'Blanchisseuse puis employée des PTT', 'JVR10 JVR11 JVR9 JVR15 JVR1 JVR17 JVR18 JVR19 JVR20 JVR21 JVR14', 'Le 30 avril est le jour de la déclaration. Le 2 mars 1907, elle épouse Jean Paul Alphonse Jouve. Très probablement la blanchisseuse Émilie Jouve qui signe aux noces de Julien en 1915. La rectification de 1918 et trois recensements la relient au 56 rue des Panoyaux. Elle y meurt à soixante-sept ans.'),
+ (974935, 974622, False, 'Jeanne Henriette', 'JOUVE', 'F', ('12 JAN 1908', 'Paris 20ᵉ'), ('14 FEB 2002', 'Lannion (Côtes-d’Armor)'), 'Comptable', 'JVR15 JVR17 JVR19 JVR20 JVR21 JVR25', 'Née à onze heures du matin au 53 rue des Panoyaux. Elle a huit ans quand son père meurt devant Verdun. L’adoption par la Nation du 12 avril 1918 est portée en marge de la naissance. À vingt-trois ans on la trouve comptable au 56, avec sa mère. Son décès est inscrit à Lannion sous le n° 92.'),
+ (974936, None, False, 'Édouard Armand Antoine', 'THOMAS', 'M', None, ('BEF 2 MAR 1907', ''), 'Tourneur en cuivre', 'JVR10 JVR9 JVR14', 'En avril 1883, à trente-quatre ans, il déclare la naissance de sa fille Gabrielle Émilie.'),
+ (974937, None, False, 'Gabrielle', 'ROBINEAU', 'F', None, ('BEF 2 MAR 1907', 'Paris 20ᵉ'), '', 'JVR10 JVR9 JVR14', 'Elle a vingt-deux ans à la naissance de sa fille. Le mariage de 1907 mentionne son décès dans le 20ᵉ.'),
+ (974938, None, False, 'Éloy', 'PEZET', 'M', None, None, 'Propriétaire', 'HLG30 HLG28 HLG29', 'Au mariage de sa fille en décembre 1799 à Demange-aux-Eaux, il signe au bas de l’acte.'),
+ (974939, None, False, 'Marie Anne', 'ÉTIENNE', 'F', None, ('BEF 21 DEC 1799', ''), '', 'HLG30 HLG28 HLG29', 'La mère de Marie Anne Pezet porte les mêmes prénoms que sa fille. Elle est déjà décédée au mariage de celle-ci en 1799.'),
+ (974940, None, False, 'Albert Michel Joseph', 'BABILON', 'M', ('1 FEB 1907', 'Merlebach'), ('29 NOV 1973', 'Freyming-Merlebach'), '', 'VS73 PJB4 PJB5 PJB6 PJB7 PJB1 PPM39 PPI21A', 'Le relevé de naissance sous Babillon et les trois prénoms conduisent très probablement au frère de Madeleine Catherine, épouse Pieper. Il partage ses deux premiers prénoms avec Albert Michel Auguste Pieper. Vérifier les parents sur les actes de naissance de 1904 et de 1907 à Merlebach.'),
+])
+
+unions.extend([
+ (974622, 974913, 974934, '2 MAR 1907', 'Paris 20ᵉ', 'JVR9 JVR8 JVR10 JVR15 JVR18'),
+ (974623, 974936, 974937, None, None, 'JVR10 JVR9 JVR14'),
+ (974624, 974938, 974939, None, None, 'HLG30 HLG28 HLG29'),
+])
+
+relations.extend([
+ (901007, 974940, 'Frère probable', 'Sœur probable', 'PJB4 PJB5 PJB1 VS73 PPM39'),
 ])
