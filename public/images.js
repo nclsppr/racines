@@ -176,3 +176,5 @@ images.providenceHarry="assets/providence-harry-1927.webp";
 images.beauchet1909="assets/beauchet-jouve-1909.jpg";
 
 images.plumes1931="assets/beauchet-melingue-1931.jpg";
+
+images.etudesMasters="assets/malden-josephine-etudes.jpg";

@@ -31793,7 +31793,8 @@
 1 FAMC @F10@
 1 NOTE Née à cinq heures du matin à Morgenster, au n° 183. Acte n° 70 de Heerlen, volume 33, vue 127. La cité comptait 24 logements. Le même registre donne pour deux enfants nés à Morgenster le 19 septembre les numéros 181 et 176. Ce
 2 CONC s numéros sont probablement ceux du quartier. La correspondance avec les adresses ultérieures reste inconnue. Christian, 48 ans, mineur, signe Breyer. Sa femme Josephine Sabine Trunzler est déclarée sans profession. La table de Béni
-2 CONC ng donne le prénom Joséphine lors du mariage avec Jean Muller en 1925. Le relevé du mariage donne Anne et la même date de naissance que Josephina Maria. L’identité de la mariée reste à confirmer.
+2 CONC ng donne le prénom Joséphine lors du mariage avec Jean Muller en 1925. Le relevé du mariage donne Anne et la même date de naissance que Josephina Maria. L’identité de la mariée reste à confirmer. Une Joséphine Muller née Breye
+2 CONC r est décorée à Merlebach en 1948 pour cinq enfants. Sans dossier nominatif, ni la distinction ni ce nombre d’enfants ne peuvent encore lui être attribués.
 1 SOUR @SMGS0@
 1 SOUR @SMGS2@
 1 SOUR @SMGS6@
@@ -31811,6 +31812,10 @@
 1 SOUR @SFI29@
 1 SOUR @SLB1@
 1 SOUR @SLB2@
+1 SOUR @SJBM1@
+1 SOUR @SJBM2@
+1 SOUR @SJBM3@
+1 SOUR @SLF11@
 0 @I940003@ INDI
 1 NAME Catherine /BREYER/
 2 GIVN Catherine
@@ -75300,7 +75305,8 @@
 1 FAMC @F969433@
 1 FAMS @F969435@
 1 NOTE Frère de Joseph Alois et de Valentin. Le témoin et le parrain homonymes pourraient être cet oncle. À Oberdorf, son fils Benedict porte son prénom. Le petit Ciprian meurt à neuf jours en mai 1842. Sa fille M. Anna naît en 1826. Le
-2 CONC s noms des deux parents reparaissent à son mariage en 1853. En novembre 1828, à la naissance de sa fille Helena, il est journalier à Oberdorf. Le même métier figure au baptême de Johanna en mars 1836.
+2 CONC s noms des deux parents reparaissent à son mariage en 1853. En novembre 1828, à la naissance de sa fille Helena, il est journalier à Oberdorf. Le même métier figure au baptême de Johanna en mars 1836. Le baptême de Barbara en aoû
+2 CONC t 1838 cite à nouveau le couple à Oberdorf.
 1 SOUR @SSHT9@
 1 SOUR @SSHT8@
 1 SOUR @SKLS10@
@@ -75312,6 +75318,7 @@
 1 SOUR @SVWL33@
 1 SOUR @SSVL3@
 1 SOUR @SSVL7@
+1 SOUR @SSVL9@
 0 @I969765@ INDI
 1 NAME Joseph Alois /SUHM/
 2 GIVN Joseph Alois
@@ -75345,7 +75352,8 @@
 1 FAMC @F969437@
 1 FAMS @F969435@
 1 NOTE À son mariage, la famille Geiger est d’Ohlsbach. Le relevé aide à lire le nom de sa mère. Appelée Theresia dans les actes des deux garçons, elle est à Oberdorf en 1840 et en 1842. Le curé la nomme déjà au baptême de sa fill
-2 CONC e M. Anna en mars 1826. Le 3 novembre 1828, elle met au monde une autre fille, Helena, à cinq heures du matin. Le 23 mars 1836, elle a une fille prénommée Johanna. La marraine porte le nom de Geiger.
+2 CONC e M. Anna en mars 1826. Le 3 novembre 1828, elle met au monde une autre fille, Helena, à cinq heures du matin. Le 23 mars 1836, elle a une fille prénommée Johanna. La marraine porte le nom de Geiger. Le baptême de Barbara en août 18
+2 CONC 38 cite à nouveau le couple à Oberdorf.
 1 SOUR @SSHT9@
 1 SOUR @SSHT10@
 1 SOUR @SSFA13@
@@ -75355,6 +75363,7 @@
 1 SOUR @SVWL33@
 1 SOUR @SSVL3@
 1 SOUR @SSVL7@
+1 SOUR @SSVL9@
 0 @I969767@ INDI
 1 NAME M. Franziska /FAIST/
 2 GIVN M. Franziska
@@ -75599,6 +75608,27 @@
 1 SOUR @SSHT9@
 1 SOUR @SSVL3@
 1 SOUR @SSVL1@
+0 @I969781@ INDI
+1 NAME Barbara /SUHM/
+2 GIVN Barbara
+2 SURN SUHM
+1 SEX F
+1 BIRT
+2 DATE 7 AUG 1838
+2 PLAC Oberdorf, Gengenbach, Bade, Allemagne
+2 SOUR @SSVL9@
+1 BAPM
+2 DATE 8 AUG 1838
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SSVL9@
+1 FAMC @F969435@
+1 NOTE Baptisée le 8 août. L’acte n° 136 nomme Benedict Suhm, journalier à Oberdorf, et Theresia Geiger. Sur la même page, le père de Conrad Suhm porte un autre prénom.
+1 SOUR @SSVL9@
+1 SOUR @SWAI19@
+1 SOUR @SSHT9@
+1 SOUR @SSVL1@
+1 SOUR @SSVL3@
+1 SOUR @SSVL7@
 0 @I965812@ INDI
 1 NAME Pierre /MANCK/
 2 GIVN Pierre
@@ -87979,6 +88009,10 @@
 2 GIVN Charles
 2 SURN CURE
 1 SEX M
+1 RESI
+2 DATE 16 APR 1940
+2 PLAC Malden, Massachusetts, États-Unis
+2 SOUR @SMSO3@
 1 BIRT
 2 DATE ABT 1899
 2 PLAC New Jersey, États-Unis
@@ -87992,7 +88026,8 @@
 1 FAMS @F974377@
 1 NOTE Gendre de Catherine au recensement de janvier 1920. Vingt ans, puis 51 en 1950. Il se prénomme Charles J. sur cette dernière feuille. L’index du journal signale un cinquantième anniversaire de mariage en novembre 1969. Le rapprochem
 2 CONC ent suggère de chercher le mariage en 1919 sans en fixer le jour. En 1950, ligne 14, Charles est affûteur d’outils chez un fabricant de radios et de radars. Quarante heures sont inscrites pour la semaine de référence. L’entrepris
-2 CONC e n’est pas nommée. Un Charles Cure de Malden figure dans un répertoire avec une naissance le 2 mars 1899 et un décès en janvier 1982. Les deux âges sont compatibles. Le mariage devrait donner les parents à rechercher.
+2 CONC e n’est pas nommée. Un Charles Cure de Malden figure dans un répertoire avec une naissance le 2 mars 1899 et un décès en janvier 1982. Les deux âges sont compatibles. Le mariage devrait donner les parents à rechercher. Sur Russel
+2 CONC l Street en avril 1940, le mari de Catherine a 41 ans et vient du New Jersey.
 1 SOUR @SMLD1@
 1 SOUR @SMLD18@
 1 SOUR @SMLD32@
@@ -88001,6 +88036,7 @@
 1 SOUR @SJMS3@
 1 SOUR @SCTN1@
 1 SOUR @SCTN2@
+1 SOUR @SMSO3@
 0 @I974582@ INDI
 1 NAME Leon Herbert /PARKER/
 2 GIVN Leon Herbert
@@ -91108,7 +91144,8 @@
 2 SOUR @SMLD17@
 1 FAMC @F974333@
 1 NOTE Le recensement de 1900 donne octobre 1887. Le certificat de Manhattan donne le 23 octobre 1888 et nomme William et Catherine Lidenger. À Malden, le journal lui donne 51 ans. Bijoutier en 1910, puis directeur du Royal Victoria à Nassau
-2 CONC . Son frère William N. organise les obsèques. Un Julius J. Bruhmuller de Malden, steward, témoigne dans la demande de naturalisation de son frère présumé August en 1915.
+2 CONC . Son frère William N. organise les obsèques. Un Julius J. Bruhmuller de Malden, steward, témoigne dans la demande de naturalisation de son frère présumé August en 1915. Un Julius J. Bruhmuller dirige le Yountakah Country Club en 1
+2 CONC 926. L’annuaire de 1927 donne Julia J. au même poste. En 1928, il signale le départ de Julius pour Buffalo. Le nom et le métier concordent avec le directeur d’hôtel. Vérifier la jonction par une notice de Buffalo ou de Nassau.
 1 SOUR @SMLD30@
 1 SOUR @SMLD14@
 1 SOUR @SMLD15@
@@ -91116,6 +91153,10 @@
 1 SOUR @SMLD10@
 1 SOUR @SMLD8@
 1 SOUR @SNYB3@
+1 SOUR @SYCK1@
+1 SOUR @SYCK2@
+1 SOUR @SYCK3@
+1 SOUR @SYCK4@
 0 @I974263@ INDI
 1 NAME William N. /BRUHMULLER/
 2 GIVN William N.
@@ -91378,7 +91419,8 @@
 1 NOTE Écolière en 1900, repasseuse en 1920. Le journal de 1938 la nomme Josephine Masters. À la ligne 20, Josephine repasse des cravates. Trois lignes plus bas, Frances est contremaîtresse dans la même branche. Le recenseur ne nomme aucun
 2 CONC e entreprise. L’avis de 1941 l’appelle Mrs Frank Masters. En 1959 on lit Nasrus. La carte du 31 août 1967 associe Mrs Frank A. Masters à Josephine Bruhmiller. L’identification est très probable grâce aux trois autres sœurs. L
 2 CONC a carte date l’annonce, sans donner le jour du décès. En 1900, la ligne 18 indique avril 1893 et le Michigan. En 1940, Josephine Masters, épouse de Frank, est dite née au Massachusetts. En 1950, une veuve du même nom est née au M
-2 CONC ichigan. Elle habite Salem Street et travaille comme vendeuse en boulangerie. Le rapprochement avec les deux recensements reste probable.
+2 CONC ichigan. Elle habite Salem Street et travaille comme vendeuse en boulangerie. Le rapprochement avec les deux recensements reste probable. Le recensement des Masters indique une première année de secondaire achevée en 1940 et une douzi
+2 CONC ème année en 1950. Les deux déclarations ne suffisent pas à établir une reprise des études.
 1 SOUR @SMLD14@
 1 SOUR @SMLD15@
 1 SOUR @SMLD1@
@@ -91394,28 +91436,56 @@
 1 SOUR @SJMS6@
 1 SOUR @SMLD112@
 1 SOUR @SMLD32@
+1 SOUR @SMSO4@
+1 SOUR @SMSO5@
+1 SOUR @SMLD33@
 0 @I974268@ INDI
-1 RESN privacy
 1 NAME Mary /BRUHMULLER/
 2 GIVN Mary
 2 SURN BRUHMULLER
 1 SEX F
+1 BIRT
+2 DATE MAY 1896
+2 PLAC Massachusetts, États-Unis
+2 SOUR @SMLD14@
+2 SOUR @SMLD15@
 1 FAMC @F974333@
-1 NOTE Mary Casey dans l’article sur Julius. La date de décès de son homonyme de 1960 ne lui est pas attribuée.
+1 ASSO @I975003@
+2 RELA Époux possible
+2 SOUR @SMLD17@
+2 SOUR @SMSO2@
+2 SOUR @SMLD18@
+1 NOTE Mary Casey dans l’article sur Julius. La date de décès de son homonyme de 1960 ne lui est pas attribuée. Le registre de 1900 indique mai 1896. À treize ans en avril 1910 puis quarante-trois en avril 1940, les âges concordent. Au 9
+2 CONC 0 Mountain Avenue, Mary E. Casey en 1938 et Mme Daniel Casey en 1941 encadrent le ménage de Daniel et Mary en 1940. On lit H-1 pour Mary. En 1959, la famille la situe à Melrose. Le couple de 1950 reste à identifier.
 1 SOUR @SMLD14@
 1 SOUR @SMLD15@
 1 SOUR @SMLD17@
+1 SOUR @SMLD18@
+1 SOUR @SMLD20@
+1 SOUR @SMSO2@
+1 SOUR @SMSO4@
+1 SOUR @SMSO6@
+1 SOUR @SMSO7@
+1 SOUR @SMSO8@
 0 @I974269@ INDI
-1 RESN privacy
 1 NAME Anna /BRUHMULLER/
 2 GIVN Anna
 2 SURN BRUHMULLER
 1 SEX F
 1 RESI
+2 DATE 8 APR 1940
+2 PLAC Malden, Massachusetts, États-Unis
+2 SOUR @SMSO1@
+1 RESI
 2 DATE APR 1950
 2 PLAC Malden, Massachusetts, États-Unis
 2 SOUR @SVNT1@
 2 SOUR @SVNT2@
+1 BIRT
+2 DATE SEP 1899
+2 PLAC Massachusetts, États-Unis
+2 SOUR @SMLD14@
+2 SOUR @SMLD15@
 1 OCCU Employée à la tenue des comptes
 2 DATE JAN 1920
 2 PLAC Malden, Massachusetts, États-Unis
@@ -91426,7 +91496,8 @@
 1 FAMC @F974333@
 1 FAMS @F974604@
 1 NOTE En 1920, elle tient les comptes d’un bureau, ligne 21, code 988. Le prénom Anna dans la presse de 1938 fait place à celui de Roger, son mari, à la même adresse en 1941. En 1950, on les retrouve au 70 Cedar Street, adresse confirmé
-2 CONC e en 1959. La notice de Roger en 1972 donne le nom de jeune fille d’Anna.
+2 CONC e en 1959. La notice de Roger en 1972 donne le nom de jeune fille d’Anna. Née en septembre 1899 selon le relevé de juin 1900. En 1940, à quarante ans, Anna B. donne les réponses du ménage. Sa ligne indique H-2, deuxième année d
+2 CONC u secondaire achevée.
 1 SOUR @SMLD14@
 1 SOUR @SMLD1@
 1 SOUR @SMLD17@
@@ -91439,23 +91510,33 @@
 1 SOUR @SVNT2@
 1 SOUR @SVNT3@
 1 SOUR @SMLD20@
+1 SOUR @SMLD15@
+1 SOUR @SMSO1@
+1 SOUR @SMSO4@
+1 SOUR @SMLD112@
 0 @I974270@ INDI
 1 NAME Catherine /BRUHMULLER/
 2 GIVN Catherine
 2 SURN BRUHMULLER
 1 SEX F
+1 RESI
+2 DATE 16 APR 1940
+2 PLAC Malden, Massachusetts, États-Unis
+2 SOUR @SMSO3@
 1 BIRT
 2 DATE BET 1904 AND 1905
 2 PLAC Massachusetts, États-Unis
 2 SOUR @SMLD15@
 2 SOUR @SMLD1@
 2 SOUR @SMLD32@
+2 SOUR @SMSO3@
 1 FAMC @F974333@
 1 FAMS @F974377@
 1 NOTE Âgée de cinq ans en 1910 et de quinze en janvier 1920. Le journal de 1938 la nomme Catherine Cure. À distinguer de sa mère. Catherine et Charles Cure sont inscrits comme fille et gendre chez sa mère en 1920. En 1950, à Malden, ell
-2 CONC e a 45 ans et Charles 51. Ligne 15, douzième année achevée selon les colonnes 26 et 27. La fiche C_14023 annonce les noces d’or de M. et Mme Charles J. Cure en novembre 1969. Le texte de l’article manque et la fiche ne nomme pas l
-2 CONC ’épouse. Les suppléments du recensement de 1950 situent en Allemagne la naissance du père et en France celle de la mère, comme pour Josephine M. Masters, sur la feuille suivante. Un répertoire donne pour Catherine Cure de Malden l
-2 CONC e 26 janvier 1905 et mars 1982. Avec cette naissance, elle aurait eu quatorze ans au 1er janvier 1920. Vérifier 1904 et 1905 à l’état civil.
+2 CONC e a 45 ans et Charles 51. Ligne 15, douzième année déclarée achevée selon les colonnes 26 et 27. La fiche C_14023 annonce les noces d’or de M. et Mme Charles J. Cure en novembre 1969. Le texte de l’article manque et la fiche n
+2 CONC e nomme pas l’épouse. Les suppléments du recensement de 1950 situent en Allemagne la naissance du père et en France celle de la mère, comme pour Josephine M. Masters, sur la feuille suivante. Un répertoire donne pour Catherine Cur
+2 CONC e de Malden le 26 janvier 1905 et mars 1982. Avec cette naissance, elle aurait eu quatorze ans au 1er janvier 1920. Vérifier 1904 et 1905 à l’état civil. En avril 1940, elle a 35 ans, nouvel indice pour janvier 1905. La colonne 14 i
+2 CONC ndique huit années achevées. En 1950 la réponse est différente. Aucun diplôme établi.
 1 SOUR @SMLD15@
 1 SOUR @SMLD1@
 1 SOUR @SMLD17@
@@ -91470,6 +91551,8 @@
 1 SOUR @SJMS5@
 1 SOUR @SCTN1@
 1 SOUR @SCTN2@
+1 SOUR @SMSO3@
+1 SOUR @SMSO4@
 0 @I974595@ INDI
 1 NAME Mathias /HECTOR/
 2 GIVN Mathias
@@ -95012,6 +95095,10 @@
 2 SURN VINT
 1 SEX M
 1 RESI
+2 DATE 8 APR 1940
+2 PLAC Malden, Massachusetts, États-Unis
+2 SOUR @SMSO1@
+1 RESI
 2 DATE APR 1950
 2 PLAC Malden, Massachusetts, États-Unis
 2 SOUR @SVNT1@
@@ -95038,8 +95125,9 @@
 2 TYPE Médaille Henry Price
 2 NOTE Distinction maçonnique relatée dans la chronique du cinquantenaire de la loge, en 1976.
 1 FAMS @F974604@
-1 NOTE Époux d’Anna Bruhmuller. Le recensement donne son métier et la Grande Loge pour employeur. Le rapport de Wakefield donne Alfred Roger le 5 avril 1897, prénoms inversés. Le jour et la filiation restent à confirmer. Le journal du lu
-2 CONC ndi 22 mai 1972 le dit mort le dimanche, vraisemblablement le 21. Le 14 juin est la date de la séance qui lui rend hommage.
+1 NOTE Époux d’Anna Bruhmuller. En 1940, Anna indique pour Roger quatre années de secondaire achevées et 45 heures de secrétariat à la Grande Loge dans la semaine du 24 au 30 mars. Le recensement donne son métier et la Grande Loge pou
+2 CONC r employeur. Le rapport de Wakefield donne Alfred Roger le 5 avril 1897, prénoms inversés. Le jour et la filiation restent à confirmer. Le journal du lundi 22 mai 1972 le dit mort le dimanche, vraisemblablement le 21. Le 14 juin est l
+2 CONC a date de la séance qui lui rend hommage.
 1 SOUR @SMLD21@
 1 SOUR @SVNT1@
 1 SOUR @SVNT2@
@@ -95056,6 +95144,8 @@
 1 SOUR @SMLD17@
 1 SOUR @SMLD18@
 1 SOUR @SMLD20@
+1 SOUR @SMSO1@
+1 SOUR @SMSO4@
 0 @I974883@ INDI
 1 NAME John D. A. /FONTAINE/
 2 GIVN John D. A.
@@ -97362,6 +97452,35 @@
 1 SOUR @SVEB2@
 1 SOUR @SYKM22@
 1 SOUR @SVEB3@
+0 @I975003@ INDI
+1 NAME Daniel /CASEY/
+2 GIVN Daniel
+2 SURN CASEY
+1 SEX M
+1 RESI
+2 DATE APR 1940
+2 PLAC Malden, Massachusetts, États-Unis
+2 SOUR @SMSO2@
+1 BIRT
+2 DATE ABT 1892
+2 PLAC Massachusetts, États-Unis
+2 SOUR @SMSO2@
+1 OCCU Chauffeur
+2 DATE APR 1940
+2 PLAC Malden, Massachusetts, États-Unis
+2 SOUR @SMSO2@
+1 ASSO @I974268@
+2 RELA Épouse possible
+2 SOUR @SMLD17@
+2 SOUR @SMSO2@
+2 SOUR @SMLD18@
+1 NOTE En avril 1940, Daniel Casey, 48 ans, conduit pour une entreprise de charbon. Son épouse Mary est très probablement Mary Bruhmuller. À distinguer du courtier de Pleasant Street mort en 1955, marié à Mary Sheehan. Retrouver le mariag
+2 CONC e avant de retenir un deuxième prénom.
+1 SOUR @SMSO2@
+1 SOUR @SMLD17@
+1 SOUR @SMLD18@
+1 SOUR @SMSO6@
+1 SOUR @SMSO7@
 0 @I940026@ INDI
 1 NAME Thomas /ANDRES/
 2 GIVN Thomas
@@ -107054,6 +107173,7 @@
 1 CHIL @I969778@
 1 CHIL @I969779@
 1 CHIL @I969780@
+1 CHIL @I969781@
 1 MARR
 2 DATE 25 NOV 1824
 2 PLAC Gengenbach, Bade, Allemagne
@@ -107066,6 +107186,7 @@
 2 SOUR @SSFA16@
 2 SOUR @SSVL3@
 2 SOUR @SSVL7@
+2 SOUR @SSVL9@
 1 SOUR @SSHT9@
 1 SOUR @SSHT10@
 1 SOUR @SSVL1@
@@ -107075,6 +107196,7 @@
 1 SOUR @SSFA16@
 1 SOUR @SSVL3@
 1 SOUR @SSVL7@
+1 SOUR @SSVL9@
 0 @F969436@ FAM
 1 HUSB @I969765@
 1 WIFE @I969767@
@@ -110419,6 +110541,7 @@
 1 SOUR @SMLD17@
 1 SOUR @SMLD18@
 1 SOUR @SMLD20@
+1 SOUR @SMSO1@
 0 @F974605@ FAM
 1 HUSB @I974883@
 1 WIFE @I968424@
@@ -136428,7 +136551,7 @@
 1 TITL Staatsarchiv Freiburg • L 10 n° 1625, Gengenbach, Ohlsbach, 15 octobre 1837, Theresia, fille d’Augustin Wüßler et d’Ursula Baier, n° 203, p. 240 à gauche
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482257-283
 0 @SWAI19@ SOUR
-1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1625, table des naissances de 1838, colonne W à gauche, Theresia p. 292, Carolina et Andreas p. 293, autre Andreas p. 296
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1625, table des naissances de 1838, colonne W à gauche, Theresia p. 292, Carolina et Andreas p. 293, autre Andreas p. 296 · Lettre S, Barbara et Conrad Suhm, p. 289
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482257-294
 0 @SWAI20@ SOUR
 1 TITL Staatsarchiv Freiburg • L 10 n° 1626, Gengenbach, table des mariages de 1837, Ursula Baier, renvoi à la page 86
@@ -149139,4 +149262,52 @@
 0 @SVEB8@ SOUR
 1 TITL ARSAS • Vicence, recrutement militaire. Dernière des 19 pages examinées pour Benetti, positions 9560 à 9920 par pas de 20. Comptage par identifiant de notice et année de naissance
 1 NOTE https://www.arsas.org/leva?format=html&start=9920
+0 @SMSO1@ SOUR
+1 TITL National Archives • Recensement de 1940, T627/1608, Malden, district 9-229, 8 avril, vue 458, ménage 97, lignes 59 et 60, Roger A. et Anna B. Vint
+1 NOTE https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ma/middlesex-county/ed/9-229/m-t0627-01608-00458.jpg
+0 @SMSO2@ SOUR
+1 TITL National Archives • Recensement de 1940, T627/1608, Malden, district 9-236, feuille 6B, vue 665, ménage 144, lignes 58 et 59, Daniel et Mary Casey
+1 NOTE https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ma/middlesex-county/ed/9-236/m-t0627-01608-00665.jpg
+0 @SMSO3@ SOUR
+1 TITL National Archives • Recensement de 1940, T627/1608, Malden, district 9-219, feuille 3B du 16 avril, vue 229, ménage 51, lignes 41 et 42, Charles et Catherine Cure
+1 NOTE https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ma/middlesex-county/ed/9-219/m-t0627-01608-00229.jpg
+0 @SMSO4@ SOUR
+1 TITL U.S. Census Bureau • Instructions to Enumerators, 1940, p. 45 et 46, § 467 et 468, colonne 14, dernière année achevée et équivalences
+1 NOTE https://www.archives.gov/research/census/1940/complete-instructions.pdf#page=55
+0 @SMSO5@ SOUR
+1 TITL National Archives • Malden, 1950, district 23-73, feuille 16, complément de Josephine M. Masters, ligne 1, colonnes 25 à 27, détail de JMS5
+1 NOTE https://1950census.archives.gov/iiif/2/1950census%2F43290879-Massachusetts%2F43290879-Massachusetts-165886%2F43290879-Massachusetts-165886-0017.jpg/1491,3638,580,126/full/0/default.jpg
+0 @SMSO6@ SOUR
+1 TITL National Archives • Malden, 1950, district 23-39, feuille 14, logement 141, lignes 28 et 29, Daniel J. et Mary Casey, identification incertaine
+1 NOTE https://1950census.archives.gov/iiif/2/1950census%2F43290879-Massachusetts%2F43290879-Massachusetts-165852%2F43290879-Massachusetts-165852-0015.jpg/full/3200,/0/default.jpg
+0 @SMSO7@ SOUR
+1 TITL Malden Evening News • 19 avril 1955, p. 3, col. 4, Daniel J. Casey de Pleasant Street, époux de Mary Sheehan, bobine 196, vue 143
+1 NOTE https://drive.google.com/file/d/1_OKbpiRU0yEe-cdobAp_1cV0F85Kq4zx/view
+0 @SMSO8@ SOUR
+1 TITL Malden Evening News • 7 novembre 1960, p. 11, col. 1, Miss Mary E. Casey de Summer Street, bobine 218, vue 394
+1 NOTE https://drive.google.com/file/d/1dZK1kLWj2LnGNwvmrIOUAEl1Kd471Qzn/view
+0 @SSVL9@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 Nr. 1625, 1838, p. 289, n° 136, Barbara Suhm, fille de Benedict et de Theresia Geiger à Oberdorf, puis n° 138, Conrad Suhm d’un autre foyer
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482257-314
+0 @SJBM1@ SOUR
+1 TITL Journal officiel • 16 janvier 1949, p. 62 F. F., colonne centrale, Muller née Breyer, Joséphine, cinq enfants à Merlebach
+1 NOTE https://www.retronews.fr/journal/journal-officiel-de-la-republique-francaise/16-janvier-1949/91/3413e1be-915e-4fd7-a742-e0015fc69daa
+0 @SJBM2@ SOUR
+1 TITL Journal officiel • 16 janvier 1949, p. 61 F. F., première colonne, début des médailles de bronze en Moselle
+1 NOTE https://www.retronews.fr/journal/journal-officiel-de-la-republique-francaise/16-janvier-1949/89/3413e1be-915e-4fd7-a742-e0015fc69daa
+0 @SJBM3@ SOUR
+1 TITL Journal officiel • 16 janvier 1949, sommaire, décret du 27 décembre 1948, deuxième promotion de la médaille de la Famille française
+1 NOTE https://www.retronews.fr/journal/journal-officiel-de-la-republique-francaise/16-janvier-1949/2/3413e1be-915e-4fd7-a742-e0015fc69daa
+0 @SYCK1@ SOUR
+1 TITL Price & Lee Co. • Annuaire de Belleville et Nutley, New Jersey, 1926, p. 362, Julius J. Bruhmuller, gérant du Yountakah Country Club
+1 NOTE https://www.digifind-it.com/belleville/data/city%20directories/1926.pdf#page=382
+0 @SYCK2@ SOUR
+1 TITL Price & Lee Co. • Annuaire de Belleville et Nutley, New Jersey, 1926, p. 530, col. de droite, River Road, Julius J. au-dessus du club
+1 NOTE https://www.digifind-it.com/belleville/data/city%20directories/1926.pdf#page=548
+0 @SYCK3@ SOUR
+1 TITL Price & Lee Co. • Annuaire de Belleville et Nutley, New Jersey, 1927, p. 428, Julia J. au 417 River Road
+1 NOTE https://www.digifind-it.com/belleville/data/city%20directories/1927.pdf#page=420
+0 @SYCK4@ SOUR
+1 TITL Price & Lee Co. • Annuaire de Belleville et Nutley, New Jersey, 1928, p. 388, Julius J. parti pour Buffalo
+1 NOTE https://www.digifind-it.com/belleville/data/city%20directories/1928.pdf#page=390
 0 TRLR

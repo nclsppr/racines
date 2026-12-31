@@ -178,6 +178,21 @@ function prenomsSchirmann(){
   <small>Chaque année ouvre un extrait du registre. On compare les prénoms en français dans les sept actes de naissance ou de baptême retrouvés à Schalbach et à Veckersviller. Pour Marie Ève, connue par ${heritagePassage('croixmarieeve','son mariage')}, il manque le baptême.</small>
  </figure>`;
 }
+function ecoleMalden(){
+ const soeurs=[
+  ['Josephine','Masters','JMS4',79,9],
+  ['Mary','Casey','MSO2',59,9],
+  ['Anna','Vint','MSO1',60,10],
+  ['Catherine','Cure','MSO3',42,8]
+ ];
+ const secondaire=soeurs.filter(([, , , ,annee])=>annee>8).length;
+ return `<figure class="h-digital h-filleuls">
+  <figcaption><strong>Avril 1940 · Jusqu’où sont-elles allées à l’école&nbsp;?</strong><br>Pour ${secondaire} des ${soeurs.length} sœurs, la feuille indique au moins une année de secondaire achevée.</figcaption>
+  <table><thead><tr><th scope="col">Prénom</th><th scope="col">Nom et ligne</th><th scope="col">Année achevée</th></tr></thead>
+  <tbody>${soeurs.map(([prenom,nom,ref,ligne,annee])=>`<tr><th scope="row">${heritageLink(ref,prenom)}</th><td>${nom} · ${ligne}</td><td>${annee}ᵉ année</td></tr>`).join('')}</tbody></table>
+  <small>Chaque prénom ouvre la feuille d’origine. La ${heritageLink('MSO4','colonne 14')} indique la dernière année terminée. H-1 correspond à la neuvième et H-2 à la dixième. On compte chaque sœur une fois. Le rapprochement des ${heritagePassage('quatremaisons','quatre ménages')} reste probable. Pour ${heritagePassage('marycasey','Mary')}, deux avis de décès risquaient de nous égarer.</small>
+ </figure>`;
+}
 function baptemesWeyer(){
  const actes=[
   ['WYP17','27 oct. 1686',''],['WYP18','1ᵉʳ août 1688',''],
@@ -495,6 +510,7 @@ function heritagePage(){
  <p>En 1931, un apprenti ferblantier de Merlebach remporte le bronze. Quatre jours après le palmarès, le journal prévient qu’aucune médaille ne sera distribuée.</p>
  <div class="h-tools"><button class="btn" data-tour>Lire l’histoire ${ic('down')}</button><button data-heritage-copy>Partager</button><button data-act="print">Imprimer</button><span role="status" id="h-status"></span></div>
  <div role="navigation" class="h-picks h-digital" aria-label="Soixante-six histoires à découvrir">
+ <a href="#heritage-catherine"><span>1940</span>Comment retrouver les prénoms de quatre sœurs ? · piste côté Lucien ${ic('arrow')}</a>
  <a href="#heritage-breyer1947"><span>1947</span>La médaille du garde de Merlebach · piste côté Yvette ${ic('arrow')}</a>
  <a href="#heritage-eugenie"><span>1909</span>Ils signent avant de se marier · piste côté Willy ${ic('arrow')}</a>
  <a href="#heritage-elise"><span>1948</span>Les deux Élise de L’Hôpital · piste côté Liliane ${ic('arrow')}</a>
@@ -547,7 +563,6 @@ function heritagePage(){
  <a href="#heritage-celina"><span>1898</span>Les signatures de Célina et de sa mère, une piste côté Liliane ${ic('arrow')}</a>
  <a href="#heritage-mercy"><span>1936</span>La médaille de Marie sous le prénom de Louis, une piste côté Liliane ${ic('arrow')}</a>
  <a href="#heritage-wussler"><span>1815</span>Les deux pères sont témoins, une piste côté Rose ${ic('arrow')}</a>
- <a href="#heritage-catherine"><span>1950</span>La ligne 15 de Catherine, une piste côté Lucien ${ic('arrow')}</a>
  <a href="#heritage-noel"><span>1926</span>Combien pèse Noël chez les Pieper&nbsp;? Une piste côté Willy ${ic('arrow')}</a>
  <a href="#heritage-bisping"><span>1740</span>Trois Christophe et une signature sur une piste de Liliane ${ic('arrow')}</a>
  <a href="#heritage-hebams"><span>1858</span>La sage-femme qui relierait Lucien et Yvette ${ic('arrow')}</a>
@@ -1018,6 +1033,7 @@ function heritagePage(){
  <blockquote class="h-digital">«&nbsp;M. Breyer (Guillaume), garde aux Houillères du bassin de Lorraine, à Merlebach.&nbsp;»</blockquote>
  <p class="h-digital">Pour savoir de quelle distinction il s’agit, il faut revenir au ${heritageLink('BJO2','sommaire du numéro')}. Ces pages sont réservées à la <strong>médaille d’honneur du travail</strong>.</p>
  <p class="h-digital">Jusqu’ici, notre arbre donnait 1940 pour la mort de Guillaume. Cette année venait d’un répertoire de familles. On cherche en vain son nom dans ${heritagePassage('decesguillaume','les tables de Freyming et de Merlebach')}. Sept ans plus tard, voici un Guillaume Breyer à Merlebach. Le père d’Yvette y était ${heritageLink('JBV2','mineur en 1927')}. Était-il devenu garde&nbsp;? La liste ne donne ni son âge ni la date d’une éventuelle remise. On garde la question ouverte.</p>
+ <p class="h-digital">Et peut-être une deuxième médaille dans la fratrie. À Merlebach, cherchez ${heritageLink('JBM1','la colonne du milieu, page 62 F. F.')} du 16 janvier 1949. Entre deux autres femmes appelées Muller, voici <strong>Joséphine, née Breyer</strong>. Cinq enfants et la ${heritageLink('JBM2','médaille de bronze')} de la Famille française. Est-ce ${heritagePassage('bening','la jeune femme de Béning')} qui pourrait être la sœur de Guillaume&nbsp;? Le ${heritageLink('JBM3','décret du 27 décembre 1948')} ne donne ni son âge ni le prénom de son mari.</p>
  <p class="h-digital">Pour Paul, Catherine et Philippe, que l’on croit de la même fratrie que Guillaume, le <i>Journal officiel</i> livre un indice bien plus précis. Chacun a droit à sa date de naissance.</p>
  <figure class="h-digital h-teille">
   <table>
@@ -1164,10 +1180,19 @@ function heritagePage(){
  <p class="h-digital">Ken, lui, conduisait un autocar. Il faisait tous les jours la liaison entre Portland et Boston. À la fin des années 1990, il a même transporté les joueurs de baseball des Portland Sea Dogs. Sa fierté, raconte le journal.</p>
  <p class="h-digital">Et les tramways&nbsp;? Pendant des années, au musée de Kennebunkport, dans le Maine, Ken a été instructeur. Le petit garçon du rez-de-chaussée transmettait à son tour ce qu’il tenait de ${heritagePassage('tramwayken','son grand-père du dessus')}.</p>
  ${heritageProof('Deux étages à Revere et deux années au musée','MLD43 MLD44 MLD45 MLD46 MLD55 MLD20 MLD19 MLD18 MLD30')}
- <h3 class="h-digital" id="heritage-catherine" tabindex="-1">La ligne 15 de Catherine</h3>
- <p class="h-digital">Sur cette piste encore incertaine de la famille de Lucien, mère et fille s’appellent Catherine. Pour savoir où la première est née, on a retrouvé la seconde. La voici à Malden en 1950, vingt-cinq ans après la mort de sa mère. Elle a 45 ans et figure sous le nom de son mari, Charles Cure.</p>
- <p class="h-digital">Une ligne plus haut ou une ligne plus bas, et le recenseur passait à la personne suivante. Mais dans la marge, face au nom de Catherine, le numéro 15 est entouré. Suivez-le jusqu’au bas de la feuille.</p>
- ${ligneCatherine()}
+ <h3 class="h-digital" id="heritage-catherine" tabindex="-1">Les quatre sœurs de Malden</h3>
+ <p class="h-digital">C’est encore une piste pour la famille de Lucien. Dans le ${heritageLink('MLD18','journal du 8 avril 1941')}, à Malden, près de Boston, quatre sœurs viennent de perdre leur frère William. On aimerait savoir comment elles s’appellent. Le journal répond Daniel, Roger, Charles et Frank.</p>
+ <p class="h-digital">Ce sont les prénoms de leurs maris. Mais ${heritageLink('MLD17','trois ans plus tôt')}, à la mort de leur frère Julius, le même journal avait fait autrement. Il avait donné leurs quatre prénoms. Et, chaque fois, une adresse.</p>
+ <p class="h-digital">Au 90 de Mountain Avenue, c’est Mary. Au 232 de Clifton Street, c’est Anna. Entre les deux articles, quatre feuilles d’avril 1940 nous rendent très probablement les quatre sœurs. Regardez la petite croix entourée à côté du prénom d’Anna. C’est elle qui a répondu aux questions. Josephine aussi.</p>
+ ${ecoleMalden()}
+ <p class="h-digital">Dix ans passent. Josephine et Catherine habitent toutes deux Salem Street. Leurs noms se suivent à une page d’écart dans le registre. Chacune a droit à une deuxième série de questions. Pour trouver les réponses, suivez le numéro entouré jusqu’au bas de la feuille.</p>
+ ${ligneCatherine(false)}
+ <figure class="h-double-entry h-digital">
+  <a href="${e(S.MLD42.url)}" target="_blank" rel="noopener noreferrer">Catherine · Feuille 15, ligne 15 ${img('parentsCure','Germany et France. Douzième année, case Oui cochée.','width="580" height="89" loading="lazy"')}</a>
+  <a href="${e(S.MSO5.url)}" target="_blank" rel="noopener noreferrer">Josephine · Feuille 16, ligne 1 ${img('etudesMasters','Germany et France après correction. Même mention S12 et même case Oui cochée.','width="580" height="126" loading="lazy"')}</a>
+  <figcaption>Malden, avril 1950. Les deux lignes donnent les mêmes pays de naissance pour leurs parents. Puis vient la même réponse à la question sur l’école. Recensement fédéral, National Archives, district 23-73, ${heritageLink('MLD32','feuille 15')} et ${heritageLink('JMS5','feuille 16')}.</figcaption>
+ </figure>
+ <p class="h-digital"><strong>Les deux lignes disent S12 et «&nbsp;oui&nbsp;».</strong> Selon ${heritageLink('MLD33','les consignes de 1950')}, elles auraient achevé leur douzième année. Dix ans plus tôt, on lisait huit pour Catherine et neuf pour Josephine. Ont-elles repris le chemin de l’école à l’âge adulte&nbsp;? Ou quelqu’un a-t-il répondu à leur place&nbsp;? Pour le savoir, on cherche encore leurs noms dans les registres scolaires. ${heritagePassage('etudesmalden','Comparer les réponses ligne à ligne')}</p>
  <p class="h-digital">À cinq ans, Catherine figurait déjà dans ${heritageLink('MLD15','le recensement de 1910')}. À l’époque, la case de sa mère disait «&nbsp;Germany&nbsp;». En 1950, les agents doivent utiliser les frontières de leur temps. Si cette mère est bien née à Falck, le village est passé d’un pays à l’autre entre les deux enquêtes. On tient une explication possible. Pour son père, la mention du ${heritagePassage('frontierescure','Michigan en 1920')} reste une énigme.</p>
  <p class="h-digital">${heritagePassage('soeursmalden','Retrouver les quatre sœurs')} · ${heritagePassage('ethelparker','Deux Ethel au Québec')} · ${heritagePassage('ecolehatley','Dix mois d’école à Hatley')}</p>
  </section>

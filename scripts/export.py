@@ -429,7 +429,7 @@ other_children = [
     (940020,10,'Johann','BREYER','M','13 JUN 1887','Wadgassen (Sarre)','KG7 KG8 KG14',True,'Le premier Johann meurt en août 1887. Un second enfant reçoit le même prénom en 1888.'),
     (940021,10,'Johann','BREYER','M','6 APR 1888','Wadgassen (Sarre)','KG7 KG8 KG15',True,'Second Johann dans la notice n° 4596. La naissance de Karl Johann à Falck en 1903 est distincte.'),
     (940001,10,'Karl Johann','BREYER','M','13 JUN 1903','Falck','BR29 BR30',False,'Déclaré le 19 juin. Le père Christian, mineur, signe.'),
-    (940002,10,'Josephina Maria','BREIJER','F','27 FEB 1907','Heerlen, Limbourg, Pays-Bas','MGS0 MGS2 MGS6 NL1 MGS15 MGS10 MGS25 MGS26 MGS27 MGS29 MGS31 MGS32 BR44 BR45 FI29 LB1 LB2',False,'Née à cinq heures du matin à Morgenster, au n° 183. Acte n° 70 de Heerlen, volume 33, vue 127. La cité comptait 24 logements. Le même registre donne pour deux enfants nés à Morgenster le 19 septembre les numéros 181 et 176. Ces numéros sont probablement ceux du quartier. La correspondance avec les adresses ultérieures reste inconnue. Christian, 48 ans, mineur, signe Breyer. Sa femme Josephine Sabine Trunzler est déclarée sans profession. La table de Béning donne le prénom Joséphine lors du mariage avec Jean Muller en 1925. Le relevé du mariage donne Anne et la même date de naissance que Josephina Maria. L’identité de la mariée reste à confirmer.'),
+    (940002,10,'Josephina Maria','BREIJER','F','27 FEB 1907','Heerlen, Limbourg, Pays-Bas','MGS0 MGS2 MGS6 NL1 MGS15 MGS10 MGS25 MGS26 MGS27 MGS29 MGS31 MGS32 BR44 BR45 FI29 LB1 LB2 JBM1 JBM2 JBM3 LF11',False,'Née à cinq heures du matin à Morgenster, au n° 183. Acte n° 70 de Heerlen, volume 33, vue 127. La cité comptait 24 logements. Le même registre donne pour deux enfants nés à Morgenster le 19 septembre les numéros 181 et 176. Ces numéros sont probablement ceux du quartier. La correspondance avec les adresses ultérieures reste inconnue. Christian, 48 ans, mineur, signe Breyer. Sa femme Josephine Sabine Trunzler est déclarée sans profession. La table de Béning donne le prénom Joséphine lors du mariage avec Jean Muller en 1925. Le relevé du mariage donne Anne et la même date de naissance que Josephina Maria. L’identité de la mariée reste à confirmer. Une Joséphine Muller née Breyer est décorée à Merlebach en 1948 pour cinq enfants. Sans dossier nominatif, ni la distinction ni ce nombre d’enfants ne peuvent encore lui être attribués.'),
     (940003,10,'Catherine','BREYER','F','15 NOV 1909','Freyming','BR37 LB1 FI24 BR41 BR42 FI31 BRR8 BRR9 BRR20 BRR22 BRR23 BREI2000 BR7 BJO3 BJO4 BJO5 BJO6 BRR30 EVC416 EVC417',True,'Catharina dans la table des naissances, n° 54. L’année et le nom de sa mère concordent avec les critères du mariage de Catherine à Freyming en décembre 1928. Rattachement à confirmer. Le décret du 10 septembre 1947 nomme Catherine, née le 15 novembre 1909 à Freyming, femme de Jacques Schneider. Leur mariage de 1935 est établi. Le veuvage d’Aloyse reste à contrôler dans cet acte.'),
     (940004,10,'Paul','BREYER','M','18 SEP 1911','Freyming','BR37 LB1 FI24 BR31 BRR3 BRR10 BRR11 BRR15 BRP13 BRP14 BRP35A BJO7',True,'Le mariage avec Zina Cavallini figure à Freyming en décembre 1934. La presse cite Paul parmi les chanteurs de l’Union chorale et raconte la sérénade de ses camarades. En janvier 1935, le journal le donne secrétaire avec Paul Miller. En 1937 et 1939, il figure parmi les assesseurs du comité. Le nom de la mère dans le relevé concorde avec le travail de Luca Breyer. Le Journal officiel du 16 mai 1937 donne la date de naissance de Paul, son métier d’ouvrier mineur et le nom de son épouse Zina Cavallini. Tous deux sont naturalisés français.'),
     (940005,10,'Philippe','BREYER','M','26 AUG 1915','Freyming','BR38 LB1 FI24 MID1 BR31 BRR4 BRR5 BRR16 BRR17 BR7 BREI1994 BJO8',True,'Naissance n° 115 dans la table de Freyming. Les deux mariages avec Elfriede Hildegarde Schmitt puis Alphonsine Françoise Martine ressortent avec le nom Trunzler pour sa mère. La filiation reste à contrôler dans les actes. Le décret du 11 octobre 1947 le naturalise français. Freyming et la date complète de sa naissance concordent. Référence 722 X 38–57.'),
@@ -1413,7 +1413,7 @@ relative_birth_refs.update({
 })
 relative_death_refs.update({974490:['AVS3','AVS7'],974503:['AVS4','AVS8'],974500:['AVS5','AVS9'],974504:['AVF13','AVR1'],974505:['AVF15','AVF29']})
 relative_birth_refs.update({
-    966008:['RSRBOMMER','SWG6776'],974265:['MLD11'],974270:['MLD15','MLD1','MLD32'],
+    966008:['RSRBOMMER','SWG6776'],974265:['MLD11'],974270:['MLD15','MLD1','MLD32','MSO3'],
     974512:['SWG30035','SWG30030'],974513:['SWG30036'],974514:['SWG30033'],
     974515:['SWG18542'],974516:['MLD1','MLD32']
 })
@@ -1638,6 +1638,9 @@ relative_death_refs[974995]=['YKM27']
 relative_death_refs[974996]=['BREI2003']
 relative_death_refs[974999]=['EG5']
 relative_death_refs[975000]=['YKM22']
+relative_birth_refs[974268]=['MLD14', 'MLD15']
+relative_birth_refs[974269]=['MLD14', 'MLD15']
+relative_birth_refs[975003]=['MSO2']
 relative_birth_refs[974882]=['VNT10','MLD21']
 relative_death_refs[974882]=['MLD21','VNT10']
 relative_birth_refs[974828]=['SHB18']
@@ -1680,6 +1683,9 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     if 974886<=i<=974889:
         event('EVEN','1880','Sheldon (New York, États-Unis)',['FNY6'])
         text_line(2,'TYPE','École dans l’année du recensement')
+    if i in (974269,974882):event('RESI','8 APR 1940',parentes.MALDEN_MA,['MSO1'])
+    if i in (974270,974516):event('RESI','16 APR 1940',parentes.MALDEN_MA,['MSO3'])
+    if i==975003:event('RESI','APR 1940',parentes.MALDEN_MA,['MSO2'])
     if i in (974269,974882):event('RESI','APR 1950','Malden, Massachusetts, États-Unis',['VNT1','VNT2'])
     if i in (960020,974873):event('RESI','21 SEP 1874','Sarreguemines (Moselle)',['ANNL1'])
     if i in (960019,970001):event('RESI','23 DEC 1873','Sarreguemines (Moselle)',['BEX13'])
@@ -2123,6 +2129,7 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     elif i==965523:occupation(job,['PTD8'],'1925','Nancy (Meurthe-et-Moselle)')
     elif i==965525:occupation(job,['PTD10'],'1926','Nancy (Meurthe-et-Moselle)')
     elif i==974516:occupation(job,['MLD32','JMS3'],'APR 1950',parentes.MALDEN_MA)
+    elif i==975003:occupation(job,['MSO2'],'APR 1940',parentes.MALDEN_MA)
     elif i==974269:occupation(job,['MLD1','MLD89','MLD90','MLD91'],'JAN 1920','Malden, Massachusetts, États-Unis')
     elif i==974883:occupation(job,['FNY4','FNY5','FNY1'],'1870','Sheldon (New York, États-Unis)')
     elif i==974882:
@@ -3548,6 +3555,9 @@ assert sum('2 TYPE École dans l’année du recensement' in records[f'@I{i}@'] 
 assert {'2 DATE 5 MAY 1906','2 DATE 16 AUG 1993','2 SOUR @SROS57@'}<=set(records['@I974900@'])
 assert {'2 DATE 29 JUN 1934','2 SOUR @SJCR19@'}<=set(records['@I14@'])
 assert '2 DATE 5 APR 1897' not in records['@I974882@']
+assert {'2 DATE 7 AUG 1838','2 DATE 8 AUG 1838','2 SOUR @SSVL9@','1 FAMC @F969435@'}<=set(records['@I969781@'])
+assert '2 DATE MAY 1896' in records['@I974268@'] and '2 DATE SEP 1899' in records['@I974269@']
+assert '1 OCCU Chauffeur' in records['@I975003@'] and '1 DEAT' not in records['@I975003@']
 assert '1 OCCU Employée à la tenue des comptes' in records['@I974269@']
 assert {'2 DATE 20 MAY 1842','2 DATE 29 MAY 1842','1 FAMC @F969435@'}<=set(records['@I969778@'])
 assert {'2 DATE 29 MAR 1826','1 FAMC @F969435@','1 FAMS @F969334@'}<=set(records['@I969347@'])
