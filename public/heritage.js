@@ -213,6 +213,41 @@ function registreProvins(){
  <figcaption>Cinq actes consécutifs, du n° 253 au n° 257. Chacun ouvre sa page du registre. Seuls ces cinq décès à l’hôpital complémentaire n° 3 sont comptés. Les actes ${heritageLink('AVC10','précédent')} et ${heritageLink('AVC13','suivant')} indiquent d’autres lieux.</figcaption></figure>`;
 }
 // Les dates sont gravées sur les verres. Le dessin ne reproduit ni les chiffres entrelacés ni les cartouches.
+function valleeLyngdal(){
+ return `<figure class="h-digital h-vallee">
+  <a href="${e(S.LYG6.url)}" target="_blank" rel="noopener noreferrer"><img src="${e(images.valleeLyngdal)}" loading="lazy" width="1803" height="1353" alt="La rivière serpente dans la vallée de Lyngdal, entre les champs et les collines boisées."/></a>
+  <figcaption>Lyngdal, entre 1943 et 1949. Le paysage autour du bourg. On ne peut y situer Alfred. Lie-Svendsen, Mittet &amp; Co. AS, ${heritageLink('LYG6','Bibliothèque nationale de Norvège, NB MIT FNR 03735')}. Domaine public.</figcaption>
+ </figure>`;
+}
+function cinqDuWesternland(){
+ const rows=Array.from({length:14},(_,r)=>`M5 ${r*10+5}h451`).join('');
+ return `<figure class="h-manifeste h-digital">
+  <a class="h-cinq" href="${e(S.MLD27.url)}" target="_blank" rel="noopener noreferrer" aria-label="Ouvrir la page entière du registre">
+   <img src="${e(images.manifeste1886)}" width="5528" height="7632" loading="lazy" alt="Wilh., Elisab., Johann, August et Jacob. Le registre donne 33, 24, 6 et 3 ans puis indique un nourrisson."/>
+  </a>
+  <figcaption>Le bébé s’appelle Jacob. Juste au-dessus de lui, August, trois ans. ${heritageLink('MLD27','Lignes 453 à 457')}, registre d’arrivée à New York, n° 1464, 1886. Archives nationales américaines, M237, bobine 501, vue 832, via Internet Archive.</figcaption>
+  <a class="h-ligne-frank" href="${e(S.MLD27.url)}" target="_blank" rel="noopener noreferrer" aria-label="Suivre la ligne 470 en entier">
+   <span><img src="${e(images.manifeste1886)}" width="5528" height="7632" loading="lazy" alt="Max Frank, 24 ans. Une croix suit son âge."/></span>
+   <span><img src="${e(images.manifeste1886)}" width="5528" height="7632" loading="lazy" alt="Died Nov. 28th, décédé le 28 novembre."/></span>
+  </a>
+  <figcaption>Tout en bas de la même page, le début et la fin de la ${heritageLink('MLD27','ligne 470')}. Max Frank, boucher, 24 ans. On a rapproché les deux extrémités de la ligne.</figcaption>
+  <div class="h-traversee">
+   <strong>575 sur 644</strong>
+   <span>Près de neuf passagers sur dix en entrepont</span>
+   <svg viewBox="0 0 460 140" role="img" aria-label="644 passagers dans l’ordre du manifeste. 37 en première classe, 32 en deuxième et 575 en entrepont, dont les cinq voyageurs repérés. Décès aux lignes 184 et 470.">
+    <g fill="none" stroke-width="5.6" stroke-dasharray=".1 9.9" stroke-linecap="round">
+     <path stroke="#b1b8ae" d="${rows}"/>
+     <path stroke="#254941" d="M235 125h221 M5 135h131"/>
+     <path stroke="#ae792e" d="M145 135h311"/>
+    </g>
+    <path d="M451 31l8 8m0-8l-8 8 M91 101l8 8m0-8l-8 8" stroke="#1b2826" stroke-width="2.1" fill="none"/>
+    <g fill="#a63726">${[453,454,455,456,457].map(n=>`<circle cx="${(n-1)%46*10+5}" cy="95" r="4.25"/>`).join('')}</g>
+   </svg>
+   <ul><li>575 en entrepont</li><li>37 en première</li><li>32 en deuxième</li></ul>
+  </div>
+  <figcaption>Un point par passager, dans l’ordre de la liste, équipage exclu. En rouge, les cinq voyageurs. Les deux croix signalent les décès compris dans le total. La ${heritageLink('NYB12','première classe commence à la ligne 576')}, la ${heritageLink('NYB6','deuxième à la ligne 613')}. Il ne s’agit pas d’un plan du navire.</figcaption>
+ </figure>`;
+}
 function photoMaykemper(){
  return `<figure class="h-aero h-digital">
   <a href="${e(S.MYA4.url)}" target="_blank" rel="noopener noreferrer" aria-label="Ouvrir la page 19 de Popular Science">
@@ -269,7 +304,8 @@ function heritagePage(){
  <h1 id="h-title">La médaille de papier de Willy Pieper</h1>
  <p>En 1931, un apprenti ferblantier de Merlebach remporte le bronze. Quatre jours après le palmarès, le journal prévient qu’aucune médaille ne sera distribuée.</p>
  <div class="h-tools"><button class="btn" data-tour>Lire l’histoire ${ic('down')}</button><button data-heritage-copy>Partager</button><button data-act="print">Imprimer</button><span role="status" id="h-status"></span></div>
- <div role="navigation" class="h-picks h-digital" aria-label="Quarante-quatre histoires à découvrir">
+ <div role="navigation" class="h-picks h-digital" aria-label="Quarante-cinq histoires à découvrir">
+ <a href="#heritage-westernland"><span>1886</span>Les deux vagues du Westernland · piste côté Lucien ${ic('arrow')}</a>
  <a href="#heritage-maykemper"><span>1926</span>La voiture qui repliait ses ailes · piste côté Yvette ${ic('arrow')}</a>
  <a href="#heritage-gobelets"><span>1784</span>Deux verres gravés, un mariage entre les deux · piste côté Willy ${ic('arrow')}</a>
  <a href="#heritage-coldharbor"><span>1864</span>Martin, de l’école à la guerre de Sécession&nbsp;? · piste côté Liliane ${ic('arrow')}</a>
@@ -588,6 +624,8 @@ function heritagePage(){
  <p class="h-digital">Un peu plus bas dans la même colonne, le journal revient sur ${heritagePassage('harmoniefreyming','les uniformes de l’harmonie')}. Tous les musiciens n’en avaient pas. Les tenues disponibles étaient très usées.</p>
  <p class="h-digital">Neuf mois plus tôt, le samedi 13 août 1938, on trouvait Rose à la ${heritageLink('LMP8','page 5 du Messin')}. À la ${heritageLink('ASF2','page 7')}, on pouvait préparer son dimanche. À 14 heures, départ du Grand Prix des commerçants de Merlebach, avec signature obligatoire à la cantine de la mine. À 14 h 30, les joueurs de la réserve de l’AS Freyming devaient partir jouer à Béning. Un des joueurs portait le nom du mari d’Anne Walter, sœur possible de Rose. ${heritagePassage('asfreyming','Qui était le footballeur Mank ?')}</p>
  <p class="h-digital">Six ans après la fête, le journal imprime quatre fois le nom de Merlebach dans une liste de Lorrains en Norvège. Au bas de la ${heritageLink('LYG1','colonne du Messin')}, un nom qui pourrait être celui d’un frère de Rose. ${heritagePassage('alfred','Qui est cet Alfred Walter qui attend sa libération à Lyngdal ?')}</p>
+ ${valleeLyngdal()}
+ <p class="h-digital">À Rom, dans le secteur de Lyngdal, le même bâtiment abritait le réfectoire et le cinéma du camp. En 2019, la commune décrit ${heritageLink('LYG9','une maison des jeunes avec une salle de skate')}. Dans plusieurs pièces subsistent des ${heritageLink('LYG10','peintures murales')}. Lequel des cinq camps du secteur a accueilli Alfred&nbsp;? Le journal ne le précise pas.</p>
  ${heritageProof('Les concours, les dix-huit naissances et la fête de Rose','BMP1 BMP3 CIV28Y YKM6 YKM21 BR4 BR5 LMP1 LMP2 RFB7 RFB8 LY3 L9 JO3 LMP8 ASF2 ASF3 LMP20 LMP21 LMP9 LMP10 RFM1 RFM2 RFM3 RFM4 RFM5 RFM7')}
  <h3 class="h-digital" id="heritage-wussler" tabindex="-1">Les deux pères sont témoins</h3>
  <p class="h-digital">Sur une piste de Rose Walter, dont le lien avec ces familles de la Forêt-Noire reste à prouver, ouvrez ${heritageLink('MWU1','le registre de Gengenbach')}. En haut à gauche, le 30 janvier 1815 à dix heures du matin, Georg Wüßler épouse M. Anna Wüßler. Si vous étiez le curé, comment feriez-vous pour les distinguer&nbsp;?</p>
@@ -619,11 +657,24 @@ function heritagePage(){
  <p class="h-digital">C’est ${heritageLink('BJD2','un souvenir attribué à Gilberte Degeimbre')}, neuf ans ce soir-là, qui donne à Jules un rôle dans la scène. Il fait une remarque ironique. Andrée, la grande sœur de Gilberte, a quatorze ans. Elle prend Jules à part et le prévient. S’il continue, elle lui donnera une gifle. On ne sait même pas ce qu’il a dit.</p>
  <p class="h-digital">Les deux récits sont tardifs. Aucun ne donne l’âge de Jules. ${heritageLink('BE2','Le fils d’Ernest Defesche et de Laure Blin')} est né à Beauraing le 9 avril 1914. La même date se retrouve ${heritageLink('BEX1','à Vouziers, en 2002')}. Dans ${heritageLink('BJD5','l’index de cette généalogie belge')}, une seule des 38 entrées au nom de Defesche porte le prénom Jules. Enlevez le <i>s</i> et trois hommes nés avant 1932 ont Jules pour premier prénom. Un quatrième le porte en second prénom. L’index est loin de recenser tout le village.</p>
  <p class="h-digital">Ce qui nous manque, c’est un détail qui le placerait dans cette pièce. Les ${heritagePassage('julesbeauraing','papiers de la commission de Namur et de Louis Wilmet')} en ont-ils gardé un&nbsp;?</p>
+ <h3 class="h-digital" id="heritage-westernland" tabindex="-1">Les deux vagues du <i>Westernland</i></h3>
+ <p class="h-digital">Sur une branche encore incertaine du côté de Lucien, un petit garçon de Lorraine nous a laissé le nom d’un bateau. Il avait presque trois ans quand il a traversé l’Atlantique. Il en avait vingt-neuf quand il a signé ${heritageLink('NYB2','ce papier à Boston')}.</p>
+ <figure class="h-digital h-paquebot">
+  <a href="${e(S.NYB10.url)}" target="_blank" rel="noopener noreferrer"><img src="${e(images.paquebot)}" loading="lazy" width="450" height="286" alt="Le Westernland vu de profil, ses quatre mâts et ses deux cheminées."/></a>
+  <figcaption>Le <i>Westernland</i> de la Red Star Line. ${heritageLink('NYB10','Carte postale non datée')}, Simplon Postcards, via Wikimedia Commons. Domaine public.</figcaption>
+ </figure>
+ <p class="h-digital">Samedi 27 novembre 1886. Le paquebot a quitté Anvers une semaine plus tôt. Sur la passerelle, le second officier voit une vague arriver sur sa droite. Une autre surgit à gauche. Dans ${heritageLink('NYB7','le journal de Chester')}, il raconte le moment où les deux se rejoignent devant lui. Il estime leur hauteur à près de quarante pieds. Douze mètres.</p>
+ <p class="h-digital">Le pont avant s’effondre. Les ${heritageLink('NYB8','poutres d’acier se brisent')}. On transforme une cabine en hôpital. Le soir, à onze heures, on confie à la mer les corps de quatre marins. Le lendemain, ceux de deux passagers.</p>
+ <p class="h-digital h-aero-clear">Le 2 décembre, à New York, ${heritageLink('MLD26','le capitaine Randle signe le registre')}. À la ligne 456, on lit le prénom que nous cherchions.</p>
+ ${cinqDuWesternland()}
+ <p class="h-digital">Quatorze lignes après August, une croix à côté de l’âge de Max Frank. À l’autre bout de la ligne, la date de sa mort, le 28 novembre. ${heritageLink('NYB11','Cinq pages plus tôt')}, la même date apparaît à côté du nom d’un enfant de dix ans. Ces deux croix nous ont permis de ${heritagePassage('tempete','vérifier le récit des journaux')}.</p>
+ <p class="h-digital">Est-ce bien August Bruhmuller, le futur inventeur de Malden&nbsp;? Sa ${heritageLink('NYB3','demande de naturalisation')} donne Anvers, New York, décembre 1886. À une lettre près, le bateau aussi. Mais il y est écrit <i>Westerland</i> et la date d’arrivée tombe quatre jours trop tard. Quant à la ligne où l’on espérait lire Catherine, le prénom de sa mère, on déchiffre «&nbsp;Elisab.&nbsp;». Voilà pourquoi ces ${heritagePassage('augustboston','cinq lignes restent une piste')}. Rien ne nous dit où étaient les enfants quand les vagues ont frappé.</p>
+ <p class="h-digital">Catherine, elle, a laissé deux chiffres au ${heritageLink('MLD15','recenseur de 1910')}. Onze enfants mis au monde. Neuf encore en vie. En Moselle, les relevés font apparaître ${heritageLink('BFL4','une petite Marie morte à Falck')} et ${heritageLink('BFL6','un Jean Guillaume mort à Moyeuvre')}. Le compte serait bon. Et puis voilà ${heritagePassage('enfantsfalck','un Frédéric en 1892')}, en Moselle, six ans après le départ supposé. Pour l’instant, on garde les deux familles côte à côte.</p>
  <h3 class="h-digital" id="heritage-august" tabindex="-1">Les 90 000 bouchons d’August</h3>
  <p class="h-digital">Sur la piste des Leydinger de Falck, on a rencontré un inventeur. Sa mère, Catherine, pourrait être la demi-sœur de Pierre Leidinger, l’ouvrier des forges de Stiring. En 1900, August Bruhmuller a seize ans. À Malden, près de Boston, le recenseur note qu’il travaille dans une fabrique de chaussures en caoutchouc. Dix ans plus tard, il travaille le bois dans une fabrique de brosses.</p>
  <p class="h-digital">Juillet 1944. À l’arsenal de Charlestown, August a une commande de 90&nbsp;000 bouchons en bois sur les bras. L’atelier en sort 300 par jour. À ce rythme, il faudrait 300 jours de travail. August imagine une lame qui descend le long d’un guide et taille le bouchon en cône d’un seul geste. La cadence monte à ${heritagePassage('atelieraugust','1 400 par jour')}. Sur le même chantier, deux de ses fils travaillent, l’un à la peinture, l’autre à la tôlerie. ${heritagePassage('deuxateliers','Six ans plus tard, on croit reconnaître Harold et Joseph.')}</p>
  <p class="h-digital">Et son frère Julius&nbsp;? En 1910, il est bijoutier. On le retrouve des années plus tard à la tête d’un ${heritagePassage('royalvictoria','hôtel aux Bahamas')}. Sur son certificat de décès à New York, à la case 15, le nom de sa mère est tapé à la machine. <strong>Catherine Lidenger.</strong> Et qui a fourni les renseignements&nbsp;? Deux cases plus bas, un mot, «&nbsp;Patient&nbsp;». C’est Julius lui-même que le document désigne.</p>
- <p class="h-digital">Trois ans plus tard, dans le journal de Malden, pour le décès de William, le frère de Julius, on lit ${heritagePassage('malden','«&nbsp;Ledinger&nbsp;»')}. Il manque encore le mariage de Catherine pour savoir si elle est bien la jeune Leidinger de Falck.</p>
+ <p class="h-digital">Trois ans plus tard, dans le journal de Malden, pour le décès de William, le frère de Julius, on lit ${heritagePassage('malden','«&nbsp;Ledinger&nbsp;»')}. Le ${heritageLink('BFL1','relevé du mariage de 1879 à Falck')} correspond aux noms des époux et des parents attendus. Il nous reste à lire l’acte.</p>
  ${heritageProof('La famille de Malden, la commande de l’arsenal et l’hôtel de Nassau','MLD19 MLD20 MLD17 MLD22 MLD18 MLD14 MLD15 MLD16 MLD24 MV32')}
  <h3 class="h-digital" id="heritage-cravates" tabindex="-1">Qui repassait les cravates à Malden&nbsp;?</h3>
  <p class="h-digital">À Malden, sur une branche possible de Lucien, ouvrez le recensement de janvier 1920. Entre deux William, vous trouverez Frances. Elle a vingt-huit ans. Le premier William est vraisemblablement son mari, le second a cinq ans. Et elle, que fait-elle de ses journées&nbsp;?</p>
@@ -652,7 +703,7 @@ function heritagePage(){
  <p class="h-digital">Le lycée vient de lancer des matchs entre les classes. Chez les filles de dernière année, ${heritageLink('MLD57','le compte rendu sportif')} tient en quelques lignes. Six noms, dont celui de Janet, et une équipe qui a gagné tous ses matchs jusque-là. Pas un score. Six pages plus loin, on retrouve Janet au cercle En Ka. Avec les autres filles, elle a économisé pour donner ${heritageLink('MLD58','un bal le lendemain de Noël')}.</p>
  <p class="h-digital">Dix-neuf ans plus tard, on croit retrouver Jan sous le nom de Janet Hoffman. Cette fois, le recenseur veut savoir comment chacun a passé la semaine. Regardez la dernière case à droite, juste sous le 84.</p>
  ${semaineHoffman()}
- <p class="h-digital">Comment passer de Bruhmuller à Hoffman&nbsp;? En 1959, ${heritageLink('MLD20','l’avis de décès d’August')} nomme sa fille Janet et donne l’adresse où vit le couple en 1950. Un détail résiste. La date de naissance proposée dans ${heritageLink('MLD70','un arbre familial')} lui donnerait 36 ans au recensement, où l’on en lit 37. ${heritagePassage('semainehoffman','Il reste à vérifier le mariage')} pour être sûrs d’avoir retrouvé notre joueuse.</p>
+ <p class="h-digital">Comment passer de Bruhmuller à Hoffman&nbsp;? En 1959, ${heritageLink('MLD20','l’avis de décès d’August')} nomme sa fille Janet et donne l’adresse où vit le couple en 1950. Un détail résiste. Le ${heritageLink('NYB3','27 mai 1913 donné par son père')} confirme la date de ${heritageLink('MLD70','l’arbre familial')}. Elle aurait donc eu 36 ans au recensement, où l’on en lit 37. ${heritagePassage('semainehoffman','Il reste à vérifier le mariage')} pour être sûrs d’avoir retrouvé notre joueuse.</p>
  <p class="h-digital">Et son frère Joe&nbsp;? En 1935, les élèves l’ont ${heritageLink('MLD62','imaginé rescapé d’un naufrage')} au large de Revere, en compagnie d’une championne de golf. Tout le récit est ${heritageLink('MLD61','une fiction de la promotion')}. À côté de ${heritageLink('MLD59','son portrait de 1935')}, on lit son projet, construire des bateaux. Un an plus tard, ${heritagePassage('deuxjoe','il revient sans photo')}. Ses camarades disent qu’il déborde d’électricité dès qu’on lui parle de basket.</p>
  ${heritageProof('Les portraits, les rencontres du lycée et la famille de Janet','MLD56 MLD57 MLD58 MLD20 MLD70 MLD65 MLD66 MLD69 MLD67 MLD34 MLD59 MLD60 MLD61 MLD62 MLD63 MLD64 MLD68')}
  <h3 class="h-digital" id="heritage-tramway" tabindex="-1">Le grand-père de l’étage au-dessus</h3>

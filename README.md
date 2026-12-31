@@ -4,6 +4,8 @@ Arbre généalogique de la famille de Gérard et Chantal Pieper.
 
 ## À lire
 
+- [Les deux vagues du Westernland](https://racines.pieper.fr/recits/willy#heritage-westernland). Une piste côté Lucien. [Cinq voyageurs](https://archive.org/details/passengerlistsof0501unit/page/n832/mode/1up), [le récit du second officier](https://delawarecountyhistory.com/documents/ChesterTimesDec1886OCR.pdf#page=11) et [le dossier retrouvé d’August](https://catalog.archives.gov/id/58890195). Le bateau paraît très probable. Le prénom de la passagère et la date d’arrivée posent encore question.
+
 - [La voiture qui repliait ses ailes](https://racines.pieper.fr/recits/willy#heritage-maykemper). Une piste côté Yvette. Les [deux photos de 1926](https://archive.org/details/sim_popular-science_1926-03_108_3/page/n20/mode/1up), les [fiches de Maria à Détroit](https://racines.pieper.fr/recits/sarre#detroit) et les [six brevets sur le repassage](https://racines.pieper.fr/recits/sarre#eauclaire).
 
 - [Les deux verres de Marie Anne et du quartier-maître](https://racines.pieper.fr/recits/willy#heritage-gobelets). Du [lot 38 de Drouot](https://www.gros-delettrez.com/l/2432570-deux-gobelets-a-facettes-en-verre-taille-et-grave-dun) aux [garnisons du régiment de la Reine](https://racines.pieper.fr/recits/sarrelouis#garnisongoussiez), une piste autour de Gertrude Pieper. Il reste à établir la filiation de Charlotte et celle de Gertrude.
@@ -239,8 +241,8 @@ Le fichier `data.js` réunit les ascendants, sources, positions géographiques e
 
 ## Exports et sauvegarde
 
-- [Index des 8359 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
-- [GEDCOM de travail](exports/Racines-Pieper.ged) avec 4521 fiches, dont 1429 dans l’ascendance et 3092 parmi les proches, réparties sur 1682 familles
+- [Index des 8407 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
+- [GEDCOM de travail](exports/Racines-Pieper.ged) avec 4527 fiches, dont 1429 dans l’ascendance et 3098 parmi les proches, réparties sur 1685 familles
 - [Documents de famille](archives/fonds/Famille/README.md), [23 tirages photographiques](archives/fonds/Famille/Photographies.md) et [extraits des deux actes](archives/fonds/Famille/Filiation.pdf)
 - [Fonds de recherche en clair](archives/fonds/README.md) et [inventaire des 886 fichiers](archives/fonds/Inventaire.csv)
 - [Notes de recherche et illustrations originales](archives/README.md)

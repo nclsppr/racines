@@ -115,3 +115,6 @@ images.coldCamp="assets/forbes-cold-harbor.jpg";
 images.goussiez="assets/goussiez-1785.jpg";
 images.avionCouverture="assets/popular-science-mars-1926.jpg";
 images.avionPhoto="assets/maykemper-1926.jpg";
+images.paquebot="assets/westernland.jpg";
+images.manifeste1886="assets/westernland-1886.jpg";
+images.valleeLyngdal="assets/lyngdal.jpg";

@@ -2085,3 +2085,25 @@ main :focus:not(:focus-visible){outline:none}
  .h-maria-pays>div{font-size:clamp(13px,3.8vw,18px);padding:1em .55em;column-gap:.6em}
  .h-maria-pays span:nth-child(5){padding-left:1em}
 }
+
+.h-manifeste,.h-vallee{clear:both;margin:1.55em 0}
+.h-cinq{display:block;position:relative;overflow:hidden;aspect-ratio:1760/620;cursor:zoom-in;background:#ebebe7}
+.h-cinq>img{display:block;position:absolute;max-width:none;width:314.09091%;height:auto;left:-15.90909%;top:-802.25806%}
+.h-ligne-frank{margin-top:1.55rem;display:grid;grid-template-columns:2fr 1fr;gap:.45rem;align-items:center;cursor:zoom-in}
+.h-ligne-frank span{position:relative;display:block;overflow:hidden;aspect-ratio:1600/225;background:#efefeb}
+.h-ligne-frank span+span{aspect-ratio:800/225}
+.h-ligne-frank img{display:block;position:absolute;max-width:none;width:345.5%;height:auto;left:-13.75%;top:-3053.33333%}
+.h-ligne-frank span+span img{width:691%;left:-524%;top:-3042.22222%}
+.h-paquebot{width:42%;max-width:450px;float:right;margin:.35em 0 1.3em 1.6em}
+.h-paquebot img,.h-vallee img{display:block;width:100%;height:auto}
+.h-manifeste figcaption a,.h-paquebot figcaption a,.h-vallee figcaption a{color:inherit;text-decoration:underline;text-underline-offset:.16em}
+.h-traversee{margin-top:1.8rem;padding:clamp(.65rem,3vw,1.55rem);background:#f4f2e9;color:#203e34;border-radius:.33rem}
+.h-traversee strong{display:block;font:normal 2.25rem/1.1 Georgia,serif;font-variant-numeric:lining-nums;margin:0 0 .4rem}
+.h-traversee>span{display:block;font:500 1rem/1.4 system-ui,sans-serif}
+.h-traversee svg{display:block;width:100%;height:auto;margin:1rem 0}
+.h-traversee ul{display:flex;flex-wrap:wrap;list-style:none;padding:0;margin:0;gap:.45rem 1rem;font:500 .78rem/1.4 system-ui,sans-serif}
+.h-traversee li{display:flex;align-items:center;gap:.33rem;padding:0;margin:0}
+.h-traversee li::before{content:'';display:block;width:.64rem;height:.64rem;background:#b1b8ae;border-radius:50%}
+.h-traversee li:nth-child(2)::before{background:#254941}
+.h-traversee li:nth-child(3)::before{background:#ae792e}
+@media(max-width:620px){.h-paquebot{float:none;width:100%;margin:1.5em auto}}

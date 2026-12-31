@@ -27,7 +27,7 @@ people = [
     (969307,969301,False,'Franz Xaver','VOLLMER','M',None,('1925',''),'','VOG0 VOG1 VWL10 VWL11 VOG14 VWL28 VWL29','Fils unique de Franziska. Selon son portrait de 1953, Franz a succombé aux suites de la guerre. L’état civil publié à la mort de sa femme Marie donne aussi son second prénom, Xaver, comme celui de son père.'),
     (969308,None,False,'Marie','BRUDER','F',None,('28 SEP 1954',G),'Cultivatrice','VOG14 VOG15 VWL10 VWL11 VWL15 VWL17 VOG0','La belle-fille de Franziska Walter est morte à 65 ans, à dix-neuf heures. Le faire-part mentionne son fils Otto parmi les disparus. Dans les annonces paroissiales, Marie est aussi appelée Maria.'),
     (969309,969303,False,'Otto','VOLLMER','M',None,None,'Soldat','VOG15 VOG0 VWL12 VWL13 VWL14','Le 30 septembre 1954, l’avis de décès de sa mère Marie le donne disparu en Russie. Trois annonces d’offices pour un soldat disparu du même nom concordent. La famille avait perdu un autre garçon en bas âge.'),
-    (969310,None,False,'Valentin','LEHMANN','M',None,None,'Affûteur de scies','VWL8 VWL9 VWL4 WSM3 WSM4 WSM5 WSM6 WSM7 WSM8 WSM9 WSM10 VWS24 VWS25','Le portrait publié pour les 80 ans de Serafine donne le 8 octobre 1899 pour date de leur mariage et cite un fils à Gengenbach. Les rubriques d’anniversaires situent la naissance du Valentin Lehmann des Brückenhäuser le 7 janvier 1877. Le quartier est celui de Serafine. Il manque le nom de son épouse dans les annonces pour retenir cette date. Le baptême indexé en 1877 et le mariage de 1899 avec Seraphine Walter ressortent tous deux avec Karl comme prénom du père et Suhm comme nom de la mère. Les filtres ne donnent pas la date complète ni la transcription des actes.'),
+    (969310,969430,True,'Valentin','LEHMANN','M',None,None,'Affûteur de scies','VWL8 VWL9 VWL4 WSM3 WSM4 WSM5 WSM6 WSM7 WSM8 WSM9 WSM10 VWS24 VWS25 KLS14 KLS15 KLS1','Le portrait publié pour les 80 ans de Serafine donne le 8 octobre 1899 pour date de leur mariage et cite un fils à Gengenbach. Les rubriques d’anniversaires situent la naissance du Valentin Lehmann des Brückenhäuser le 7 janvier 1877. Le quartier est celui de Serafine. Il manque le nom de son épouse dans les annonces pour retenir cette date. Le baptême indexé en 1877 et le mariage de 1899 avec Seraphine Walter ressortent tous deux avec Karl comme prénom du père et Suhm comme nom de la mère. Les filtres ne donnent pas la date complète ni la transcription des actes. Le prénom de la mère concorde aussi, Caroline au baptême et Karoline au mariage. Le couple marié à Gengenbach en 1869 est donc proposé comme parents de Valentin. Il reste à vérifier la filiation sur les actes de 1877 et de 1899.'),
 
     (969346,None,False,'Johann Paul','VOLLMER','M',None,None,'','VWL32 VWL33 VWL34 VWL37 VWL20 VWL36','Le premier mariage de 1853 à Gengenbach occupe deux pages. En octobre 1854, un Paul Vollmer et Anna Maria Suhm ont un fils, Franz Xaver.'),
     (969347,None,False,'Anna Maria','SUHM','F',None,None,'','VWL33 VWL32 VWL37 VWL20 VWL22','Elle figure en haut de la page 436. Un an et neuf mois après le mariage, son nom se retrouve au baptême de Franz Xaver. Le lien avec les Suhm de Haigerach reste inconnu.'),
@@ -1062,3 +1062,20 @@ unions.extend([
     (969429,969749,969750,None,None,'MWU1 MWU5')
 ])
 birth_refs[969751]=['WHK70','WHK71']
+
+# La filiation de Valentin reste conditionnelle. Les trois mariages sont documentés.
+people.extend([
+    (969752,969431,False,'Karl','LEHMANN','M',('18 JUL 1845',G),None,'Journalier','KLS1 KLS2 KLS4 SWN16 KLS5 KLS6 KLS7 KLS14 KLS15','Baptisé sous le nom de Carl Müller, fils de Magdalena. La marge donne son nouveau nom, Lehmann. Son mariage indique le 18 juillet 1845 et nomme ses deux parents. Un autre Carl Lehmann est baptisé en mai de la même année.'),
+    (969753,969432,False,'Karoline','SUHM','F',('17 OCT 1835','Oberdorf, Gengenbach, Bade, Allemagne'),None,'','KLS1 KLS3 KLS8 WHK52 KLS9 KLS10 KLS11 KLS14 KLS15 KLS16 KLS17','Carolina au baptême, Caroline dans la table des mariages et Karoline dans l’acte de 1869. Le baptême et le mariage concordent sur sa naissance en 1835 et sur ses parents. Le relevé du mariage donne 1845 à tort.'),
+    (969754,None,False,'Ambros','LEHMANN','M',None,None,'Journalier','KLS6 KLS7 KLS4 KLS1','Il épouse Magdalena Müller le 3 juillet 1848. Son nom apparaît en marge du baptême de Carl, puis dans le mariage de son fils en 1869.'),
+    (969755,None,False,'Magdalena','MÜLLER','F',None,None,'','KLS4 KLS6 KLS7 KLS1','En 1845, son fils Carl est inscrit sous son nom à elle. Trois ans plus tard, elle épouse Ambros Lehmann.'),
+    (969756,None,False,'Valentin','SUHM','M',None,None,'Journalier','KLS10 KLS11 KLS13 KLS8 KLS1','Époux de M. Eva Braig en 1829. Son prénom figure au baptême de Carolina en 1835 et au mariage de sa fille en 1869.'),
+    (969757,None,False,'Maria Eva','BRAIG','F',None,None,'','KLS10 KLS11 KLS12 KLS8 KLS1','La table des mariages de 1829 abrège son premier prénom en M. Le mariage de sa fille Karoline donne les deux prénoms de sa mère.')
+])
+unions.extend([
+    (969430,969752,969753,'20 MAY 1869',G,'KLS1 KLS2 KLS3'),
+    (969431,969754,969755,'3 JUL 1848',G,'KLS6 KLS7'),
+    (969432,969756,969757,'15 JAN 1829',G,'KLS10 KLS11 KLS12 KLS13')
+])
+birth_refs.update({969752:['KLS4','KLS1'],969753:['KLS8','KLS1']})
+events.update({969752:[('BAPM','18 JUL 1845',G,['KLS4'])],969753:[('BAPM','18 OCT 1835',G,['KLS8'])]})

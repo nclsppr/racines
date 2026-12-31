@@ -436,7 +436,7 @@ other_children = [
     (940006,13,'Sophie','WALTER','F','19 APR 1913','Merlebach','WUS6 WUS7 FI17 LY66 LY42 LY43 MKP14 SRW1',True,'La presse annonce son mariage avec le mineur Louis Rinner en 1932. Le 30 décembre 1939, le caporal Alfred Rothenmacher cherche à joindre Sophie Rinner née Walter, de Stiring-Wendel. La rubrique des évacués ne précise ni son lieu d’accueil ni le lien entre eux.'),
     (940007,13,'Alfred','WALTER','M','13 JUN 1914','Merlebach','WUS6 FI17 LY66 LY67',True,'Le décès du 10 septembre 1914 au même nom reste à contrôler.'),
     (940008,13,'Anne Marie','WALTER','F','17 JUL 1918','Merlebach','WUS6 WUS8 FI17 LY66 LY68 FI10 FI11 MKP12 MKP13',True,'Mariage probable avec Léon Mank en 1938.'),
-    (940009,13,'Alfred Georges','WALTER','M','26 MAY 1921','Merlebach','WUS6 WUS9 FI17 LY66 WA1',True,'Frère possible de Rose. Comparer les parents au décès n° 361 de 2008 et au mariage de Rose. Un Alfred Walter de Merlebach figure dans la liste de Lyngdal publiée en 1945. Le journal ne donne pas son âge. L’identité reste à vérifier sur la liste nominative norvégienne.'),
+    (940009,13,'Alfred Georges','WALTER','M','26 MAY 1921','Merlebach','WUS6 WUS9 FI17 LY66 WA1',True,'Frère possible de Rose. Comparer les parents au décès n° 361 de 2008 et au mariage de Rose. Un Alfred Walter de Merlebach figure dans la liste de Lyngdal publiée en 1945. Le journal ne donne pas son âge. L’identité reste à vérifier sur les listes norvégiennes ou dans le carton F/9/3412 à Pierrefitte.'),
     (940010,12,'Johann','LEYDINGER','M','9 AUG 1904','Sainte-Marie-aux-Chênes','LY25 LY23 AMW111 AMW104 AMW105',False,'Un Jean Leydinger de Sainte-Marie-aux-Chênes, mineur de 22 ans au puits Simon, paraît dans Le Messin en mars 1927. En 1934, François et Jean Leidinger sont cités comme frères. Les âges publiés concordent. Mariage avec Sophie Porta à Schœneck le 26 septembre 1927, porté en marge de la naissance.'),
     (940011,96,'Élisabeth','KIEFFER','F','6 DEC 1817','Falck','TE12 TE13',False,'Son père, Pierre Kieffer ou Leydinger, la reconnaît à la naissance.'),
     (940012,96,'Marguerite','LEIDINGER','F','28 APR 1830','Falck','TE18',False,'Déclaration de son père Pierre, charpentier à Falck.'),
@@ -1195,7 +1195,7 @@ for i,f,given,surname,sex,birth,town,refs,doubt,note in other_children:
     if i==940009:
         event('DEAT','7 DEC 2008','Freyming-Merlebach',['WA1','EG8'])
         # Le journal cite un homonyme possible, sans preuve de son identité.
-        cite(['LYG1','LYG2'])
+        cite(['LYG1','LYG2','LYG5'])
     if i==940010:
         event('DEAT','24 JUL 1962','Freyming',['LY25'])
         occupation('Probablement mineur à Stiring-Wendel',['JFB1','JFB2'],'1927')
@@ -1419,14 +1419,15 @@ relative_death_refs.update({974547: ['AVS1', 'AVS15'], 974548: ['AVS1', 'AVS15']
 relative_birth_refs.update({974571:['BCM19','BCM16','BCM17'],974520:['BCM1','BCN2','BCN4','MNC19'],974537:['BCM1','BCN3','BCN14']})
 relative_birth_refs.update({974569:['EBL1','VDC21','EBL8'],974570:['BCM9','BCM10','VDC20'],974572:['EBL1','VDC24','EBL5']})
 relative_death_refs.update({974538:['BCM1'],974571:['BCM19','BCM16','BCM17']})
-relative_birth_refs.update({974264:['MLD14'],974517:['MLD49','MLD72'],974561:['MLD16'],974562:['MLD16','MLD47'],974563:['MLD43'],974564:['MLD43'],974565:['MLD43'],974566:['MLD43'],974567:['MLD50'],974568:['MLD43']})
+relative_birth_refs.update({974264:['NYB2','NYB3','MLD14'],974517:['MLD49','MLD72'],974561:['MLD16','NYB3'],974562:['NYB3','MLD16','MLD47'],974563:['MLD43'],974564:['MLD43'],974565:['MLD43'],974566:['MLD43'],974567:['MLD50'],974568:['MLD43']})
 relative_death_refs.update({974264:['MLD20'],974517:['MLD49'],974562:['MLD48'],974563:['MLD44'],974564:['MLD55'],974565:['MLD44'],974568:['MLD55'],974567:['MLD50']})
 relative_birth_refs[965758]=['JTR4']
 relative_birth_refs.update({974579:['MLD72','MLD76'],974580:['MLD72','MLD75'],974581:['MLD72','MLD76']})
 relative_death_refs.update({974579:['MLD76'],974580:['MLD75'],974581:['MLD76']})
 relative_birth_refs[974582]=['MLD72','MLD77']
 relative_death_refs[974582]=['MLD76']
-relative_birth_refs[974577]=relative_birth_refs[974578]=['MLD65']
+relative_birth_refs[974577]=['NYB3','MLD65']
+relative_birth_refs[974578]=['MLD65']
 relative_birth_refs[974573]=['AVE13','AVM1','AVF30']
 relative_birth_refs[974574]=relative_death_refs[974574]=['AVM1']
 relative_birth_refs.update({974730:['CHMZ1'],974731:['AVM4','AVT1','AVT2'],974732:['AVT1'],974733:['AVT2']})
@@ -1462,7 +1463,7 @@ relative_death_refs.update({974701:['MEL1'],974702:['MEL5','MEL6'],974703:['MEL8
 relative_birth_refs[969358]=['BAW4','BAW17']
 for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     refs=sources.split()
-    person(i,g,s,sex,private=(960025<=i<=960038 or i>=960075 and i!=960160 and not 960443<=i<=960456 and not 960460<=i<=960477 and not 960480<=i<=960526 and not 965081<=i<=965595 and not 965609<=i<=965678 and not 965710<=i<=965761 and not 969300<=i<=969689 and not 969700<=i<=969751 and not 965812<=i<=965948 and not 971500<=i<=971683
+    person(i,g,s,sex,private=(960025<=i<=960038 or i>=960075 and i!=960160 and not 960443<=i<=960456 and not 960460<=i<=960477 and not 960480<=i<=960526 and not 965081<=i<=965595 and not 965609<=i<=965678 and not 965710<=i<=965761 and not 969300<=i<=969689 and not 969700<=i<=969757 and not 965812<=i<=965948 and not 971500<=i<=971683
             and i not in (974740,974741,960319,967051,967052,974015,974016,974281,974407,974450,974451,974452,974464,974466,974471,974473,974475,974517,974519,974529,974530,974542,974543,974544,974545,974546,974575,974595,974598,974599,974600,974601,974603) and not 970118<=i<=970162 and not birth) and not death)
     if i in (974591,974554):
         event('RESI','1937','Francfort-sur-le-Main (Allemagne)',['MYT6','MYT7','MYT8'])
@@ -1631,6 +1632,12 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
         text_line(2,'NOTE','Holy Cross. Le certificat donne le 23 novembre, le journal annonce les obsèques le jeudi 24. Vérifier le registre du cimetière.')
         event('RESI','NOV 1938',parentes.MALDEN_MA,['MLD30'])
         text_line(2,'ADDR','198 Broadway')
+    if i==974264:
+        event('EVEN','21 AUG 1913','Boston, Massachusetts, États-Unis',['NYB2'])
+        text_line(2,'TYPE','Déclaration d’intention')
+        event('NATU','21 FEB 1916','Boston, Massachusetts, États-Unis',['NYB3','NYB4','NYB5'])
+    if i in (974264,974561,974562,974577):
+        event('RESI','29 SEP 1915',parentes.MALDEN_MA,['NYB3'])
     if i in (974267,974263,974750,974751):
         event('RESI','5 JAN 1920',parentes.MALDEN_MA,['MLD1','MLD89'])
     if i==974267:occupation('Repasseuse dans un atelier de cravates',['MLD1','MLD90'],'5 JAN 1920',parentes.MALDEN_MA)
@@ -1818,7 +1825,9 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
         occupation('Technicien',['AVS31'],'21 MAY 1918','Sarreguemines (Moselle)')
         occupation('Ingénieur',['MYT6','MYT7'],'12 SEP 1937','Détroit, Michigan (États-Unis)')
     elif i==974592:occupation(job,['AVS33'],'30 SEP 1925','Sarreguemines (Moselle)')
-    elif i==974264:occupation(job,['MLD19','MLD20'])
+    elif i==974264:
+        occupation('Ouvrier du bois',['NYB2','NYB3'],'29 SEP 1915',parentes.MALDEN_MA)
+        occupation(job,['MLD19','MLD20'])
     elif i==974582:occupation(job,['MLD77'],'1911')
     elif i==974579:occupation(job,['MLD72'],'1901')
     elif i==974578:occupation(job,['MLD65','MLD67'],'1950')
@@ -2991,6 +3000,8 @@ for key,count in [(225,12),(935,10),(59,5),(974333,9),(974379,9),(974380,5),(974
     assert len(rows)==len(set(rows))==count,(key,rows)
 assert {'2 DATE 12 FEB 1754','2 SOUR @SJRF1@'} <= set(records['@F225@'])
 assert '1 ASSO @I974260@' in records['@I960024@'] and '1 FAMS @F974333@' not in records['@I960024@']
+assert {'1 NATU','2 DATE 21 FEB 1916','2 DATE 2 FEB 1884','2 SOUR @SNYB4@'}<=set(records['@I974264@'])
+assert '2 DATE 27 MAY 1913' in records['@I974577@'] and '2 DATE 19 AUG 1909' in records['@I974562@']
 assert '2 DATE 21 NOV 1938' in records['@I974262@']
 hans=records['@I974280@']
 assert '2 DATE MAR 2019' in hans and not any(l.startswith('1 FAMC ') for l in hans)

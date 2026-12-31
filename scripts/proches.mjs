@@ -8,7 +8,7 @@ const document={
  querySelector:key=>elements[key]??={innerHTML:'',dataset:{},focus(){},showModal(){},querySelector:()=>({focus(){}})},
  querySelectorAll:()=>[]
 };
-const script=['data','images','icons','main','pages','branches','archive','proches','familles'].map(k=>read(k+'.js')).join('\n');
+const script=['data','images','icons','main','pages','branches','archive','proches','familles','heritage'].map(k=>read(k+'.js')).join('\n');
 const check=`
 assert.equal(kinship.get(965485).get(965467).possible,false);
 assert.equal(kinship.get(965486).get(965485).possible,true);
@@ -474,6 +474,12 @@ for(const [id,given,source] of [
 }
 assert.deepEqual(parentsOf(969747),[969488,969489]);
 assert.deepEqual(parentsOf(969748),[969749,969750]);
+assert.deepEqual(parentsOf(969310),[969752,969753]);
+assert(disputed.has(969310));
+assert.deepEqual(parentsOf(969752),[969754,969755]);
+assert.deepEqual(parentsOf(969753),[969756,969757]);
+assert.equal(relatives[969753].born,'17 octobre 1835');
+assert.equal(relatives[969752].born,'18 juillet 1845');
 for(const id of [969344,969751])assert.deepEqual(parentsOf(id),[969748,969747]);
 for(const id of [974512,974515])assert.deepEqual(parentsOf(id),[966002,966001]);
 assert.deepEqual(parentsOf(974514),[974512,974513]);
@@ -643,7 +649,10 @@ for(const i of [974517,974581,974582])assert.deepEqual(parentsOf(i),[974579,9745
 assert.equal(relatives[974581].died,'9 février 1975');
 assert.equal(relatives[974517].died,'26 mars 1975');
 assert.equal(relatives[974565].born,'vers 1945');
-assert.equal(relatives[974577].born,'vers 1913');
+assert.equal(relatives[974577].born,'27 mai 1913');
+assert.equal(relatives[974562].born,'19 août 1909');
+assert.equal(relatives[974264].born,'2 février 1884');
+assert(!parentsOf(974260).length);
 assert.equal(relatives[974578].born,'vers 1907');
 assert.deepEqual(parentsOf(974510),[974494,974502]);
 assert.deepEqual(parentsOf(974573),[974575,974576]);

@@ -31886,10 +31886,11 @@
 2 SOUR @SEG8@
 1 SOUR @SLYG1@
 1 SOUR @SLYG2@
+1 SOUR @SLYG5@
 1 FAMC @F13@
 2 STAT challenged
 1 NOTE Frère possible de Rose. Comparer les parents au décès n° 361 de 2008 et au mariage de Rose. Un Alfred Walter de Merlebach figure dans la liste de Lyngdal publiée en 1945. Le journal ne donne pas son âge. L’identité reste à vér
-2 CONC ifier sur la liste nominative norvégienne.
+2 CONC ifier sur les listes norvégiennes ou dans le carton F/9/3412 à Pierrefitte.
 1 SOUR @SWUS6@
 1 SOUR @SWUS9@
 1 SOUR @SFI17@
@@ -32977,9 +32978,14 @@
 2 SOUR @SMLD14@
 2 SOUR @SMLD24@
 2 SOUR @SMV29@
+2 SOUR @SBFL1@
+2 SOUR @SBFL2@
+2 SOUR @SNYB2@
+2 SOUR @SBFL8@
 1 NOTE À distinguer de Catherine, née en 1857. À New York, la mère de Julius J. Bruhmuller est nommée Catherine Lidenger en 1938. Dans le journal de Malden du 8 avril 1941, on lit Ledinger pour le décès de son frère William. Cette Cathe
 2 CONC rine a sa propre fiche. Le recensement de 1900 donne janvier et un âge de 38 ans. La fiche de Thomas Breu propose le 27 janvier 1862, sans identifier ses parents. Vogt donne le 28 pour Anne Catherine. Chercher à Falck les actes des deu
-2 CONC x jours et la filiation au mariage attribué au 4 septembre 1879. Le lien avec les Bruhmuller reste à établir.
+2 CONC x jours et la filiation au mariage attribué au 4 septembre 1879. Le lien avec les Bruhmuller de Malden reste à établir. Un relevé de mariage de Falck en 1879 correspond aux prénoms des deux mariés et aux filtres Pierre Leidinger e
+2 CONC t Catherine Decker. Les actes lorrains restent nécessaires, surtout pour expliquer la naissance indexée en 1892 après le départ supposé.
 1 SOUR @SMV29@
 1 SOUR @SMV32@
 1 SOUR @SMLD1@
@@ -32994,6 +33000,16 @@
 1 SOUR @SMLD18@
 1 SOUR @SMLD24@
 1 SOUR @SMLD30@
+1 SOUR @SBFL1@
+1 SOUR @SBFL2@
+1 SOUR @SBFL3@
+1 SOUR @SBFL4@
+1 SOUR @SBFL5@
+1 SOUR @SBFL6@
+1 SOUR @SBFL7@
+1 SOUR @SBFL8@
+1 SOUR @SNYB2@
+1 SOUR @SNYB3@
 0 @I960025@ INDI
 1 NAME Léon /MANK/
 2 GIVN Léon
@@ -66041,10 +66057,16 @@
 2 SOUR @SWSM10@
 2 SOUR @SVWS24@
 2 SOUR @SVWS25@
+2 SOUR @SKLS14@
+2 SOUR @SKLS15@
+2 SOUR @SKLS1@
+1 FAMC @F969430@
+2 STAT challenged
 1 FAMS @F969333@
 1 NOTE Le portrait publié pour les 80 ans de Serafine donne le 8 octobre 1899 pour date de leur mariage et cite un fils à Gengenbach. Les rubriques d’anniversaires situent la naissance du Valentin Lehmann des Brückenhäuser le 7 janvier 18
 2 CONC 77. Le quartier est celui de Serafine. Il manque le nom de son épouse dans les annonces pour retenir cette date. Le baptême indexé en 1877 et le mariage de 1899 avec Seraphine Walter ressortent tous deux avec Karl comme prénom du pè
-2 CONC re et Suhm comme nom de la mère. Les filtres ne donnent pas la date complète ni la transcription des actes.
+2 CONC re et Suhm comme nom de la mère. Les filtres ne donnent pas la date complète ni la transcription des actes. Le prénom de la mère concorde aussi, Caroline au baptême et Karoline au mariage. Le couple marié à Gengenbach en 1869 es
+2 CONC t donc proposé comme parents de Valentin. Il reste à vérifier la filiation sur les actes de 1877 et de 1899.
 1 SOUR @SVWL8@
 1 SOUR @SVWL9@
 1 SOUR @SVWL4@
@@ -66058,6 +66080,9 @@
 1 SOUR @SWSM10@
 1 SOUR @SVWS24@
 1 SOUR @SVWS25@
+1 SOUR @SKLS14@
+1 SOUR @SKLS15@
+1 SOUR @SKLS1@
 0 @I969346@ INDI
 1 NAME Johann Paul /VOLLMER/
 2 GIVN Johann Paul
@@ -74245,6 +74270,127 @@
 1 SOUR @SWHK71@
 1 SOUR @SWHK68@
 1 SOUR @SMWU1@
+0 @I969752@ INDI
+1 NAME Karl /LEHMANN/
+2 GIVN Karl
+2 SURN LEHMANN
+1 SEX M
+1 BIRT
+2 DATE 18 JUL 1845
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SKLS4@
+2 SOUR @SKLS1@
+1 OCCU Journalier
+2 SOUR @SKLS1@
+2 SOUR @SKLS2@
+2 SOUR @SKLS4@
+2 SOUR @SSWN16@
+2 SOUR @SKLS5@
+2 SOUR @SKLS6@
+2 SOUR @SKLS7@
+2 SOUR @SKLS14@
+2 SOUR @SKLS15@
+1 BAPM
+2 DATE 18 JUL 1845
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SKLS4@
+1 FAMC @F969431@
+1 FAMS @F969430@
+1 NOTE Baptisé sous le nom de Carl Müller, fils de Magdalena. La marge donne son nouveau nom, Lehmann. Son mariage indique le 18 juillet 1845 et nomme ses deux parents. Un autre Carl Lehmann est baptisé en mai de la même année.
+1 SOUR @SKLS1@
+1 SOUR @SKLS2@
+1 SOUR @SKLS4@
+1 SOUR @SSWN16@
+1 SOUR @SKLS5@
+1 SOUR @SKLS6@
+1 SOUR @SKLS7@
+1 SOUR @SKLS14@
+1 SOUR @SKLS15@
+0 @I969753@ INDI
+1 NAME Karoline /SUHM/
+2 GIVN Karoline
+2 SURN SUHM
+1 SEX F
+1 BIRT
+2 DATE 17 OCT 1835
+2 PLAC Oberdorf, Gengenbach, Bade, Allemagne
+2 SOUR @SKLS8@
+2 SOUR @SKLS1@
+1 BAPM
+2 DATE 18 OCT 1835
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SKLS8@
+1 FAMC @F969432@
+1 FAMS @F969430@
+1 NOTE Carolina au baptême, Caroline dans la table des mariages et Karoline dans l’acte de 1869. Le baptême et le mariage concordent sur sa naissance en 1835 et sur ses parents. Le relevé du mariage donne 1845 à tort.
+1 SOUR @SKLS1@
+1 SOUR @SKLS3@
+1 SOUR @SKLS8@
+1 SOUR @SWHK52@
+1 SOUR @SKLS9@
+1 SOUR @SKLS10@
+1 SOUR @SKLS11@
+1 SOUR @SKLS14@
+1 SOUR @SKLS15@
+1 SOUR @SKLS16@
+1 SOUR @SKLS17@
+0 @I969754@ INDI
+1 NAME Ambros /LEHMANN/
+2 GIVN Ambros
+2 SURN LEHMANN
+1 SEX M
+1 OCCU Journalier
+2 SOUR @SKLS6@
+2 SOUR @SKLS7@
+2 SOUR @SKLS4@
+2 SOUR @SKLS1@
+1 FAMS @F969431@
+1 NOTE Il épouse Magdalena Müller le 3 juillet 1848. Son nom apparaît en marge du baptême de Carl, puis dans le mariage de son fils en 1869.
+1 SOUR @SKLS6@
+1 SOUR @SKLS7@
+1 SOUR @SKLS4@
+1 SOUR @SKLS1@
+0 @I969755@ INDI
+1 NAME Magdalena /MÜLLER/
+2 GIVN Magdalena
+2 SURN MÜLLER
+1 SEX F
+1 FAMS @F969431@
+1 NOTE En 1845, son fils Carl est inscrit sous son nom à elle. Trois ans plus tard, elle épouse Ambros Lehmann.
+1 SOUR @SKLS4@
+1 SOUR @SKLS6@
+1 SOUR @SKLS7@
+1 SOUR @SKLS1@
+0 @I969756@ INDI
+1 NAME Valentin /SUHM/
+2 GIVN Valentin
+2 SURN SUHM
+1 SEX M
+1 OCCU Journalier
+2 SOUR @SKLS10@
+2 SOUR @SKLS11@
+2 SOUR @SKLS13@
+2 SOUR @SKLS8@
+2 SOUR @SKLS1@
+1 FAMS @F969432@
+1 NOTE Époux de M. Eva Braig en 1829. Son prénom figure au baptême de Carolina en 1835 et au mariage de sa fille en 1869.
+1 SOUR @SKLS10@
+1 SOUR @SKLS11@
+1 SOUR @SKLS13@
+1 SOUR @SKLS8@
+1 SOUR @SKLS1@
+0 @I969757@ INDI
+1 NAME Maria Eva /BRAIG/
+2 GIVN Maria Eva
+2 SURN BRAIG
+1 SEX F
+1 FAMS @F969432@
+1 NOTE La table des mariages de 1829 abrège son premier prénom en M. Le mariage de sa fille Karoline donne les deux prénoms de sa mère.
+1 SOUR @SKLS10@
+1 SOUR @SKLS11@
+1 SOUR @SKLS12@
+1 SOUR @SKLS8@
+1 SOUR @SKLS1@
 0 @I965812@ INDI
 1 NAME Pierre /MANCK/
 2 GIVN Pierre
@@ -87781,22 +87927,35 @@
 1 SEX F
 1 BIRT
 2 DATE ABT 1886
-2 PLAC Canada
+2 PLAC Pictou, Nouvelle-Écosse (Canada)
 2 SOUR @SMLD16@
+2 SOUR @SNYB3@
+1 RESI
+2 DATE 29 SEP 1915
+2 PLAC Malden, Massachusetts, États-Unis
+2 SOUR @SNYB3@
 1 FAMS @F974392@
-1 NOTE En 1910, Anna a 24 ans. Daniel Chisholm est donné comme beau-frère du chef de famille. La notice de son mari en 1959 précise son nom de naissance.
+1 NOTE En 1910, Anna a 24 ans. Daniel Chisholm est donné comme beau-frère du chef de famille. La notice de son mari en 1959 précise son nom de naissance. L’épouse est appelée Anna B. dans la requête de son mari en 1915. Elle est né
+2 CONC e à Pictou, en Nouvelle-Écosse, selon cette pièce.
 1 SOUR @SMLD16@
 1 SOUR @SMLD20@
+1 SOUR @SNYB3@
+1 SOUR @SNYB5@
 0 @I974562@ INDI
 1 NAME Harold B. /BRUHMULLER/
 2 GIVN Harold B.
 2 SURN BRUHMULLER
 1 SEX M
 1 BIRT
-2 DATE ABT 1910
-2 PLAC Massachusetts, États-Unis
+2 DATE 19 AUG 1909
+2 PLAC Malden, Massachusetts, États-Unis
+2 SOUR @SNYB3@
 2 SOUR @SMLD16@
 2 SOUR @SMLD47@
+1 RESI
+2 DATE 29 SEP 1915
+2 PLAC Malden, Massachusetts, États-Unis
+2 SOUR @SNYB3@
 1 DEAT
 2 DATE BEF 10 MAY 1983
 2 PLAC Derry, New Hampshire, États-Unis
@@ -87805,12 +87964,14 @@
 2 DATE 1950
 2 SOUR @SMLD47@
 1 FAMC @F974392@
-1 NOTE Nourrisson en 1910, quarante ans en 1950. L’adresse de Malden concorde avec celle du fils d’August cité en 1959 et celle de l’index de la bibliothèque. Son décès est annoncé le 9 mai 1983.
+1 NOTE Nourrisson en 1910, quarante ans en 1950. L’adresse de Malden concorde avec celle du fils d’August cité en 1959 et celle de l’index de la bibliothèque. Son décès est annoncé le 9 mai 1983. Son père donne le 19 août 1909 à M
+2 CONC alden dans la requête du 29 septembre 1915.
 1 SOUR @SMLD16@
 1 SOUR @SMLD20@
 1 SOUR @SMLD47@
 1 SOUR @SMLD48@
 1 SOUR @SMLD54@
+1 SOUR @SNYB3@
 0 @I974577@ INDI
 1 NAME Janet Anne /BRUHMULLER/
 2 GIVN Janet Anne
@@ -87828,15 +87989,21 @@
 2 SOUR @SMLD56@
 2 SOUR @SMLD57@
 1 BIRT
-2 DATE ABT 1913
-2 PLAC Massachusetts, États-Unis
+2 DATE 27 MAY 1913
+2 PLAC Malden, Massachusetts, États-Unis
+2 SOUR @SNYB3@
 2 SOUR @SMLD65@
+1 RESI
+2 DATE 29 SEP 1915
+2 PLAC Malden, Massachusetts, États-Unis
+2 SOUR @SNYB3@
 1 FAMC @F974392@
 2 STAT challenged
 1 FAMS @F974400@
 1 NOTE En 1959, le journal donne à August une fille, Janet Hoffman, au 202 Broadway. En 1950, on y lit Janet, 37 ans, épouse de Henry A. Hoffman. La joueuse de basket de Malden, surnommée Jan dans la promotion 1931-A, porte son prénom et so
 2 CONC n nom de naissance. Le rapprochement est très probable. Le mariage et la naissance permettraient de vérifier le second prénom et la filiation maternelle avec Anna Chisholm. Le relevé de l’arbre Tazer-Myers donne le 27 mai 1913 et l
-2 CONC e 7 février 2000. Elle aurait donc eu 36 ans en avril 1950, un de moins que sur la feuille. Les dates précises restent à vérifier.
+2 CONC e 7 février 2000. Elle aurait donc eu 36 ans en avril 1950, un de moins que sur la feuille. La requête signée par August en 1915 confirme le jour et le lieu de naissance de sa fille Janet. Cette pièce ne donne pas son deuxième prén
+2 CONC om. La date de décès proposée reste à vérifier.
 1 SOUR @SMLD20@
 1 SOUR @SMLD65@
 1 SOUR @SMLD66@
@@ -87846,6 +88013,7 @@
 1 SOUR @SMLD58@
 1 SOUR @SMLD16@
 1 SOUR @SMLD70@
+1 SOUR @SNYB3@
 0 @I974578@ INDI
 1 NAME Henry A. /HOFFMAN/
 2 GIVN Henry A.
@@ -89313,9 +89481,14 @@
 2 SOUR @SMLD14@
 2 SOUR @SMLD24@
 2 SOUR @SMV29@
+2 SOUR @SBFL1@
+2 SOUR @SBFL2@
+2 SOUR @SNYB2@
+2 SOUR @SBFL8@
 1 FAMS @F974333@
 1 NOTE Lidenger dans le certificat du fils Julius, Ledinger dans la presse au décès de William N. Le journal situe sa mort à l’hôpital de Melrose, les avis la situent à Malden. L’identité avec Anne Catherine Leidinger de Falck rest
-2 CONC e à établir. La colonne de naissance donne l’Allemagne en 1900 et 1910, puis la France en 1920. On lit aussi France pour la mère de Catherine Cure en 1950. Aucune de ces indications ne précise la commune.
+2 CONC e à établir. La colonne de naissance donne l’Allemagne en 1900 et 1910, puis la France en 1920. On lit aussi France pour la mère de Catherine Cure en 1950. Aucune de ces indications ne précise la commune. En 1910 elle déclare onz
+2 CONC e enfants, dont neuf en vie. Deux décès précoces dans les relevés lorrains rendraient ce compte possible, mais un troisième enfant apparaît à Moyeuvre en 1892. Comparer les actes avant de rattacher ces enfants.
 1 SOUR @SMLD30@
 1 SOUR @SMLD18@
 1 SOUR @SMLD14@
@@ -89327,6 +89500,17 @@
 1 SOUR @SMLD32@
 1 SOUR @SMLD33@
 1 SOUR @SMLD40@
+1 SOUR @SBFL1@
+1 SOUR @SBFL3@
+1 SOUR @SBFL4@
+1 SOUR @SBFL5@
+1 SOUR @SBFL6@
+1 SOUR @SBFL7@
+1 SOUR @SBFL8@
+1 SOUR @SBFL9@
+1 SOUR @SNYB2@
+1 SOUR @SNYB3@
+1 SOUR @SMLD27@
 0 @I974261@ INDI
 1 NAME William /BRUHMULLER/
 2 GIVN William
@@ -89339,7 +89523,7 @@
 2 SOUR @SMLD9@
 1 FAMS @F974333@
 1 NOTE Le journal annonce son décès à Roxbury et son inhumation à Holy Cross. Son fils Julius rentre de Saratoga. En 1920 le père de Catherine Cure est inscrit comme né dans le Michigan, en désaccord avec l’Allemagne en 1910 et en 1950
-2 CONC .
+2 CONC . Le prénom et l’âge concordent avec Guillaume de Falck. Le relevé de Moyeuvre donne Guillaume Jean Philippe. Le départ familial reste une hypothèse.
 1 SOUR @SMLD30@
 1 SOUR @SMLD7@
 1 SOUR @SMLD8@
@@ -89348,6 +89532,11 @@
 1 SOUR @SMLD15@
 1 SOUR @SMLD1@
 1 SOUR @SMLD32@
+1 SOUR @SBFL1@
+1 SOUR @SBFL10@
+1 SOUR @SBFL11@
+1 SOUR @SBFL12@
+1 SOUR @SNYB2@
 0 @I974262@ INDI
 1 NAME Julius J. /BRUHMULLER/
 2 GIVN Julius J.
@@ -89386,13 +89575,14 @@
 2 SOUR @SMLD17@
 1 FAMC @F974333@
 1 NOTE Le recensement de 1900 donne octobre 1887. Le certificat de Manhattan donne le 23 octobre 1888 et nomme William et Catherine Lidenger. À Malden, le journal lui donne 51 ans. Bijoutier en 1910, puis directeur du Royal Victoria à Nassau
-2 CONC . Son frère William N. organise les obsèques.
+2 CONC . Son frère William N. organise les obsèques. Un Julius J. Bruhmuller de Malden, steward, témoigne dans la demande de naturalisation de son frère présumé August en 1915.
 1 SOUR @SMLD30@
 1 SOUR @SMLD14@
 1 SOUR @SMLD15@
 1 SOUR @SMLD17@
 1 SOUR @SMLD10@
 1 SOUR @SMLD8@
+1 SOUR @SNYB3@
 0 @I974263@ INDI
 1 NAME William N. /BRUHMULLER/
 2 GIVN William N.
@@ -89461,13 +89651,35 @@
 2 SURN BRUHMULLER
 1 SEX M
 1 BIRT
-2 DATE FEB 1884
-2 PLAC Allemagne
+2 DATE 2 FEB 1884
+2 PLAC Lorraine, alors allemande
+2 SOUR @SNYB2@
+2 SOUR @SNYB3@
 2 SOUR @SMLD14@
+1 EVEN
+2 DATE 21 AUG 1913
+2 PLAC Boston, Massachusetts, États-Unis
+2 SOUR @SNYB2@
+2 TYPE Déclaration d’intention
+1 NATU
+2 DATE 21 FEB 1916
+2 PLAC Boston, Massachusetts, États-Unis
+2 SOUR @SNYB3@
+2 SOUR @SNYB4@
+2 SOUR @SNYB5@
+1 RESI
+2 DATE 29 SEP 1915
+2 PLAC Malden, Massachusetts, États-Unis
+2 SOUR @SNYB3@
 1 DEAT
 2 DATE 22 MAR 1959
 2 PLAC Malden, Massachusetts, États-Unis
 2 SOUR @SMLD20@
+1 OCCU Ouvrier du bois
+2 DATE 29 SEP 1915
+2 PLAC Malden, Massachusetts, États-Unis
+2 SOUR @SNYB2@
+2 SOUR @SNYB3@
 1 OCCU Contremaître à l’arsenal de Charlestown
 2 SOUR @SMLD19@
 2 SOUR @SMLD20@
@@ -89475,7 +89687,9 @@
 1 FAMS @F974392@
 1 NOTE Augustus dans le journal de 1944. Son guide pour la découpe des bouchons de bois est décrit par le Malden Evening News. Février 1884 selon le recensement de 1900. Le journal du lundi 23 mars 1959 situe la mort au dimanche précédent
 2 CONC , soit le 22 par déduction. Parmi ses enfants, Harold et Joseph sont identifiables en 1950 par le nom et les deux domiciles indiqués en 1959. L’avis nomme également une fille, Janet Hoffman, au 202 Broadway. Cette adresse concorde a
-2 CONC vec le recensement de 1950, où elle a 37 ans.
+2 CONC vec le recensement de 1950, où elle a 37 ans. Né le 2 février 1884 selon ses déclarations de 1913 et 1915. Le lieu transcrit Lotheringer renvoie vraisemblablement à la Lorraine. Sa dernière résidence avant la traversée semble s
+2 CONC e lire Moyeuvre Grand. Un relevé de Falck donne un Auguste en 1884. La commune de naissance reste à prouver. Naturalisé à Boston le 21 février 1916. Le navire et le jour déclarés ne concordent pas parfaitement avec le manifeste d
+2 CONC u Westernland.
 1 SOUR @SMLD14@
 1 SOUR @SMLD16@
 1 SOUR @SMLD17@
@@ -89485,6 +89699,15 @@
 1 SOUR @SMLD47@
 1 SOUR @SMLD60@
 1 SOUR @SMLD65@
+1 SOUR @SNYB1@
+1 SOUR @SNYB2@
+1 SOUR @SNYB3@
+1 SOUR @SNYB4@
+1 SOUR @SNYB5@
+1 SOUR @SBFL5@
+1 SOUR @SMLD25@
+1 SOUR @SMLD26@
+1 SOUR @SMLD27@
 0 @I974265@ INDI
 1 NAME John /BRUHMULLER/
 2 GIVN John
@@ -89514,10 +89737,14 @@
 2 SOUR @SMLD86@
 2 SOUR @SMLD87@
 2 SOUR @SMLD88@
+2 SOUR @SBFL3@
+2 SOUR @SMLD27@
+2 SOUR @SNYB2@
 1 FAMC @F974333@
 1 FAMS @F974378@
 1 NOTE La nécrologie de Sherbrooke le présente comme directeur d’une fabrique de tuyaux d’incendie à Coaticook. Novembre 1880 en Alsace-Lorraine selon le journal. Son emploi et ses liens familiaux sont documentés, la date d’installati
-2 CONC on à Coaticook reste à établir. Dans les annuaires textiles, la maison de Malden renvoie à Montréal en 1913 et 1914, puis à Coaticook en 1915. Ces notices décrivent la fabrique sans nommer son directeur local.
+2 CONC on à Coaticook reste à établir. Dans les annuaires textiles, la maison de Malden renvoie à Montréal en 1913 et 1914, puis à Coaticook en 1915. Ces notices décrivent la fabrique sans nommer son directeur local. Jean à Falck en 188
+2 CONC 0 et Johann, six ans, sur le Westernland en 1886 sont deux pistes concordantes. Son lieu exact de naissance manque.
 1 SOUR @SMLD6@
 1 SOUR @SMLD10@
 1 SOUR @SMLD11@
@@ -89533,6 +89760,9 @@
 1 SOUR @SMLD86@
 1 SOUR @SMLD87@
 1 SOUR @SMLD88@
+1 SOUR @SBFL3@
+1 SOUR @SMLD27@
+1 SOUR @SNYB2@
 0 @I974266@ INDI
 1 RESN privacy
 1 NAME Jacob /BRUHMULLER/
@@ -89541,13 +89771,16 @@
 1 SEX M
 1 FAMC @F974333@
 1 NOTE Jacob dans les recensements de Malden. Les avis de la famille citent un frère Frank J. à Auburn, dans le Maine. Un ancien soldat Frank Jacob Bruhmuller est inhumé dans cet État à Togus. Aucun acte consulté ne relie les trois noms a
-2 CONC vec certitude.
+2 CONC vec certitude. Juin 1885 en 1900, contre une naissance de Jacques indexée en 1886 à Moyeuvre. En 1910, Jacob a 23 ans. Vérifier la date sur son acte avant de conclure.
 1 SOUR @SMLD14@
 1 SOUR @SMLD15@
 1 SOUR @SMLD6@
 1 SOUR @SMLD17@
 1 SOUR @SMLD18@
 1 SOUR @SMLD31@
+1 SOUR @SBFL7@
+1 SOUR @SMLD27@
+1 SOUR @SNYB2@
 0 @I974267@ INDI
 1 RESN privacy
 1 NAME Josephine /BRUHMULLER/
@@ -100264,6 +100497,45 @@
 1 CHIL @I969748@
 1 SOUR @SMWU1@
 1 SOUR @SMWU5@
+0 @F969430@ FAM
+1 HUSB @I969752@
+1 WIFE @I969753@
+1 CHIL @I969310@
+1 MARR
+2 DATE 20 MAY 1869
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SKLS1@
+2 SOUR @SKLS2@
+2 SOUR @SKLS3@
+1 SOUR @SKLS1@
+1 SOUR @SKLS2@
+1 SOUR @SKLS3@
+0 @F969431@ FAM
+1 HUSB @I969754@
+1 WIFE @I969755@
+1 CHIL @I969752@
+1 MARR
+2 DATE 3 JUL 1848
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SKLS6@
+2 SOUR @SKLS7@
+1 SOUR @SKLS6@
+1 SOUR @SKLS7@
+0 @F969432@ FAM
+1 HUSB @I969756@
+1 WIFE @I969757@
+1 CHIL @I969753@
+1 MARR
+2 DATE 15 JAN 1829
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SKLS10@
+2 SOUR @SKLS11@
+2 SOUR @SKLS12@
+2 SOUR @SKLS13@
+1 SOUR @SKLS10@
+1 SOUR @SKLS11@
+1 SOUR @SKLS12@
+1 SOUR @SKLS13@
 0 @F964276@ FAM
 1 HUSB @I965815@
 1 WIFE @I965818@
@@ -102631,12 +102903,14 @@
 1 MARR Y
 2 SOUR @SMLD16@
 2 SOUR @SMLD20@
+2 SOUR @SNYB3@
 2 NOTE Date et lieu du mariage à retrouver.
 1 CHIL @I974562@
 1 CHIL @I974577@
 1 CHIL @I974563@
 1 SOUR @SMLD16@
 1 SOUR @SMLD20@
+1 SOUR @SNYB3@
 0 @F974400@ FAM
 1 HUSB @I974578@
 1 WIFE @I974577@
@@ -127473,7 +127747,7 @@
 1 TITL Staatsarchiv Freiburg • L 10 n° 1629, Gengenbach, liste des naissances de 1843 par numéro et par lieu, Schwärzenbach, n° 175 à droite
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482261-314
 0 @SSWN16@ SOUR
-1 TITL Staatsarchiv Freiburg • L 10 n° 1629, Gengenbach, table des naissances de 1845, Wüßler Magdalena, p. 60, dernière colonne
+1 TITL Staatsarchiv Freiburg • L 10 n° 1629, Gengenbach, table des naissances de 1845, Wüßler Magdalena, p. 60, dernière colonne • Carl Lehmann p. 75, Carl Müller devenu Lehmann p. 84 et Carolina Suhm p. 72
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482261-454
 0 @SSWN17@ SOUR
 1 TITL Staatsarchiv Freiburg • L 10 n° 1626, Gengenbach, 10 janvier 1837, mariages de Joseph Armbruster à gauche (n° 2, p. 85) et d’Augustin Wüßler et Ursula Baier à droite (n° 4, p. 86)
@@ -130589,7 +130863,7 @@
 1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1625, 3 février 1835, autre Euphrosina Wüßler, Mittelbach, n° 25, p. 9
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482257-175
 0 @SWHK52@ SOUR
-1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1625, table des naissances de 1835, deux Euphrosina Wüßler, p. 9 et 18
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1625, table des naissances de 1835, deux Euphrosina Wüßler, p. 9 et 18 • Carolina Suhm p. 52
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482257-209
 0 @SWHK53@ SOUR
 1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1628, 10 mars 1835, décès d’Euphrosina Wüßler, n° 28, p. 10 en bas à gauche
@@ -138952,4 +139226,152 @@
 0 @SCHMZ12@ SOUR
 1 TITL FranceArchives, index automatique SocFace, Le Mans 1921, 1 Mi 1180 _ 16, p. 1116-1, ligne 2. Raymond
 1 NOTE https://francearchives.gouv.fr/fr/basedenoms/1b58ae3cf032a49dafd424aab9aa49fa1538747e
+0 @SNYB1@ SOUR
+1 TITL NARA, district du Massachusetts, RG 21, NAID 58890195. Dossier de naturalisation d’August Joseph Bruhmuller, trois images, 1913–1916
+1 NOTE https://catalog.archives.gov/id/58890195
+0 @SNYB2@ SOUR
+1 TITL NARA, RG 21, Massachusetts, M1368, bobine 43, vue 524. Déclaration d’intention n° 26644 du 21 août 1913 à Boston. Naissance, dernière résidence et traversée
+1 NOTE https://catalog.archives.gov/medialz/partners/boston/rg-021/595176/M1368/M1368_43/0524.jpg
+0 @SNYB3@ SOUR
+1 TITL NARA, RG 21, Massachusetts, M1368, bobine 43, vue 525. Requête n° 16016 du 29 septembre 1915. Anna B., Harold et Janet, dates et lieux de naissance. Signature du témoin Julius J. Bruhmuller
+1 NOTE https://catalog.archives.gov/medialz/partners/boston/rg-021/595176/M1368/M1368_43/0525.jpg
+0 @SNYB4@ SOUR
+1 TITL NARA, RG 21, Massachusetts, M1368, bobine 43, vue 526. Serment, admission et délivrance du certificat le 21 février 1916
+1 NOTE https://catalog.archives.gov/medialz/partners/boston/rg-021/595176/M1368/M1368_43/0526.jpg
+0 @SNYB5@ SOUR
+1 TITL NARA, RG 21, District of Massachusetts, NAID 65161589, M1545, bobine 4, vue 448. Fiche récapitulative d’August Joseph Bruhmuller, dossier 16016
+1 NOTE https://catalog.archives.gov/medialz/partners/boston/rg-021/5634058/M1545-NaturalizationIndex_MA/M1545_004/0448.jpg
+0 @SNYB6@ SOUR
+1 TITL NARA, RG 36, M237, bobine 501, Westernland, n° 1464, New York, 2 décembre 1886. Vue 836, récapitulatif du capitaine, en bas de page
+1 NOTE https://archive.org/details/passengerlistsof0501unit/page/n836/mode/1up
+0 @SNYB7@ SOUR
+1 TITL Chester Evening Times, vendredi 3 décembre 1886, « A Terrible Experience », colonne 4 en haut, vue 11 du mois. Témoignage du second officier. Delaware County History
+1 NOTE https://delawarecountyhistory.com/documents/ChesterTimesDec1886OCR.pdf#page=11
+0 @SNYB8@ SOUR
+1 TITL The Abbeville Press and Banner, Caroline du Sud, 15 décembre 1886, p. 2, col. 5, « Waves of Death ». University of South Carolina Libraries
+1 NOTE https://historicnewspapers.sc.edu/lccn/sn84026853/1886-12-15/ed-1/seq-2/
+0 @SNYB9@ SOUR
+1 TITL Joris Van Parys, « De grote oversteek », Brood & Rozen, 2021, n° 2, vues 15 à 17. Récit de la traversée de novembre 1886, avec renvoi à la presse belge en note 16
+1 NOTE https://www.kuleuven.be/english/life-at-ku-leuven/housing/education/sl/servicelearningatkuleuven/courses/geschiedenis/artikel-magaly-2021-brood-en-rozen#page=15
+0 @SNYB10@ SOUR
+1 TITL Westernland I, paquebot de la Red Star Line de 1883. Carte postale photographique anonyme, collection Simplon Postcards, Wikimedia Commons, domaine public. Date de prise de vue inconnue
+1 NOTE https://commons.wikimedia.org/wiki/File:Westernland_I_sepia.jpg
+0 @SNYB11@ SOUR
+1 TITL NARA, RG 36, M237, bobine 501, Westernland, n° 1464, vue 827. Ligne 184, enfant de dix ans, mention du décès à droite
+1 NOTE https://archive.org/details/passengerlistsof0501unit/page/n827/mode/1up
+0 @SNYB12@ SOUR
+1 TITL NARA, RG 36, M237, bobine 501, Westernland, n° 1464, vue 835. Passage de l’entrepont au salon entre les lignes 575 et 576
+1 NOTE https://archive.org/details/passengerlistsof0501unit/page/n835/mode/1up
+0 @SBFL1@ SOUR
+1 TITL Filae, relevés associatifs, Falck 1879. Mariage d’Anne Catherine Leidinger, filtres Guillaume Bruhmuller, Pierre Leidinger et Catherine Decker. Résultat filtré à contrôler sur le registre
+1 NOTE https://www.filae.com/search?ln=Leidinger&fn=Anne+Catherine&pln=Bruhmuller&pfn=Guillaume&ffn=Pierre&mln=Decker&mfn=Catherine&lon=6.63373&lat=49.22695&gid=3019110&fc=PPL&di=2991627&ri=11071622&pn=Falck%2C+Moselle%2C+Grand+Est%2C+France&p
+2 CONC f=1&sy=1879&ey=1879&yf=5
+0 @SBFL2@ SOUR
+1 TITL Filae, relevés associatifs, Falck 1862. Anne Catherine Leidinger, filtres Pierre et Decker. Plusieurs mentions. Résultat filtré à contrôler sur le registre
+1 NOTE https://www.filae.com/search?ln=Leidinger&fn=Anne+Catherine&ffn=Pierre&mln=Decker&lon=6.63373&lat=49.22695&gid=3019110&fc=PPL&di=2991627&ri=11071622&pn=Falck%2C+Moselle%2C+Grand+Est%2C+France&pf=1&sy=1862&ey=1862&yf=5
+0 @SBFL3@ SOUR
+1 TITL Filae, relevés associatifs, Falck 1880. Jean Bruhmuller, filtres Guillaume et Catherine Leidinger. Résultat filtré à contrôler sur le registre
+1 NOTE https://www.filae.com/search?ln=Bruhmuller&fn=Jean&ffn=Guillaume&mln=Leidinger&mfn=Catherine&lon=6.63373&lat=49.22695&gid=3019110&fc=PPL&di=2991627&ri=11071622&pn=Falck%2C+Moselle%2C+Grand+Est%2C+France&pf=1&sy=1880&ey=1880&yf=5
+0 @SBFL4@ SOUR
+1 TITL Filae, relevés associatifs, Falck 1883. Décès de Marie Bruhmuller, née vers 1882, filtres Guillaume et Leidinger. Résultat filtré à contrôler sur le registre
+1 NOTE https://www.filae.com/search?ln=Bruhmuller&fn=Marie&mln=Leidinger&ffn=Guillaume&lon=6.63373&lat=49.22695&gid=3019110&fc=PPL&di=2991627&ri=11071622&pn=Falck%2C+Moselle%2C+Grand+Est%2C+France&pf=1&sy=1883&ey=1883&yf=5
+0 @SBFL5@ SOUR
+1 TITL Filae, relevés associatifs, Falck 1884. Auguste Bruhmuller, filtres Guillaume et Catherine Leidinger. Résultat filtré à contrôler sur le registre
+1 NOTE https://www.filae.com/search?ln=Bruhmuller&fn=Auguste&mln=Leidinger&ffn=Guillaume&mfn=Catherine&lon=6.63373&lat=49.22695&gid=3019110&fc=PPL&di=2991627&ri=11071622&pn=Falck%2C+Moselle%2C+Grand+Est%2C+France&pf=1&sy=1884&ey=1884&yf=5
+0 @SBFL6@ SOUR
+1 TITL Filae, relevés associatifs, Moyeuvre-Grande 1885. Jean Guillaume Bruhmuller, deux retours, naissance et décès, filtre Leidinger. Résultat filtré à contrôler sur le registre
+1 NOTE https://www.filae.com/search?ln=Bruhmuller&fn=Jean+Guillaume&mln=Leidinger&lon=6.0333&lat=49.2507&gid=2991264&fc=PPL&di=2991627&ri=11071622&pn=Moyeuvre-Grande%2C+Moselle%2C+Grand+Est%2C+France&pf=1&sy=1885&ey=1885&yf=5
+0 @SBFL7@ SOUR
+1 TITL Filae, relevés associatifs, Moyeuvre-Grande 1886. Jacques Bruhmuller, filtre Catherine Leidinger. Résultat filtré à contrôler sur le registre
+1 NOTE https://www.filae.com/search?ln=Bruhmuller&fn=Jacques&mln=Leidinger&mfn=Catherine&lon=6.0333&lat=49.2507&gid=2991264&fc=PPL&di=2991627&ri=11071622&pn=Moyeuvre-Grande%2C+Moselle%2C+Grand+Est%2C+France&pf=1&sy=1886&ey=1886&yf=5
+0 @SBFL8@ SOUR
+1 TITL Filae, relevés associatifs, Moyeuvre-Grande 1892. Frédéric Bruhmuller, filtres Guillaume et Catherine Leidinger. Résultat filtré à contrôler sur le registre
+1 NOTE https://www.filae.com/search?ln=Bruhmuller&fn=Frédéric&mln=Leidinger&mfn=Catherine&ffn=Guillaume&lon=6.0333&lat=49.2507&gid=2991264&fc=PPL&di=2991627&ri=11071622&pn=Moyeuvre-Grande%2C+Moselle%2C+Grand+Est%2C+France&pf=1&sy=1892&ey=1892
+2 CONC &yf=5
+0 @SBFL9@ SOUR
+1 TITL Filae, relevés associatifs, Moyeuvre-Grande 1892. Catherine Leidinger citée comme mère, filtres Guillaume Bruhmuller. Résultat filtré à contrôler sur le registre
+1 NOTE https://www.filae.com/search?ln=Leidinger&pln=Bruhmuller&pfn=Guillaume&lon=6.0333&lat=49.2507&gid=2991264&fc=PPL&di=2991627&ri=11071622&pn=Moyeuvre-Grande%2C+Moselle%2C+Grand+Est%2C+France&pf=1&sy=1892&ey=1892&yf=5
+0 @SBFL10@ SOUR
+1 TITL Filae, relevés associatifs, Moyeuvre-Grande. Guillaume Jean Philippe Bruhmuller, filtre Leidinger, quatre mentions. Résultat filtré à contrôler sur le registre
+1 NOTE https://www.filae.com/search?ln=Bruhmuller&pln=Leidinger&lon=6.0333&lat=49.2507&gid=2991264&fc=PPL&di=2991627&ri=11071622&pn=Moyeuvre-Grande%2C+Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SBFL11@ SOUR
+1 TITL Filae, relevés associatifs, Falck. Jean, Marie et Auguste Bruhmuller, filtres Guillaume et Leidinger. Résultat filtré à contrôler sur le registre
+1 NOTE https://www.filae.com/search?ln=Bruhmuller&mln=Leidinger&ffn=Guillaume&lon=6.63373&lat=49.22695&gid=3019110&fc=PPL&di=2991627&ri=11071622&pn=Falck%2C+Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SBFL12@ SOUR
+1 TITL Filae, relevés associatifs, Moyeuvre-Grande. Quatre événements pour trois prénoms, filtres Guillaume et Leidinger. Résultat filtré à contrôler sur le registre
+1 NOTE https://www.filae.com/search?ln=Bruhmuller&mln=Leidinger&ffn=Guillaume&lon=6.0333&lat=49.2507&gid=2991264&fc=PPL&di=2991627&ri=11071622&pn=Moyeuvre-Grande%2C+Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SKLS1@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1633, mariage n° 20 du 20 mai 1869, Karl Lehmann et Karoline Suhm, p. 256 en haut à gauche
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482265-576
+0 @SKLS2@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1633, table des mariages de 1869, n° 63, Karl Lehmann, renvoi p. 256
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482265-585
+0 @SKLS3@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1633, table des mariages de 1869, n° 94, Caroline Suhm, renvoi p. 256
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482265-586
+0 @SKLS4@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1629, baptême n° 110 du 18 juillet 1845, Carl Müller, mention « jetzt Lehmann », p. 84 à gauche
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482261-435
+0 @SKLS5@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1629, baptême n° 74 du 27 mai 1845, autre Carl Lehmann, p. 75
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482261-430
+0 @SKLS6@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1630, mariage n° 18 du 3 juillet 1848, Ambros Lehmann et Magdalena Müller, début p. 312 en bas à droite
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482262-223
+0 @SKLS7@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1630, mariage n° 18 du 3 juillet 1848, Ambros Lehmann et Magdalena Müller, suite p. 313 en haut à gauche
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482262-224
+0 @SKLS8@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1625, baptême n° 165 du 18 octobre 1835, Carolina Suhm, p. 52 en bas à gauche et suite à droite
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482257-199
+0 @SKLS9@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1629, baptême n° 62 de mai 1845, autre Carolina Suhm, fille d’Agatha, p. 72
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482261-428
+0 @SKLS10@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1626, mariage n° 3 du 15 janvier 1829, Valentin Suhm et M. Eva Braig, début p. 1 en bas à droite
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482258-220
+0 @SKLS11@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1626, mariage n° 3 du 15 janvier 1829, Valentin Suhm et M. Eva Braig, suite p. 2 en haut à gauche
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482258-221
+0 @SKLS12@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1626, table des mariages de 1829, Braig M. Eva, renvoi p. 1
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482258-228
+0 @SKLS13@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1626, table des mariages de 1829, Suhm Valentin, renvoi p. 1
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482258-229
+0 @SKLS14@ SOUR
+1 TITL Filae • Gengenbach, baptême de Valentin Lehmann en 1877, filtres Karl et Caroline Suhm
+1 NOTE https://www.filae.com/search?ln=Lehmann&fn=Valentin&mln=Suhm&mfn=Caroline&ffn=Karl&sy=1877&ey=1877&yf=0&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach%2C+District+de+Fribourg%2C+Bade-Wurtemberg%2C+Allema
+2 CONC gne&pf=1
+0 @SKLS15@ SOUR
+1 TITL Filae • Gengenbach, mariage de Valentin Lehmann avec Walter en 1899, filtres Karl et Karoline Suhm
+1 NOTE https://www.filae.com/search?ln=Lehmann&fn=Valentin&mln=Suhm&mfn=Karoline&ffn=Karl&pln=Walter&sy=1899&ey=1899&yf=0&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach%2C+District+de+Fribourg%2C+Bade-Wurtember
+2 CONC g%2C+Allemagne&pf=1
+0 @SKLS16@ SOUR
+1 TITL Filae • Gengenbach, Carolina Suhm en 1835, filtres Valentin et Braig
+1 NOTE https://www.filae.com/search?ln=Suhm&fn=Karoline&ffn=Valentin&mln=Braig&sy=1835&ey=1835&yf=0&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach%2C+District+de+Fribourg%2C+Bade-Wurtemberg%2C+Allemagne&pf=1
+0 @SKLS17@ SOUR
+1 TITL Filae • Gengenbach, mariage Suhm de 1869, filtres Valentin et Braig, année de naissance affichée à rectifier
+1 NOTE https://www.filae.com/search?ln=Suhm&fn=Karoline&ffn=Valentin&mln=Braig&sy=1869&ey=1869&yf=0&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach%2C+District+de+Fribourg%2C+Bade-Wurtemberg%2C+Allemagne&pf=1
+0 @SLYG5@ SOUR
+1 TITL Archives nationales, Pierrefitte, FRAN_IR_004493, p. 58, F/9/3412. Mission en Norvège, listes de Français ayant séjourné dans le pays. Inventaire, présence d’Alfred à contrôler
+1 NOTE https://www.siv.archives-nationales.culture.gouv.fr/siv/rechercheconsultation/consultation/ir/pdfIR.action?irId=FRAN_IR_004493#page=58
+0 @SLYG6@ SOUR
+1 TITL Nasjonalbiblioteket, Lie-Svendsen pour Mittet & Co. AS, Lyngdal, 1943–1949. NB MIT FNR 03735, domaine public
+1 NOTE https://urn.nb.no/URN:NBN:no-nb_digifoto_20160829_00428_NB_MIT_FNR_03735
+0 @SLYG7@ SOUR
+1 TITL Nasjonalbiblioteket, notice et statut de la photographie de Lyngdal, NB MIT FNR 03735, manifeste IIIF
+1 NOTE https://api.nb.no/catalog/v1/iiif/14f920e7b550fb952d0059d4f573732f/manifest
+0 @SLYG8@ SOUR
+1 TITL Lyngdal kommune, Kulturminneplan, 20 juin 2019, vue 20. L’occupation et les bâtiments du camp de Rom
+1 NOTE https://www.lyngdal.kommune.no/globalassets/kultur-og-fritid/dokumenter/planer/kulturminneplan-2019-vedtatt-20.06.2019.pdf#page=20
+0 @SLYG9@ SOUR
+1 TITL Lyngdal kommune, Kulturminneplan, 20 juin 2019, vue 28. La cantine du camp de Rom, le cinéma et la maison des jeunes
+1 NOTE https://www.lyngdal.kommune.no/globalassets/kultur-og-fritid/dokumenter/planer/kulturminneplan-2019-vedtatt-20.06.2019.pdf#page=28
+0 @SLYG10@ SOUR
+1 TITL Lyngdal kommune, Kulturminneplan, 20 juin 2019, vue 34. Ancienne cantine, les peintures dans plusieurs pièces
+1 NOTE https://www.lyngdal.kommune.no/globalassets/kultur-og-fritid/dokumenter/planer/kulturminneplan-2019-vedtatt-20.06.2019.pdf#page=34
+0 @SLYG11@ SOUR
+1 TITL Archives départementales de la Vienne, évacués de Moselle, 22 W, index 1939 et 1940, p. 420. Deux Jeanne Scholl à Joussé, cartons 43 et 49
+1 NOTE https://archives-deux-sevres-vienne.fr/data/files/ad7986.diffusion/images/FRAD086/Annexes/22W_liste_1939-1940.pdf#page=420
 0 TRLR
