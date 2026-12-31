@@ -61,6 +61,14 @@ assert.equal(P[6168].burial,'12 janvier 1688');
 assert.equal(relatives[960444].baptism,'23 juillet 1658');
 assert.equal(kinship.get(6169).get(960450).role,'Fratrie');
 assert(disputed.has(960450));
+const fratrieSchirman=childrenOf(974955).filter(i=>parentsOf(i).includes(974954));
+assert.equal(fratrieSchirman.length,10);
+for(const [i,n] of [2,4,5,7,8,9,10,1,12].entries()){
+ assert(fratrieSchirman.includes(975023+i));
+ assert(relatives[975023+i].sources.includes('VKS'+n));
+}
+assert.deepEqual(parentsOf(975041),[975036,975037]);
+assert.deepEqual(parentsOf(975042),[975043,975044]);
 assert.equal(kinship.get(975020).get(975022).role,'Père adoptif');
 assert.equal(kinship.get(975022).get(975020).role,'Fils adoptif');
 assert(!kinship.get(975020).get(975022).possible);
@@ -1186,6 +1194,9 @@ assert(dossiers.parentsrose.sections[passagesDirects.mariaannazopf[1]][2].includ
 assert(dossiers.parentsrose.sections[passagesDirects.rosewalter[1]][2].includes('L9'));
 for(const name of ['schwarz','rauschenberger'])assert(relativeMatches(['mathilde',name]).some(([p])=>p.id===960284));
 for(const name of ['breyer','martine'])assert(relativeMatches(['francoise',name]).some(([p])=>p.id===960283));
+for(const n of [960241,960280])assert(relatives[n].sources.includes('BADT1'));
+assert.equal(relatives[960280].occupation,'Employée chez la famille Hug');
+assert(relatives[960256].sources.includes('BADT2'));
 assert.equal(relatives[960241].bp,'Vaudreching');
 assert.equal(relatives[940005].dp,'Boulay-Moselle');
 assert.equal(relatives[940003].dp,'Freyming-Merlebach');

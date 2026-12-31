@@ -509,7 +509,8 @@ function heritagePage(){
  <h1 id="h-title">La médaille de papier de Willy Pieper</h1>
  <p>En 1931, un apprenti ferblantier de Merlebach remporte le bronze. Quatre jours après le palmarès, le journal prévient qu’aucune médaille ne sera distribuée.</p>
  <div class="h-tools"><button class="btn" data-tour>Lire l’histoire ${ic('down')}</button><button data-heritage-copy>Partager</button><button data-act="print">Imprimer</button><span role="status" id="h-status"></span></div>
- <div role="navigation" class="h-picks h-digital" aria-label="Soixante-huit histoires à découvrir">
+ <div role="navigation" class="h-picks h-digital" aria-label="Soixante-neuf histoires à découvrir">
+ <a href="#heritage-sagefemme"><span>1753</span>La sage-femme dont le nom manque · piste côté Yvette ${ic('arrow')}</a>
  <a href="#heritage-aboutbour"><span>1974</span>Les deux noms de René · piste côté Willy ${ic('arrow')}</a>
  <a href="#heritage-eugenie"><span>1767</span>Le parrain, la marraine et les mariés · piste côté Willy ${ic('arrow')}</a>
  <a href="#heritage-deuxmardis"><span>1923</span>Les deux mardis d’Élise et de Laurent · piste côté Liliane ${ic('arrow')}</a>
@@ -618,6 +619,25 @@ function heritagePage(){
  <p class="h-digital">Suzanne Michel, l’arrière-grand-mère de Willy du côté des Pieper, était couturière à Sarrelouis. Son père Antoine était cordonnier. Et Christian, le père présumé de son mari Joachim Pieper&nbsp;? Les généalogistes en font un autre cordonnier, à Lenzen sur l’Elbe. On espérait le reconnaître à son métier. Puis on a ouvert un livre de 1804 et lu, au milieu d’une longue liste, ${heritagePassage('christianpieper','«&nbsp;45 Schuster&nbsp;»')}. Quarante-cinq cordonniers pour 2&#8239;095 habitants.</p>
  ${heritageProof('La couturière et les cordonniers de Lenzen','SAL1 P1 P2 PLZ1 PLZ2 PLZ15 PLZ13 PLZ14 LENB10A')}
  ${heritageProof('Le palmarès, le rectificatif et les artisans','PP1 PPM20 PPM21 PPM22 PPM23 PPM24 PPM19 PPM1 PPM18 PPM32 PPM33 PPM2 PPM40 PPM41 PPM30 PPM31 PPM7 PPM25 PPM26 PPM27 PPM28')}
+ <h3 class="h-digital" id="heritage-sagefemme" tabindex="-1">La sage-femme dont le nom manque</h3>
+ <p class="h-digital">Sur une piste encore incertaine du côté d’Yvette, ouvrez ${heritageLink('VKS1','le registre de Veckersviller')}. Allez tout en bas, sous les lignes en latin. Cinq marques entourées se suivent. Une sixième se glisse sous la première. Quatre sont celles de femmes.</p>
+ <p class="h-digital">Le 3 mai 1753, Christine Gall met au monde Jean Jacques Schirman. Deux femmes, Barbara Gall et Suzanne Muller, assistent au baptême. Celle qui baptise le nouveau-né, c’est <strong>la sage-femme</strong>. À côté du prénom de Jean Jacques, le curé écrit <i lang="la">in necessitate</i>. Il y avait urgence.</p>
+ <figure class="h-digital h-veckersviller">
+  <div class="h-veckersviller-entete"><span>Veckersviller</span><span>3 et 4 mai 1753</span></div>
+  <ol aria-label="Les six marques dans l’ordre du registre">
+   <li><b>Le père</b>Étienne<br>Schirman</li>
+   <li><b>Le parrain</b>Jacques<br>Schirman</li>
+   <li class="h-marque-f"><b>La marraine</b>Catherine<br>Kirchner</li>
+   <li class="h-marque-f h-marque-cle"><b>La sage-femme</b>Nom<br>absent</li>
+   <li class="h-marque-f"><b>La témoin</b>Barbara<br>Gall</li>
+   <li class="h-marque-f"><b>La témoin</b>Suzanne<br>Muller</li>
+  </ol>
+  <figcaption>Schéma de lecture · ${heritageLink('VKS1','Voir les six marques sur l’acte')}<br>Archives de la Moselle, 9 NUM /706ED/GG1, vue 127. Extrait publié par Wm. L. Gann.</figcaption>
+ </figure>
+ <p class="h-digital">Le lendemain, le parrain et la marraine sont à l’église pour la suite des cérémonies. Au bas de l’acte, le curé a pris soin d’indiquer à qui appartient chaque marque. Sous la quatrième, on peut lire que c’est celle de la femme qui a baptisé l’enfant. <strong>Des six personnes, elle seule reste sans nom.</strong> On ne sait pas encore ce qu’est devenu ${heritagePassage('sagefemme','Jean Jacques')}.</p>
+ <p class="h-digital">Pour sa sœur ${heritagePassage('demiheure','Catherine')}, on connaît même le temps écoulé entre la naissance et le baptême. Neuf heures et demie. Et pour ${heritagePassage('christinawalter','Anne Marie')}, le nom de la marraine réserve une surprise. On le retrouve vingt-deux ans plus tard, au mariage de la filleule, à la place de la mère du marié. Était-ce la même femme&nbsp;?</p>
+ <p class="h-digital">En tout, <strong>neuf baptêmes</strong> retrouvés entre 1733 et 1756 donnent les mêmes parents, Étienne Schirman et Christine Gall. Cinq filles et quatre garçons. Il y a pourtant ${heritagePassage('dixschirman','au moins dix enfants')}. Le dernier indice est un ${heritageLink('VKS14','mariage de 1763')}. Nicolas, le frère qui manquait, y signe son nom. Son père ${heritageLink('VKS15','fait une croix')}.</p>
+ ${heritageProof('Les neuf baptêmes, le mariage de Nicolas et les signatures de 1765','VKS1 VKS2 VKS4 VKS5 VKS7 VKS8 VKS9 VKS10 VKS12 VKS13 VKS14 VKS15 VKS18 VKS19')}
  <h3 class="h-digital" id="heritage-weyer" tabindex="-1">Le prénom écrit deux fois</h3>
  <p class="h-digital">Le 8 décembre 1695, à Weyer, le prêtre écrit deux fois «&nbsp;Anna Maria&nbsp;». La première, ${heritageLink('WYP21','tout en haut de l’acte')}, c’est la petite fille qu’il vient de baptiser. La seconde, trois lignes plus bas, c’est sa marraine, Anna Maria Untereiner. Neuf ans plus tôt, une femme du même nom avait déjà tenu un petit garçon de cette maison sur les fonts.</p>
  <p class="h-digital">On était venu chercher ici le prénom de George Schirman, un ancêtre probable d’Yvette. Regardez ce que le curé a laissé aux enfants de Frédéric et d’Élisabeth de Veckersviller.</p>
@@ -967,7 +987,7 @@ function heritagePage(){
  </figure>
  <p class="h-digital">C’est ${heritagePassage('gardebarriere','Jeanne Courtel')}, la mère du petit Louis. Son mari est chef d’équipe. On pourrait croire que le recenseur s’est trompé de ligne. Mais l’année précédente déjà, à la mort de leur fille ${heritageLink('TEIL1','Léontine')}, on avait inscrit le même métier à côté du nom de Jeanne.</p>
  <p class="h-digital">Il manque donc une petite fille à cette table. Il manque aussi un petit garçon, qui naîtra en décembre. Il s’appellera Constant. Dans le registre des décès de 1887, ${heritageLink('TEIL4','le nom de Jeanne')} et ${heritageLink('TEIL5','celui de Constant')} apparaissent à ${heritagePassage('septsemaines','sept semaines d’intervalle')}. Elle avait trente-cinq ans. Il avait quatre mois.</p>
- <p class="h-digital">Le petit Louis, celui de la ligne 22, semble réapparaître cinq ans plus tard à ${heritagePassage('louisadinan','Dinan, quatre lignes sous un autre Louis Théfenne')}.</p>
+ <p class="h-digital">Le petit Louis, celui de la ligne 22, semble réapparaître cinq ans plus tard à ${heritagePassage('louisadinan','Dinan, quatre lignes sous un autre Louis Théfenne')}. Deux lignes plus bas, lisez bien l’âge de ${heritagePassage('septdinan','la petite Yvonne')}. Il se compte en mois. Et quinze ans plus tard, qui retrouve-t-on juste avant elle sur ${heritagePassage('saintbrandan','la liste de Saint-Brandan')}&nbsp;?</p>
  ${heritageProof('Les six lignes de La Vallée et la piste de Dinan','CHMZ1 TEIL1 TEIL2 TEIL3 TEIL4 TEIL5 TEIL6 GAT1 GAT2 GAT3 GAT4 GAT20 GAT21 AVM4 AVM1')}
  <p class="h-digital">Revenons à la dernière signature du mariage de Marie en 1884. Ferdinand Laroche, sculpteur. Le 26 avril 1892, c’est très probablement lui qui vient ${heritageLink('AVS4','déclarer la mort de Johann')}. Le 29 juillet de l’année suivante, ${heritageLink('AVS16','Marie signe à nouveau')}. Son deuxième mari s’appelle Adam Merker. Encore un horloger&nbsp;!</p>
  <p class="h-digital">Cette fois, juste avant le prénom de Marie, le registre dit ${heritageLink('AVS15','<i lang="de">Geschäftsinhaberin</i>')}. Elle tient un commerce. La page ne dit pas ce qu’on y vend.</p>
@@ -1028,6 +1048,8 @@ function heritagePage(){
  <div><h3>${heritageLink('LMP1','2 septembre 1936')}</h3><p>Un autre oiseau arrive à Merlebach. C’est la cigogne. Elle laisse une petite fille chez les Flauder, une autre chez les Thiry. Chez Émile Leydinger et Rose Walter, elle dépose un garçon.</p></div>
  </div>
  <p>Le dimanche du concours, c’était le 2 août. Le garçon est né le 30. Quatre dimanches tout juste entre les deux arrivées. L’éleveur porte le même nom que le père d’Yvette. Il manque encore de quoi assurer qu’il s’agit du même Guillaume.</p>
+ <p class="h-digital">Chrétien Breyer serait un frère de Guillaume, le père d’Yvette. Il ${heritageLink('BRAD1','épouse Anne Adt à Freyming')} le 15 juin 1936. Le lendemain, à dix heures, les voilà à l’église du Hochwald. Anne travaille depuis des années chez les Hug. C’est dans leur maison que la famille du médecin-chef de l’hôpital a tenu à ${heritageLink('BADT1','fêter les noces')}, en tout petit comité.</p>
+ <p class="h-digital">Le 18 juin, toujours en page six, le journal raconte comment la tempête a surpris les pigeons de Montluçon. Le lendemain du départ, au soir, ${heritageLink('BADT2','77 des 320 oiseaux sont rentrés')}. Le journal ne dit pas si un Breyer participait à ce vol.</p>
  <p class="h-digital">Un an avant le vol de Bordeaux, un Breyer de Merlebach était déjà troisième au départ de Verdun. Cette fois le prénom manque. Sur les dix premiers prix, ${heritagePassage('verdunbreyer','cinq reviennent à Merlebach')}, dont les trois premiers.</p>
  <p class="h-digital">Dans le palmarès de 1937, cherchez Breyer au départ de Neufchâteau. À la première place, Albert Porzio. À la deuxième, Guillaume Breyer. À la troisième, encore Breyer. À la quatrième, Porzio. Et à la cinquième, Breyer. ${heritagePassage('neufchateau','Les cinq prix se partagent entre deux hommes')}. Quant à la ${heritagePassage('volmoulins','coupe Steinhauer')}, c’est tout le club de Merlebach qui a gagné le droit de la garder.</p>
  <p class="h-digital">Deux ans plus tôt, à Merlebach, on pouvait voir cette cigogne ${heritagePassage('sagesfemmes','grandeur nature à l’Hôtel Moderne')}. Un petit garçon dans le bec, elle accueillait les invités venus fêter trois sages-femmes. L’une d’elles, Cécile Haag, habitait justement ${heritagePassage('colsonbour','rue de Forbach')}.</p>

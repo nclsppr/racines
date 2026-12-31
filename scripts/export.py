@@ -1677,6 +1677,22 @@ relative_death_refs[960373]=['SAL33']
 relative_death_refs[960382]=['SAL34']
 relative_birth_refs[975018]=['JMO12', 'JMO14']
 relative_death_refs[975018]=['JMO14']
+relative_birth_refs[974955]=['VKS17']
+relative_birth_refs[975026]=['VKS7']
+relative_birth_refs[975027]=['VKS8']
+relative_birth_refs[975028]=['VKS9']
+relative_birth_refs[975029]=['VKS10']
+relative_birth_refs[975030]=['VKS1']
+relative_birth_refs[975031]=['VKS12', 'VKS13']
+relative_birth_refs[975042]=['VKS23']
+relative_death_refs[974954]=['VKS6']
+relative_death_refs[974955]=['VKS16']
+relative_death_refs[975023]=['VKS3']
+relative_death_refs[975025]=['VKS6']
+relative_death_refs[975029]=['VKS11']
+relative_death_refs[975036]=['VKS22']
+relative_death_refs[975043]=['VKS22']
+relative_birth_refs[975045]=['GAT16']
 relative_birth_refs[974882]=['VNT10','MLD21']
 relative_death_refs[974882]=['MLD21','VNT10']
 relative_birth_refs[974828]=['SHB18']
@@ -1685,7 +1701,7 @@ relative_birth_refs.update({974822:['TGS2','TGS3'],960368:['RMK4','RMI4','SAL32'
 relative_death_refs.update({974822:['TGS1','TGS2'],960368:['RMK3']})
 relative_birth_refs.update({974800:['BFL13'],974801:['BFL14']})
 relative_birth_refs.update({974802:['CBL11'],974803:['CBL23']})
-relative_birth_refs.update({974804:['TEIL2'],974805:['TEIL2'],974806:['TEIL2'],974807:['TEIL1'],974808:['TEIL3'],
+relative_birth_refs.update({974804:['TEIL2'],974805:['TEIL2'],974806:['TEIL2','TFD10'],974807:['TEIL1','TFD11'],974808:['TEIL3'],
  974809:['GAT5','GAT6'],974810:['GAT7'],974811:['GAT9'],974812:['GAT9'],974813:['GAT10'],974814:['GAT10'],
  974815:['GAT11'],974816:['GAT4'],974817:['GAT17'],974818:['GAT12','GAT13'],974819:['GAT12'],974820:['GAT14','GAT15'],974821:['GAT14']})
 relative_death_refs.update({974773:['TEIL4','TEIL6'],974807:['TEIL1'],974808:['TEIL5','TEIL6'],974809:['GAT6'],974810:['GAT8'],974818:['GAT13'],974820:['GAT15']})
@@ -2062,6 +2078,12 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     elif i==974983:
         occupation(job,['JVR39'],'7 JAN 1909','Paris 11ᵉ')
         occupation(job,['JMO12'],'29 MAR 1919','Paris 19ᵉ')
+    elif i==974954:occupation(job,['VKS6'])
+    elif i==975035:
+        occupation('Ouvrier',['VKS18'],'9 JUL 1765','Veckersviller')
+        occupation('Manœuvre',['VKS6'],'6 FEB 1779','Veckersviller')
+    elif i==975036:occupation(job,['VKS21'],'17 SEP 1731','Lutzelbourg')
+    elif i==975043:occupation(job,['VKS22'])
     elif i==975020:occupation(job,['ABJ1'],'2 SEP 1974','Chalon-sur-Saône (Saône-et-Loire)')
     elif i==975021:occupation(job,['ABJ3'],'10 NOV 1954','Paris 12ᵉ')
     elif i==975010:
@@ -2313,6 +2335,7 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
         for year in (1780,1783,1785,1786):
             occupation(job,['GOU1','GOB1','GOB'+str(year)],str(year),'Valognes (Manche)' if year>=1785 else '')
             text_line(2,'NOTE','Année de l’édition. L’annuaire nomme M. Goussiez sans prénom. Lieu de garnison du régiment, présence personnelle à vérifier.')
+    elif i==960280:occupation(job,['BADT1'],'JUN 1936')
     elif job:occupation(job,{
         960063:['CF41','BER2'],960067:['BER6','BER25','BER26'],960070:['CF41','BER9'],
         974425:['SWG27991'],974426:['SWG27990'],974427:['SWG28327'],974428:['SWG28326'],974430:['SWG29637'],974432:['SWG28134'],974433:['SWG29635'],974436:['SWG28501'],974438:['SWG28338'],974439:['SWG28720'],974441:['SWG30106'],974442:['SWG29617'],974444:['SWG27977'],974448:['SWG28547'],
@@ -2379,6 +2402,9 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     if i==974963:event('BURI','3 AUG 1725','Veckersviller',['WYP42'])
     if i==974968:
         event('BURI','25 OCT 1914','Holy Cross, Massachusetts, États-Unis',['FWB1'])
+    if i==974955:event('BURI','27 APR 1764','Veckersviller',['VKS16'])
+    if i==975023:event('BURI','21 OCT 1744','Veckersviller',['VKS3'])
+    if i==975025:event('BURI','6 FEB 1779','Veckersviller',['VKS6'])
     if i in parentes.baptismes_schirmann:
         day,town,ref=parentes.baptismes_schirmann[i]
         event('BAPM',day,town,[ref])
@@ -3738,6 +3764,12 @@ assert '2 DATE 25 SEP 1906' not in records['@I975010@']
 assert {'1 HUSB @I975010@','1 WIFE @I974982@','2 DATE 15 DEC 1888','2 SOUR @SJMO1@'}<=set(records['@F975005@'])
 assert {'1 ASSO @I975022@','2 RELA Père adoptif','2 STAT challenged','2 SOUR @SABJ1@'}<=set(records['@I975020@'])
 assert '2 STAT challenged' in records['@I975021@'] and '1 ASSO @I975022@' not in records['@I975021@']
+schirman_group=[records[f'@I{i}@'] for i in range(975023,975033)]
+assert sum('1 BAPM' in v for v in schirman_group)==9
+assert sum('1 SEX F' in v and '1 BAPM' in v for v in schirman_group)==5
+assert all('1 FAMC @F974631@' in v for v in schirman_group)
+assert all('1 BIRT' not in records[f'@I{i}@'] for i in (975023,975024,975025,975032))
+assert records['@I975030@'].count('1 BAPM')==1 and '2 DATE 4 MAY 1753' not in records['@I975030@']
 assert '2 STAT challenged' in records['@I960382@']
 for child in [41,83,166,333,974004,974005,974022,974025]:
     assert '2 STAT challenged' in records[f'@I{child}@']

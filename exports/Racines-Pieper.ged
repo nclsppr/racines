@@ -35366,12 +35366,14 @@
 2 SOUR @SFI25@
 2 SOUR @SBRR14@
 2 SOUR @SBRR18@
+2 SOUR @SBADT1@
 1 FAMC @F10@
 2 STAT challenged
 1 FAMS @F960073@
 1 FAMS @F964002@
 1 NOTE La naissance de Christian Breyer figure au n° 5 de la table de Wallerchen. Le nom de la mère et l’année des deux relevés de mariage concordent. Les mariages de Freyming le relient à Marie Catherine Knoepfly en 1927 puis à Anne Ma
-2 CONC rie Adt en 1936. Son rattachement à la fratrie de Guillaume reste probable.
+2 CONC rie Adt en 1936. Son rattachement à la fratrie de Guillaume reste probable. Le « Carnet blanc » du 17 juin 1936 situe la cérémonie religieuse la veille à dix heures. Il écrit Chrétien Brayer et le dit du moulin de Freyming, san
+2 CONC s préciser son métier. Le nom de la mariée, Anne Adt, et la date, au lendemain du mariage civil, permettent de reconnaître le couple.
 1 SOUR @SBRV1@
 1 SOUR @SBRV2@
 1 SOUR @SBRV3@
@@ -35384,6 +35386,7 @@
 1 SOUR @SFI25@
 1 SOUR @SBRR14@
 1 SOUR @SBRR18@
+1 SOUR @SBADT1@
 0 @I960242@ INDI
 1 NAME Marie Catherine /KNOEPFLY/
 2 GIVN Marie Catherine
@@ -35419,12 +35422,18 @@
 2 GIVN Anne Marie
 2 SURN ADT
 1 SEX F
+1 OCCU Employée chez la famille Hug
+2 DATE JUN 1936
+2 SOUR @SBADT1@
 1 FAMS @F964002@
-1 NOTE Mariage n° 29 avec Chrétien Breyer le 15 juin 1936 à Freyming. Sa parenté avec Joséphine Marie Adt, épouse de Jean Kupper, reste inconnue.
+1 NOTE La table de Freyming donne son mariage avec Chrétien Breyer le 15 juin 1936, n° 29. Le « Carnet blanc » du 17 juin situe la cérémonie religieuse le 16 à dix heures, à l’église paroissiale du Hochwald. Anne travaille depuis de
+2 CONC s années chez M. Hug, médecin-chef de l’hôpital du Hochwald. La famille Hug tient à fêter le mariage chez elle, en tout petit comité. Le journal ne détaille pas les tâches d’Anne. Sa parenté avec Joséphine Marie Adt, épous
+2 CONC e de Jean Kupper, reste inconnue.
 1 SOUR @SBR31@
 1 SOUR @SBRAD1@
 1 SOUR @SBRR14@
 1 SOUR @SBRR18@
+1 SOUR @SBADT1@
 0 @I960281@ INDI
 1 NAME Zina /CAVALLINI/
 2 GIVN Zina
@@ -57310,6 +57319,7 @@
 2 SOUR @SBMP6@
 2 SOUR @SFKU14@
 2 SOUR @SFKU15@
+2 SOUR @SBADT2@
 1 DEAT
 2 DATE 25 OCT 1995
 2 PLAC Freyming-Merlebach
@@ -57338,6 +57348,7 @@
 2 SOUR @SBMP6@
 2 SOUR @SFKU14@
 2 SOUR @SFKU15@
+2 SOUR @SBADT2@
 1 OCCU Employé de bureau en 1934
 2 SOUR @SKUX3@
 2 SOUR @SKUX4@
@@ -57364,6 +57375,7 @@
 2 SOUR @SBMP6@
 2 SOUR @SFKU14@
 2 SOUR @SFKU15@
+2 SOUR @SBADT2@
 1 FAMC @F11@
 2 STAT challenged
 1 ASSO @I960258@
@@ -57375,7 +57387,8 @@
 1 NOTE Johann à la naissance, n° 129. Époux de Joséphine Marie Adt. Le relevé du mariage retrouvé par le nom des deux parents fait de Jean le second fils probable de Nicolas Kupper et Anne Pfeiffer. En 1934, le secrétaire de l’Œuvre d
 2 CONC es vieux militaires au 12 rue de Forbach porte le même nom. Ce sera l’adresse du faire-part d’Anne en 1937. Un Jean Kupper est aussi secrétaire des colombophiles de Merlebach. Son âge manque pour l’identifier avec certitude. Le
 2 CONC s 19 et 20 février 1937, deux comités citent un secrétaire nommé Jean Kupper. Son identification reste à établir. En octobre, deux journaux donnent le secrétariat de l’amicale de l’Est mosellan à J. Kupper, de Merlebach. L’
-2 CONC initiale laisse ouverte la question de l’identité.
+2 CONC initiale laisse ouverte la question de l’identité. Dans le palmarès du vol de Dijon publié le 18 juin 1936, le dixième prix revient à un Kupper de Merlebach. Le prénom manque. Un classement avec les prénoms aiderait à identifie
+2 CONC r le lauréat.
 1 SOUR @SKUX3@
 1 SOUR @SKUX4@
 1 SOUR @SKUX18@
@@ -57401,6 +57414,7 @@
 1 SOUR @SBMP6@
 1 SOUR @SFKU14@
 1 SOUR @SFKU15@
+1 SOUR @SBADT2@
 0 @I960257@ INDI
 1 NAME Joséphine Marie /ADT/
 2 GIVN Joséphine Marie
@@ -90050,12 +90064,15 @@
 1 FAMS @F974406@
 1 NOTE Né au Pavé Morin le 11 mai à 21 h 30. Son père le présente le lendemain à 11 h 30. En marge, mariage le 6 mai 1924 au Mans et décès le 18 octobre 1948 à Lanvallay, alors dans les Côtes-du-Nord. La même date et le nom de Marce
 2 CONC l en marge de la naissance de Juliette Renée Antoinette Théfenne à Fougères identifient son épouse. Piste à Dinan. Le 7 octobre 1939, un chef cuisinier nommé Marcel Fritz cherche une place. Il a le même âge que le mari de Juliet
-2 CONC te, 42 ans. Vérifier le foyer du 25 rue de Brest avant de lui attribuer ce métier.
+2 CONC te, 42 ans. En 1931, un cuisinier Marcel Fritz né en 1897 et son épouse Juliette née à Fougères en 1906 sont recensés ensemble à Dinan. L’index donne Marfenne au lieu de Mayenne. Vérifier le 25 rue de Brest pour identifier l’
+2 CONC annonceur de 1939.
 1 SOUR @SAVM1@
 1 SOUR @SAVM2@
 1 SOUR @SAVM3@
 1 SOUR @SAVM4@
 1 SOUR @SAVM6@
+1 SOUR @STFD6@
+1 SOUR @STFD7@
 0 @I974575@ INDI
 1 NAME Louis Félix /OURSEL/
 2 GIVN Louis Félix
@@ -90520,8 +90537,8 @@
 1 FAMC @F974570@
 1 FAMS @F974530@
 1 NOTE Il présente ses trois enfants à Fougères et signe les trois actes. Il a 28 ans en décembre 1906, 37 en mai 1915 et 38 en avril 1917. Naissance le 4 mars à 19 h 30, déclaration le 5. La table donne le 24 mars, en désaccord avec l
-2 CONC ’acte et la suite des numéros. Deux mariages en marge, à Dinan le 11 août 1903 puis à Fougères le 11 août 1925. Le nom de la seconde épouse reste à vérifier. Très probablement le petit Louis de huit ans chez ses parents à Te
-2 CONC illé en 1886 et celui de treize ans à Dinan en 1891. Le relevé du mariage de 1903 donne son lieu de naissance et ses parents.
+2 CONC ’acte et la suite des numéros. Deux mariages en marge, à Dinan le 11 août 1903 puis à Fougères le 11 août 1925. La publication du 1ᵉʳ août 1925 nomme Marie Lappert, débitante à Fougères. L’acte de mariage doit encore con
+2 CONC firmer ses prénoms et sa filiation. Très probablement le petit Louis de huit ans chez ses parents à Teillé en 1886 et celui de treize ans à Dinan en 1891. Le relevé du mariage de 1903 donne son lieu de naissance et ses parents.
 1 SOUR @SAVM4@
 1 SOUR @SAVT1@
 1 SOUR @SAVT2@
@@ -90537,6 +90554,9 @@
 1 SOUR @STEIL2@
 1 SOUR @SGAT20@
 1 SOUR @SGAT21@
+1 SOUR @STFD12@
+1 SOUR @STFD13@
+1 SOUR @STFD14@
 0 @I974731@ INDI
 1 NAME Louisa Victorine Marie /PLANCHETTE/
 2 GIVN Louisa Victorine Marie
@@ -90570,7 +90590,8 @@
 1 FAMS @F974530@
 1 NOTE Louisa en 1906 et 1917, Louise en 1915. L’acte de Juliette la dit sans profession. Elle est couturière dans les actes d’Odette et de Raymond. Les âges de 23, 32 et 34 ans situent sa naissance à la fin de 1882 ou au début de 1883
 2 CONC . La marge de la naissance de son époux donne Dinan et le 11 août 1903. Le relevé de naissance et celui du mariage de 1903 donnent les deux mêmes parents. Le 31 janvier 1883 concorde avec les trois âges à Fougères. L’année 188
-2 CONC 2 de la transcription de 1921 est en désaccord. Relire l’acte de naissance.
+2 CONC 2 de la transcription de 1921 est en désaccord. Relire l’acte de naissance. L’index du recensement de Fougères en 1906 donne 1883. Une Louisa Planchette née vers 1883 apparaît dans les tables de successions de la Sarthe, recherch
+2 CONC e au Mans en 1922. Une piste dans la presse associe aussi son nom à Théfenne cette année-là. Contrôler la table et l’acte avant d’en déduire une date de décès.
 1 SOUR @SAVM4@
 1 SOUR @SAVT1@
 1 SOUR @SAVT2@
@@ -90584,6 +90605,10 @@
 1 SOUR @SGAT11@
 1 SOUR @SGAT18@
 1 SOUR @SGAT19@
+1 SOUR @STFD13@
+1 SOUR @STFD14@
+1 SOUR @STFD15@
+1 SOUR @STFD16@
 0 @I974732@ INDI
 1 NAME Odette Simonne /THÉFENNE/
 2 GIVN Odette Simonne
@@ -90645,7 +90670,8 @@
 1 NOTE Née à dix heures et déclarée à seize heures par son père, comptable. Les mentions en marge de trois naissances confirment les mariages avec Marcel Fritz puis André Piron. Renée dans les actes, Reine dans le fichier de l’Insee
 2 CONC . Les dates et les lieux de naissance et de décès coïncident. À Dinan en août 1903, le journal annonce le mariage de Louis Théfenne, employé de commerce à Fougères, et Louise Planchette. Le 11 août 1903 et le nom de Planchett
 2 CONC e figurent en marge de la naissance de son père à Chemazé. Sa sœur Odette et son frère Raymond sont nés eux aussi à Fougères. Leur mère Louisa Victorine Marie Planchette est appelée Louise sur l’acte d’Odette. Recensement
-2 CONC s probables à Fougères en 1911 et au Mans en 1921. L’index du Mans donne Thébenne pour Juliette et sa mère.
+2 CONC s probables à Fougères en 1911 et au Mans en 1921. L’index du Mans donne Thébenne pour Juliette et sa mère. Le même prénom, la même année et le même lieu de naissance figurent au recensement de Dinan en 1931 pour Juliette, ép
+2 CONC ouse du cuisinier Marcel Fritz.
 1 SOUR @SAVM4@
 1 SOUR @SAVM1@
 1 SOUR @SAVM5@
@@ -90656,6 +90682,8 @@
 1 SOUR @SCHMZ1@
 1 SOUR @SCHMZ7@
 1 SOUR @SCHMZ10@
+1 SOUR @STFD6@
+1 SOUR @STFD7@
 0 @I974594@ INDI
 1 NAME André Pierre /PIRON/
 2 GIVN André Pierre
@@ -92966,7 +92994,8 @@
 1 FAMS @F974570@
 1 FAMS @F974582@
 1 NOTE Teffaine au relevé des noces de 1873. Garde-barrière à Chemazé en 1878, chef d’équipe à Teillé en 1886. Le deuxième mariage probable à Dinan donne à nouveau Laurent et Jeanne Vrot comme parents. En 1891, la transcription donn
-2 CONC e deux Louis dans le même ménage, de 42 et 13 ans.
+2 CONC e deux Louis dans le même ménage, de 42 et 13 ans. En 1906, le Louis Marie Théfenne de Saint-Brandan, 57 ans, a quatre filles au foyer et une sœur. Trois prénoms et les âges concordent avec la famille de Dinan. Vérifier la feuill
+2 CONC e originale.
 1 SOUR @SCHMZ1@
 1 SOUR @SGAT1@
 1 SOUR @SGAT2@
@@ -92981,6 +93010,11 @@
 1 SOUR @STEIL5@
 1 SOUR @SGAT20@
 1 SOUR @SGAT21@
+1 SOUR @STFD17@
+1 SOUR @STFD18@
+1 SOUR @STFD19@
+1 SOUR @STFD20@
+1 SOUR @STFD21@
 0 @I974773@ INDI
 1 NAME Jeanne Marie /COURTEL/
 2 GIVN Jeanne Marie
@@ -93673,8 +93707,12 @@
 2 SOUR @STEIL2@
 1 FAMC @F974570@
 2 STAT challenged
-1 NOTE Onze ans en 1886 à La Vallée. Le recensement donne le lien de fille, sans date de naissance exacte.
+1 NOTE Onze ans en 1886 à La Vallée. Le recensement donne le lien de fille, sans date de naissance exacte. Jeanne, seize ans à Dinan en 1891, pourrait être la même enfant. Les recherches avec les noms des parents font ressortir Jeanne Loui
+2 CONC se Marie Théfenne, née en 1874 dans le Morbihan et peut-être décédée en 1893 dans les Côtes-du-Nord. Comparer les actes à Saint-Gérand et Dinan avant de trancher.
 1 SOUR @STEIL2@
+1 SOUR @STFD2@
+1 SOUR @STFD8@
+1 SOUR @STFD9@
 0 @I974805@ INDI
 1 NAME François /THÉFENNE/
 2 GIVN François
@@ -93689,8 +93727,9 @@
 2 SOUR @STEIL2@
 1 FAMC @F974570@
 2 STAT challenged
-1 NOTE Dix ans à La Vallée, recensé entre Marie Louise et Louis.
+1 NOTE Dix ans à La Vallée, recensé entre Marie Louise et Louis. Cinq ans après, un Jean de quinze ans figure entre Jeanne et Louis à Dinan. Même rang et même génération, mais il manque un acte qui relie les deux prénoms.
 1 SOUR @STEIL2@
+1 SOUR @STFD3@
 0 @I974806@ INDI
 1 NAME Célimène /THÉFENNE/
 2 GIVN Célimène
@@ -93703,10 +93742,18 @@
 1 BIRT
 2 DATE ABT 1882
 2 SOUR @STEIL2@
+2 SOUR @STFD10@
 1 FAMC @F974570@
 2 STAT challenged
-1 NOTE Quatre ans. Dernière ligne du hameau de La Vallée en 1886. Vérifier la graphie du prénom sur la naissance.
+1 NOTE Quatre ans. Dernière ligne du hameau de La Vallée en 1886. Vérifier la graphie du prénom sur la naissance. Le prénom lu sous réserve à Teillé est conforté par la naissance indexée en Sarthe de Célimène Désirée, fille probab
+2 CONC le de Louis Marie Théfenne et Jeanne Marie Courtel. Chercher à Saint-Rémy-de-Sillé en 1882. À Dinan, l’index automatique lit Célinene, huit ans en 1891. En 1906, à Saint-Brandan, la transcription donne Célinine, vingt-trois ans
+2 CONC , entre Louis Marie et Yvonne. Même écart d’âge que quinze ans plus tôt à Dinan.
 1 SOUR @STEIL2@
+1 SOUR @STFD4@
+1 SOUR @STFD10@
+1 SOUR @STFD18@
+1 SOUR @STFD17@
+1 SOUR @STFD19@
 0 @I974807@ INDI
 1 NAME Léontine Marie /THÉFENNE/
 2 GIVN Léontine Marie
@@ -93716,13 +93763,16 @@
 2 DATE ABT 1883
 2 PLAC Sarthe
 2 SOUR @STEIL1@
+2 SOUR @STFD11@
 1 DEAT
 2 DATE 26 SEP 1885
 2 PLAC Teillé (Loire-Atlantique)
 2 SOUR @STEIL1@
 1 FAMC @F974570@
-1 NOTE Morte à trois heures de l’après-midi à La Vallée à vingt-deux mois. Le lieu de naissance se lit Saint-Rémy-de-Sillé-le-Guillaume. Chercher Saint-Rémy-de-Sillé et Sillé-le-Guillaume.
+1 NOTE Morte à trois heures de l’après-midi à La Vallée à vingt-deux mois. Le lieu de naissance se lit Saint-Rémy-de-Sillé-le-Guillaume. La recherche à Saint-Rémy-de-Sillé donne une Léontine Marie en 1883, avec la variante Coutel p
+2 CONC our sa mère. Vérifier la commune et la graphie dans le registre.
 1 SOUR @STEIL1@
+1 SOUR @STFD11@
 0 @I974808@ INDI
 1 NAME Constant Jean Louis /THÉFENNE/
 2 GIVN Constant Jean Louis
@@ -93874,12 +93924,15 @@
 2 PLAC Le Fœil (Côtes-d’Armor)
 2 SOUR @SGAT4@
 1 FAMS @F974582@
-1 NOTE Fille de Jean Pierre Morin et Marie Joseph Tocque selon le relevé de Dinan. Une naissance au nom d’Yvonne Jeanne Marie le 29 décembre 1890 reste à contrôler, le champ du sexe est discordant.
+1 NOTE Fille de Jean Pierre Morin et Marie Joseph Tocque selon le relevé de Dinan. Une naissance au nom d’Yvonne Jeanne Marie le 29 décembre 1890 reste à contrôler, le champ du sexe est discordant. L’index du recensement indique une Ann
+2 CONC e Morin de trente-huit ans et une petite Yvonne de trois mois dans le même ménage. Il donne le sexe féminin à l’enfant.
 1 SOUR @SGAT4@
 1 SOUR @SGAT16@
 1 SOUR @SGAT17@
 1 SOUR @SGAT20@
 1 SOUR @SGAT21@
+1 SOUR @STFD1@
+1 SOUR @STFD5@
 0 @I974817@ INDI
 1 NAME Angélique Marie Joseph /THÉFENNE/
 2 GIVN Angélique Marie Joseph
@@ -93891,9 +93944,12 @@
 2 SOUR @SGAT17@
 1 FAMC @F974582@
 2 STAT challenged
-1 NOTE Le relevé de sa naissance réunit les deux noms des mariés de 1889.
+1 NOTE Le relevé de sa naissance réunit les deux noms des mariés de 1889. À Saint-Brandan en 1906, Angélique, treize ans, figure juste après Yvonne dans le foyer de Louis Marie. Vérifier les lieux de naissance sur la feuille de ménage.
 1 SOUR @SGAT17@
 1 SOUR @SGAT4@
+1 SOUR @STFD20@
+1 SOUR @STFD19@
+1 SOUR @STFD17@
 0 @I974818@ INDI
 1 NAME Mathurin Raoul François /PLANCHETTE/
 2 GIVN Mathurin Raoul François
@@ -96712,25 +96768,60 @@
 2 DATE 6 NOV 1706
 2 PLAC Veckersviller
 2 SOUR @SWYP25@
+1 DEAT
+2 DATE BEF 6 FEB 1779
+2 SOUR @SVKS6@
+1 OCCU Manœuvre
+2 SOUR @SVKS6@
 1 BAPM
 2 DATE 7 NOV 1706
 2 PLAC Schalbach
 2 SOUR @SWYP25@
 1 FAMC @F974629@
 1 FAMS @F974631@
-1 NOTE Baptisé le lendemain de sa naissance, il porte le prénom du parrain. À son mariage avec Christine Gall en 1733, ses parents sont encore nommés, Frédéric et Sébastienne.
+1 NOTE Baptisé le lendemain de sa naissance, il porte le prénom du parrain. À son mariage avec Christine Gall en 1733, ses parents sont encore nommés, Frédéric et Sébastienne. Le baptême d’Anne Madeleine rappelle le jour de son mariag
+2 CONC e. Lors des noces de Nicolas en 1763 et d’Anne Marie en 1765, Étienne laisse une marque. En 1779, la sépulture de sa fille Anne Christine le dit défunt et manœuvre.
 1 SOUR @SWYP25@
 1 SOUR @SWYP29@
 1 SOUR @SWYP24@
+1 SOUR @SVKS2@
+1 SOUR @SVKS1@
+1 SOUR @SVKS6@
+1 SOUR @SVKS15@
+1 SOUR @SVKS16@
+1 SOUR @SVKS18@
+1 SOUR @SVKS19@
 0 @I974955@ INDI
-1 RESN privacy
 1 NAME Christine /GALL/
 2 GIVN Christine
 2 SURN GALL
 1 SEX F
+1 BIRT
+2 DATE 27 FEB 1712
+2 SOUR @SVKS17@
+1 DEAT
+2 DATE 26 APR 1764
+2 PLAC Veckersviller
+2 SOUR @SVKS16@
+1 BURI
+2 DATE 27 APR 1764
+2 PLAC Veckersviller
+2 SOUR @SVKS16@
+1 BAPM
+2 DATE 28 FEB 1712
+2 PLAC Schalbach
+2 SOUR @SVKS17@
+1 FAMC @F975009@
 1 FAMS @F974631@
-1 NOTE Lors de sa bénédiction nuptiale à Veckersviller, le 14 avril 1733, le curé inscrit Christina Gall. Une croix accompagne la mention de la mariée.
+1 NOTE Lors de sa bénédiction nuptiale à Veckersviller, le 14 avril 1733, le curé inscrit Christina Gall. Une croix accompagne la mention de la mariée. Baptisée le 28 février 1712 à Schalbach, née la veille selon l’acte. Le baptêm
+2 CONC e et le mariage donnent les mêmes parents. L’âge d’environ 53 ans au décès dépasse de moins d’un an ses 52 ans révolus. Elle est inhumée le 27 avril 1764. Au mariage de sa fille Anne Marie l’année suivante, elle est bie
+2 CONC n dite défunte.
 1 SOUR @SWYP29@
+1 SOUR @SVKS17@
+1 SOUR @SVKS16@
+1 SOUR @SVKS2@
+1 SOUR @SVKS1@
+1 SOUR @SVKS18@
 0 @I974956@ INDI
 1 NAME George Jacques /SCHIRMANN/
 2 GIVN George Jacques
@@ -96821,12 +96912,16 @@
 2 SOUR @SWYP14@
 2 SOUR @SWYP16@
 1 NOTE À Schalbach, le 13 novembre 1712, la marraine Anne Marguerite Pifer donne ses deux prénoms à l’enfant. William Gann la fait naître le 12. La deuxième ligne semble plutôt indiquer une naissance le jour même du baptême. Seul le j
-2 CONC our du baptême est retenu.
+2 CONC our du baptême est retenu. Jean Georges Portmann est donné comme son mari en juin 1733. Un Hans Jerg Portman signe en 1749 au baptême de Catherine et en 1764 à la sépulture de Christine Gall. Aucun de ces deux actes ne lui donne d
+2 CONC e femme. Vérifier la signature du marié et sa filiation à Hommarting et Veckersviller.
 1 SOUR @SWYP37@
 1 SOUR @SWYP46@
 1 SOUR @SWYP27@
 1 SOUR @SWYP14@
 1 SOUR @SWYP16@
+1 SOUR @SVKS25@
+1 SOUR @SVKS9@
+1 SOUR @SVKS16@
 0 @I974961@ INDI
 1 NAME Marie Barbe /SCHIRMANN/
 2 GIVN Marie Barbe
@@ -96885,9 +96980,10 @@
 2 SOUR @SWYP41@
 1 FAMC @F974629@
 1 NOTE Le 7 juin 1722, deux jours après sa naissance, Jean Jacques est baptisé en présence de son parrain et de sa marraine de Siewiller. Le registre de Veckersviller donne sa sépulture le 3 août 1725, à environ trois ans. Le texte mentio
-2 CONC nne le juge, mais la fin de plusieurs lignes manque sur l’image.
+2 CONC nne le juge, mais la fin de plusieurs lignes manque sur l’image. Son neveu homonyme, né en mai 1753, est le fils de son frère Étienne.
 1 SOUR @SWYP41@
 1 SOUR @SWYP42@
+1 SOUR @SVKS1@
 0 @I974964@ INDI
 1 RESN privacy
 1 NAME Jean /HINSBERGER/
@@ -98110,6 +98206,370 @@
 2 SOUR @SABJ1@
 1 NOTE Nommé comme père adoptif de René Marie Louis About-Bour dans le décès n° 643 de 1974. La date de l’adoption est à rechercher dans les mentions de la naissance à Dieuze.
 1 SOUR @SABJ1@
+0 @I975023@ INDI
+1 NAME Anne Madeleine /SCHIRMANN/
+2 GIVN Anne Madeleine
+2 SURN SCHIRMANN
+1 SEX F
+1 DEAT
+2 DATE 20 OCT 1744
+2 PLAC Veckersviller
+2 SOUR @SVKS3@
+1 BURI
+2 DATE 21 OCT 1744
+2 PLAC Veckersviller
+2 SOUR @SVKS3@
+1 BAPM
+2 DATE 5 AUG 1733
+2 PLAC Veckersviller
+2 SOUR @SVKS2@
+1 FAMC @F974631@
+1 NOTE Baptisée le 5 août 1733. Le curé rappelle le mariage de ses parents le 14 avril. Elle porte les prénoms de sa marraine Anne Madeleine Schwartz. Elle meurt vers onze ans et est enterrée le lendemain.
+1 SOUR @SVKS2@
+1 SOUR @SVKS3@
+1 SOUR @SWYP29@
+0 @I975024@ INDI
+1 RESN privacy
+1 NAME Marie Barbe /SCHIRMANN/
+2 GIVN Marie Barbe
+2 SURN SCHIRMANN
+1 SEX F
+1 BAPM
+2 DATE 13 JUL 1735
+2 PLAC Veckersviller
+2 SOUR @SVKS4@
+1 FAMC @F974631@
+1 NOTE Baptisée le 13 juillet. L’année 1735 vient du classement de la reproduction, dont le bord droit est coupé. La marraine est Barbara Schirman.
+1 SOUR @SVKS4@
+0 @I975025@ INDI
+1 NAME Anne Christine /SCHIRMANN/
+2 GIVN Anne Christine
+2 SURN SCHIRMANN
+1 SEX F
+1 DEAT
+2 DATE 5 FEB 1779
+2 PLAC Veckersviller
+2 SOUR @SVKS6@
+1 BURI
+2 DATE 6 FEB 1779
+2 PLAC Veckersviller
+2 SOUR @SVKS6@
+1 BAPM
+2 DATE 19 MAY 1739
+2 PLAC Veckersviller
+2 SOUR @SVKS5@
+1 FAMC @F974631@
+1 NOTE Baptisée le 19 mai 1739. Elle meurt à dix-sept heures, à 39 ans. À sa sépulture le lendemain, deux beaux-frères sont présents, Pierre Untereiner et Henry Frey. Le premier est le mari de sa sœur Anne Marie. Le registre ne nomme pa
+2 CONC s l’épouse du second.
+1 SOUR @SVKS5@
+1 SOUR @SVKS6@
+1 SOUR @SVKS18@
+0 @I975026@ INDI
+1 NAME Anne Marie /SCHIRMANN/
+2 GIVN Anne Marie
+2 SURN SCHIRMANN
+1 SEX F
+1 BIRT
+2 DATE 10 OCT 1742
+2 PLAC Veckersviller
+2 SOUR @SVKS7@
+1 BAPM
+2 DATE 11 OCT 1742
+2 PLAC Veckersviller
+2 SOUR @SVKS7@
+1 FAMC @F974631@
+1 FAMS @F975010@
+1 NOTE Baptisée le 11 octobre. La marraine signe Christina Walter. Anne Marie épouse en 1765 Pierre Untereiner, dont la mère s’appelle aussi Christine Walter. Il faut encore distinguer une éventuelle homonyme. La mariée et son père lais
+2 CONC sent chacun une croix.
+1 SOUR @SVKS7@
+1 SOUR @SVKS18@
+1 SOUR @SVKS19@
+1 SOUR @SVKS6@
+0 @I975027@ INDI
+1 NAME Étienne /SCHIRMANN/
+2 GIVN Étienne
+2 SURN SCHIRMANN
+1 SEX M
+1 BIRT
+2 DATE 23 DEC 1745
+2 PLAC Veckersviller
+2 SOUR @SVKS8@
+1 BAPM
+2 DATE 23 DEC 1745
+2 PLAC Veckersviller
+2 SOUR @SVKS8@
+1 FAMC @F974631@
+1 NOTE Il porte le même prénom que son père et son parrain. Le frère Étienne signe au mariage d’Anne Marie en 1765. L’enfant de 1745 aurait alors dix-neuf ans.
+1 SOUR @SVKS8@
+1 SOUR @SVKS18@
+1 SOUR @SVKS19@
+0 @I975028@ INDI
+1 NAME Catherine /SCHIRMANN/
+2 GIVN Catherine
+2 SURN SCHIRMANN
+1 SEX F
+1 BIRT
+2 DATE 2 FEB 1749
+2 PLAC Veckersviller
+2 SOUR @SVKS9@
+1 BAPM
+2 DATE 2 FEB 1749
+2 PLAC Veckersviller
+2 SOUR @SVKS9@
+1 FAMC @F974631@
+1 NOTE Née à une heure du matin et baptisée à dix heures et demie. Le parrain signe Hans Jerg Portman. L’attribution du décès de 1759 ou d’un mariage en 1770 à cette Catherine demande les actes correspondants.
+1 SOUR @SVKS9@
+1 SOUR @SVKS16@
+1 SOUR @SVKS24@
+0 @I975029@ INDI
+1 NAME Jean Adam /SCHIRMANN/
+2 GIVN Jean Adam
+2 SURN SCHIRMANN
+1 SEX M
+1 BIRT
+2 DATE 25 DEC 1750
+2 PLAC Veckersviller
+2 SOUR @SVKS10@
+1 DEAT
+2 DATE 10 NOV 1751
+2 PLAC Veckersviller
+2 SOUR @SVKS11@
+1 BAPM
+2 DATE 25 DEC 1750
+2 PLAC Veckersviller
+2 SOUR @SVKS10@
+1 FAMC @F974631@
+1 NOTE Né et baptisé le jour de Noël. L’acte de décès lui donne dix mois. Son père laisse une marque dans un cadre.
+1 SOUR @SVKS10@
+1 SOUR @SVKS11@
+0 @I975030@ INDI
+1 NAME Jean Jacques /SCHIRMANN/
+2 GIVN Jean Jacques
+2 SURN SCHIRMANN
+1 SEX M
+1 BIRT
+2 DATE 3 MAY 1753
+2 PLAC Veckersviller
+2 SOUR @SVKS1@
+1 BAPM
+2 DATE 3 MAY 1753
+2 PLAC Veckersviller
+2 SOUR @SVKS1@
+1 FAMC @F974631@
+1 NOTE La sage-femme le baptise en urgence en présence de Barbara Gall et de Suzanne Muller. Les cérémonies sont complétées le lendemain avec Jacques Schirman et Catherine Kirchner. On ignore ce qui lui est arrivé ensuite. Son oncle homon
+2 CONC yme était mort en 1725.
+1 SOUR @SVKS1@
+1 SOUR @SWYP42@
+0 @I975031@ INDI
+1 NAME Sébastien /SCHIRMANN/
+2 GIVN Sébastien
+2 SURN SCHIRMANN
+1 SEX M
+1 BIRT
+2 DATE 31 AUG 1756
+2 PLAC Veckersviller
+2 SOUR @SVKS12@
+2 SOUR @SVKS13@
+1 BAPM
+2 DATE 31 AUG 1756
+2 PLAC Veckersviller
+2 SOUR @SVKS12@
+1 FAMC @F974631@
+1 NOTE Né et baptisé le même jour. Le curé distingue les trois marques de son père, de Sébastien Portman et de Barbara Schirman.
+1 SOUR @SVKS12@
+1 SOUR @SVKS13@
+0 @I975032@ INDI
+1 RESN privacy
+1 NAME Nicolas /SCHIRMANN/
+2 GIVN Nicolas
+2 SURN SCHIRMANN
+1 SEX M
+1 FAMC @F974631@
+1 FAMS @F975012@
+1 NOTE Au mariage du 25 janvier 1763, le curé nomme ses parents Étienne Schirman et Christine Gall. Les deux pères apposent leur marque. Son rang de naissance reste inconnu.
+1 SOUR @SVKS14@
+1 SOUR @SVKS15@
+0 @I975033@ INDI
+1 RESN privacy
+1 NAME Guillaume /GALL/
+2 GIVN Guillaume
+2 SURN GALL
+1 SEX M
+1 FAMS @F975009@
+1 NOTE Gal au baptême de Christine en 1712. Les deux parents sont à nouveau cités aux noces de leur fille en 1733.
+1 SOUR @SVKS17@
+1 SOUR @SWYP29@
+0 @I975034@ INDI
+1 RESN privacy
+1 NAME Marie Barbe /KELLER/
+2 GIVN Marie Barbe
+2 SURN KELLER
+1 SEX F
+1 FAMS @F975009@
+1 NOTE Au baptême de Christine à Schalbach, le couple est dit de Veckersviller. Son prénom est abrégé en Barbe dans le mariage de sa fille.
+1 SOUR @SVKS17@
+1 SOUR @SWYP29@
+0 @I975035@ INDI
+1 RESN privacy
+1 NAME Pierre /UNTEREINER/
+2 GIVN Pierre
+2 SURN UNTEREINER
+1 SEX M
+1 OCCU Ouvrier
+2 DATE 9 JUL 1765
+2 PLAC Veckersviller
+2 SOUR @SVKS18@
+1 OCCU Manœuvre
+2 DATE 6 FEB 1779
+2 PLAC Veckersviller
+2 SOUR @SVKS6@
+1 FAMC @F975011@
+1 FAMS @F975010@
+1 NOTE Le Jean Pierre baptisé le 1ᵉʳ août 1734 a les mêmes parents que le marié de 1765. Le rapprochement est probable. En 1779, Pierre signe Peter aux obsèques de sa belle-sœur Anne Christine.
+1 SOUR @SVKS18@
+1 SOUR @SVKS19@
+1 SOUR @SVKS20@
+1 SOUR @SVKS6@
+0 @I975036@ INDI
+1 NAME Jean Jacques /UNTEREINER/
+2 GIVN Jean Jacques
+2 SURN UNTEREINER
+1 SEX M
+1 DEAT
+2 DATE BEF 13 JAN 1767
+2 SOUR @SVKS22@
+1 OCCU Cultivateur
+2 DATE 17 SEP 1731
+2 PLAC Lutzelbourg
+2 SOUR @SVKS21@
+1 FAMS @F975011@
+1 NOTE Cultivateur de Veckersviller à son mariage à Lutzelbourg. Le baptême de 1734 précise l’aîné. Il est déjà mort aux noces de son fils Jean Jacques.
+1 SOUR @SVKS21@
+1 SOUR @SVKS20@
+1 SOUR @SVKS18@
+1 SOUR @SVKS22@
+0 @I975037@ INDI
+1 RESN privacy
+1 NAME Marie Christine /WALTER/
+2 GIVN Marie Christine
+2 SURN WALTER
+1 SEX F
+1 FAMS @F975011@
+1 NOTE Elle signe à Lutzelbourg en 1731. Les mariages de ses fils Pierre et Jean Jacques la nomment Christine. La marraine de la future épouse de Pierre signe Christina Walter en 1742. Même nom et même village, mais son mari n’est pas nom
+2 CONC mé au baptême. Comparer les signatures.
+1 SOUR @SVKS21@
+1 SOUR @SVKS20@
+1 SOUR @SVKS18@
+1 SOUR @SVKS22@
+1 SOUR @SVKS7@
+0 @I975038@ INDI
+1 RESN privacy
+1 NAME Marie Catherine /SCHWARTZ/
+2 GIVN Marie Catherine
+2 SURN SCHWARTZ
+1 SEX F
+1 FAMC @F975013@
+1 FAMS @F975012@
+1 NOTE Elle laisse une marque à côté des signatures et des marques de leurs pères aux noces avec Nicolas.
+1 SOUR @SVKS14@
+1 SOUR @SVKS15@
+0 @I975039@ INDI
+1 RESN privacy
+1 NAME Pierre /SCHWARTZ/
+2 GIVN Pierre
+2 SURN SCHWARTZ
+1 SEX M
+1 FAMS @F975013@
+1 NOTE Présent aux noces de Marie Catherine, il appose sa marque comme le père de Nicolas.
+1 SOUR @SVKS15@
+0 @I975040@ INDI
+1 RESN privacy
+1 NAME Christine /SCHMIT/
+2 GIVN Christine
+2 SURN SCHMIT
+1 SEX F
+1 FAMS @F975013@
+1 NOTE Le mariage de sa fille Marie Catherine la nomme avec Pierre Schwartz.
+1 SOUR @SVKS15@
+0 @I975041@ INDI
+1 RESN privacy
+1 NAME Jean Jacques /UNTEREINER/
+2 GIVN Jean Jacques
+2 SURN UNTEREINER
+1 SEX M
+1 FAMC @F975011@
+1 FAMS @F975014@
+1 NOTE Sa mère Christine Walter consent à son mariage en 1767. Distinct du soldat marié en 1750, fils de Jean Mathias Untereiner et d’Anne Madeleine Schwartz.
+1 SOUR @SVKS22@
+1 SOUR @SVEC20@
+0 @I975042@ INDI
+1 NAME Anne Barbe /SCHIRMANN/
+2 GIVN Anne Barbe
+2 SURN SCHIRMANN
+1 SEX F
+1 BIRT
+2 DATE 1 NOV 1740
+2 PLAC Veckersviller
+2 SOUR @SVKS23@
+1 BAPM
+2 DATE 2 NOV 1740
+2 PLAC Veckersviller
+2 SOUR @SVKS23@
+1 FAMC @F975015@
+1 FAMS @F975014@
+1 NOTE Baptisée le 2 novembre. Son mariage la nomme Barbe, avec les mêmes parents, Georges Schirman et Suzanne Muller. Les deux mères donnent leur consentement.
+1 SOUR @SVKS23@
+1 SOUR @SVKS22@
+0 @I975043@ INDI
+1 NAME Georges /SCHIRMANN/
+2 GIVN Georges
+2 SURN SCHIRMANN
+1 SEX M
+1 DEAT
+2 DATE BEF 13 JAN 1767
+2 SOUR @SVKS22@
+1 OCCU Manœuvre
+2 SOUR @SVKS22@
+1 FAMS @F975015@
+1 NOTE Époux de Suzanne Muller et père de Barbe. Déjà mort au mariage de sa fille. Comparer avec le décès de mars 1757. À distinguer du mari de Marguerite Pfeiffer, mort en janvier de la même année.
+1 SOUR @SVKS23@
+1 SOUR @SVKS22@
+1 SOUR @SVEC27@
+1 SOUR @SVEC26@
+0 @I975044@ INDI
+1 RESN privacy
+1 NAME Suzanne /MULLER/
+2 GIVN Suzanne
+2 SURN MULLER
+1 SEX F
+1 FAMS @F975015@
+1 NOTE Mère de Barbe. Elle consent au mariage de sa fille en 1767. Une femme de même nom assiste au baptême de Jean Jacques en 1753, sans mention de son mari. L’identité de la témoin reste à établir.
+1 SOUR @SVKS23@
+1 SOUR @SVKS22@
+1 SOUR @SVEC27@
+1 SOUR @SVKS1@
+0 @I975045@ INDI
+1 NAME Yvonne Jeanne Marie /THÉFENNE/
+2 GIVN Yvonne Jeanne Marie
+2 SURN THÉFENNE
+1 SEX F
+1 BIRT
+2 DATE 29 DEC 1890
+2 PLAC Dinan (Côtes-d’Armor)
+2 SOUR @SGAT16@
+1 FAMC @F974582@
+2 STAT challenged
+1 NOTE Filiation probable. À Dinan, le relevé de naissance réunit les noms des époux de 1889 mais indique le sexe masculin. Le recensement de 1891 donne Yvonne, trois mois, de sexe féminin, dans le ménage de Louis Théfenne et Anne Morin
+2 CONC . Choix provisoire à vérifier sur l’acte de naissance et la liste originale. Au recensement de 1906 à Saint-Brandan, la même configuration familiale et les âges renforcent le rapprochement. L’index donne Yvonne, quinze ans, fill
+2 CONC e de Louis Marie.
+1 SOUR @SGAT16@
+1 SOUR @STFD5@
+1 SOUR @STFD1@
+1 SOUR @SGAT20@
+1 SOUR @SGAT4@
+1 SOUR @STFD19@
+1 SOUR @STFD17@
+1 SOUR @STFD20@
 0 @I940026@ INDI
 1 NAME Thomas /ANDRES/
 2 GIVN Thomas
@@ -110864,6 +111324,7 @@
 1 HUSB @I974772@
 1 WIFE @I974816@
 1 CHIL @I974817@
+1 CHIL @I975045@
 1 MARR
 2 DATE 9 FEB 1889
 2 PLAC Dinan (Côtes-d’Armor)
@@ -111500,11 +111961,23 @@
 0 @F974631@ FAM
 1 HUSB @I974954@
 1 WIFE @I974955@
+1 CHIL @I975023@
+1 CHIL @I975024@
+1 CHIL @I975025@
+1 CHIL @I975026@
+1 CHIL @I975027@
+1 CHIL @I975028@
+1 CHIL @I975029@
+1 CHIL @I975030@
+1 CHIL @I975031@
+1 CHIL @I975032@
 1 MARR
 2 DATE 14 APR 1733
 2 PLAC Veckersviller
 2 SOUR @SWYP29@
+2 SOUR @SVKS2@
 1 SOUR @SWYP29@
+1 SOUR @SVKS2@
 0 @F974632@ FAM
 1 HUSB @I974964@
 1 WIFE @I974961@
@@ -111682,6 +112155,65 @@
 2 PLAC Paris 19ᵉ
 2 SOUR @SJMO13@
 1 SOUR @SJMO13@
+0 @F975009@ FAM
+1 HUSB @I975033@
+1 WIFE @I975034@
+1 CHIL @I974955@
+1 SOUR @SVKS17@
+1 SOUR @SWYP29@
+0 @F975010@ FAM
+1 HUSB @I975035@
+1 WIFE @I975026@
+1 MARR
+2 DATE 9 JUL 1765
+2 PLAC Veckersviller
+2 SOUR @SVKS18@
+2 SOUR @SVKS19@
+1 SOUR @SVKS18@
+1 SOUR @SVKS19@
+0 @F975011@ FAM
+1 HUSB @I975036@
+1 WIFE @I975037@
+1 CHIL @I975035@
+1 CHIL @I975041@
+1 MARR
+2 DATE 17 SEP 1731
+2 PLAC Lutzelbourg
+2 SOUR @SVKS21@
+2 SOUR @SVKS18@
+2 SOUR @SVKS22@
+1 SOUR @SVKS21@
+1 SOUR @SVKS18@
+1 SOUR @SVKS22@
+0 @F975012@ FAM
+1 HUSB @I975032@
+1 WIFE @I975038@
+1 MARR
+2 DATE 25 JAN 1763
+2 PLAC Veckersviller
+2 SOUR @SVKS14@
+2 SOUR @SVKS15@
+1 SOUR @SVKS14@
+1 SOUR @SVKS15@
+0 @F975013@ FAM
+1 HUSB @I975039@
+1 WIFE @I975040@
+1 CHIL @I975038@
+1 SOUR @SVKS15@
+0 @F975014@ FAM
+1 HUSB @I975041@
+1 WIFE @I975042@
+1 MARR
+2 DATE 13 JAN 1767
+2 PLAC Veckersviller
+2 SOUR @SVKS22@
+1 SOUR @SVKS22@
+0 @F975015@ FAM
+1 HUSB @I975043@
+1 WIFE @I975044@
+1 CHIL @I975042@
+1 SOUR @SVKS23@
+1 SOUR @SVKS22@
 0 @F940036@ FAM
 1 HUSB @I940036@
 1 WIFE @I197@
@@ -150239,4 +150771,153 @@
 0 @SJMO15@ SOUR
 1 TITL Insee via MatchID • Yvonne Morel, née le 30 janvier 1901 à Paris XIᵉ, décès n° 160 à Avallon le 15 août 1989
 1 NOTE https://deces.matchid.io/id/OYHTPMqk_L6a
+0 @SVKS1@ SOUR
+1 TITL Archives de la Moselle • Veckersviller, 9 NUM /706ED/GG1, vue 127. 3 et 4 mai 1753, baptême de Jean Jacques Schirman par la sage-femme et complément des cérémonies, six marques · extrait et repérage de Wm. L. Gann
+1 NOTE https://houseofgann.com/genealogy/showmedia.php?mediaID=412&medialinkID=443
+0 @SVKS2@ SOUR
+1 TITL Archives de la Moselle • Veckersviller, 9 NUM /706ED/GG1, vue 64. Baptême d’Anne Madeleine, le 5 août 1733. Date du mariage des parents rappelée dans le corps de l’acte · extrait et repérage de Wm. L. Gann
+1 NOTE https://houseofgann.com/genealogy/showmedia.php?mediaID=407&medialinkID=438
+0 @SVKS3@ SOUR
+1 TITL Archives de la Moselle • Veckersviller, 9 NUM /706ED/GG1, vue 109. Anne Madeleine, décès le 20 octobre 1744, inhumation le 21 · extrait et repérage de Wm. L. Gann
+1 NOTE https://houseofgann.com/genealogy/showmedia.php?mediaID=405&medialinkID=436
+0 @SVKS4@ SOUR
+1 TITL Archives de la Moselle • Veckersviller, 9 NUM /706ED/GG1, vue 72. Baptême de Marie Barbe le 13 juillet, année 1735 selon le classement de l’extrait · extrait et repérage de Wm. L. Gann
+1 NOTE https://houseofgann.com/genealogy/showmedia.php?mediaID=417&medialinkID=448
+0 @SVKS5@ SOUR
+1 TITL Archives de la Moselle • Veckersviller, 9 NUM /706ED/GG1, vue 81. Baptême d’Anne Christine le 19 mai 1739 · extrait et repérage de Wm. L. Gann
+1 NOTE https://houseofgann.com/genealogy/showmedia.php?mediaID=403&medialinkID=434
+0 @SVKS6@ SOUR
+1 TITL Archives de la Moselle • Veckersviller, 9 NUM /706ED/GG2, vue 72. N° 7. Décès d’Anne Christine le 5 février 1779, sépulture le 6, métier du père et deux beaux-frères · extrait et repérage de Wm. L. Gann
+1 NOTE https://houseofgann.com/genealogy/showmedia.php?mediaID=406&medialinkID=437
+0 @SVKS7@ SOUR
+1 TITL Archives de la Moselle • Veckersviller, 9 NUM /706ED/GG1, vue 88. Anne Marie, née le 10 octobre 1742 et baptisée le lendemain. Signature de la marraine · extrait et repérage de Wm. L. Gann
+1 NOTE https://houseofgann.com/genealogy/showmedia.php?mediaID=404&medialinkID=435
+0 @SVKS8@ SOUR
+1 TITL Archives de la Moselle • Veckersviller, 9 NUM /706ED/GG1, vue 93. Naissance et baptême d’Étienne, le 23 décembre 1745. Trois fois le même prénom · extrait et repérage de Wm. L. Gann
+1 NOTE https://houseofgann.com/genealogy/showmedia.php?mediaID=422&medialinkID=453
+0 @SVKS9@ SOUR
+1 TITL Archives de la Moselle • Veckersviller, 9 NUM /706ED/GG1, vue 99. Naissance et baptême de Catherine le 2 février 1749. Les deux heures et la signature du parrain · extrait et repérage de Wm. L. Gann
+1 NOTE https://houseofgann.com/genealogy/showmedia.php?mediaID=408&medialinkID=439
+0 @SVKS10@ SOUR
+1 TITL Archives de la Moselle • Veckersviller, 9 NUM /706ED/GG1, vue 117. Jean Adam, né et baptisé le 25 décembre 1750 · extrait et repérage de Wm. L. Gann
+1 NOTE https://houseofgann.com/genealogy/showmedia.php?mediaID=413&medialinkID=444
+0 @SVKS11@ SOUR
+1 TITL Archives de la Moselle • Veckersviller, 9 NUM /706ED/GG1, vue 121. Décès de Jean Adam le 10 novembre 1751. Marque du père · extrait et repérage de Wm. L. Gann
+1 NOTE https://houseofgann.com/genealogy/showmedia.php?mediaID=414&medialinkID=445
+0 @SVKS12@ SOUR
+1 TITL Archives de la Moselle • Veckersviller, 9 NUM /706ED/GG1, vue 137. Naissance et baptême du 31 août 1756. Début de l’acte de Sébastien · extrait et repérage de Wm. L. Gann
+1 NOTE https://houseofgann.com/genealogy/showmedia.php?mediaID=420&medialinkID=451
+0 @SVKS13@ SOUR
+1 TITL Archives de la Moselle • Veckersviller, 9 NUM /706ED/GG1, vue 137. Suite du baptême de Sébastien en août 1756, les trois marques · extrait et repérage de Wm. L. Gann
+1 NOTE https://houseofgann.com/genealogy/showmedia.php?mediaID=421&medialinkID=452
+0 @SVKS14@ SOUR
+1 TITL Archives de la Moselle • Veckersviller, 9 NUM /706ED/GG1, vue 151. Mariage de Nicolas Schirman et de Marie Catherine Schwartz, 25 janvier 1763. Les mariés et les parents du mari · extrait et repérage de Wm. L. Gann
+1 NOTE https://houseofgann.com/genealogy/showmedia.php?mediaID=418&medialinkID=449
+0 @SVKS15@ SOUR
+1 TITL Archives de la Moselle • Veckersviller, 9 NUM /706ED/GG1, vue 151. Suite du mariage Schirman et Schwartz, parents de l’épouse, signatures et marques · extrait et repérage de Wm. L. Gann
+1 NOTE https://houseofgann.com/genealogy/showmedia.php?mediaID=419&medialinkID=450
+0 @SVKS16@ SOUR
+1 TITL Archives de la Moselle • Veckersviller, 9 NUM /706ED/GG1, vue 158. Décès de Christine Gall le 26 avril 1764, inhumée le lendemain. Signature de Hans Jerg Portman · extrait et repérage de Wm. L. Gann
+1 NOTE https://houseofgann.com/genealogy/showmedia.php?mediaID=376&medialinkID=387
+0 @SVKS17@ SOUR
+1 TITL Archives de la Moselle • Schalbach, film 1331653, repère 23. Baptême du 28 février 1712, Christine, née la veille, fille de Guillaume Gal et de Marie Barbe Keller · extrait et repérage de Wm. L. Gann
+1 NOTE https://houseofgann.com/genealogy/showmedia.php?mediaID=1407&medialinkID=1440
+0 @SVKS18@ SOUR
+1 TITL Archives de la Moselle • Veckersviller, 9 NUM /706ED/GG1, vue 188. Mariage de Pierre Untereiner et Anne Marie Schirman, le 9 juillet 1765. Noms des parents · extrait et repérage de Wm. L. Gann
+1 NOTE https://houseofgann.com/genealogy/showmedia.php?mediaID=473&medialinkID=505
+0 @SVKS19@ SOUR
+1 TITL Archives de la Moselle • Veckersviller, 9 NUM /706ED/GG1, vue 189. Fin du mariage Untereiner et Schirman en juillet 1765. Signatures et marques des deux familles · extrait et repérage de Wm. L. Gann
+1 NOTE https://houseofgann.com/genealogy/showmedia.php?mediaID=474&medialinkID=506
+0 @SVKS20@ SOUR
+1 TITL Archives de la Moselle • Veckersviller, 9 NUM /706ED/GG1, vue 70. Baptême de Jean Pierre Untereiner le 1ᵉʳ août 1734. Jean Jacques l’aîné et Christine Walter · extrait et repérage de Wm. L. Gann
+1 NOTE https://houseofgann.com/genealogy/showmedia.php?mediaID=457&medialinkID=489
+0 @SVKS21@ SOUR
+1 TITL Archives de la Moselle • Lutzelbourg, 9 NUM /5E289/1, vue 100. N° 128 du 17 septembre 1731, mariage de Jean Jacques Untereiner et Marie Christine Walter · extrait et repérage de Wm. L. Gann
+1 NOTE https://houseofgann.com/genealogy/showmedia.php?mediaID=448&medialinkID=480
+0 @SVKS22@ SOUR
+1 TITL Archives de la Moselle • Veckersviller, 9 NUM /706ED/GG2, vue 2. Mariage du 13 janvier 1767, Jean Jacques Untereiner et Barbe Schirman. Les deux mères consentent · extrait et repérage de Wm. L. Gann
+1 NOTE https://houseofgann.com/genealogy/showmedia.php?mediaID=480&medialinkID=512
+0 @SVKS23@ SOUR
+1 TITL Archives de la Moselle • Veckersviller, 9 NUM /706ED/GG1, vue 84. Anne Barbe Schirman, née le 1ᵉʳ et baptisée le 2 novembre 1740. Parents Georges Schirman et Suzanne Muller · extrait et repérage de Wm. L. Gann
+1 NOTE https://houseofgann.com/genealogy/showmedia.php?mediaID=523&medialinkID=555
+0 @SVKS24@ SOUR
+1 TITL Wm. L. Gann • Famille d’Étienne et Christine. Deux Catherine proposées, dates et attribution à contrôler
+1 NOTE https://houseofgann.com/genealogy/familygroup.php?familyID=F1206&tree=WLGann
+0 @SVKS25@ SOUR
+1 TITL Wm. L. Gann • Famille de Jean Georges Portmann et Anne Marguerite Schirmann. Comparer les signatures aux actes cités de 1733
+1 NOTE https://houseofgann.com/genealogy/familygroup.php?familyID=F1215&tree=WLGann
+0 @SBADT1@ SOUR
+1 TITL Bibliothèques de Metz • Metzer freies Journal, P REV 16, n° 142 du 17 juin 1936, vue 6, 4ᵉ colonne, Merlebach, « Carnet blanc ». Chrétien Brayer et Anne Adt au Hochwald, les noces chez les Hug
+1 NOTE https://rgw.atolcd.com/swift/v1/sillon_container_prod/entrepot/B574636101_P_REV_16_19360617_0006.jpg
+0 @SBADT2@ SOUR
+1 TITL Bibliothèques de Metz • Metzer freies Journal, P REV 16, n° 143 du 18 juin 1936, vue 6, 5ᵉ et 6ᵉ colonnes, Stiring-Wendel, « Vom Brieftaubensport ». Les retours de Montluçon et le dixième prix de Dijon pour Kupper, de Merleba
+2 CONC ch
+1 NOTE https://rgw.atolcd.com/swift/v1/sillon_container_prod/entrepot/B574636101_P_REV_16_19360618_0006.jpg
+0 @STFD1@ SOUR
+1 TITL FranceArchives, SocFace • AD Côtes-d’Armor, Dinan, recensement de 1891, 6 M 119, p. 45-2, l. 4, Anne Morin, 38 ans · transcription automatique
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/4d150c9c268687a67f023eebfc92272516e785cc
+0 @STFD2@ SOUR
+1 TITL FranceArchives, SocFace • AD Côtes-d’Armor, Dinan, recensement de 1891, 6 M 119, p. 45-2, l. 5, Jeanne Théfenne, 16 ans · transcription automatique
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/7c21c497d210cf1d56ae365ce974dc5670a7a9a4
+0 @STFD3@ SOUR
+1 TITL FranceArchives, SocFace • AD Côtes-d’Armor, Dinan, recensement de 1891, 6 M 119, p. 45-2, l. 6, Jean Théfenne, 15 ans · transcription automatique
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/79d83be392e3eb26be0517b7ec30f6aa33a536d1
+0 @STFD4@ SOUR
+1 TITL FranceArchives, SocFace • AD Côtes-d’Armor, Dinan, recensement de 1891, 6 M 119, p. 45-2, l. 8, Célinene Théfenne, 8 ans · transcription automatique
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/4c9b549e3b61f9084060d945331b8bf223d22af7
+0 @STFD5@ SOUR
+1 TITL FranceArchives, SocFace • AD Côtes-d’Armor, Dinan, recensement de 1891, 6 M 119, p. 45-2, l. 9, Yvonne Théfenne, 3 mois, sexe féminin · transcription automatique
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/d967cc80087e095ed354c950526eb6db6dc558e6
+0 @STFD6@ SOUR
+1 TITL FranceArchives, SocFace • AD Côtes-d’Armor, Dinan, recensement de 1931, 6 M 123, p. 247, l. 5, Marcel Fritz, cuisinier, né en 1897 · transcription automatique
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/3cba5b5ee24c06f9754e6c21adb1c86c21fb5139
+0 @STFD7@ SOUR
+1 TITL FranceArchives, SocFace • AD Côtes-d’Armor, Dinan, recensement de 1931, 6 M 123, p. 247, l. 6, Juliette Fritz, née à Fougères en 1906 · transcription automatique
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/4970cf811d0ed4985f4f9cc066b8ef87549fac8d
+0 @STFD8@ SOUR
+1 TITL Filae, index de l’état civil • Morbihan, Jeanne Louise Marie Théfenne, naissance en 1874. Recherche à Saint-Gérand avec les parents · résultats partiellement masqués, acte à lire
+1 NOTE https://www.filae.com/search?ln=Thefenne&fn=Jeanne+Louise+Marie&ffn=Louis+Marie&mln=Courtel&mfn=Jeanne&sy=1874&ey=1874&yf=5&gid=2979879&lon=-2.89083&lat=48.10847&fc=PPL&di=2991879&ri=3030293&pn=Saint-G%C3%A9rand%2C+Morbihan%2C+Bretagne%
+2 CONC 2C+France&pf=1
+0 @STFD9@ SOUR
+1 TITL Filae, index de l’état civil • Côtes-d’Armor, décès de Jeanne Louise Marie Théfenne, recherche en 1893 avec les parents · résultats partiellement masqués, acte à lire
+1 NOTE https://www.filae.com/search?ln=Thefenne&fn=Jeanne&ffn=Louis+Marie&mln=Courtel&mfn=Jeanne&sy=1893&ey=1893&yf=5&gid=3021356&lon=-2.05049&lat=48.45553&fc=PPLA3&di=3023414&ri=3030293&pn=Dinan%2C+C%C3%B4tes-d%27Armor%2C+Bretagne%2C+France&p
+2 CONC f=1
+0 @STFD10@ SOUR
+1 TITL Filae, index de l’état civil • Sarthe, Célimène Désirée Théfenne, naissance en 1882. Recherche avec les parents, mère Courtel · résultats partiellement masqués, acte à lire
+1 NOTE https://www.filae.com/search?ln=Thefenne&fn=Celimene&ffn=Louis+Marie&mfn=Jeanne+Marie&mln=Courtel&sy=1881&ey=1885&yf=5&lon=-0.09269&lat=48.18669&gid=2977212&fc=PPL&di=2975926&ri=2988289&pn=Saint-R%C3%A9my-de-Sill%C3%A9%2C+Sarthe%2C+Pays
+2 CONC +de+la+Loire%2C+France&pf=0
+0 @STFD11@ SOUR
+1 TITL Filae, index de l’état civil • Sarthe, Léontine Marie Théfenne, naissance en 1883. Recherche avec les parents, mère Coutel · résultats partiellement masqués, acte à lire
+1 NOTE https://www.filae.com/search?ln=Thefenne&fn=Leontine&ffn=Louis+Marie&mfn=Jeanne+Marie&mln=Coutel&sy=1881&ey=1885&yf=5&lon=-0.09269&lat=48.18669&gid=2977212&fc=PPL&di=2975926&ri=2988289&pn=Saint-R%C3%A9my-de-Sill%C3%A9%2C+Sarthe%2C+Pays+
+2 CONC de+la+Loire%2C+France&pf=0
+0 @STFD12@ SOUR
+1 TITL Le Nouvelliste de Bretagne • 1ᵉʳ août 1925, p. 3, col. 2, Fougères, publications de mariage. Louis Théfenne et Marie Lappert · RetroNews
+1 NOTE https://www.retronews.fr/journal/le-nouvelliste-de-bretagne/01-aout-1925/3/068a202f-1e3c-4c15-95dc-f10b9bae6164
+0 @STFD13@ SOUR
+1 TITL FranceArchives, SocFace • AD Ille-et-Vilaine, Fougères, recensement de 1906, p. 291, l. 18, Louis Théfenne, 1878, Chevazé · transcription automatique
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/a650f3ee262d0e12b8783d2b2814999475e6bcc3
+0 @STFD14@ SOUR
+1 TITL FranceArchives, SocFace • AD Ille-et-Vilaine, Fougères, recensement de 1906, p. 291, l. 19, Louisa Théfenne, 1883, Dinons · transcription automatique
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/9663c0d7893ea90629feb83506fe12560e15c323
+0 @STFD15@ SOUR
+1 TITL Filae, index des tables de successions et absences • AD Sarthe, recherche au Mans en 1922, Louisa Planchette, née vers 1883. Notice partiellement masquée
+1 NOTE https://www.filae.com/search?ln=Planchette&fn=Louisa&sy=1922&ey=1922&yf=5&gid=3003603&lon=0.20251&lat=48.0021&fc=PPLA2&di=2975926&ri=2988289&pn=Le+Mans%2C+Sarthe%2C+Pays+de+la+Loire%2C+France&pf=1
+0 @STFD16@ SOUR
+1 TITL Filae, index de L’Ouest-Éclair • recherche en 1922 de Louisa Planchette avec conjoint Théfenne. Notice partiellement masquée, article à retrouver
+1 NOTE https://www.filae.com/search?ln=Planchette&fn=Louisa&pln=Thefenne&sy=1922&ey=1922&yf=5
+0 @STFD17@ SOUR
+1 TITL FranceArchives, SocFace • AD Côtes-d’Armor, Saint-Brandan, recensement de 1906, 6 M 613, p. 30-1, l. 20, famille Théfenne, Louis Marie, 57 ans · transcription automatique
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/cd6b09cb6b11ec621ba18b99efac9bafed13e0b2
+0 @STFD18@ SOUR
+1 TITL FranceArchives, SocFace • AD Côtes-d’Armor, Saint-Brandan, recensement de 1906, 6 M 613, p. 30-1, l. 21, famille Théfenne, Célinine, 23 ans · transcription automatique
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/7ba8a99b8e96343a70ff89cac1162475058f9ce5
+0 @STFD19@ SOUR
+1 TITL FranceArchives, SocFace • AD Côtes-d’Armor, Saint-Brandan, recensement de 1906, 6 M 613, p. 30-1, l. 22, famille Théfenne, Yvonne, 15 ans · transcription automatique
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/e5eb6d888167b6f27da33d5c0e1a390973265c75
+0 @STFD20@ SOUR
+1 TITL FranceArchives, SocFace • AD Côtes-d’Armor, Saint-Brandan, recensement de 1906, 6 M 613, p. 30-1, l. 23, famille Théfenne, Angélique, 13 ans · transcription automatique
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/f618449510b9fbcac027699a038042930b3bf54b
+0 @STFD21@ SOUR
+1 TITL FranceArchives, SocFace • AD Côtes-d’Armor, Saint-Brandan, recensement de 1906, 6 M 613, p. 30-1, l. 24, famille Théfenne, Marie Françoise, 9 ans · transcription automatique
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/d70f58174ac5defd9e7e486e25f016e8214b784b
 0 TRLR
