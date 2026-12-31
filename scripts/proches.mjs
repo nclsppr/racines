@@ -1028,6 +1028,20 @@ assert.deepEqual(parentsOf(974843),[974786,974842]);
 assert.deepEqual(parentsOf(974839),[974837,974838]);
 assert.deepEqual(parentsOf(969767),[969770,969771]);
 for(const id of [969772,969773])assert.deepEqual(parentsOf(id),[969765,969767]);
+for(let child=974884;child<=974890;child++)assert.deepEqual(parentsOf(child),[968424]);
+assert(!kinship.get(974883).has(974884));
+for(const [a,b] of [[968424,974883],[974829,974830],[974894,974896],[974897,974901]]){
+ assert.equal(kinship.get(a).get(b).role,'Union');
+ assert(kinship.get(a).get(b).possible&&kinship.get(b).get(a).possible);
+}
+for(let child=974891;child<=974895;child++)assert.deepEqual(parentsOf(child),[974829,974830]);
+for(let child=974897;child<=974900;child++){
+ assert.deepEqual(parentsOf(child),[974894,974896]);
+ assert(kinship.get(child).get(974896).possible);
+}
+assert.equal(relatives[974898].born,'5 décembre 1904');
+assert.equal(relatives[974900].died,'16 août 1993');
+assert(!relatives[974899].died);
 assert.deepEqual(parentsOf(965463),[974829,974830]);
 assert.deepEqual(parentsOf(974832),[974831,965465]);
 for(const id of [974833,974835,974836])assert.deepEqual(parentsOf(id),[974834]);

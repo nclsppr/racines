@@ -2197,3 +2197,25 @@ figure.h-francis{clear:both;margin:1.55em auto;max-width:620px}
 .h-hiver dd button{display:block;white-space:normal;overflow-wrap:anywhere;line-height:1.4;padding:.45em 0}
 .h-roses>div{display:grid;gap:12px;grid-template-columns:repeat(2,minmax(0,1fr))}
 .h-roses>div a{font:600 16px/1.55 Barlow,Arial,sans-serif}
+
+
+.campagnes-joseph{margin:22px 0;padding:16px 0;border-block:1px solid var(--line);font:500 16px/1.42 Barlow,Arial,sans-serif;break-inside:avoid}
+.campagnes-joseph figcaption,.heritage .campagnes-joseph figcaption{font:500 17px/1.35 Barlow,Arial,sans-serif;color:inherit;text-align:center;margin:0}
+.campagnes-joseph figcaption strong{display:block;color:var(--link);font-size:1.32em}
+.campagnes-joseph>div{max-width:468px;display:grid;grid-template-columns:repeat(27,minmax(0,1fr));gap:clamp(2px,.85vw,6px);margin:18px auto}
+.campagnes-joseph b,.campagnes-joseph i{aspect-ratio:1;border-radius:50%;box-sizing:border-box}
+.campagnes-joseph b{background:var(--link);opacity:.73}
+.campagnes-joseph i{border:2px solid currentColor}
+.campagnes-joseph small{display:block;margin-top:8px;font-size:14px;line-height:1.42}
+
+
+.heritage .h-fontaine{margin:24px 0;break-inside:avoid}
+.heritage .h-fontaine>a,.heritage .h-fontaine details>a{display:block;color:var(--link);font:600 16px/1.35 Barlow,Arial,sans-serif}
+.h-fontaine img{display:block;width:100%;height:auto;margin:9px 0 0;border-radius:4px}
+.h-fontaine details>p{margin-top:12px}
+.h-fontaine details{margin:12px 0;background:none;border:0;padding:0}
+.h-fontaine summary{cursor:pointer;min-height:44px;display:list-item;padding:12px 14px;color:var(--link);background:color-mix(in srgb,var(--link) 9%,transparent);border-radius:7px;font:600 16px/1.3 Barlow,Arial,sans-serif}
+.h-fontaine details[open] summary{margin-bottom:14px}
+.h-fontaine details[open] summary span:first-child,.h-fontaine details:not([open]) summary span+span{display:none}
+.heritage .h-fontaine figcaption{font:400 15px/1.45 Barlow,Arial,sans-serif;text-align:left;margin-top:12px}
+.heritage .h-fontaine figcaption strong{font:600 20px/1.4 var(--read);display:block;color:var(--link);margin-bottom:6px}

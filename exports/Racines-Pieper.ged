@@ -1220,9 +1220,10 @@
 1 EVEN
 2 TYPE Médaille militaire
 2 DATE 29 JUN 1934
-2 NOTE Date du décret. Garde, 4ᵉ légion de garde républicaine mobile, 18 ans de services. Publication le 8 juillet 1934.
+2 NOTE Date du décret. Garde, 4ᵉ légion de garde républicaine mobile, 18 ans de services. Publication le 8 juillet 1934. Nombre de campagnes non indiqué.
 2 SOUR @SJCR14@
 2 SOUR @SJCR1@
+2 SOUR @SJCR19@
 2 SOUR @SJCR2@
 1 OCCU Gendarme
 2 DATE 16 JUL 1941
@@ -1251,9 +1252,11 @@
 2 CONC e inconnu. Le 4 septembre 1946, l’acte de naissance de Jean-Marie à Creutzwald nomme les deux parents, domiciliés à L’Hôpital. Joseph y est dit garde. Le décès d’Eugène Hubert à Haguenau en 1976 donne les mêmes parents qu
 2 CONC e la naissance de Joseph à Juvelize. Ses frères Alphonse Edmond et Eugène Hubert ont reçu la Médaille militaire par décrets des 10 décembre 1936 et 11 juillet 1947. La fiche de prisonnier de 1918 se trouve entre Krowke et Kroworsc
 2 CONC h. Son verso porte un cachet du 24 mars 1919. La date de son retour reste à établir. Le décret du 29 juin 1934 lui confère la Médaille militaire. Le Journal officiel du 8 juillet donne ses trois prénoms, son grade de garde et dix-h
-2 CONC uit ans de services dans la liste de la 4ᵉ légion de garde républicaine mobile. On ignore la date de remise. Le prisonnier Joseph Crouvizier de la liste du 23 octobre 1940 est né le 16 mars 1896 à Vého. Les deux hommes ne doiven
-2 CONC t pas être confondus. Les dossiers de regroupement des gardes et de retour des gendarmes restent à vérifier.
+2 CONC uit ans de services dans la liste de la 4ᵉ légion de garde républicaine mobile. Deux des 81 notices des huit légions de garde républicaine mobile, dont la sienne, s’arrêtent aux années de services. Le nombre de campagnes n’es
+2 CONC t pas indiqué. On ignore la date de remise. Le prisonnier Joseph Crouvizier de la liste du 23 octobre 1940 est né le 16 mars 1896 à Vého. Les deux hommes ne doivent pas être confondus. Les dossiers de regroupement des gardes et de r
+2 CONC etour des gendarmes restent à vérifier.
 1 SOUR @SJCR1@
+1 SOUR @SJCR19@
 1 SOUR @SJCR14@
 1 SOUR @SJCR2@
 1 SOUR @SICR24@
@@ -44972,7 +44975,8 @@
 2 STAT challenged
 1 FAMS @F964143@
 1 NOTE Au mariage de Paul Victor en 1928, puis à son décès en 1977, le nom de sa mère s’écrit Gissel. Les relevés donnent Kissel au mariage de François en 1888 et pour trois naissances à Donnelay. Les noms de Jean Michel Kissel et d
-2 CONC ’Adélaïde André reviennent à Leintrey et au mariage. Origine et filiation probables. Vérifier les originaux de 1862 et de 1888. Le relevé du décès ne suffit pas à en fixer la date.
+2 CONC ’Adélaïde André reviennent à Leintrey et au mariage. Origine et filiation probables. Vérifier les originaux de 1862 et de 1888. Le relevé du décès ne suffit pas à en fixer la date. Joseph Alphonse, le mari de Marie Léonie Col
+2 CONC lard, pourrait être son frère. Rechercher la signature de leur père aux deux mariages.
 1 SOUR @SCIV29P@
 1 SOUR @SCIV29G@
 1 SOUR @SGHC42@
@@ -44989,6 +44993,10 @@
 1 SOUR @SKJD10@
 1 SOUR @SKJD11@
 1 SOUR @SKJD12@
+1 SOUR @SKMC1@
+1 SOUR @SKMC2@
+1 SOUR @SKMC5@
+1 SOUR @SKMC8@
 0 @I965464@ INDI
 1 NAME Marie-Adélaïde Victoire /CROUVOISIER/
 2 GIVN Marie-Adélaïde Victoire
@@ -65674,6 +65682,17 @@
 2 GIVN Nicolas
 2 SURN BRAUNER
 1 SEX M
+1 CENS
+2 DATE 23 JUN 1870
+2 PLAC Sheldon (New York, États-Unis)
+2 SOUR @SFNY1@
+2 SOUR @SFNY2@
+2 NOTE Ménage 377, pages 46 et 47. Identifications probables. Le recensement ne précise pas les liens.
+1 CENS
+2 DATE 17 JUN 1880
+2 PLAC Sheldon (New York, États-Unis)
+2 SOUR @SFNY6@
+2 NOTE Famille 328. La colonne 8 indique la parenté avec Elizabeth. Le lien avec les Brauner de 1850 reste très probable.
 1 BIRT
 2 DATE 28 NOV 1803
 2 PLAC Riedseltz, Bas-Rhin, France
@@ -65688,7 +65707,8 @@
 1 NOTE Fils de Nicolas Brauner et de Madelaine Heintz. Un Nicolas Brauner figure sur le manifeste du Franklin à New York le 12 mai 1835. Le village d’origine manque et l’âge du petit Ferdinand pose question. Le recensement paroissial de S
 2 CONC heldon donne le 4 décembre 1803 pour Nicolaus. L’annotation sur l’émigration paraît datée du 28 mai 1835. Sa signification reste à établir. Le foyer 469 du recensement fédéral de Sheldon en 1850 réunit probablement ce coupl
 2 CONC e et six de ses enfants. Le nom ressemble à Brown et les âges des parents posent question. Le 30 juillet 1883 donné par Ott-Masson reste à vérifier. L’index de New York donne le 29 à Sheldon pour Nicholas Browner, n° 12509. Un f
-2 CONC ils porte le même prénom. Contrôler l’âge et la parenté sur l’acte. Foyer probable du 27 juillet 1860 à Sheldon, habitation 632. Nicholas, 57 ans, est cultivateur à la ligne 29.
+2 CONC ils porte le même prénom. Contrôler l’âge et la parenté sur l’acte. Foyer probable du 27 juillet 1860 à Sheldon, habitation 632. Nicholas, 57 ans, est cultivateur à la ligne 29. En 1870, un Nicholas Brauner de 67 ans, né en F
+2 CONC rance, ferme la liste du ménage Fountain. En 1880, à 77 ans, Nicholas Browner est expressément désigné comme père d’Elizabeth. L’année 1803 reste approximative à la lecture des seuls âges.
 1 SOUR @SSMR1@
 1 SOUR @SSMR2@
 1 SOUR @SFB35A@
@@ -65701,6 +65721,9 @@
 1 SOUR @SANN16@
 1 SOUR @SANN17@
 1 SOUR @SANN8@
+1 SOUR @SFNY1@
+1 SOUR @SFNY2@
+1 SOUR @SFNY6@
 0 @I968419@ INDI
 1 NAME Ferdinand /BRAUNER/
 2 GIVN Ferdinand
@@ -65825,14 +65848,28 @@
 2 GIVN Élisabeth
 2 SURN BRAUNER
 1 SEX F
+1 CENS
+2 DATE 23 JUN 1870
+2 PLAC Sheldon (New York, États-Unis)
+2 SOUR @SFNY1@
+2 SOUR @SFNY2@
+2 NOTE Ménage 377, pages 46 et 47. Identifications probables. Le recensement ne précise pas les liens.
+1 CENS
+2 DATE 17 JUN 1880
+2 PLAC Sheldon (New York, États-Unis)
+2 SOUR @SFNY6@
+2 NOTE Famille 328. La colonne 8 indique la parenté avec Elizabeth. Le lien avec les Brauner de 1850 reste très probable.
 1 BIRT
 2 DATE ABT 1838
 2 SOUR @SSHB2@
 1 FAMC @F968507@
+1 FAMS @F974605@
+1 FAMS @F974606@
 1 NOTE Elisabetha, cinquième ligne du foyer 49. Les signes de répétition semblent renvoyer à Neumann et à Williamsville comme pour Martin. Le relevé propose le 4 mars. Baptême à rechercher. Une Elizabeth de 12 ans figure au foyer 469
 2 CONC , à Sheldon en 1850. La colonne 11 indique qu’elle est allée à l’école dans l’année. Le rapprochement est probable. Ott-Masson donne John Fontaine pour époux. Une Elizabeth Fontaine meurt à Sheldon le 24 mai 1930, jour indiq
-2 CONC ué par cet arbre, n° 33922. Le nom de jeune fille manque à l’index. Vérifier la filiation sur l’acte avant d’inscrire mariage et décès. Foyer probable du 27 juillet 1860 à Sheldon, habitation 632. À la ligne 32, Elizabet
-2 CONC h a 22 ans. Domestic indique un travail domestique rémunéré.
+2 CONC ué par cet arbre, n° 33922. Le nom de jeune fille manque à l’index. Le décès de 1930 reste à confirmer par la filiation. Foyer probable du 27 juillet 1860 à Sheldon, habitation 632. À la ligne 32, Elizabeth a 22 ans. Domestic i
+2 CONC ndique un travail domestique rémunéré. La cohabitation de 1870 et le mot « Father » en 1880 rendent l’identification avec Elizabeth du ménage Fountain très probable. Le recenseur lui donne 30 puis 40 ans, deux ans de moins qu’
+2 CONC attendu. En 1880, sept enfants sont inscrits sous son nom, suivis de son père Nicholas Browner, 77 ans. La filiation de chacun des enfants du côté paternel reste à vérifier.
 1 SOUR @SSHB1@
 1 SOUR @SSHB2@
 1 SOUR @SSHB5@
@@ -65845,6 +65882,13 @@
 1 SOUR @SANN16@
 1 SOUR @SANN17@
 1 SOUR @SANN8@
+1 SOUR @SFNY1@
+1 SOUR @SFNY2@
+1 SOUR @SFNY3@
+1 SOUR @SFNY4@
+1 SOUR @SFNY5@
+1 SOUR @SFNY6@
+1 SOUR @SFNY7@
 0 @I968425@ INDI
 1 NAME Marie Françoise /BRAUNER/
 2 GIVN Marie Françoise
@@ -93286,23 +93330,45 @@
 2 GIVN Jean Michel
 2 SURN KISSEL
 1 SEX M
+1 BIRT
+2 DATE ABT 1830
+2 SOUR @SKMC1@
+2 SOUR @SKMC2@
 1 FAMS @F974588@
-1 NOTE Père probable de Marie Louise, au vu des relevés de Leintrey en 1862 et de Donnelay en 1888.
+1 NOTE Père probable de Marie Louise, au vu des relevés de Leintrey en 1862 et de Donnelay en 1888. Mariage probable à Vého en 1858. Les relevés suggèrent six enfants jusqu’en 1869. Vérifier les naissances sur les registres de Vého e
+2 CONC t de Leintrey.
 1 SOUR @SKJD1@
 1 SOUR @SKJD2@
 1 SOUR @SKJD4@
 1 SOUR @SKJD6@
+1 SOUR @SKMC1@
+1 SOUR @SKMC2@
+1 SOUR @SKMC22@
+1 SOUR @SKMC3@
+1 SOUR @SKMC4@
+1 SOUR @SKMC5@
 0 @I974830@ INDI
 1 NAME Adélaïde /ANDRÉ/
 2 GIVN Adélaïde
 2 SURN ANDRÉ
 1 SEX F
+1 BIRT
+2 DATE ABT 1830
+2 SOUR @SKMC2@
+2 SOUR @SKMC1@
 1 FAMS @F974588@
-1 NOTE Mère probable de Marie Louise, au vu des relevés de Leintrey en 1862 et de Donnelay en 1888.
+1 NOTE Mère probable de Marie Louise, au vu des relevés de Leintrey en 1862 et de Donnelay en 1888. Mariage probable à Vého en 1858. Les relevés suggèrent six enfants jusqu’en 1869. Vérifier les naissances sur les registres de Vého e
+2 CONC t de Leintrey.
 1 SOUR @SKJD1@
 1 SOUR @SKJD3@
 1 SOUR @SKJD4@
 1 SOUR @SKJD5@
+1 SOUR @SKMC1@
+1 SOUR @SKMC2@
+1 SOUR @SKMC22@
+1 SOUR @SKMC3@
+1 SOUR @SKMC4@
+1 SOUR @SKMC5@
 0 @I974831@ INDI
 1 NAME Émile /COIFFIER/
 2 GIVN Émile
@@ -94248,6 +94314,411 @@
 1 SOUR @SMLD17@
 1 SOUR @SMLD18@
 1 SOUR @SMLD20@
+0 @I974883@ INDI
+1 NAME John D. A. /FONTAINE/
+2 GIVN John D. A.
+2 SURN FONTAINE
+1 SEX M
+1 CENS
+2 DATE 23 JUN 1870
+2 PLAC Sheldon (New York, États-Unis)
+2 SOUR @SFNY1@
+2 SOUR @SFNY2@
+2 NOTE Ménage 377, pages 46 et 47. Identifications probables. Le recensement ne précise pas les liens.
+1 BIRT
+2 DATE ABT 1834
+2 PLAC France
+2 SOUR @SFNY1@
+1 OCCU Tonnelier et cultivateur
+2 DATE 1870
+2 PLAC Sheldon (New York, États-Unis)
+2 SOUR @SFNY4@
+2 SOUR @SFNY5@
+2 SOUR @SFNY1@
+1 FAMS @F974605@
+1 NOTE Conjoint très probable d’Élisabeth. Le recenseur écrit Fountain en 1870. Même commune, prénom et deux initiales dans l’annuaire sous Fontaine. Les cinquante acres peuvent être loués. Retrouver l’acte de mariage et le décès
+2 CONC .
+1 SOUR @SFNY1@
+1 SOUR @SFNY4@
+1 SOUR @SFNY5@
+1 SOUR @SFNY2@
+1 SOUR @SFNY6@
+1 SOUR @SSHB17@
+0 @I974884@ INDI
+1 NAME John /FONTAINE/
+2 GIVN John
+2 SURN FONTAINE
+1 SEX M
+1 CENS
+2 DATE 23 JUN 1870
+2 PLAC Sheldon (New York, États-Unis)
+2 SOUR @SFNY1@
+2 SOUR @SFNY2@
+2 NOTE Ménage 377, pages 46 et 47. Identifications probables. Le recensement ne précise pas les liens.
+1 CENS
+2 DATE 17 JUN 1880
+2 PLAC Sheldon (New York, États-Unis)
+2 SOUR @SFNY6@
+2 NOTE Famille 328. La colonne 8 indique la parenté avec Elizabeth. Le lien avec les Brauner de 1850 reste très probable.
+1 BIRT
+2 DATE ABT 1863
+2 PLAC État de New York
+2 SOUR @SFNY1@
+2 SOUR @SFNY6@
+1 FAMC @F974606@
+1 NOTE Sept ans en 1870. En 1880, la correction au crayon semble donner dix-sept ans. Enfant du foyer d’Elizabeth Fountain. Père à vérifier.
+1 SOUR @SFNY1@
+1 SOUR @SFNY2@
+1 SOUR @SFNY6@
+0 @I974885@ INDI
+1 NAME Jennie /FONTAINE/
+2 GIVN Jennie
+2 SURN FONTAINE
+1 SEX F
+1 CENS
+2 DATE 23 JUN 1870
+2 PLAC Sheldon (New York, États-Unis)
+2 SOUR @SFNY1@
+2 SOUR @SFNY2@
+2 NOTE Ménage 377, pages 46 et 47. Identifications probables. Le recensement ne précise pas les liens.
+1 CENS
+2 DATE 17 JUN 1880
+2 PLAC Sheldon (New York, États-Unis)
+2 SOUR @SFNY6@
+2 NOTE Famille 328. La colonne 8 indique la parenté avec Elizabeth. Le lien avec les Brauner de 1850 reste très probable.
+1 BIRT
+2 DATE ABT 1865
+2 PLAC État de New York
+2 SOUR @SFNY2@
+2 SOUR @SFNY6@
+1 FAMC @F974606@
+2 STAT challenged
+1 NOTE Lecture incertaine en tête de la page 47 de 1870. En 1880, la fille de quinze ans porte un prénom plus long. À comparer au baptême. Enfant du foyer d’Elizabeth Fountain. Père à vérifier.
+1 SOUR @SFNY1@
+1 SOUR @SFNY2@
+1 SOUR @SFNY6@
+0 @I974886@ INDI
+1 NAME Louisa /FONTAINE/
+2 GIVN Louisa
+2 SURN FONTAINE
+1 SEX F
+1 CENS
+2 DATE 23 JUN 1870
+2 PLAC Sheldon (New York, États-Unis)
+2 SOUR @SFNY1@
+2 SOUR @SFNY2@
+2 NOTE Ménage 377, pages 46 et 47. Identifications probables. Le recensement ne précise pas les liens.
+1 CENS
+2 DATE 17 JUN 1880
+2 PLAC Sheldon (New York, États-Unis)
+2 SOUR @SFNY6@
+2 NOTE Famille 328. La colonne 8 indique la parenté avec Elizabeth. Le lien avec les Brauner de 1850 reste très probable.
+1 EVEN
+2 DATE 1880
+2 PLAC Sheldon (New York, États-Unis)
+2 SOUR @SFNY6@
+2 TYPE École dans l’année du recensement
+1 BIRT
+2 DATE ABT 1867
+2 PLAC État de New York
+2 SOUR @SFNY2@
+2 SOUR @SFNY6@
+1 FAMC @F974606@
+2 STAT challenged
+1 NOTE Trois ans en 1870. La fille de treize ans sur la ligne 9 de 1880 semble inscrite sous une variante de ce prénom. La colonne 21 porte une marque de fréquentation scolaire dans l’année. Enfant du foyer d’Elizabeth Fountain. Pèr
+2 CONC e à vérifier.
+1 SOUR @SFNY1@
+1 SOUR @SFNY2@
+1 SOUR @SFNY6@
+0 @I974887@ INDI
+1 NAME Barbara /FONTAINE/
+2 GIVN Barbara
+2 SURN FONTAINE
+1 SEX F
+1 CENS
+2 DATE 23 JUN 1870
+2 PLAC Sheldon (New York, États-Unis)
+2 SOUR @SFNY1@
+2 SOUR @SFNY2@
+2 NOTE Ménage 377, pages 46 et 47. Identifications probables. Le recensement ne précise pas les liens.
+1 CENS
+2 DATE 17 JUN 1880
+2 PLAC Sheldon (New York, États-Unis)
+2 SOUR @SFNY6@
+2 NOTE Famille 328. La colonne 8 indique la parenté avec Elizabeth. Le lien avec les Brauner de 1850 reste très probable.
+1 EVEN
+2 DATE 1880
+2 PLAC Sheldon (New York, États-Unis)
+2 SOUR @SFNY6@
+2 TYPE École dans l’année du recensement
+1 BIRT
+2 DATE 1870
+2 PLAC État de New York
+2 SOUR @SFNY2@
+2 SOUR @SFNY6@
+1 FAMC @F974606@
+1 NOTE Quatre mois sur la page 47 de 1870 puis dix ans à la ligne 10 de 1880. La colonne 21 porte une marque de fréquentation scolaire dans l’année. Enfant du foyer d’Elizabeth Fountain. Père à vérifier.
+1 SOUR @SFNY1@
+1 SOUR @SFNY2@
+1 SOUR @SFNY6@
+0 @I974888@ INDI
+1 NAME Mary /FONTAINE/
+2 GIVN Mary
+2 SURN FONTAINE
+1 SEX F
+1 CENS
+2 DATE 17 JUN 1880
+2 PLAC Sheldon (New York, États-Unis)
+2 SOUR @SFNY6@
+2 NOTE Famille 328. La colonne 8 indique la parenté avec Elizabeth. Le lien avec les Brauner de 1850 reste très probable.
+1 EVEN
+2 DATE 1880
+2 PLAC Sheldon (New York, États-Unis)
+2 SOUR @SFNY6@
+2 TYPE École dans l’année du recensement
+1 BIRT
+2 DATE ABT 1872
+2 PLAC État de New York
+2 SOUR @SFNY6@
+1 FAMC @F974606@
+1 NOTE Huit ans à la ligne 11. La colonne 21 porte une marque de fréquentation scolaire dans l’année. Enfant du foyer d’Elizabeth Fountain. Père à vérifier.
+1 SOUR @SFNY6@
+0 @I974889@ INDI
+1 NAME Julie /FONTAINE/
+2 GIVN Julie
+2 SURN FONTAINE
+1 SEX F
+1 CENS
+2 DATE 17 JUN 1880
+2 PLAC Sheldon (New York, États-Unis)
+2 SOUR @SFNY6@
+2 NOTE Famille 328. La colonne 8 indique la parenté avec Elizabeth. Le lien avec les Brauner de 1850 reste très probable.
+1 EVEN
+2 DATE 1880
+2 PLAC Sheldon (New York, États-Unis)
+2 SOUR @SFNY6@
+2 TYPE École dans l’année du recensement
+1 BIRT
+2 DATE ABT 1875
+2 PLAC État de New York
+2 SOUR @SFNY6@
+1 FAMC @F974606@
+1 NOTE Cinq ans à la ligne 12. Lecture du prénom à contrôler dans le registre paroissial. La colonne 21 porte une marque de fréquentation scolaire dans l’année. Enfant du foyer d’Elizabeth Fountain. Père à vérifier.
+1 SOUR @SFNY6@
+0 @I974890@ INDI
+1 NAME Edward /FONTAINE/
+2 GIVN Edward
+2 SURN FONTAINE
+1 SEX M
+1 CENS
+2 DATE 17 JUN 1880
+2 PLAC Sheldon (New York, États-Unis)
+2 SOUR @SFNY6@
+2 NOTE Famille 328. La colonne 8 indique la parenté avec Elizabeth. Le lien avec les Brauner de 1850 reste très probable.
+1 BIRT
+2 DATE ABT 1879
+2 PLAC État de New York
+2 SOUR @SFNY6@
+1 FAMC @F974606@
+1 NOTE Un an à la ligne 13, juste au-dessus du grand-père. Enfant du foyer d’Elizabeth Fountain. Père à vérifier.
+1 SOUR @SFNY6@
+0 @I974891@ INDI
+1 NAME Jean Joseph Édouard /KISSEL/
+2 GIVN Jean Joseph Édouard
+2 SURN KISSEL
+1 SEX M
+1 BIRT
+2 DATE 1858
+2 SOUR @SKMC3@
+2 SOUR @SKMC6@
+1 FAMC @F974588@
+2 STAT challenged
+1 NOTE Rechercher la naissance à Vého puis à Leintrey. Ne pas le confondre avec Joseph Édouard de 1859 dont le mariage avec Reeb ressort avec une mère Adrian.
+1 SOUR @SKMC3@
+1 SOUR @SKMC6@
+1 SOUR @SKMC7@
+1 SOUR @SKMC1@
+0 @I974892@ INDI
+1 NAME Marie Joséphine /KISSEL/
+2 GIVN Marie Joséphine
+2 SURN KISSEL
+1 SEX F
+1 BIRT
+2 DATE 1860
+2 SOUR @SKMC3@
+1 FAMC @F974588@
+2 STAT challenged
+1 NOTE Naissance signalée en 1860, filiation à vérifier à Leintrey. Plusieurs entrées de relevé peuvent correspondre au même événement.
+1 SOUR @SKMC3@
+1 SOUR @SKMC1@
+0 @I974893@ INDI
+1 NAME Auguste /KISSEL/
+2 GIVN Auguste
+2 SURN KISSEL
+1 SEX M
+1 BIRT
+2 DATE 1864
+2 SOUR @SKMC4@
+1 FAMC @F974588@
+2 STAT challenged
+1 NOTE Un seul garçon retenu pour les mentions de 1864. Chercher son acte à Leintrey.
+1 SOUR @SKMC4@
+1 SOUR @SKMC1@
+0 @I974894@ INDI
+1 NAME Joseph Alphonse /KISSEL/
+2 GIVN Joseph Alphonse
+2 SURN KISSEL
+1 SEX M
+1 BIRT
+2 DATE 1867
+2 PLAC Leintrey, Meurthe-et-Moselle, France
+2 SOUR @SKMC5@
+2 SOUR @SKMC8@
+2 SOUR @SKMC20@
+1 DEAT
+2 DATE 1927
+2 PLAC Moncourt (Moselle)
+2 SOUR @SKMC10@
+2 SOUR @SKMC11@
+2 SOUR @SKMC20@
+1 FAMC @F974588@
+2 STAT challenged
+1 FAMS @F974607@
+1 NOTE Même année de naissance et mêmes parents recherchés à la naissance, au mariage et au décès. Prénom abrégé en Joseph. L’arbre propose les 8 mars 1867 et 23 avril 1927. Vérifier les jours sur actes.
+1 SOUR @SKMC5@
+1 SOUR @SKMC8@
+1 SOUR @SKMC9@
+1 SOUR @SKMC10@
+1 SOUR @SKMC11@
+1 SOUR @SKMC12@
+1 SOUR @SKMC20@
+0 @I974895@ INDI
+1 NAME Prosper /KISSEL/
+2 GIVN Prosper
+2 SURN KISSEL
+1 SEX M
+1 BIRT
+2 DATE 1869
+2 SOUR @SKMC5@
+1 FAMC @F974588@
+2 STAT challenged
+1 NOTE Dernier enfant trouvé dans les relevés de cette série. Vérifier l’acte à Leintrey.
+1 SOUR @SKMC5@
+1 SOUR @SKMC1@
+0 @I974896@ INDI
+1 NAME Marie Léonie /COLLARD/
+2 GIVN Marie Léonie
+2 SURN COLLARD
+1 SEX F
+1 BIRT
+2 DATE 1869
+2 SOUR @SKMC9@
+2 SOUR @SKMC20@
+1 FAMS @F974607@
+1 NOTE Deux l au mariage, un seul dans les relevés de Moncourt. L’année de naissance et le lieu des noces restent à confirmer. Vérifier la signature sur le mariage de 1900.
+1 SOUR @SKMC8@
+1 SOUR @SKMC9@
+1 SOUR @SKMC11@
+1 SOUR @SKMC12@
+1 SOUR @SKMC13@
+1 SOUR @SKMC14@
+1 SOUR @SKMC15@
+1 SOUR @SKMC18@
+1 SOUR @SKMC20@
+0 @I974897@ INDI
+1 NAME Édouard Joseph /KISSEL/
+2 GIVN Édouard Joseph
+2 SURN KISSEL
+1 SEX M
+1 BIRT
+2 DATE 1903
+2 PLAC Moncourt (Moselle)
+2 SOUR @SKMC14@
+2 SOUR @SKMC12@
+1 FAMC @F974607@
+2 STAT challenged
+1 FAMS @F974608@
+1 NOTE Colard à la naissance présumée, Collard au mariage avec Henry. Vérifier les prénoms et les lieux sur actes.
+1 SOUR @SKMC12@
+1 SOUR @SKMC14@
+1 SOUR @SKMC15@
+1 SOUR @SKMC16@
+0 @I974898@ INDI
+1 NAME Joséphine Emma /KISSEL/
+2 GIVN Joséphine Emma
+2 SURN KISSEL
+1 SEX F
+1 BIRT
+2 DATE 5 DEC 1904
+2 PLAC Moncourt (Moselle)
+2 SOUR @SPFD10@
+2 SOUR @SKMC13@
+1 DEAT
+2 DATE 25 MAY 1991
+2 PLAC Vic-sur-Seille (Moselle)
+2 SOUR @SPFD10@
+1 FAMC @F974607@
+2 STAT challenged
+1 NOTE Décès n° 15, ligne 258 727 du fichier de 1991. Les lieux et dates sont établis par le fichier, les parents viennent du relevé et de l’arbre.
+1 SOUR @SPFD10@
+1 SOUR @SKMC12@
+1 SOUR @SKMC13@
+1 SOUR @SKMC20@
+0 @I974899@ INDI
+1 NAME Marie Sophie Henriette /KISSEL/
+2 GIVN Marie Sophie Henriette
+2 SURN KISSEL
+1 SEX F
+1 BIRT
+2 DATE 1906
+2 SOUR @SKMC17@
+2 SOUR @SKMC12@
+1 FAMC @F974607@
+2 STAT challenged
+1 NOTE Naissance signalée en 1906. La date de son décès reste masquée dans le relevé. Rechercher à Moncourt le jour de la naissance et les parents avant de conclure à des jumeaux.
+1 SOUR @SKMC12@
+1 SOUR @SKMC17@
+1 SOUR @SKMC18@
+1 SOUR @SKMC19@
+0 @I974900@ INDI
+1 NAME Émile Auguste /KISSEL/
+2 GIVN Émile Auguste
+2 SURN KISSEL
+1 SEX M
+1 BIRT
+2 DATE 5 MAY 1906
+2 PLAC Moncourt (Moselle)
+2 SOUR @SROS57@
+1 DEAT
+2 DATE 16 AUG 1993
+2 PLAC Dieuze
+2 SOUR @SROS57@
+1 FAMC @F974607@
+2 STAT challenged
+1 NOTE Décès n° 65, ligne 379 403 du fichier de 1993. Père et mère à contrôler sur la naissance du 5 mai. Aucune gémellité établie.
+1 SOUR @SROS57@
+1 SOUR @SKMC12@
+1 SOUR @SKMC17@
+1 SOUR @SKMC18@
+1 SOUR @SKMC19@
+0 @I974901@ INDI
+1 NAME Marie Léonie Odile /HENRY/
+2 GIVN Marie Léonie Odile
+2 SURN HENRY
+1 SEX F
+1 BIRT
+2 DATE 4 OCT 1909
+2 PLAC Lagarde (Moselle)
+2 SOUR @SKMC21@
+1 DEAT
+2 DATE 5 APR 1981
+2 PLAC Vandœuvre-lès-Nancy
+2 SOUR @SKMC21@
+1 FAMS @F974608@
+1 NOTE Le fichier national donne les trois prénoms, les dates et le décès n° 428. L’épouse d’Édouard Joseph Kissel a les mêmes prénoms et la même année de naissance. L’identité reste à confirmer sur le mariage.
+1 SOUR @SKMC21@
+1 SOUR @SKMC16@
+1 SOUR @SKMC15@
 0 @I940026@ INDI
 1 NAME Thomas /ANDRES/
 2 GIVN Thomas
@@ -106961,12 +107432,33 @@
 1 HUSB @I974829@
 1 WIFE @I974830@
 1 CHIL @I965463@
+1 CHIL @I974891@
+1 CHIL @I974892@
+1 CHIL @I974893@
+1 CHIL @I974894@
+1 CHIL @I974895@
+1 MARR
+2 DATE 1858
+2 PLAC Vého, Meurthe-et-Moselle, France
+2 SOUR @SKJD1@
+2 SOUR @SKJD2@
+2 SOUR @SKJD3@
+2 SOUR @SKJD4@
+2 SOUR @SKJD5@
+2 SOUR @SKJD6@
+2 SOUR @SKMC1@
+2 SOUR @SKMC2@
+2 SOUR @SKMC22@
+2 NOTE Mariage à confirmer. Millésime du relevé, lieu à vérifier sur acte.
 1 SOUR @SKJD1@
 1 SOUR @SKJD2@
 1 SOUR @SKJD3@
 1 SOUR @SKJD4@
 1 SOUR @SKJD5@
 1 SOUR @SKJD6@
+1 SOUR @SKMC1@
+1 SOUR @SKMC2@
+1 SOUR @SKMC22@
 0 @F974589@ FAM
 1 HUSB @I974831@
 1 WIFE @I965465@
@@ -107162,6 +107654,58 @@
 1 SOUR @SMLD17@
 1 SOUR @SMLD18@
 1 SOUR @SMLD20@
+0 @F974605@ FAM
+1 HUSB @I974883@
+1 WIFE @I968424@
+1 MARR Y
+2 SOUR @SSHB17@
+2 SOUR @SFNY1@
+2 SOUR @SFNY6@
+2 NOTE Mariage à confirmer. Rapprochement très probable du foyer Fountain avec le couple Fontaine et Brauner.
+1 SOUR @SFNY1@
+1 SOUR @SFNY2@
+1 SOUR @SFNY4@
+1 SOUR @SFNY6@
+1 SOUR @SSHB17@
+0 @F974606@ FAM
+1 WIFE @I968424@
+1 NOTE Les sept enfants sont reliés à leur mère selon le recensement de 1880. Aucun père déduit de la seule présence de John dix ans plus tôt.
+1 CHIL @I974884@
+1 CHIL @I974885@
+1 CHIL @I974886@
+1 CHIL @I974887@
+1 CHIL @I974888@
+1 CHIL @I974889@
+1 CHIL @I974890@
+1 SOUR @SFNY6@
+1 SOUR @SFNY1@
+1 SOUR @SFNY2@
+0 @F974607@ FAM
+1 HUSB @I974894@
+1 WIFE @I974896@
+1 CHIL @I974897@
+1 CHIL @I974898@
+1 CHIL @I974899@
+1 CHIL @I974900@
+1 MARR
+2 DATE 1900
+2 PLAC Laneuveville-aux-Bois, Meurthe-et-Moselle, France
+2 SOUR @SKMC8@
+2 SOUR @SKMC9@
+2 SOUR @SKMC20@
+2 NOTE Mariage à confirmer. Millésime du relevé, lieu à vérifier sur acte.
+1 SOUR @SKMC8@
+1 SOUR @SKMC9@
+1 SOUR @SKMC20@
+0 @F974608@ FAM
+1 HUSB @I974897@
+1 WIFE @I974901@
+1 MARR Y
+2 SOUR @SKMC15@
+2 SOUR @SKMC16@
+2 NOTE Mariage à confirmer. Les recherches réciproques renvoient au même relevé. Vérifier la date de naissance de l’épouse.
+1 SOUR @SKMC15@
+1 SOUR @SKMC16@
 0 @F940036@ FAM
 1 HUSB @I940036@
 1 WIFE @I197@
@@ -122620,7 +123164,7 @@
 1 TITL Fichier des décès • Siewiller, Anne Alphonsine Pfeiffer, n° 6 de 2022
 1 NOTE https://www.acte-deces.fr/acte-de-deces-siewiller
 0 @SPFD10@ SOUR
-1 TITL Insee • Fichier des personnes décédées en 1991, Léon Pfeiffer, décès n° 308, code 50129 (fichier texte annuel)
+1 TITL Insee • Fichier des personnes décédées en 1991, Léon Pfeiffer, décès n° 308, code 50129 (fichier texte annuel) • Joséphine Emma Kissel, ligne 258 727, Vic-sur-Seille n° 15
 1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-185459/deces-1991.txt
 0 @SPFD11@ SOUR
 1 TITL Insee • Fichier des personnes décédées en 1971, Marthe Pfeiffer, décès n° 1 à Saverne (fichier texte annuel)
@@ -130031,7 +130575,7 @@
 1 TITL Insee • Décès de 1988, François Paul Mangenot à Melun, n° 320
 1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-184849/deces-1988.txt
 0 @SROS57@ SOUR
-1 TITL Insee • Décès de 1993, Raymond Effling à Épinal, n° 574 • Barbe Madeleine Paula Merker, ligne 379 787, Sarreguemines n° 306
+1 TITL Insee • Décès de 1993, Raymond Effling à Épinal, n° 574 • Barbe Madeleine Paula Merker, ligne 379 787, Sarreguemines n° 306 • Émile Auguste Kissel, ligne 379 403, Dieuze n° 65
 1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-185630/deces-1993.txt
 0 @SROS58@ SOUR
 1 TITL Insee • Décès de 1973, Pauline Julienne Donnen à Villerupt, n° 70
@@ -141316,7 +141860,7 @@
 1 TITL Revere Journal • 8 décembre 2010, avis de décès de Robert J. Patenaude Sr., Delphine Bruhmuller citée parmi ses sœurs
 1 NOTE https://reverejournal.com/2010/12/08/obituaries-12-08-2010/
 0 @SJCR1@ SOUR
-1 TITL Journal officiel de la République française • 8 juillet 1934, p. 6895, col. 3 · 4ᵉ légion de garde républicaine mobile, Joseph Jean-Baptiste Crouvoisier · RetroNews, BnF
+1 TITL Journal officiel de la République française • 8 juillet 1934, p. 6895, col. 2 et 3 · 1ʳᵉ à 5ᵉ légions. 4ᵉ légion de garde républicaine mobile, Joseph Jean-Baptiste Crouvoisier · RetroNews, BnF
 1 NOTE https://www.retronews.fr/journal/journal-officiel-de-la-republique-francaise/08-juillet-1934/47/fb8fa913-9f7a-4f26-a5a3-06d6dacd6547
 0 @SJCR2@ SOUR
 1 TITL Journal officiel de la République française • 8 juillet 1934, p. 6850 · Ministère de la Guerre, sommaire des décrets · RetroNews, BnF
@@ -144271,4 +144815,101 @@
 0 @SBQE3@ SOUR
 1 TITL Nos Origines • Fiche 2058175, Edwin Kenneth et Coaticook, même contribution que la fiche Boucher, parents du mari absents
 1 NOTE https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Bruhmuller_Edwin&pid=2058175
+0 @SFNY1@ SOUR
+1 TITL NARA • Sheldon, 23 juin 1870, M593, bobine 1119, vue 650, p. 46, lignes 38 à 40. Habitation 375, famille 377, John D. A. Fountain, Elizabeth et John
+1 NOTE https://archive.org/download/populationschedu1119unit/page/n650.jpg
+0 @SFNY2@ SOUR
+1 TITL NARA • Sheldon, 23 juin 1870, M593, bobine 1119, vue 651, p. 47, lignes 1 à 4. Suite du foyer, Nicholas Brauner à la quatrième ligne
+1 NOTE https://archive.org/download/populationschedu1119unit/page/n651.jpg
+0 @SFNY3@ SOUR
+1 TITL U.S. Census Bureau • 1870, Instructions to Assistant Marshals, vue 12. Tenue de la maison et travail domestique salarié
+1 NOTE https://www2.census.gov/programs-surveys/decennial/technical-documentation/questionnaires/1870/1870-instructions.pdf#page=12
+0 @SFNY4@ SOUR
+1 TITL Hamilton Child • Gazetteer and Business Directory of Wyoming County, 1870–71, p. 211. Sheldon, John D. A. Fontaine, dernière entrée à gauche
+1 NOTE https://archive.org/download/gazetteerbusines00chil_18/page/211_w1250.jpg
+0 @SFNY5@ SOUR
+1 TITL Hamilton Child • Annuaire du comté de Wyoming, 1870–71, p. 125. Clé de lecture des superficies agricoles
+1 NOTE https://archive.org/download/gazetteerbusines00chil_18/page/125_w1250.jpg
+0 @SFNY6@ SOUR
+1 TITL NARA • Sheldon, 17 juin 1880, T9, bobine 948, district 210, p. 32, lignes 6 à 14. Famille 328, parenté en colonne 8 et école en colonne 21
+1 NOTE https://archive.org/download/10thcensus0948unit/page/n556.jpg
+0 @SFNY7@ SOUR
+1 TITL NARA • Sheldon, T9, bobine 948, district 210, p. 31. Le couple des deux dernières lignes appartient à une autre maison
+1 NOTE https://archive.org/download/10thcensus0948unit/page/n555.jpg
+0 @SJCR19@ SOUR
+1 TITL Journal officiel • 8 juillet 1934, p. 6896, col. 1. Suite de la 5ᵉ légion de garde républicaine mobile, 6ᵉ à 8ᵉ légion, jusqu’à Fourot inclus • RetroNews, BnF
+1 NOTE https://www.retronews.fr/journal/journal-officiel-de-la-republique-francaise/08-juillet-1934/48/fb8fa913-9f7a-4f26-a5a3-06d6dacd6547
+0 @SJCR20@ SOUR
+1 TITL Assemblée nationale • Débats, 13 novembre 1970, 3ᵉ séance, p. 5531, col. 2. Question n° 14299 du 7 octobre 1970, majorations de campagne des Alsaciens et Lorrains. Contexte des pensions
+1 NOTE https://archives.assemblee-nationale.fr/4/cri/1970-1971-ordinaire1/056.pdf#page=31
+0 @SLIH16@ SOUR
+1 TITL Lycée Arthur Varoquaux • Eugène Guerre, soldat allemand puis maire de Lezey. Portrait du 20 décembre 2016, d’après son livret de prisonnier. 138ᵉ régiment, 6ᵉ compagnie, matricule 260
+1 NOTE https://varoquaux-1916-2016.blogspot.com/2016/12/portraits-de-soldats-de-la-grande_20.html
+0 @SKMC1@ SOUR
+1 TITL Filae • Jean Michel Kissel, mariage recherché à Vého en 1858 avec Adélaïde André. Index filtré, original à vérifier
+1 NOTE https://www.filae.com/search?ln=Kissel&fn=Jean+Michel&pln=Andre&pfn=Adelaide&sy=1858&ey=1858&yf=5&lon=6.71083&lat=48.59667&gid=6436901&fc=ADM4&di=2994111&ri=11071622&pn=V%C3%A9ho%2C+Meurthe-et-Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SKMC2@ SOUR
+1 TITL Filae • Adélaïde André, épouse de Jean Michel Kissel, même mariage de 1858. Index filtré, original à vérifier
+1 NOTE https://www.filae.com/search?ln=Andre&fn=Adelaide&pln=Kissel&pfn=Jean+Michel&sy=1858&ey=1858&yf=5&lon=6.71083&lat=48.59667&gid=6436901&fc=ADM4&di=2994111&ri=11071622&pn=V%C3%A9ho%2C+Meurthe-et-Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SKMC3@ SOUR
+1 TITL Filae • Jean Joseph Édouard en 1858 et Marie Joséphine en 1860, secteur de Leintrey, parents Kissel et André. Index filtré, original à vérifier
+1 NOTE https://www.filae.com/search?ln=Kissel&ffn=Jean+Michel&mln=Andre&mfn=Adelaide&sy=1858&ey=1861&yf=5&lon=6.73778&lat=48.62361&gid=3003760&fc=PPL&di=2994111&ri=11071622&pn=Leintrey%2C+Meurthe-et-Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SKMC4@ SOUR
+1 TITL Filae • Auguste Kissel en 1864, secteur de Leintrey, filtres Jean Michel et Adélaïde André. Index filtré, original à vérifier
+1 NOTE https://www.filae.com/search?ln=Kissel&ffn=Jean+Michel&mln=Andre&mfn=Adelaide&sy=1863&ey=1866&yf=5&lon=6.73778&lat=48.62361&gid=3003760&fc=PPL&di=2994111&ri=11071622&pn=Leintrey%2C+Meurthe-et-Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SKMC5@ SOUR
+1 TITL Filae • Joseph Alphonse en 1867, Prosper en 1869, secteur de Leintrey, mêmes parents recherchés. Index filtré, original à vérifier
+1 NOTE https://www.filae.com/search?ln=Kissel&ffn=Jean+Michel&mln=Andre&mfn=Adelaide&sy=1867&ey=1870&yf=5&lon=6.73778&lat=48.62361&gid=3003760&fc=PPL&di=2994111&ri=11071622&pn=Leintrey%2C+Meurthe-et-Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SKMC6@ SOUR
+1 TITL Filae • Jean Joseph Édouard, naissance en 1858, recherche autour de Vého avec le couple Kissel et André. Index filtré, original à vérifier
+1 NOTE https://www.filae.com/search?ln=Kissel&ffn=Jean+Michel&mln=Andre&mfn=Adelaide&sy=1858&ey=1858&yf=5&lon=6.71083&lat=48.59667&gid=6436901&fc=ADM4&di=2994111&ri=11071622&pn=V%C3%A9ho%2C+Meurthe-et-Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SKMC7@ SOUR
+1 TITL Filae • Contre-épreuve, Joseph Édouard Kissel de 1859, mariage avec Reeb et mère Adrian. Index filtré, original à vérifier
+1 NOTE https://www.filae.com/search?ln=Kissel&fn=Joseph+Edouard&ffn=Joseph&mln=Adrian&pln=Reeb
+0 @SKMC8@ SOUR
+1 TITL Filae • Joseph Alphonse Kissel de 1867, mariage recherché avec Marie Léonie Collard et les parents Kissel et André. Index filtré, original à vérifier
+1 NOTE https://www.filae.com/search?ln=Kissel&ffn=Jean+Michel&mln=Andre&mfn=Adelaide&fn=Joseph&pln=Collard&pfn=Marie+Leonie&sy=1900&ey=1900&yf=5
+0 @SKMC9@ SOUR
+1 TITL Filae • Marie Léonie Collard et Joseph Kissel, relevé du mariage de 1900. Index filtré, original à vérifier
+1 NOTE https://www.filae.com/search?ln=Collard&fn=Marie+Leonie&pln=Kissel&pfn=Joseph&sy=1900&ey=1904&yf=5
+0 @SKMC10@ SOUR
+1 TITL Filae • Joseph Kissel né en 1867, décès en 1927 recherché à Moncourt avec ses parents. Index filtré, original à vérifier
+1 NOTE https://www.filae.com/search?ln=Kissel&ffn=Jean+Michel&mln=Andre&mfn=Adelaide&fn=Joseph&sy=1927&ey=1927&yf=5&lon=6.6369&lat=48.71796&gid=2993376&fc=PPL&di=2991627&ri=11071622&pn=Moncourt%2C+Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SKMC11@ SOUR
+1 TITL Filae • Joseph Kissel, même décès sous le filtre Marie Colard et parents Jean Michel Kissel et Adélaïde André. Index filtré, original à vérifier
+1 NOTE https://www.filae.com/search?ln=Kissel&ffn=Jean+Michel&mln=Andre&mfn=Adelaide&fn=Joseph&pln=Colard&pfn=Marie&sy=1927&ey=1927&yf=5&lon=6.6369&lat=48.71796&gid=2993376&fc=PPL&di=2991627&ri=11071622&pn=Moncourt%2C+Moselle%2C+Grand+Est%2C+F
+2 CONC rance&pf=1
+0 @SKMC12@ SOUR
+1 TITL Filae • Moncourt, six mentions sous quatre prénoms ou groupes de prénoms de 1903 à 1906, parents Joseph Kissel et Marie Colard. Index filtré, original à vérifier
+1 NOTE https://www.filae.com/search?ln=Kissel&ffn=Joseph&mln=Colard&mfn=Marie&sy=1900&ey=1927&yf=5&lon=6.6369&lat=48.71796&gid=2993376&fc=PPL&di=2991627&ri=11071622&pn=Moncourt%2C+Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SKMC13@ SOUR
+1 TITL Filae • Joséphine Emma, 1904, parents recherchés sous Joseph Kissel et Marie Colard à Moncourt. Index filtré, original à vérifier
+1 NOTE https://www.filae.com/search?ln=Kissel&fn=Josephine+Emma&ffn=Joseph&mln=Colard&mfn=Marie&sy=1904&ey=1904&yf=5&lon=6.6369&lat=48.71796&gid=2993376&fc=PPL&di=2991627&ri=11071622&pn=Moncourt%2C+Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SKMC14@ SOUR
+1 TITL Filae • Édouard Joseph, naissance de 1903 avec une mère recherchée sous Colard à Moncourt. Index filtré, original à vérifier
+1 NOTE https://www.filae.com/search?ln=Kissel&fn=Edouard&ffn=Joseph&mln=Colard&sy=1903&ey=1903&yf=5&lon=6.6369&lat=48.71796&gid=2993376&fc=PPL&di=2991627&ri=11071622&pn=Moncourt%2C+Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SKMC15@ SOUR
+1 TITL Filae • Édouard Joseph, mariage avec Henry, filtre Joseph Kissel et Marie Collard. Index filtré, original à vérifier
+1 NOTE https://www.filae.com/search?ln=Kissel&fn=Edouard+Joseph&pln=Henry&ffn=Joseph&mln=Collard&lon=6.6369&lat=48.71796&gid=2993376&fc=PPL&di=2991627&ri=11071622&pn=Moncourt%2C+Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SKMC16@ SOUR
+1 TITL Filae • Marie Léonie Odile Henry née en 1909, mariage avec Édouard Joseph Kissel. Index filtré, original à vérifier
+1 NOTE https://www.filae.com/search?ln=Henry&pln=Kissel&pfn=Edouard+Joseph&lon=6.6369&lat=48.71796&gid=2993376&fc=PPL&di=2991627&ri=11071622&pn=Moncourt%2C+Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SKMC17@ SOUR
+1 TITL Filae • Moncourt, Marie Sophie Henriette et Émile Auguste, 1906, recherches avec les mêmes parents. Index filtré, original à vérifier
+1 NOTE https://www.filae.com/search?ln=Kissel&ffn=Joseph&mln=Colard&mfn=Marie&sy=1906&ey=1906&yf=5&lon=6.6369&lat=48.71796&gid=2993376&fc=PPL&di=2991627&ri=11071622&pn=Moncourt%2C+Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SKMC18@ SOUR
+1 TITL Filae • Moncourt, 1906, deux mentions de mère à des naissances sous Marie Colard avec Joseph Kissel. Index filtré, original à vérifier
+1 NOTE https://www.filae.com/search?ln=Colard&fn=Marie&pln=Kissel&pfn=Joseph&sy=1906&ey=1906&yf=5&lon=6.6369&lat=48.71796&gid=2993376&fc=PPL&di=2991627&ri=11071622&pn=Moncourt%2C+Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SKMC19@ SOUR
+1 TITL Filae • Moncourt, 1906, deux mentions de père à des naissances sous Joseph Kissel avec Marie Colard. Index filtré, original à vérifier
+1 NOTE https://www.filae.com/search?ln=Kissel&fn=Joseph&pln=Colard&pfn=Marie&sy=1906&ey=1906&yf=5&lon=6.6369&lat=48.71796&gid=2993376&fc=PPL&di=2991627&ri=11071622&pn=Moncourt%2C+Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SKMC20@ SOUR
+1 TITL Jean Louis Strauss • Joseph Kissel, Leintrey, Laneuveville-aux-Bois et Moncourt. Arbre donnant Marie Léonie Collard et Joséphine Emma, sans filiation ascendante du mari
+1 NOTE https://gw.geneanet.org/straussjeanloui?lang=en&n=kissel&oc=1&p=joseph
+0 @SKMC21@ SOUR
+1 TITL Insee • Décès de 1981, ligne 235 817, Marie Léonie Odile Henry, Vandœuvre-lès-Nancy n° 428
+1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-184352/deces-1981.txt
+0 @SKMC22@ SOUR
+1 TITL Geneanet • Mariages de Meurthe-et-Moselle, index du couple Jean Michel Kissel et Adélaïde André à Vého en 1858
+1 NOTE https://www.geneanet.org/fonds/individus/?go=1&nom=KISSEL&prenom=Michel&size=50
 0 TRLR

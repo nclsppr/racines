@@ -130,3 +130,9 @@ images.pragherPlace="assets/sarrelouis-pragher-1958.jpg";
 images.geislautern1810="assets/geislautern-1810.jpg";
 images.vintNoms="assets/vint-names-1950.jpg";
 images.vintMetier="assets/vint-jobs-1950.jpg";
+
+images.fontaine46="assets/sheldon-1870-p46.jpg";
+
+images.fontaine47="assets/sheldon-1870-p47.jpg";
+
+images.fontaine80="assets/sheldon-1880-p32.jpg";

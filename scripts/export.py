@@ -848,8 +848,8 @@ for n in sorted(ppl):
         raw('1 EVEN')
         raw('2 TYPE Médaille militaire')
         raw('2 DATE 29 JUN 1934')
-        text_line(2,'NOTE','Date du décret. Garde, 4ᵉ légion de garde républicaine mobile, 18 ans de services. Publication le 8 juillet 1934.')
-        cite(['JCR14','JCR1','JCR2'],2)
+        text_line(2,'NOTE','Date du décret. Garde, 4ᵉ légion de garde républicaine mobile, 18 ans de services. Publication le 8 juillet 1934. Nombre de campagnes non indiqué.')
+        cite(['JCR14','JCR1','JCR19','JCR2'],2)
         occupation('Gendarme',['DIE41'],'16 JUL 1941','Dieuze')
         text_line(2,'NOTE','L’acte est rédigé en allemand à Duss, nom de Dieuze. Le père y figure sous les prénoms Josef Johann Baptist.')
         occupation('Garde',['CRE46'],'4 SEP 1946')
@@ -1488,6 +1488,31 @@ relative_birth_refs[960020]=['LF6','GA2','ANNL1']
 relative_birth_refs[974873]=['ANNL1']
 for i in (974874,974875):relative_death_refs[i]=['ANNL1']
 for i in range(974876,974882):relative_birth_refs[i]=['ANNL6']
+relative_birth_refs[974883]=['FNY1']
+relative_birth_refs[974884]=['FNY1', 'FNY6']
+relative_birth_refs[974885]=['FNY2', 'FNY6']
+relative_birth_refs[974886]=['FNY2', 'FNY6']
+relative_birth_refs[974887]=['FNY2', 'FNY6']
+relative_birth_refs[974888]=['FNY6']
+relative_birth_refs[974889]=['FNY6']
+relative_birth_refs[974890]=['FNY6']
+relative_birth_refs[974829]=['KMC1', 'KMC2']
+relative_birth_refs[974830]=['KMC2', 'KMC1']
+relative_birth_refs[974891]=['KMC3', 'KMC6']
+relative_birth_refs[974892]=['KMC3']
+relative_birth_refs[974893]=['KMC4']
+relative_birth_refs[974894]=['KMC5', 'KMC8', 'KMC20']
+relative_birth_refs[974895]=['KMC5']
+relative_birth_refs[974896]=['KMC9', 'KMC20']
+relative_birth_refs[974897]=['KMC14', 'KMC12']
+relative_birth_refs[974898]=['PFD10', 'KMC13']
+relative_birth_refs[974899]=['KMC17', 'KMC12']
+relative_birth_refs[974900]=['ROS57']
+relative_birth_refs[974901]=['KMC21']
+relative_death_refs[974894]=['KMC10', 'KMC11', 'KMC20']
+relative_death_refs[974898]=['PFD10']
+relative_death_refs[974900]=['ROS57']
+relative_death_refs[974901]=['KMC21']
 relative_birth_refs[974882]=['VNT10','MLD21']
 relative_death_refs[974882]=['MLD21','VNT10']
 relative_birth_refs[974828]=['SHB18']
@@ -1519,6 +1544,15 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
         text_line(2,'TYPE','Passage à la frontière')
     if i in (974740,974741,974591):event('RESI','21 MAY 1918','Kreuznach (Allemagne)',['AVS31'])
     if i in (902137,902107,902113):event('RESI','14 FEB 1885','6 rue des Amandiers, Paris 20ᵉ',['PMT8'])
+    if i in (968418,968424,974883) or 974884<=i<=974887:
+        event('CENS','23 JUN 1870','Sheldon (New York, États-Unis)',['FNY1','FNY2'])
+        text_line(2,'NOTE','Ménage 377, pages 46 et 47. Identifications probables. Le recensement ne précise pas les liens.')
+    if i in (968418,968424) or 974884<=i<=974890:
+        event('CENS','17 JUN 1880','Sheldon (New York, États-Unis)',['FNY6'])
+        text_line(2,'NOTE','Famille 328. La colonne 8 indique la parenté avec Elizabeth. Le lien avec les Brauner de 1850 reste très probable.')
+    if 974886<=i<=974889:
+        event('EVEN','1880','Sheldon (New York, États-Unis)',['FNY6'])
+        text_line(2,'TYPE','École dans l’année du recensement')
     if i in (974269,974882):event('RESI','APR 1950','Malden, Massachusetts, États-Unis',['VNT1','VNT2'])
     if i in (960020,974873):event('RESI','21 SEP 1874','Sarreguemines (Moselle)',['ANNL1'])
     if i in (960019,970001):event('RESI','23 DEC 1873','Sarreguemines (Moselle)',['BEX13'])
@@ -1900,6 +1934,7 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
         occupation(job,['PMT28'],'1931','Void (Meuse)')
         occupation('Propriétaire cultivateur',['PMTV6'],'1936','Void (Meuse)')
     elif i==974269:occupation(job,['MLD1','MLD89','MLD90','MLD91'],'JAN 1920','Malden, Massachusetts, États-Unis')
+    elif i==974883:occupation(job,['FNY4','FNY5','FNY1'],'1870','Sheldon (New York, États-Unis)')
     elif i==974882:
         occupation(job,['VNT1','VNT3','MLD21'],'APR 1950','Massachusetts, États-Unis')
         event('EVEN','22 SEP 1961','',['VNT9'])
@@ -2533,6 +2568,10 @@ for f,dad,mum,when,where,ref in parentes.unions:
     if f in (974378,974392,974393,974395):
         event('MARR',refs=ref.split())
         text_line(2,'NOTE','Date et lieu du mariage à retrouver.')
+    if f==974605:
+        event('MARR',refs=['SHB17','FNY1','FNY6'])
+        text_line(2,'NOTE','Mariage à confirmer. Rapprochement très probable du foyer Fountain avec le couple Fontaine et Brauner.')
+    if f==974606:text_line(1,'NOTE','Les sept enfants sont reliés à leur mère selon le recensement de 1880. Aucun père déduit de la seule présence de John dix ans plus tôt.')
     if f==974394:text_line(1,'NOTE','Père probable de Delphine, à vérifier dans son acte de naissance.')
     if f==974389:text_line(1,'NOTE','Rapprochement probable avec le couple de 1832, vérifier les prénoms de la mère.')
     if f==974369:text_line(1,'NOTE','Enfants attribués au premier mariage de Jean Jules, mère à rechercher.')
@@ -2567,6 +2606,10 @@ for f,dad,mum,when,where,ref in parentes.unions:
         cite(['RSRT374'],2)
     extra_children(f)
     if when or f in (972003,972008,972011,960081,960082,960083,964025,964043,964048,964049,964050,964063,964074,964077,964079,964152,964154,964155,964156,964157,964158,964168,964196,964197,964198,964228,964230,964234,964235,969303,969420):event('MARR',when,where,ref.split())
+    if f in (974588,974607):text_line(2,'NOTE','Mariage à confirmer. Millésime du relevé, lieu à vérifier sur acte.')
+    if f==974608:
+        event('MARR',refs=['KMC15','KMC16'])
+        text_line(2,'NOTE','Mariage à confirmer. Les recherches réciproques renvoient au même relevé. Vérifier la date de naissance de l’épouse.')
     if 974359<=f<=974365:text_line(2,'NOTE','Union proposée sur relevé. Vérifier les conjoints et les filiations dans le registre.')
     if 974330<=f<=974332:text_line(2,'NOTE','Mariage à confirmer dans le registre. Date d’après un arbre publié.')
     if f==974370:text_line(2,'NOTE','Mention marginale du 1er septembre 1921 sur la naissance de Maria Margaretha Pieper. Lire Mothern après correction du lieu.')
@@ -3262,6 +3305,12 @@ for a,b,first,second,ref in parentes.relations:
         assert row[row.index(f'1 ASSO @I{dest}@')+1]=='2 RELA '+role
 assert not any(item.startswith(('1 WIFE','1 MARR')) for item in records['@F960013@'])
 assert {'1 OCCU Secrétaire','2 DATE 22 SEP 1961','2 TYPE Médaille Henry Price','2 DATE MAY 1972'}<=set(records['@I974882@'])
+assert {'2 DATE 23 JUN 1870','2 DATE 17 JUN 1880','2 SOUR @SFNY6@'}<=set(records['@I968424@'])
+assert '1 DEAT' not in records['@I974883@'] and '1 DEAT' not in records['@I974899@']
+assert '1 MARR' not in records['@F974606@'] and not any(l.startswith('1 HUSB') for l in records['@F974606@'])
+assert sum('2 TYPE École dans l’année du recensement' in records[f'@I{i}@'] for i in range(974884,974891))==4
+assert {'2 DATE 5 MAY 1906','2 DATE 16 AUG 1993','2 SOUR @SROS57@'}<=set(records['@I974900@'])
+assert {'2 DATE 29 JUN 1934','2 SOUR @SJCR19@'}<=set(records['@I14@'])
 assert '2 DATE 5 APR 1897' not in records['@I974882@']
 assert '1 OCCU Employée à la tenue des comptes' in records['@I974269@']
 assert '2 DATE 30 JUN 1831' in records['@I969776@']
