@@ -607,6 +607,15 @@ for(const i of [974511,974549])assert.deepEqual(parentsOf(i),[974547,974548]);
 for(const i of [974554,974555,974556,974557,974558])assert.deepEqual(parentsOf(i),[974551,974511]);
 assert.deepEqual(parentsOf(974608),[974559,974508]);
 assert.deepEqual(parentsOf(974609),[974560,974509]);
+assert.deepEqual(parentsOf(974710),[974559,974508]);
+assert(disputed.has(974711)&&!disputed.has(974710));
+assert.deepEqual(parentsOf(974712),[974713,974714]);
+assert.equal(kinship.get(974609).get(974712).role,'Union');
+assert.equal(kinship.get(974560).get(974715).role,'Union');
+assert.equal(relatives[974609].occupation,'Brocheuse');
+assert.equal(relatives[974560].died,'15 août 1905');
+assert.equal(relatives[974710].died,'17 septembre 1918');
+assert.equal(relatives[974710].born,'5 juin 1891');
 assert.equal(relatives[974509].died,'1er août 1902');
 for(const i of [974508,974509])assert.deepEqual(parentsOf(i),[974494,974502]);
 assert.deepEqual(parentsOf(974502),[974552,974553]);
@@ -626,6 +635,9 @@ for(const [i,day] of [[974511,'15 mai 1913'],[974556,'25 avril 1992'],[974557,'1
 for(const [a,b] of [[974591,974554],[974592,974557],[974574,974593],[974594,974593]]){
  assert(kinship.get(a).has(b)&&kinship.get(b).has(a));
 }
+assert.deepEqual(parentsOf(974591),[974740,974741]);
+assert.equal(kinship.get(974740).get(974741).role,'Union');
+assert.equal(relatives[974740].occupation,'Commerçant');
 assert.deepEqual(parentsOf(974574),[974510,974573]);
 assert.equal(relatives[974574].born,'11 mai 1897');
 assert.equal(relatives[974574].died,'18 octobre 1948');

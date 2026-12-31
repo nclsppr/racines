@@ -85634,13 +85634,20 @@
 2 SOUR @SAVP9@
 2 SOUR @SAVP10@
 2 SOUR @SAVP11@
+2 SOUR @SAVC2@
+2 SOUR @SAVC3@
+1 RESI
+2 DATE 22 JUN 1907
+2 PLAC Saint-Rémy-sur-Avre (Eure-et-Loir)
+2 SOUR @SAVC2@
 1 FAMC @F964129@
 2 STAT challenged
 1 FAMS @F974374@
 1 NOTE Johann dans la liste des enfants de Werbeln. Le mariage de 1854 le distingue de son frère du même prénom mort en 1827. Chercher son ménage dans la liste nominative de Saint-Rémy en 1872. Le témoin homonyme à Saint-Germain-sur-Avr
 2 CONC e en 1884 est une piste. En 1891 et 1896, le mari d’Amélie est bien horloger à Saint-Germain-sur-Avre. Le rapprochement avec le témoin de 1884 est très probable malgré un an d’écart. Une demande de naturalisation est signalé
 2 CONC e en 1891. Le recenseur le compte parmi les Français en 1901. Rechercher la décision. Le métier et la résidence sont établis dès 1883. En 1887, Philippe est nommé oncle de sa fille Héloïse. En avril 1884, Jean Fritz, horloger d
-2 CONC e la rue de France, présente à la mairie le fils de Rose. Sa signature figure sous l’acte n° 5.
+2 CONC e la rue de France, présente à la mairie le fils de Rose. Sa signature figure sous l’acte n° 5. En 1907, l’horloger est veuf et habite Saint-Rémy-sur-Avre. Sa petite-fille Cécile a son domicile chez lui. Il consent à son mariag
+2 CONC e au Mesnil.
 1 SOUR @SAVS2@
 1 SOUR @SAVR1@
 1 SOUR @SAVR2@
@@ -85661,6 +85668,8 @@
 1 SOUR @SAVP9@
 1 SOUR @SAVP10@
 1 SOUR @SAVP11@
+1 SOUR @SAVC2@
+1 SOUR @SAVC3@
 0 @I974495@ INDI
 1 NAME Michael /FRITZ/
 2 GIVN Michael
@@ -85816,11 +85825,15 @@
 2 SOUR @SAVE1@
 2 SOUR @SAVR1@
 2 SOUR @SAVF7@
+1 DEAT
+2 DATE BEF 22 JUN 1907
+2 SOUR @SAVC2@
 1 FAMC @F974389@
 2 STAT challenged
 1 FAMS @F974374@
 1 NOTE Fille de Joseph et de Marie Anne Radegonde selon son acte de naissance. Rechercher aussi Amélie tout court. Distinguer Virginie Antoinette Léger dans le recensement. Le registre de Bois-le-Roi donne le patronyme Brétignière. À Saint
-2 CONC -Germain-sur-Avre en 1891, elle est recensée sous le prénom d’Amélie avec Jean Fritz, son mari. Aux deux mariages de ses filles, Amélie déclare ne pas savoir signer.
+2 CONC -Germain-sur-Avre en 1891, elle est recensée sous le prénom d’Amélie avec Jean Fritz, son mari. Aux deux mariages de ses filles, Amélie déclare ne pas savoir signer. Elle est déjà décédée au mariage de sa petite-fille en jui
+2 CONC n 1907. Lieu et jour à retrouver.
 1 SOUR @SAVR1@
 1 SOUR @SAVR5@
 1 SOUR @SAVF6@
@@ -85836,6 +85849,7 @@
 1 SOUR @SAVE6@
 1 SOUR @SAVE7@
 1 SOUR @SAVE8@
+1 SOUR @SAVC2@
 0 @I974503@ INDI
 1 NAME Jean /FRITZ/
 2 GIVN Jean
@@ -85964,10 +85978,15 @@
 2 DATE 5 APR 1884
 2 PLAC Dreux (Eure-et-Loir)
 2 SOUR @SAVP9@
+1 OCCU Journalière
+2 DATE 17 SEP 1918
+2 PLAC Saint-Rémy-sur-Avre (Eure-et-Loir)
+2 SOUR @SAVC11@
 1 FAMC @F974374@
 1 FAMS @F974390@
 1 NOTE À dix-huit ans, elle épouse Pierre Maurice Hervé. Ses parents sont présents. On reconnaît sa signature en bas de la page de droite. À dix-neuf ans, elle accouche chez son père à Saint-Germain-sur-Avre. Deux recensements à contr
-2 CONC ôler sur image. En 1866 à Corbeil, la transcription donne à Rose quinze mois et la qualifie de fils. À Saint-Rémy en 1906, elle indique 1863 au lieu de 1865.
+2 CONC ôler sur image. En 1866 à Corbeil, la transcription donne à Rose quinze mois et la qualifie de fils. À Saint-Rémy en 1906, elle indique 1863 au lieu de 1865. Au décès de Georges Étienne à Provins en 1918, Rose Fritz et Pierre Ma
+2 CONC urice Hervé sont tous deux dits journaliers à Saint-Rémy-sur-Avre.
 1 SOUR @SAVE7@
 1 SOUR @SAVF16@
 1 SOUR @SAVF21@
@@ -85976,6 +85995,10 @@
 1 SOUR @SAVP10@
 1 SOUR @SAVP11@
 1 SOUR @SAVP12@
+1 SOUR @SAVC7@
+1 SOUR @SAVC8@
+1 SOUR @SAVC9@
+1 SOUR @SAVC11@
 0 @I974509@ INDI
 1 NAME Héloïse Prudence /FRITZ/
 2 GIVN Héloïse Prudence
@@ -86023,7 +86046,7 @@
 1 FAMS @F974391@
 1 NOTE Elle épouse Jean Émile Lesueur en présence de ses parents. Le dernier témoin, Philippe Fritz, est dit oncle de la mariée. Elle signe Fritz Héloïse. Au Mesnil-sur-l’Estrée, l’acte de naissance de Cécile Jeanne précise le mé
 2 CONC tier de sa mère en 1891. Le recenseur la dit brocheuse en 1896. À son décès à domicile à 33 ans, le garde champêtre et l’instituteur la disent sans profession particulière. L’acte rappelle son jour de naissance, ses parents e
-2 CONC t son mari.
+2 CONC t son mari. Son décès est rappelé au mariage de sa fille.
 1 SOUR @SAVE8@
 1 SOUR @SAVE9@
 1 SOUR @SAVF16@
@@ -86036,6 +86059,7 @@
 1 SOUR @SAVP6@
 1 SOUR @SAVP7@
 1 SOUR @SAVP13@
+1 SOUR @SAVC2@
 0 @I974510@ INDI
 1 NAME Étienne Victor /FRITZ/
 2 GIVN Étienne Victor
@@ -87439,11 +87463,20 @@
 2 DATE 5 APR 1884
 2 PLAC Dreux (Eure-et-Loir)
 2 SOUR @SAVP9@
+1 OCCU Journalier
+2 DATE 17 SEP 1918
+2 PLAC Saint-Rémy-sur-Avre (Eure-et-Loir)
+2 SOUR @SAVC11@
 1 FAMS @F974390@
-1 NOTE Domicilié à Dreux à son mariage avec Rose Fritz. En 1884, l’acte de naissance de son fils le dit domestique comme Rose. Revoir la désignation de son métier en 1883.
+1 NOTE Domicilié à Dreux à son mariage avec Rose Fritz. En 1884, l’acte de naissance de son fils le dit domestique comme Rose. Revoir la désignation de son métier en 1883. Le charretier Maurice Hervé de Saint-Rémy, témoin au mariage d
+2 CONC e Cécile en 1907, a 53 ans, âge attendu. Parent de la mariée selon le registre, très probablement son oncle par alliance. Le recensement transcrit donne 1859 et Germauville. Conserver 1853 d’après le mariage. En 1918, le décès d
+2 CONC e Georges donne ses deux parents journaliers.
 1 SOUR @SAVE7@
 1 SOUR @SAVP9@
 1 SOUR @SAVP12@
+1 SOUR @SAVC3@
+1 SOUR @SAVC7@
+1 SOUR @SAVC11@
 0 @I974560@ INDI
 1 NAME Jean Émile /LESUEUR/
 2 GIVN Jean Émile
@@ -87466,6 +87499,12 @@
 2 DATE 27 MAR 1860
 2 PLAC Le Plessis, Vert-en-Drouais (Eure-et-Loir)
 2 SOUR @SAVE8@
+1 DEAT
+2 DATE 15 AUG 1905
+2 PLAC Le Mesnil-sur-l’Estrée (Eure)
+2 SOUR @SAVC4@
+2 SOUR @SAVC5@
+2 SOUR @SAVC2@
 1 OCCU Ouvrier typographe
 2 DATE 3 FEB 1887
 2 PLAC Saint-Germain-sur-Avre (Eure)
@@ -87483,9 +87522,20 @@
 2 DATE 1901
 2 PLAC Le Mesnil-sur-l’Estrée (Eure)
 2 SOUR @SAVP3@
+1 OCCU Ouvrier typographe
+2 DATE 25 JUL 1903
+2 PLAC Le Mesnil-sur-l’Estrée (Eure)
+2 SOUR @SAVC20@
+1 OCCU Ouvrier typographe
+2 DATE 15 AUG 1905
+2 PLAC Le Mesnil-sur-l’Estrée (Eure)
+2 SOUR @SAVC4@
+2 SOUR @SAVC5@
 1 FAMS @F974391@
+1 FAMS @F974512@
 1 NOTE Il a 26 ans lors de son mariage avec Héloïse Prudence Fritz. Il signe Émile Lesueur à la naissance de Cécile Jeanne. En 1901, le recenseur inverse les prénoms du père. Dans la colonne de l’employeur, un signe de répétition rep
-2 CONC rend Didot et Cie, écrit juste au-dessus.
+2 CONC rend Didot et Cie, écrit juste au-dessus. Veuf puis remarié à Alexandrine Eugénie Ledoigt. Il meurt à treize heures au Mesnil. Son frère Gaston Désiré, maçon, et son beau-frère Arsène Gustave Maillard, jardinier, sont les déc
+2 CONC larants. En juillet 1903, son frère et son beau-frère signent déjà comme témoins de son remariage.
 1 SOUR @SAVE8@
 1 SOUR @SAVE9@
 1 SOUR @SAVP1@
@@ -87493,6 +87543,13 @@
 1 SOUR @SAVP3@
 1 SOUR @SAVP5@
 1 SOUR @SAVP6@
+1 SOUR @SAVC2@
+1 SOUR @SAVC4@
+1 SOUR @SAVC5@
+1 SOUR @SAVC6@
+1 SOUR @SAVC20@
+1 SOUR @SAVC21@
+1 SOUR @SAVC22@
 0 @I974561@ INDI
 1 NAME Anna /CHISHOLM/
 2 GIVN Anna
@@ -88234,11 +88291,42 @@
 1 NOTE Comme sa mère Rosalie, elle est blanchisseuse. Fille de Jean, ouvrier en paillassons. Mariée quatre jours avant ses dix-sept ans. Divorce mentionné en marge du mariage. Sa naissance porte en marge un autre mariage en 1913.
 1 SOUR @SPMT16@
 1 SOUR @SPMT8@
+0 @I974740@ INDI
+1 NAME Bernhard Friedrich Michael /MAYKEMPER/
+2 GIVN Bernhard Friedrich Michael
+2 SURN MAYKEMPER
+1 SEX M
+1 RESI
+2 DATE 21 MAY 1918
+2 PLAC Kreuznach, Allemagne
+2 SOUR @SAVS31@
+1 OCCU Commerçant
+2 DATE 21 MAY 1918
+2 SOUR @SAVS31@
+1 FAMS @F974540@
+1 NOTE Père du technicien Johann Heinrich Friedrich. Les trois prénoms sont lus sur le mariage de son fils, à contrôler dans l’acte de naissance de 1896. Le mot Kaufmann est suivi du nom de la mère. Rien ne permet encore de lui attribue
+2 CONC r les commerces des annuaires.
+1 SOUR @SAVS31@
+0 @I974741@ INDI
+1 NAME Maria Jakobine
+2 GIVN Maria Jakobine
+1 SEX F
+1 RESI
+2 DATE 21 MAY 1918
+2 PLAC Kreuznach, Allemagne
+2 SOUR @SAVS31@
+1 FAMS @F974540@
+1 NOTE Mère de Johann Heinrich Friedrich. Son nom de naissance pourrait se lire Fels. Vérifier la première lettre dans l’acte de naissance de son fils à Kreuznach le 7 janvier 1896.
+1 SOUR @SAVS31@
 0 @I974591@ INDI
 1 NAME Johann Heinrich Friedrich /MAYKEMPER/
 2 GIVN Johann Heinrich Friedrich
 2 SURN MAYKEMPER
 1 SEX M
+1 RESI
+2 DATE 21 MAY 1918
+2 PLAC Kreuznach, Allemagne
+2 SOUR @SAVS31@
 1 BIRT
 2 DATE 7 JAN 1896
 2 PLAC Kreuznach, Allemagne
@@ -88247,6 +88335,7 @@
 2 DATE 21 MAY 1918
 2 PLAC Sarreguemines (Moselle)
 2 SOUR @SAVS31@
+1 FAMC @F974540@
 1 FAMS @F974404@
 1 NOTE Domicilié à Kreuznach au mariage de 1918. Date et lieu de naissance d’après le mariage.
 1 SOUR @SAVS30@
@@ -88279,6 +88368,112 @@
 1 SOUR @SAVS37@
 1 SOUR @SAVS35@
 1 SOUR @SRMB1@
+0 @I974730@ INDI
+1 NAME Louis Gustave /THÉFENNE/
+2 GIVN Louis Gustave
+2 SURN THÉFENNE
+1 SEX M
+1 RESI
+2 DATE 11 MAY 1915
+2 PLAC 30 rue de Sévigné, Fougères (Ille-et-Vilaine)
+2 SOUR @SAVT1@
+1 RESI
+2 DATE 21 APR 1917
+2 PLAC 30 rue de Sévigné, Fougères (Ille-et-Vilaine)
+2 SOUR @SAVT2@
+1 BIRT
+2 DATE ABT 1878
+2 SOUR @SAVM4@
+2 SOUR @SAVT1@
+2 SOUR @SAVT2@
+1 OCCU Comptable
+2 DATE 12 DEC 1906
+2 PLAC Fougères (Ille-et-Vilaine)
+2 SOUR @SAVM4@
+1 OCCU Comptable
+2 DATE 11 MAY 1915
+2 PLAC Fougères (Ille-et-Vilaine)
+2 SOUR @SAVT1@
+1 OCCU Comptable
+2 DATE 21 APR 1917
+2 PLAC Fougères (Ille-et-Vilaine)
+2 SOUR @SAVT2@
+1 FAMS @F974530@
+1 NOTE Il présente ses trois enfants à Fougères et signe les trois actes. Il a 28 ans en décembre 1906, 37 en mai 1915 et 38 en avril 1917. Chercher son mariage à Dinan en août 1903 pour vérifier son état civil.
+1 SOUR @SAVM4@
+1 SOUR @SAVT1@
+1 SOUR @SAVT2@
+1 SOUR @SAVM7@
+0 @I974731@ INDI
+1 NAME Louisa Victorine Marie /PLANCHETTE/
+2 GIVN Louisa Victorine Marie
+2 SURN PLANCHETTE
+1 SEX F
+1 RESI
+2 DATE 11 MAY 1915
+2 PLAC 30 rue de Sévigné, Fougères (Ille-et-Vilaine)
+2 SOUR @SAVT1@
+1 RESI
+2 DATE 21 APR 1917
+2 PLAC 30 rue de Sévigné, Fougères (Ille-et-Vilaine)
+2 SOUR @SAVT2@
+1 BIRT
+2 DATE ABT 1883
+2 SOUR @SAVM4@
+2 SOUR @SAVT1@
+2 SOUR @SAVT2@
+1 OCCU Couturière
+2 DATE 11 MAY 1915
+2 PLAC Fougères (Ille-et-Vilaine)
+2 SOUR @SAVT1@
+1 OCCU Couturière
+2 DATE 21 APR 1917
+2 PLAC Fougères (Ille-et-Vilaine)
+2 SOUR @SAVT2@
+1 FAMS @F974530@
+1 NOTE Louisa en 1906 et 1917, Louise en 1915. L’acte de Juliette la dit sans profession. Elle est couturière dans les actes d’Odette et de Raymond. Les âges de 23, 32 et 34 ans situent sa naissance à la fin de 1882 ou au début de 1883.
+1 SOUR @SAVM4@
+1 SOUR @SAVT1@
+1 SOUR @SAVT2@
+1 SOUR @SAVM7@
+0 @I974732@ INDI
+1 NAME Odette Simonne /THÉFENNE/
+2 GIVN Odette Simonne
+2 SURN THÉFENNE
+1 SEX F
+1 BIRT
+2 DATE 11 MAY 1915
+2 PLAC Fougères (Ille-et-Vilaine)
+2 SOUR @SAVT1@
+1 DEAT
+2 DATE 15 DEC 2008
+2 PLAC Bohars (Finistère)
+2 SOUR @SAVT4@
+1 FAMC @F974530@
+1 NOTE Née à cinq heures du matin au 30 rue de Sévigné. Son père la présente à seize heures. Le 20 mai 1933, neuf jours après ses dix-huit ans, elle épouse André Baron à Dinan. La mention en marge donne la date, le journal le domicil
+2 CONC e des époux.
+1 SOUR @SAVT1@
+1 SOUR @SAVT3@
+1 SOUR @SAVT4@
+0 @I974733@ INDI
+1 NAME Raymond Paul Roger Louis /THÉFENNE/
+2 GIVN Raymond Paul Roger Louis
+2 SURN THÉFENNE
+1 SEX M
+1 BIRT
+2 DATE 21 APR 1917
+2 PLAC Fougères (Ille-et-Vilaine)
+2 SOUR @SAVT2@
+1 DEAT
+2 DATE 9 JAN 1973
+2 PLAC Montauban (Ille-et-Vilaine)
+2 SOUR @SAVT2@
+2 SOUR @SAVT5@
+1 FAMC @F974530@
+1 NOTE Né à trois heures du matin au 30 rue de Sévigné. Son père le présente à dix heures. La mention en marge de l’acte de naissance et le fichier des décès donnent le 9 janvier 1973 à Montauban, aujourd’hui Montauban-de-Bretagne
+2 CONC .
+1 SOUR @SAVT2@
+1 SOUR @SAVT5@
 0 @I974593@ INDI
 1 NAME Juliette Renée Antoinette /THÉFENNE/
 2 GIVN Juliette Renée Antoinette
@@ -88294,16 +88489,19 @@
 2 PLAC Rennes (Ille-et-Vilaine)
 2 SOUR @SAVM4@
 2 SOUR @SCIN1982@
+1 FAMC @F974530@
 1 FAMS @F974406@
 1 FAMS @F974407@
 1 NOTE Née à dix heures et déclarée à seize heures par son père, comptable. Les mentions en marge de trois naissances confirment les mariages avec Marcel Fritz puis André Piron. Renée dans les actes, Reine dans le fichier de l’Insee
-2 CONC . Les dates et les lieux de naissance et de décès coïncident. À Dinan en août 1903, le journal annonce le mariage de Louis Théfenne, employé de commerce à Fougères, et Louise Planchette. Vérifier leurs prénoms complets dans l
-2 CONC ’acte avant de les rattacher ici.
+2 CONC . Les dates et les lieux de naissance et de décès coïncident. À Dinan en août 1903, le journal annonce le mariage de Louis Théfenne, employé de commerce à Fougères, et Louise Planchette. Le rapprochement de cette annonce avec se
+2 CONC s parents reste à vérifier sur l’acte de mariage. Sa sœur Odette et son frère Raymond sont nés eux aussi à Fougères. Leur mère Louisa Victorine Marie Planchette est appelée Louise sur l’acte d’Odette.
 1 SOUR @SAVM4@
 1 SOUR @SAVM1@
 1 SOUR @SAVM5@
 1 SOUR @SCIN1982@
 1 SOUR @SAVM7@
+1 SOUR @SAVT1@
+1 SOUR @SAVT2@
 0 @I974594@ INDI
 1 NAME André Pierre /PIRON/
 2 GIVN André Pierre
@@ -89448,10 +89646,12 @@
 2 SOUR @SAVP9@
 2 SOUR @SAVP10@
 1 FAMC @F974390@
-1 NOTE Né à neuf heures du soir chez Jean Fritz, horloger, dans le hameau de la rue de France. Ses parents sont domestiques à Dreux. Le 7 avril est la date de la déclaration.
+1 NOTE Né à neuf heures du soir chez Jean Fritz, horloger, dans le hameau de la rue de France. Ses parents sont domestiques à Dreux. Le 7 avril est la date de la déclaration. Un relevé de décès dans la commune voisine renvoie à la naiss
+2 CONC ance de 1884. Il faut vérifier la date de décès sur la pièce originale.
 1 SOUR @SAVP9@
 1 SOUR @SAVP10@
 1 SOUR @SAVE7@
+1 SOUR @SAVC18@
 0 @I974609@ INDI
 1 NAME Cécile Jeanne /LESUEUR/
 2 GIVN Cécile Jeanne
@@ -89471,15 +89671,30 @@
 2 SOUR @SAVP5@
 2 SOUR @SAVP6@
 2 SOUR @SAVP4@
+1 OCCU Brocheuse
+2 DATE 22 JUN 1907
+2 PLAC Le Mesnil-sur-l’Estrée (Eure)
+2 SOUR @SAVC1@
+1 RESI
+2 DATE 22 JUN 1907
+2 PLAC Saint-Rémy-sur-Avre (Eure-et-Loir)
+2 SOUR @SAVC2@
 1 FAMC @F974391@
-1 NOTE Née à midi et demi. Son père déclare sa naissance à seize heures. Jeanne Cécile en 1896, Cécile Jeanne en 1901. En marge de l’acte, un mariage au Mesnil le 22 juin 1907, une semaine après ses seize ans. Retrouver l’acte de ma
-2 CONC riage pour vérifier le nom du mari.
+1 FAMS @F974510@
+1 NOTE Née à midi et demi. Son père déclare sa naissance à seize heures. Jeanne Cécile en 1896, Cécile Jeanne en 1901. En marge de l’acte, un mariage au Mesnil le 22 juin 1907, une semaine après ses seize ans. Le 22 juin 1907, elle si
+2 CONC gne Cécile Lesueur. Brocheuse comme l’était sa mère en 1896. Elle habite au Mesnil et son domicile est chez son grand-père Jean Fritz à Saint-Rémy-sur-Avre. Sa grand-mère paternelle a consenti à son mariage le jour de ses seiz
+2 CONC e ans.
 1 SOUR @SAVP5@
 1 SOUR @SAVP6@
 1 SOUR @SAVP4@
 1 SOUR @SAVP2@
 1 SOUR @SAVP3@
 1 SOUR @SAVE8@
+1 SOUR @SAVC1@
+1 SOUR @SAVC2@
+1 SOUR @SAVC3@
+1 SOUR @SAVC4@
+1 SOUR @SAVC5@
 0 @I974701@ INDI
 1 NAME Christophe /MELLING/
 2 GIVN Christophe
@@ -89672,6 +89887,137 @@
 1 SOUR @SMEL17@
 1 SOUR @SMEL18@
 1 SOUR @SMEL22@
+0 @I974710@ INDI
+1 NAME Georges Étienne /HERVÉ/
+2 GIVN Georges Étienne
+2 SURN HERVÉ
+1 SEX M
+1 BIRT
+2 DATE 5 JUN 1891
+2 PLAC Saint-Rémy-sur-Avre (Eure-et-Loir)
+2 SOUR @SAVC11@
+2 SOUR @SAVC15@
+1 DEAT
+2 DATE 17 SEP 1918
+2 PLAC Provins, Seine-et-Marne, France
+2 SOUR @SAVC11@
+2 SOUR @SAVC14@
+2 SOUR @SAVC15@
+1 OCCU Apprenti bourrelier
+2 DATE 1906
+2 PLAC Saint-Rémy-sur-Avre (Eure-et-Loir)
+2 SOUR @SAVC9@
+1 OCCU Bourrelier
+2 DATE 17 SEP 1918
+2 SOUR @SAVC11@
+1 EVEN
+2 DATE 17 SEP 1918
+2 PLAC Provins, Seine-et-Marne, France
+2 SOUR @SAVC11@
+2 SOUR @SAVC15@
+2 TYPE Mort pour la France
+2 NOTE Brigadier au 6ᵉ régiment de dragons. Hôpital complémentaire n° 3. Classe 1911, n° 542 au recrutement de Dreux.
+1 FAMC @F974390@
+1 NOTE Apprenti bourrelier selon la transcription du recensement de 1906. Célibataire, brigadier au 6ᵉ régiment de dragons, peloton hors rang. Mort pour la France à l’hôpital complémentaire n° 3, à dix heures et demie du matin. Le n
+2 CONC ° 542 est son matricule de recrutement à Dreux. Le corps a son propre numéro. La fiche militaire donne deux indications sur sa mort dont le lien reste à établir.
+1 SOUR @SAVC9@
+1 SOUR @SAVC11@
+1 SOUR @SAVC14@
+1 SOUR @SAVC15@
+1 SOUR @SAVC18@
+1 SOUR @SAVP12@
+0 @I974711@ INDI
+1 NAME Georgette /HERVÉ/
+2 GIVN Georgette
+2 SURN HERVÉ
+1 SEX F
+1 BIRT
+2 DATE 1889
+2 PLAC Saint-Rémy-sur-Avre (Eure-et-Loir)
+2 SOUR @SAVC8@
+1 OCCU Couturière
+2 DATE 1906
+2 PLAC Saint-Rémy-sur-Avre (Eure-et-Loir)
+2 SOUR @SAVC8@
+1 FAMC @F974390@
+2 STAT challenged
+1 NOTE La transcription de 1906 la donne fille du chef de ménage, avec la mention patron. Son rattachement à Rose, épouse du chef, est proposé. Vérifier sur le recensement puis dans les naissances de Saint-Rémy en 1889.
+1 SOUR @SAVC8@
+1 SOUR @SAVC7@
+1 SOUR @SAVC9@
+1 SOUR @SAVP12@
+0 @I974712@ INDI
+1 NAME Auguste Octave /CROSNIER/
+2 GIVN Auguste Octave
+2 SURN CROSNIER
+1 SEX M
+1 BIRT
+2 DATE 3 NOV 1882
+2 PLAC Saint-Lubin-des-Joncherets (Eure-et-Loir)
+2 SOUR @SAVC1@
+1 OCCU Ouvrier menuisier
+2 DATE 22 JUN 1907
+2 PLAC Le Mesnil-sur-l’Estrée (Eure)
+2 SOUR @SAVC1@
+1 FAMC @F974511@
+1 FAMS @F974510@
+1 NOTE Ouvrier menuisier de vingt-quatre ans au mariage. Ses deux parents sont alors décédés. Il signe Crosnier Auguste.
+1 SOUR @SAVC1@
+1 SOUR @SAVC2@
+1 SOUR @SAVC3@
+1 SOUR @SAVP6@
+0 @I974713@ INDI
+1 NAME Auguste Dominique /CROSNIER/
+2 GIVN Auguste Dominique
+2 SURN CROSNIER
+1 SEX M
+1 DEAT
+2 DATE 4 MAR 1896
+2 PLAC Le Mesnil-sur-l’Estrée (Eure)
+2 SOUR @SAVC1@
+1 FAMS @F974511@
+1 NOTE Date et lieu du décès rappelés au mariage de son fils en 1907.
+1 SOUR @SAVC1@
+0 @I974714@ INDI
+1 NAME Louise Eugénie /LAVIGNE/
+2 GIVN Louise Eugénie
+2 SURN LAVIGNE
+1 SEX F
+1 BIRT
+2 DATE 19 DEC 1850
+2 PLAC Saint-Lubin-des-Joncherets (Eure-et-Loir)
+2 SOUR @SAVC19@
+1 DEAT
+2 DATE 23 JUN 1903
+2 PLAC Le Mesnil-sur-l’Estrée (Eure)
+2 SOUR @SAVC19@
+2 SOUR @SAVC6@
+2 SOUR @SAVC1@
+1 FAMS @F974511@
+1 NOTE La table de décès donne Louise Eugénie, le mariage de son fils Eugénie Louise. Le lieu et le jour concordent. Le décès donne la naissance à Saint-Lubin-des-Joncherets. Elle est veuve d’Auguste Dominique Crosnier.
+1 SOUR @SAVC1@
+1 SOUR @SAVC6@
+1 SOUR @SAVC19@
+0 @I974715@ INDI
+1 NAME Alexandrine Eugénie /LEDOIGT/
+2 GIVN Alexandrine Eugénie
+2 SURN LEDOIGT
+1 SEX F
+1 BIRT
+2 DATE 20 DEC 1860
+2 PLAC Chaignes (Eure)
+2 SOUR @SAVC21@
+1 OCCU Ouvrière d’imprimerie
+2 DATE 25 JUL 1903
+2 PLAC Le Mesnil-sur-l’Estrée (Eure)
+2 SOUR @SAVC21@
+1 FAMS @F974512@
+1 NOTE Déjà deux fois veuve à son mariage avec Jean Émile Lesueur. Elle déclare ne pas savoir signer. Les époux ont fait établir un contrat le 22 juillet 1903 à Illiers-l’Évêque.
+1 SOUR @SAVC20@
+1 SOUR @SAVC21@
+1 SOUR @SAVC22@
+1 SOUR @SAVC4@
+1 SOUR @SAVC5@
 0 @I940026@ INDI
 1 NAME Thomas /ANDRES/
 2 GIVN Thomas
@@ -101519,6 +101865,8 @@
 1 HUSB @I974559@
 1 WIFE @I974508@
 1 CHIL @I974608@
+1 CHIL @I974710@
+1 CHIL @I974711@
 1 MARR
 2 DATE 10 JUL 1883
 2 PLAC Saint-Germain-sur-Avre (Eure)
@@ -101650,6 +101998,14 @@
 2 PLAC Paris 20ᵉ
 2 SOUR @SPMT8@
 1 SOUR @SPMT8@
+0 @F974540@ FAM
+1 HUSB @I974740@
+1 WIFE @I974741@
+1 MARR Y
+2 SOUR @SAVS31@
+2 NOTE Le mariage de leur fils les dit époux. Leur propre acte reste à retrouver.
+1 CHIL @I974591@
+1 SOUR @SAVS31@
 0 @F974404@ FAM
 1 HUSB @I974591@
 1 WIFE @I974554@
@@ -101676,6 +102032,20 @@
 1 SOUR @SAVS36@
 1 SOUR @SAVS34@
 1 SOUR @SAVS35@
+0 @F974530@ FAM
+1 HUSB @I974730@
+1 WIFE @I974731@
+1 MARR Y
+2 SOUR @SAVM4@
+2 SOUR @SAVT1@
+2 SOUR @SAVT2@
+2 NOTE Époux dans les trois actes de naissance de Fougères. L’annonce de Dinan en août 1903 reste à vérifier sur le registre.
+1 CHIL @I974732@
+1 CHIL @I974733@
+1 CHIL @I974593@
+1 SOUR @SAVM4@
+1 SOUR @SAVT1@
+1 SOUR @SAVT2@
 0 @F974406@ FAM
 1 HUSB @I974574@
 1 WIFE @I974593@
@@ -101846,6 +102216,42 @@
 1 SOUR @SMEL3@
 1 SOUR @SMEL4@
 1 SOUR @SMEL10@
+0 @F974510@ FAM
+1 HUSB @I974712@
+1 WIFE @I974609@
+1 MARR
+2 DATE 22 JUN 1907
+2 PLAC Le Mesnil-sur-l’Estrée (Eure)
+2 SOUR @SAVC1@
+2 SOUR @SAVC2@
+2 SOUR @SAVC3@
+2 SOUR @SAVP6@
+1 SOUR @SAVC1@
+1 SOUR @SAVC2@
+1 SOUR @SAVC3@
+1 SOUR @SAVP6@
+0 @F974511@ FAM
+1 HUSB @I974713@
+1 WIFE @I974714@
+1 MARR Y
+2 SOUR @SAVC1@
+2 NOTE Époux selon le mariage de leur fils. Date et lieu à retrouver.
+1 CHIL @I974712@
+1 SOUR @SAVC1@
+0 @F974512@ FAM
+1 HUSB @I974560@
+1 WIFE @I974715@
+1 MARR
+2 DATE 25 JUL 1903
+2 PLAC Le Mesnil-sur-l’Estrée (Eure)
+2 SOUR @SAVC20@
+2 SOUR @SAVC21@
+2 SOUR @SAVC22@
+2 SOUR @SAVC6@
+1 SOUR @SAVC20@
+1 SOUR @SAVC21@
+1 SOUR @SAVC22@
+1 SOUR @SAVC6@
 0 @F940036@ FAM
 1 HUSB @I940036@
 1 WIFE @I197@
@@ -137133,4 +137539,121 @@
 0 @SMEL22@ SOUR
 1 TITL Jacques Touret • Les travaux de Béguyer de Chancourtois, COFRHIGEO, la vis tellurique et les métaux alcalins
 1 NOTE https://www.annales.org/archives/cofrhigeo/touret-beguyer.pdf#page=10
+0 @SAVC1@ SOUR
+1 TITL Archives départementales de l’Eure • Le Mesnil-sur-l’Estrée, 2 E 8299, mariage n° 13 du 22 juin 1907, les époux Crosnier et Lesueur et leurs métiers, en bas à droite, vue 64
+1 NOTE https://archives.eure.fr/ark:/26335/l0sd7x1jqwn9/6c27f6f2-ef85-4481-bc38-a886261d66a5
+0 @SAVC2@ SOUR
+1 TITL Archives départementales de l’Eure • Le Mesnil-sur-l’Estrée, 2 E 8299, mariage n° 13, décès des parents, consentement des grands-parents et publications, vue 65
+1 NOTE https://archives.eure.fr/ark:/26335/l0sd7x1jqwn9/f8c5ec40-30d4-4673-bf56-7cea7a4d54f9
+0 @SAVC3@ SOUR
+1 TITL Archives départementales de l’Eure • Le Mesnil-sur-l’Estrée, 2 E 8299, mariage n° 13, les témoins et les signatures, en haut à droite, vue 66
+1 NOTE https://archives.eure.fr/ark:/26335/l0sd7x1jqwn9/f8f7f538-3b7e-498e-bb7f-ecd0b5d69620
+0 @SAVC4@ SOUR
+1 TITL Archives départementales de l’Eure • Le Mesnil-sur-l’Estrée, 2 E 8299, décès n° 19 du 16 août 1905, Jean Émile Lesueur, en bas à droite, vue 40
+1 NOTE https://archives.eure.fr/ark:/26335/l0sd7x1jqwn9/6514d074-9798-41fc-98ff-4cbf870a3a50
+0 @SAVC5@ SOUR
+1 TITL Archives départementales de l’Eure • Le Mesnil-sur-l’Estrée, 2 E 8299, suite du décès de Jean Émile Lesueur, en haut à gauche, vue 41
+1 NOTE https://archives.eure.fr/ark:/26335/l0sd7x1jqwn9/b0c21d72-5b6a-409e-bf5e-8879c5e032a9
+0 @SAVC6@ SOUR
+1 TITL Archives départementales de l’Eure • Le Mesnil-sur-l’Estrée, 2 E 8299, table de 1903, décès de Louise Eugénie Lavigne, mariage Lesueur et Ledoigt, vue 16
+1 NOTE https://archives.eure.fr/ark:/26335/l0sd7x1jqwn9/65e7ee13-b362-4f02-a9ff-65ad841973b7
+0 @SAVC7@ SOUR
+1 TITL FranceArchives • SocFace, AD Eure-et-Loir, 2 MI 123, Saint-Rémy-sur-Avre, 1906, p. 5-2, ligne 1, Maurice Hervé, charretier, année de naissance à vérifier, transcription automatique à vérifier
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/29bd51891444765b3402a2e7b438e22c1b0ee085
+0 @SAVC8@ SOUR
+1 TITL FranceArchives • SocFace, AD Eure-et-Loir, 2 MI 123, Saint-Rémy-sur-Avre, 1906, p. 5-2, ligne 3, Georgette Hervé, couturière, transcription automatique à vérifier
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/ff5cb3dd7ca9366cc97fd2a5b60c3f010d07d052
+0 @SAVC9@ SOUR
+1 TITL FranceArchives • SocFace, AD Eure-et-Loir, 2 MI 123, Saint-Rémy-sur-Avre, 1906, p. 5-2, ligne 4, Georges Hervé, apprenti bourrelier, transcription automatique à vérifier
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/4cdfc6b021bfee7fcd8da6a0a96b047179441780
+0 @SAVC10@ SOUR
+1 TITL Archives départementales de Seine-et-Marne • Provins, 6 E 398/185, décès de 1918, n° 252 et 253, début de la série des décès à l’hôpital complémentaire n° 3, vue 226
+1 NOTE https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumserv/getImageVisualiseur/DEC/VEC/m_r@@provins@@frad077_6e0398_185@@frad077_6e0398_185_226.jpg/N/T17/90/177320
+0 @SAVC11@ SOUR
+1 TITL Archives départementales de Seine-et-Marne • Provins, 6 E 398/185, décès de 1918, n° 254 et 255, Georges Étienne Hervé et Alfred Alexis Patry, vue 227
+1 NOTE https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumserv/getImageVisualiseur/DEC/VEC/m_r@@provins@@frad077_6e0398_185@@frad077_6e0398_185_227.jpg/N/T17/90/177320
+0 @SAVC12@ SOUR
+1 TITL Archives départementales de Seine-et-Marne • Provins, 6 E 398/185, décès de 1918, n° 256 et 257, Alphonse Bouchaud et Louis Charles Baudouin, vue 228
+1 NOTE https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumserv/getImageVisualiseur/DEC/VEC/m_r@@provins@@frad077_6e0398_185@@frad077_6e0398_185_228.jpg/N/T17/90/177320
+0 @SAVC13@ SOUR
+1 TITL Archives départementales de Seine-et-Marne • Provins, 6 E 398/185, décès de 1918, n° 258 et 259, deux autres lieux de décès, vue 229
+1 NOTE https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumserv/getImageVisualiseur/DEC/VEC/m_r@@provins@@frad077_6e0398_185@@frad077_6e0398_185_229.jpg/N/T17/90/177320
+0 @SAVC14@ SOUR
+1 TITL Archives départementales de Seine-et-Marne • Provins, 6 E 398/185, décès de 1918, table annuelle, ligne 207, Hervé Georges Étienne, n° 254, vue 315
+1 NOTE https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumserv/getImageVisualiseur/DEC/VEC/m_r@@provins@@frad077_6e0398_185@@frad077_6e0398_185_315.jpg/N/T17/90/177320
+0 @SAVC15@ SOUR
+1 TITL Ministère des Armées • Mémoire des hommes, Georges Étienne Hervé, classe 1911, Dreux n° 542, 6ᵉ dragons, fiche manuscrite des morts pour la France
+1 NOTE https://www.memoiredeshommes.defense.gouv.fr/_recherche-images/show/4628546/image/4598911/0?size=!1500,1500
+0 @SAVC16@ SOUR
+1 TITL Archives départementales de Seine-et-Marne • Hôpitaux militaires de la Grande Guerre, Provins, plusieurs établissements complémentaires, p. 7
+1 NOTE https://archives.seine-et-marne.fr/sites/archives.seine-et-marne.fr/files/media/downloads/carte_hopitaux_1418.pdf#page=7
+0 @SAVC17@ SOUR
+1 TITL Dictionnaire de l’Académie française • Bourrelier, 7ᵉ édition, 1878
+1 NOTE https://www.dictionnaire-academie.fr/article/A7B1190
+0 @SAVC18@ SOUR
+1 TITL Filae • Enfants Hervé, filtres Pierre, Rose Fritz et Saint-Rémy-sur-Avre, relevés partiels de Georges Étienne et Maurice René, dates de décès masquées
+1 NOTE https://www.filae.com/search?ln=Herve&mln=Fritz&mfn=Rose&ffn=Pierre&sy=1883&ey=1914&yf=0&lon=1.24532&lat=48.76143&gid=2977193&fc=PPL&di=3019316&ri=3027939&pn=Saint-R%C3%A9my-sur-Avre%2C+Eure-et-Loir%2C+Centre-Val+de+Loire%2C+France&pf=1
+0 @SAVC19@ SOUR
+1 TITL Archives départementales de l’Eure • Le Mesnil-sur-l’Estrée, 2 E 8299, décès n° 15 de Louise Eugénie Lavigne, 23 juin 1903, vue 9
+1 NOTE https://archives.eure.fr/ark:/26335/l0sd7x1jqwn9/754f55a0-e7a0-419e-baab-a158ed5d92ed
+0 @SAVC20@ SOUR
+1 TITL Archives départementales de l’Eure • Le Mesnil-sur-l’Estrée, 2 E 8299, mariage n° 19 du 25 juillet 1903 à 17 h, Jean Émile Lesueur, veuf d’Héloïse Fritz, vue 10
+1 NOTE https://archives.eure.fr/ark:/26335/l0sd7x1jqwn9/ab85b281-e60d-486d-bb78-456ed27eb25b
+0 @SAVC21@ SOUR
+1 TITL Archives départementales de l’Eure • Le Mesnil-sur-l’Estrée, 2 E 8299, mariage n° 19, Alexandrine Eugénie Ledoigt, ouvrière d’imprimerie, contrat et témoins, vue 11
+1 NOTE https://archives.eure.fr/ark:/26335/l0sd7x1jqwn9/ef9d9b49-e589-42a3-bf22-788fb282d740
+0 @SAVC22@ SOUR
+1 TITL Archives départementales de l’Eure • Le Mesnil-sur-l’Estrée, 2 E 8299, mariage n° 19, signatures, en haut à gauche, vue 12
+1 NOTE https://archives.eure.fr/ark:/26335/l0sd7x1jqwn9/5970797d-4dd3-4761-a955-d22675651c59
+0 @SAVT1@ SOUR
+1 TITL AD Ille-et-Vilaine • Fougères, 10 NUM 35115 389, naissances du greffe, vue 25/53, n° 130 du 11 mai 1915 en haut à gauche, Odette Simonne Théfenne et son mariage à Dinan
+1 NOTE https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/ark:/49933/thtzkh18dm0m/718561/25
+0 @SAVT2@ SOUR
+1 TITL AD Ille-et-Vilaine • Fougères, 10 NUM 35115 395, naissances du greffe, vue 13/46, n° 62 du 21 avril 1917 au milieu à gauche, Raymond Paul Roger Louis Théfenne et son décès en marge
+1 NOTE https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/ark:/49933/thtzpc86b913/718574/13
+0 @SAVT3@ SOUR
+1 TITL L’Ouest-Éclair • Rennes, 23 mai 1933, p. 9, 6ᵉ colonne, état civil de Dinan, mariage d’André Baron et Odette Théfenne
+1 NOTE https://www.retronews.fr/journal/louest-eclair-rennes/23-mai-1933/9/6a6c82e9-2e70-48d9-82cb-79cb22eb2ec5
+0 @SAVT4@ SOUR
+1 TITL Insee via MatchID • fichier des décès de 2008, ligne 551114, Odette Simonne Théfenne, Bohars, n° 131 du 15 décembre
+1 NOTE https://deces.matchid.io/id/cY9VIDUzahte
+0 @SAVT5@ SOUR
+1 TITL Insee via MatchID • fichier des décès de 1973, ligne 113355, Raymond Paul Roger Louis Théfenne, Montauban en Ille-et-Vilaine, n° 2 du 9 janvier
+1 NOTE https://deces.matchid.io/id/KHICXdzFKtgq
+0 @SAVK1@ SOUR
+1 TITL Landesbibliothekszentrum Rheinland-Pfalz • Annuaire de Kreuznach, 1897, p. 35, col. 2, Friedr. Maykemper, marchand de vin, Jungstr. 6
+1 NOTE https://www.dilibri.de/rlb/periodical/pageview/1053073
+0 @SAVK2@ SOUR
+1 TITL Landesbibliothekszentrum Rheinland-Pfalz • Annuaire de Kreuznach, 1900, p. 36, col. 2, Friedr. Maykemper, marchand de vin, Ringstr. 34
+1 NOTE https://www.dilibri.de/rlb/periodical/pageview/1054576
+0 @SAVK3@ SOUR
+1 TITL Landesbibliothekszentrum Rheinland-Pfalz • Annuaire de Kreuznach, 1902, p. 39, col. 1, Friedr. Maykemper, comptable, Planigerstr. 23
+1 NOTE https://www.dilibri.de/rlb/periodical/pageview/108600
+0 @SAVK4@ SOUR
+1 TITL Landesbibliothekszentrum Rheinland-Pfalz • Annuaire de Kreuznach, 1904, p. 83, col. 1, Friedrich Maykemper, agent et aubergiste, Mannh. Str. 198a
+1 NOTE https://www.dilibri.de/rlb/periodical/pageview/1054387
+0 @SAVK5@ SOUR
+1 TITL Landesbibliothekszentrum Rheinland-Pfalz • Annuaire de Kreuznach, 1906, p. 47, col. 2, Friedrich Maykemper, agent et aubergiste au même numéro
+1 NOTE https://www.dilibri.de/rlb/periodical/pageview/1055252
+0 @SAVK6@ SOUR
+1 TITL Landesbibliothekszentrum Rheinland-Pfalz • Annuaire de Kreuznach, 1908, p. 41, col. 1, Friedr. Maykemper, représentant d’une fabrique de moteurs à gaz, Baumgartenstr. 42
+1 NOTE https://www.dilibri.de/rlb/periodical/pageview/123601
+0 @SAVK7@ SOUR
+1 TITL Landesbibliothekszentrum Rheinland-Pfalz • Annuaire de Kreuznach, 1910, p. 316, au bas de la col. 1, Friedrich Maykemper, représentant, Baumgartenstr. 42
+1 NOTE https://www.dilibri.de/rlb/periodical/pageview/125475
+0 @SAVK8@ SOUR
+1 TITL Landesbibliothekszentrum Rheinland-Pfalz • Annuaire de Kreuznach, 1912, p. 54, col. 1, Fr. Maykemper, bureau technique et dépôt de gaz, Salinenstr. 39
+1 NOTE https://www.dilibri.de/rlb/periodical/pageview/1057450
+0 @SAVK9@ SOUR
+1 TITL Landesbibliothekszentrum Rheinland-Pfalz • Annuaire de Kreuznach, vers 1920, p. 61, col. 2, une veuve Maykämper au 39 de la Salinenstraße
+1 NOTE https://www.dilibri.de/rlb/periodical/pageview/1057919
+0 @SAVK10@ SOUR
+1 TITL SULB • Saarpfälzische Wirtschaftszeitung, 15 juin 1940, n° 3/4, vue 52, adresse des Schmitt chez Maykemper à Bad Kreuznach
+1 NOTE https://digital.sulb.uni-saarland.de/viewer/api/v1/records/1919524088_1940/files/images/saarpfaelzische_wirtschaftszeitung_1919524088_1940_0052.tif/1110,1185,1048,310/980,/0/default.jpg
+0 @SAVK11@ SOUR
+1 TITL Landesbibliothekszentrum Rheinland-Pfalz • Annuaire de Kreuznach, 1943, p. 90, col. 2, les deux Maria à la lettre M
+1 NOTE https://www.dilibri.de/rlb/periodical/pageview/1060075
+0 @SAVK12@ SOUR
+1 TITL Landesbibliothekszentrum Rheinland-Pfalz • Annuaire de Kreuznach, 1943, p. 233, col. 2, les deux entrées au 39 de la Salinenstraße
+1 NOTE https://www.dilibri.de/rlb/periodical/pageview/1060223
 0 TRLR

@@ -137,6 +137,39 @@ function visTellurique(){
   <figcaption>Schéma simplifié de la ${heritageLink('MEL17','vis tellurique')}. Masses arrondies, cinq éléments choisis. Le système de 1862 ne réussit pas tous les rapprochements. ${heritageLink('MEL18','Voir la maquette de Londres')}.</figcaption>
  </figure>`;
 }
+// Les deux séries d’heures proviennent des mêmes cinq actes de Provins.
+function registreProvins(){
+ const lignes=[
+  [253,'Louis Maurice Lefèvre','Ajusteur mécanicien','AVC10',[17,17,0],[18,9,0]],
+  [254,'Georges Étienne Hervé','Bourrelier','AVC11',[17,10,30],[18,10,0]],
+  [255,'Alfred Alexis Patry','Employé de commerce','AVC11',[18,5,0],[19,9,0]],
+  [256,'Alphonse Bouchaud','Cultivateur','AVC12',[18,14,15],[19,11,0]],
+  [257,'Louis Charles Baudouin','Employé de commerce','AVC12',[18,18,30],[19,12,0]]
+ ];
+ const minute=([j,h,m])=>j*1440+h*60+m;
+ const serie=col=>{
+  const rows=lignes.slice().sort((a,b)=>minute(a[col])-minute(b[col]));
+  const debut=minute(rows[0][col]),fin=minute(rows[rows.length-1][col]);
+  return `<div class="h-serie-${col}"><ol>${rows.map(a=>{
+   const [id,nom,metier,source]=a,[jour,h,m]=a[col];
+   return `<li data-acte="${id}">
+    <a target="_blank" rel="noopener noreferrer" href="${e(S[source].url)}">
+     <span>${jour} sept.<br><b>${h}&nbsp;h${m?'&nbsp;'+m:''}</b></span>
+     <span><b>${nom}</b><br>${metier}</span>
+     <span>n°&nbsp;${id}</span>
+    </a>
+   </li>`;
+  }).join('')}</ol>
+  <div class="h-ecart">${(fin-debut)/60} heures entre ${col===4?'le premier et le dernier décès':'la première et la dernière déclaration'} de cette série.</div></div>`;
+ };
+ return `<figure class="h-provins h-digital"><fieldset>
+  <legend>Provins · septembre 1918</legend>
+  <input id="h-actes-5" type="radio" name="h-actes" checked><label for="h-actes-5">Ordre des actes</label>
+  <input id="h-actes-4" type="radio" name="h-actes"><label for="h-actes-4">Ordre des décès</label>
+  ${serie(5)}${serie(4)}
+ </fieldset>
+ <figcaption>Cinq actes consécutifs, du n° 253 au n° 257. Chacun ouvre sa page du registre. Seuls ces cinq décès à l’hôpital complémentaire n° 3 sont comptés. Les actes ${heritageLink('AVC10','précédent')} et ${heritageLink('AVC13','suivant')} indiquent d’autres lieux.</figcaption></figure>`;
+}
 function heritagePage(){
  const unions=heritageWeddings(P);
  const viaJosephine=unions.filter(({father,mother})=>trunzlerLine.has(father)&&trunzlerLine.has(mother)).length;
@@ -149,7 +182,9 @@ function heritagePage(){
  <h1 id="h-title">La médaille de papier de Willy Pieper</h1>
  <p>En 1931, un apprenti ferblantier de Merlebach remporte le bronze. Quatre jours après le palmarès, le journal prévient qu’aucune médaille ne sera distribuée.</p>
  <div class="h-tools"><button class="btn" data-tour>Lire l’histoire ${ic('down')}</button><button data-heritage-copy>Partager</button><button data-act="print">Imprimer</button><span role="status" id="h-status"></span></div>
- <div role="navigation" class="h-picks h-digital" aria-label="Trente-six histoires à découvrir">
+ <div role="navigation" class="h-picks h-digital" aria-label="Trente-huit histoires à découvrir">
+ <a href="#heritage-cecile"><span>1907</span>Un grand-père à la noce de Cécile · piste côté Yvette ${ic('arrow')}</a>
+ <a href="#heritage-provins"><span>1918</span>Georges et les cinq noms de Provins · piste côté Yvette ${ic('arrow')}</a>
  <a href="#heritage-adele"><span>1876</span>La peintre et le neveu qui a enroulé les éléments · piste côté Willy ${ic('arrow')}</a>
  <a href="#heritage-hector1918"><span>1918</span>Au n° 723, une Croix de guerre · piste côté Willy ${ic('arrow')}</a>
  <a href="#heritage-neumann"><span>1836</span>Un futur saint à côté de Martin&nbsp;? Une piste côté Liliane ${ic('arrow')}</a>
@@ -326,7 +361,24 @@ function heritagePage(){
  <p class="h-digital">Tout en bas, à côté de la signature d’Émile, on lit «&nbsp;Décambos&nbsp;». L’un des témoins, Alexandre Jules Décambos, est ouvrier imprimeur. Ouvrons ${heritageLink('AVP1','le recensement de cette même année')}. Maison 32, ménage 36, ligne 99, Héloïse. Maison 33, ménage 37, ligne 100, un Décambos, lui aussi dans l’imprimerie. Deux prénoms en commun et un an d’écart. ${heritagePassage('imprimeriemesnil','Comparer le témoin et le voisin probable')}.</p>
  ${pageDuMesnil()}
  <p class="h-digital">Cinq ans plus tard, ${heritageLink('AVP2','le métier d’Héloïse tient en un mot')}, «&nbsp;brocheuse&nbsp;». Le travail des brocheuses consiste à ${heritageLink('AVP14','coudre ensemble les cahiers d’un livre')}. En 1901, on lit ${heritageLink('AVP3','le nom de Didot dans la colonne du patron')}, pour Émile cette fois. Voici ${heritageLink('AVP8','l’entrée des ateliers sur une carte postale')}.</p>
- <p class="h-digital">Le 1<sup>er</sup> août 1902, à six heures et quart du soir, ${heritageLink('AVP13','Héloïse meurt chez elle')}. Elle a trente-trois ans. Cécile en a onze. Il reste une ligne à lire dans la marge de la naissance de sa fille. ${heritagePassage('cecilelesueur','Sept jours après ses seize ans, Cécile se marie au Mesnil')}.</p>
+ <p class="h-digital">Le 1<sup>er</sup> août 1902, à six heures et quart du soir, ${heritageLink('AVP13','Héloïse meurt chez elle')}. Elle a trente-trois ans. Cécile en a onze.</p>
+ <h3 class="h-digital" id="heritage-cecile" tabindex="-1">Qui signe à la noce de Cécile&nbsp;?</h3>
+ <p class="h-digital">Sur cette branche probable d’Yvette, regardez ${heritageLink('AVC3','les signatures en haut à droite')}. D’abord «&nbsp;Crosnier Auguste&nbsp;», puis «&nbsp;Cécile Lesueur&nbsp;». Juste en dessous, au milieu de la ligne, un nom tracé d’un trait épais. <strong>Fritz.</strong></p>
+ <p class="h-digital">C’est le grand-père de la mariée. Jean est horloger à Saint-Rémy-sur-Avre. Ce samedi 22 juin 1907, il est venu au Mesnil pour donner son consentement. Cécile a eu seize ans la semaine dernière. ${heritagePassage('accordcecile','Le jour même de son anniversaire')}, à Vert-en-Drouais, sa grand-mère paternelle a donné le sien devant le maire.</p>
+ <p class="h-digital">Cécile et Auguste ont tous les deux perdu leur père et leur mère. Pour comprendre qui entoure Cécile, il faut revenir quatre ans en arrière. Quand son père, Émile, se remarie avec Alexandrine Ledoigt, ouvrière d’imprimerie, ${heritageLink('AVC21','un maçon et un jardinier')} signent comme témoins. Ce sont son frère et son beau-frère. Deux ans plus tard, ${heritagePassage('noceslesueur','les mêmes hommes reviennent à la mairie')} déclarer la mort d’Émile.</p>
+ <p class="h-digital">Un mot nous ramène à Héloïse. Il tient sur la toute dernière ligne de ${heritageLink('AVC1','la page où commence le mariage')}, juste après le nom de sa fille. À seize ans, ${heritagePassage('cecilelesueur','Cécile est brocheuse')}, comme sa mère.</p>
+ <h3 class="h-digital" id="heritage-provins" tabindex="-1">Les cinq noms de Provins</h3>
+ <p class="h-digital">Toujours sur cette piste du côté d’Yvette, les sœurs Fritz ont eu leurs enfants à <strong>dix jours d’intervalle</strong>. Rose a donné naissance à Georges le 5 juin 1891. Le 15, Héloïse a eu Cécile. Jean, l’horloger, est leur grand-père à tous les deux.</p>
+ <p class="h-digital">À Saint-Rémy, en 1906, ${heritagePassage('georgetteherve','la ligne de Georgette')} porte le mot «&nbsp;couturière&nbsp;». À la ligne suivante, ${heritageLink('AVC9','la transcription du recensement')} donne Georges apprenti bourrelier. Un ${heritageLink('AVC17','bourrelier')} fabrique les harnais des chevaux.</p>
+ <p class="h-digital">Douze ans passent. Ce mot, <strong>bourrelier</strong>, revient juste après «&nbsp;célibataire&nbsp;» sur la page de gauche. ${heritagePassage('georgesherve','Georges Étienne Hervé')} est désormais brigadier au 6ᵉ régiment de dragons. Il a vingt-sept ans.</p>
+ <figure class="h-digital h-landscape h-registre-provins">
+  <a href="${e(S.AVC11.url)}" target="_blank" rel="noopener noreferrer"><img src="${e(images.provins1918)}" width="1280" height="815" loading="lazy" alt="Registre de Provins. À gauche, acte 254 de Georges Étienne Hervé, fils de Pierre Maurice Hervé et de Rose Fritz. À droite, acte 255 d’Alfred Alexis Patry."></a>
+  <figcaption>Au milieu, le nom de Rose Fritz. Dans la marge, «&nbsp;Mort pour la France&nbsp;». ${heritageLink('AVC11','Agrandir le registre')}. Archives départementales de Seine-et-Marne, Provins, 6 E 398/185, vue 227, actes 254 et 255.</figcaption>
+ </figure>
+ <p class="h-digital">Georges est mort le 17 septembre 1918 à dix heures et demie du matin à l’hôpital complémentaire n° 3 de Provins. Sa ${heritageLink('AVC15','fiche militaire')} porte deux indications, «&nbsp;suites de blessures&nbsp;» et «&nbsp;broncho pneumonie double grippale&nbsp;». On ignore comment elles s’articulent.</p>
+ <p class="h-digital">Au bas des deux actes, on retrouve les mêmes noms. Alphonse Morice, le gestionnaire de l’hôpital, et Edmond Caillat, sergent, ont déclaré ${heritagePassage('provins','cinq décès à la suite')}. Lisez les heures dans le registre, puis passez à l’ordre des décès. Georges change de place.</p>
+ ${registreProvins()}
+ ${heritageProof('Les deux cousins et le registre de Provins','AVE7 AVE8 AVP5 AVP6 AVP12 AVC1 AVC2 AVC3 AVC4 AVC5 AVC6 AVC7 AVC8 AVC9 AVC10 AVC11 AVC12 AVC13 AVC14 AVC15 AVC16 AVC17 AVC18 AVC19 AVC20 AVC21 AVC22')}
  <p class="h-digital">Étienne, le frère d’Héloïse, est typographe comme son beau-frère. Une coquille se serait-elle glissée dans ${heritageLink('AVE13','les deux annonces de son mariage')} avec Alexandrine Oursel, une tisseuse&nbsp;? En haut de la page de gauche, il a 22 ans. En bas, il en a 23.</p>
  <p class="h-digital">Le maire a tout bon. Il a lu les bans à midi deux dimanches de suite, ${heritageLink('AVE12','le 22')} et le 29 décembre 1895. Entre les deux, le lendemain de Noël, Étienne a fêté ${heritageLink('AVE11','son anniversaire')}. ${heritagePassage('ruedefrance','Retrouver sa famille rue de France')}.</p>
  <p class="h-digital" id="heritage-mayenne" tabindex="-1">Dans la famille de Jean l’horloger, sur cette branche possible d’Yvette, il faut aussi surveiller les aiguilles. À Mayenne, la ${heritageLink('AVM2','table de 1897')} et celle ${heritageLink('AVM3','des dix années réunies')} donnent toutes deux le 12 mai pour Marcel, le fils d’Étienne. Il est pourtant né le 11, au Pavé Morin.</p>

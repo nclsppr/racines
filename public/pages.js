@@ -200,12 +200,12 @@ function comingBlock(){
 }
 // For readers who come back, newest first: a day, a title, one line, then the story, the person or the page it opens. Add each publication at the top and keep six.
 const news=[
+ ['31 décembre 2026','À la noce de Cécile','Sous les noms des mariés, son grand-père horloger signe Fritz. Un mot dans le même acte nous ramène à sa mère, sur une branche probable d’Yvette.','cecilelesueur'],
+ ['31 décembre 2026','Le bourrelier de Saint-Rémy','Sur la même piste, un apprenti de 1906 réapparaît dans un hôpital de Provins. Deux hommes déclarent cinq décès à la suite.','provins'],
  ['31 décembre 2026','Le neveu de la peintre','Sept ans avant Mendeleïev, un ingénieur enroule les éléments autour d’un cylindre. Sur une piste du côté de Willy, sa signature nous attend à la fin de l’acte de décès d’Adèle Melling.','chancourtois'],
  ['31 décembre 2026','La Croix de guerre de Jean André Hector','Dans la famille du veuf de Marguerite Muller, un numéro nous conduisait au mauvais soldat. Cinq fiches plus tôt, la citation d’un jeune mitrailleur de Void.','jeanandrehector'],
  ['31 décembre 2026','Un futur saint à côté de Martin ?','Dans une famille peut-être liée à Liliane, le quatrième enfant ouvre une piste à Williamsville. Pour sa sœur, le scribe a simplement répété les signes de la ligne du dessus.','neumann'],
  ['31 décembre 2026','Le numéro de Laurent ne change pas','L’année 1900 nous avait fait douter. Chez les Oblats, le n° 3671 et la date du décès permettent de retrouver le frère d’Anne Beringer.','oblat'],
- ['31 décembre 2026','Les trois anniversaires de Gengenbach','Sur la piste de Rose Walter, un chiffre change l’âge de Serafine, un autre déplace son anniversaire de neuf jours. Les deux journaux sont ouverts à la bonne page.','dixmars'],
- ['31 décembre 2026','Était-ce notre Jules à la table des Degeimbre ?','À Beauraing, deux récits du soir du 29 novembre 1932 nomment un Jules Defesche. Celui de la famille avait dix-huit ans. Un homonyme reste possible.','julesbeauraing'],
 
 
 ];

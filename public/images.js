@@ -105,3 +105,4 @@ images.hector65="assets/hector-65e.jpg";
 images.adeleGaube="assets/adele-gaube.jpg";
 images.clerget1813="assets/clerget-1813.jpg";
 images.clerget1819="assets/clerget-1819.jpg";
+images.provins1918="assets/provins-1918.jpg";

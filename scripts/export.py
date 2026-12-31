@@ -1424,6 +1424,10 @@ relative_death_refs[974582]=['MLD76']
 relative_birth_refs[974577]=relative_birth_refs[974578]=['MLD65']
 relative_birth_refs[974573]=['AVE13','AVM1','AVF30']
 relative_birth_refs[974574]=relative_death_refs[974574]=['AVM1']
+relative_birth_refs.update({974730:['AVM4','AVT1','AVT2'],974731:['AVM4','AVT1','AVT2'],974732:['AVT1'],974733:['AVT2']})
+relative_death_refs.update({974732:['AVT4'],974733:['AVT2','AVT5']})
+relative_birth_refs.update({974710:['AVC11','AVC15'],974711:['AVC8'],974712:['AVC1'],974714:['AVC19'],974715:['AVC21']})
+relative_death_refs.update({974502:['AVC2'],974560:['AVC4','AVC5','AVC2'],974710:['AVC11','AVC14','AVC15'],974713:['AVC1'],974714:['AVC19','AVC6','AVC1']})
 relative_birth_refs[974608]=['AVP9','AVP10']
 relative_birth_refs[974609]=['AVP5','AVP6','AVP4']
 relative_birth_refs[974509].append('AVP13')
@@ -1448,12 +1452,16 @@ relative_birth_refs[969358]=['BAW4','BAW17']
 for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     refs=sources.split()
     person(i,g,s,sex,private=(960025<=i<=960038 or i>=960075 and i!=960160 and not 960443<=i<=960456 and not 960460<=i<=960477 and not 960480<=i<=960526 and not 965081<=i<=965595 and not 965609<=i<=965678 and not 965710<=i<=965761 and not 969300<=i<=969689 and not 969700<=i<=969751 and not 965812<=i<=965948 and not 971500<=i<=971683
-            and i not in (960319,967051,967052,974015,974016,974281,974407,974450,974451,974452,974464,974466,974471,974473,974475,974517,974519,974529,974530,974542,974543,974544,974545,974546,974575,974595,974598,974599,974600,974601,974603) and not 970118<=i<=970162 and not birth) and not death)
+            and i not in (974740,974741,960319,967051,967052,974015,974016,974281,974407,974450,974451,974452,974464,974466,974471,974473,974475,974517,974519,974529,974530,974542,974543,974544,974545,974546,974575,974595,974598,974599,974600,974601,974603) and not 970118<=i<=970162 and not birth) and not death)
+    if i in (974740,974741,974591):event('RESI','21 MAY 1918','Kreuznach (Allemagne)',['AVS31'])
     if i in (902137,902107,902113):event('RESI','14 FEB 1885','6 rue des Amandiers, Paris 20ᵉ',['PMT8'])
     if i in (960019,970001):event('RESI','23 DEC 1873','Sarreguemines (Moselle)',['BEX13'])
     if i in (970096,970097):event('RESI','23 DEC 1873','Beauraing, Belgique',['BEX13'])
     if i in (902107,902113):event('RESI','31 JAN 1891','41 rue des Amandiers, Paris 20ᵉ',['PMT4'])
     if i in (974598,974599):event('RESI','MAY 1896','Écluse n° 11, Vacon (Meuse)',['PMT36','PMT34'])
+    if i in (974730,974731):
+        event('RESI','11 MAY 1915','30 rue de Sévigné, Fougères (Ille-et-Vilaine)',['AVT1'])
+        event('RESI','21 APR 1917','30 rue de Sévigné, Fougères (Ille-et-Vilaine)',['AVT2'])
     if i in (974602,974690):event('RESI','1936','15 rue Notre-Dame, Void (Meuse)',['PMTV6','PMTV7'])
     if i in (974583,974597):event('RESI','14 MAR 1901','7 rue Chambon, Void (Meuse)',['PMT29','PMT30'])
     if i in (902135,974583):
@@ -1721,13 +1729,31 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
         occupation(job,['AVP1','AVP6'],'1891','Le Mesnil-sur-l’Estrée (Eure)')
         occupation(job,['AVP2'],'1896','Le Mesnil-sur-l’Estrée (Eure)')
         occupation(job,['AVP3'],'1901','Le Mesnil-sur-l’Estrée (Eure)')
-    elif i in (974508,974559):occupation('Domestique',['AVP9'],'5 APR 1884','Dreux (Eure-et-Loir)')
+        occupation(job,['AVC20'],'25 JUL 1903','Le Mesnil-sur-l’Estrée (Eure)')
+        occupation(job,['AVC4','AVC5'],'15 AUG 1905','Le Mesnil-sur-l’Estrée (Eure)')
+    elif i in (974508,974559):
+        occupation('Domestique',['AVP9'],'5 APR 1884','Dreux (Eure-et-Loir)')
+        occupation('Journalière' if i==974508 else 'Journalier',['AVC11'],'17 SEP 1918','Saint-Rémy-sur-Avre (Eure-et-Loir)')
+    elif i in (974609,974712):occupation(job,['AVC1'],'22 JUN 1907','Le Mesnil-sur-l’Estrée (Eure)')
+    elif i==974710:
+        occupation('Apprenti bourrelier',['AVC9'],'1906','Saint-Rémy-sur-Avre (Eure-et-Loir)')
+        occupation(job,['AVC11'],'17 SEP 1918','')
+        event('EVEN','17 SEP 1918','Provins (Seine-et-Marne)',['AVC11','AVC15'])
+        text_line(2,'TYPE','Mort pour la France')
+        text_line(2,'NOTE','Brigadier au 6ᵉ régiment de dragons. Hôpital complémentaire n° 3. Classe 1911, n° 542 au recrutement de Dreux.')
+    elif i==974715:occupation(job,['AVC21'],'25 JUL 1903','Le Mesnil-sur-l’Estrée (Eure)')
+    elif i==974711:occupation(job,['AVC8'],'1906','Saint-Rémy-sur-Avre (Eure-et-Loir)')
     elif i==974511:occupation(job,['AVS15'],'29 JUL 1893','Sarreguemines (Moselle)')
     elif i==974551:
         occupation(job,['AVS15'],'29 JUL 1893','Sarreguemines (Moselle)')
         occupation(job,['AVS27'],'16 MAY 1913','Sarreguemines (Moselle)')
         occupation(job,['AVS31','AVS32'],'21 MAY 1918','Sarreguemines (Moselle)')
         occupation(job,['AVS33'],'30 SEP 1925','Sarreguemines (Moselle)')
+    elif i in (974730,974731):
+        if i==974730:occupation(job,['AVM4'],'12 DEC 1906','Fougères (Ille-et-Vilaine)')
+        occupation(job,['AVT1'],'11 MAY 1915','Fougères (Ille-et-Vilaine)')
+        occupation(job,['AVT2'],'21 APR 1917','Fougères (Ille-et-Vilaine)')
+    elif i==974740:occupation(job,['AVS31'],'21 MAY 1918')
     elif i==974591:occupation(job,['AVS31'],'21 MAY 1918','Sarreguemines (Moselle)')
     elif i==974592:occupation(job,['AVS33'],'30 SEP 1925','Sarreguemines (Moselle)')
     elif i==974264:occupation(job,['MLD19','MLD20'])
@@ -1808,6 +1834,7 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     if i in parentes.tyrol_baptisms:
         date,source_id=parentes.tyrol_baptisms[i]
         event('BAPM',date,parentes.UMH,[source_id])
+    if i in (974494,974609):event('RESI','22 JUN 1907','Saint-Rémy-sur-Avre (Eure-et-Loir)',['AVC2'])
     if i==974704:event('BAPM','22 DEC 1799','Sainte-Marie, Constantinople',['MEL2'])
     if i==974706:
         event('EVEN','30 JUN 1867','',['MEL13','MEL14'])
@@ -2211,9 +2238,18 @@ for f,dad,mum,when,where,ref in parentes.unions:
         text_line(2,'NOTE','Union proposée à vérifier dans le registre. Jour et lieu non établis.')
     if f in (974396,974397):
         text_line(1,'NOTE','Couple recensé à Bar-le-Duc. Identification de la sœur Camus à confirmer par le mariage.')
+    if f==974511:
+        event('MARR',refs=['AVC1'])
+        text_line(2,'NOTE','Époux selon le mariage de leur fils. Date et lieu à retrouver.')
     if f in (974460,974472):
         event('MARR',refs=ref.split())
         text_line(2,'NOTE','Épouse dans le recensement de 1936. Date et lieu du mariage à retrouver.' if f==974460 else 'Époux dans l’acte de mariage de leur fille en 1819. Date et lieu de leur mariage à retrouver.')
+    if f==974530:
+        event('MARR',refs=ref.split())
+        text_line(2,'NOTE','Époux dans les trois actes de naissance de Fougères. L’annonce de Dinan en août 1903 reste à vérifier sur le registre.')
+    if f==974540:
+        event('MARR',refs=['AVS31'])
+        text_line(2,'NOTE','Le mariage de leur fils les dit époux. Leur propre acte reste à retrouver.')
     if f==974398:
         event('MARR',refs=['AVM1','AVE13','AVF31'])
         text_line(2,'NOTE','Époux dans l’acte du fils. L’index suggère 1896, vérifier le jour et le lieu dans le registre.')
