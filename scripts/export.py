@@ -1579,6 +1579,12 @@ relative_birth_refs[965595]=['CXB1', 'BRX5']
 relative_death_refs[965595]=['BRX5']
 relative_birth_refs[974958]=['HLG34']
 relative_birth_refs[974959]=['HLG34']
+relative_birth_refs[974961]=['WYP38']
+relative_birth_refs[974962]=['WYP40']
+relative_birth_refs[974963]=['WYP41']
+relative_death_refs[974963]=['WYP42']
+relative_birth_refs[974967]=['BREI2004', 'CAV22', 'CAV24']
+relative_death_refs[974967]=['BREI2004', 'CAV24']
 relative_birth_refs[974882]=['VNT10','MLD21']
 relative_death_refs[974882]=['MLD21','VNT10']
 relative_birth_refs[974828]=['SHB18']
@@ -2216,6 +2222,7 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
         text_line(2,'NOTE','Domicile déclaré au mariage à Paris.')
     if i in parentes.baptisms_voelklingen:event('BAPM',parentes.baptisms_voelklingen[i],parentes.VO,refs)
     if i==968426:event('BAPM','3 OCT 1844','',['SHB27'])
+    if i==974963:event('BURI','3 AUG 1725','Veckersviller',['WYP42'])
     if i in parentes.baptismes_schirmann:
         day,town,ref=parentes.baptismes_schirmann[i]
         event('BAPM',day,town,[ref])
@@ -2719,7 +2726,12 @@ for f,dad,mum,when,where,ref in parentes.unions:
         text_line(2,'PLAC',place('Hülzweiler (Sarre)' if f==966101 else 'Thalexweiler (Sarre)'))
         cite(['RSRT374'],2)
     extra_children(f)
-    if when or f in (972003,972008,972011,960081,960082,960083,964025,964043,964048,964049,964050,964063,964074,964077,964079,964152,964154,964155,964156,964157,964158,964168,964196,964197,964198,964228,964230,964234,964235,969303,969420):event('MARR',when,where,ref.split())
+    if when or f in (972003,972008,972011,960081,960082,960083,964025,964043,964048,964049,964050,964063,964074,964077,964079,964152,964154,964155,964156,964157,964158,964168,964196,964197,964198,964228,964230,964234,964235,969303,969420):
+        event('MARR',when,where,['BRR3','CAV22','CAV23'] if f==964008 else ref.split())
+        if f==964008:
+            text_line(2,'NOTE','N° 18. Date et marié dans la table, épouse identifiée par le relevé de mariage.')
+            text_line(1,'NOTE','Filiation d’Iris proposée par un arbre et à contrôler dans l’acte de naissance n° 177 de Freyming en 1934.')
+
     if f==974612:
         text_line(2,'NOTE','Mariage en page de gauche, vue 176. Les publications donnent aussi les parents.')
         for day in (2,9):event('MARB',f'{day} MAR 1823','Badonvilliers (Meuse)',['HLG24'])
@@ -3465,6 +3477,14 @@ assert '1 BIRT' not in records['@I974948@']
 assert {'2 DATE 11 APR 1711','2 DATE 12 APR 1711','2 SOUR @SWYP27@'}<=set(records['@I974957@'])
 assert {'2 DATE 3 MAR 1921','2 DATE 15 AUG 1996','2 SOUR @SCIN1996@'}<=set(records['@I960293@'])
 assert {'2 DATE 15 SEP 1844','1 BAPM','2 DATE 3 OCT 1844','2 SOUR @SSHB27@'}<=set(records['@I968426@'])
+assert '1 BIRT' not in records['@I974960@']
+assert {'1 BAPM','2 DATE 13 NOV 1712','2 SOUR @SWYP37@'}<=set(records['@I974960@'])
+assert {'2 DATE 17 MAR 1716','2 DATE 19 MAR 1716','2 SOUR @SWYP38@'}<=set(records['@I974961@'])
+assert '1 BAPM' not in records['@I974962@']
+assert {'1 BURI','2 DATE 3 AUG 1725','2 DATE 5 JUN 1722','2 DATE 7 JUN 1722','2 SOUR @SWYP42@'}<=set(records['@I974963@'])
+assert {'1 HUSB @I974964@','1 WIFE @I974961@','2 DATE 17 JAN 1741','2 SOUR @SWYP44@'}<=set(records['@F974632@'])
+assert {'1 WIFE @I974967@','2 DATE 29 MAR 1933','2 SOUR @SCAV22@','2 SOUR @SCAV23@'}<=set(records['@F964008@'])
+assert {'2 DATE 5 APR 1914','2 DATE 16 OCT 2004','2 SOUR @SBREI2004@'}<=set(records['@I974967@'])
 assert '2 DATE 21 OCT 1998' in records['@I974932@']
 assert '1 DEAT' not in records['@I974933@']
 assert '2 DATE 30 JUN 1831' in records['@I969776@']

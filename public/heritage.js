@@ -36,6 +36,18 @@ const travauxMairie=[
  ['Électricité','Dolisy','Merlebach'],
  ['Peinture','Ripp','Merlebach']
 ];
+function feteSuzanne(){
+ const jours=[
+  ['KUX87','26 mai','La vente de fleurs','3'],
+  ['KUX88','27 mai','Le concert annoncé','4'],
+  ['KUX89','30 mai','Les quatre médailles','2']
+ ];
+ return `<figure class="h-digital h-suzanne">
+  <blockquote lang="de">Kupper Pierre, geb. Hector, 6 Kinder.<span lang="fr">Madame Pierre Kupper, née Hector, six enfants.</span></blockquote>
+  <figcaption><cite>Metzer freies Journal</cite> · Mai 1934, page 6</figcaption>
+  <ol>${jours.map(([ref,jour,titre,col])=>`<li>${heritageLink(ref,`<strong>${jour}</strong><span>${titre}</span><small>Colonne ${col}</small>`)}</li>`).join('')}</ol>
+ </figure>`;
+}
 function chantierMerlebach(){
  const surPlace=travauxMairie.filter(([, ,ville])=>ville==='Merlebach').length;
  return `<figure class="h-digital h-chantier">
@@ -96,6 +108,26 @@ function registreTogus(){
  return `<figure class="h-digital h-francis">
   <a href="${e(S.TGS3.url)}" target="_blank" rel="noopener noreferrer"><img src="${e(images.francisMaine)}" width="785" height="340" loading="lazy" alt="Francis J. Bruhmuller, né à Ausable, Michigan, le 22 juin 1886. La dernière ligne le nomme Frank J. Bruhmuller."/></a>
   <figcaption>${heritageLink('TGS3','Registre des soldats du Maine, 1929, p. 247')}, troisième notice à gauche. James W. Hanson, vol. 1, State Library of Pennsylvania, via Internet Archive. Domaine public aux États-Unis.</figcaption>
+ </figure>`;
+}
+function prenomsSchirmann(){
+ // Un acte par enfant. Le baptême de 1716 déborde sur l’image où figure la marraine.
+ const actes=[
+  [1706,'Étienne','Étienne','WYP25'],
+  [1708,'George Jacques','George','WYP26'],
+  [1711,'Anne Marie','Anne Marie','WYP27'],
+  [1712,'Anne Marguerite','Anne Marguerite','WYP37'],
+  [1716,'Marie Barbe','Anne Barbe','WYP39'],
+  [1718,'Jean Adam','Jean Adam','WYP40'],
+  [1722,'Jean Jacques','Jean Jacques','WYP41']
+ ];
+ const partages=actes.filter(([,a,b])=>a.split(' ').some(n=>b.split(' ').includes(n))).length;
+ const entiers=actes.filter(([,a,b])=>a===b).length;
+ return `<figure class="h-digital h-filleuls">
+  <figcaption>Chez Bastienne et Frédéric, <strong>${partages} enfants sur ${actes.length}</strong> partagent au moins un prénom avec leur parrain ou leur marraine. Pour ${entiers} d’entre eux, tout le prénom se répète.</figcaption>
+  <table><thead><tr><th scope="col">Acte</th><th scope="col">Enfant</th><th scope="col">Parrain ou marraine</th></tr></thead>
+  <tbody>${actes.map(([an,enfant,adulte,ref])=>`<tr><th scope="row">${heritageLink(ref,String(an))}</th><td>${enfant}</td><td>${adulte}</td></tr>`).join('')}</tbody></table>
+  <small>Chaque année ouvre un extrait du registre. On compare les prénoms en français dans les sept actes de naissance ou de baptême retrouvés à Schalbach et à Veckersviller. Pour Marie Ève, connue par ${heritagePassage('croixmarieeve','son mariage')}, il manque le baptême.</small>
  </figure>`;
 }
 function baptemesWeyer(){
@@ -414,7 +446,8 @@ function heritagePage(){
  <h1 id="h-title">La médaille de papier de Willy Pieper</h1>
  <p>En 1931, un apprenti ferblantier de Merlebach remporte le bronze. Quatre jours après le palmarès, le journal prévient qu’aucune médaille ne sera distribuée.</p>
  <div class="h-tools"><button class="btn" data-tour>Lire l’histoire ${ic('down')}</button><button data-heritage-copy>Partager</button><button data-act="print">Imprimer</button><span role="status" id="h-status"></span></div>
- <div role="navigation" class="h-picks h-digital" aria-label="Soixante-deux histoires à découvrir">
+ <div role="navigation" class="h-picks h-digital" aria-label="Soixante-trois histoires à découvrir">
+ <a href="#heritage-suzanne"><span>1934</span>La médaillée que le journal appelle Pierre · piste côté Yvette ${ic('arrow')}</a>
  <a href="#heritage-mairie"><span>1932</span>Un Pieper sur le chantier de la mairie ${ic('arrow')}</a>
  <a href="#heritage-leintrey"><span>1872</span>Les six enfants d’Adélaïde · piste côté Liliane ${ic('arrow')}</a>
  <a href="#heritage-panoyaux"><span>1915</span>La femme qui signait Émilie · piste côté Willy ${ic('arrow')}</a>
@@ -498,6 +531,12 @@ function heritagePage(){
  <p>Le ${heritageLink('PPM1','11 septembre')}, le <i>Metzer freies Journal</i> publie enfin les résultats. Sa dernière phrase promet aussi un diplôme aux lauréats. Et puis, quatre jours plus tard, tout en haut de la dernière colonne, arrive cette petite phrase.</p>
  <blockquote lang="de">«&nbsp;… doch Medaillen kommen keine zur Verteilung.&nbsp;»<span lang="fr">«&nbsp;… mais aucune médaille ne sera distribuée.&nbsp;»</span><cite>${heritageLink('PPM18','Metzer freies Journal · 15 septembre 1931, page 5')}</cite></blockquote>
  <p>Sur chaque diplôme, on inscrira le nom du métal. À l’hôtel Union, les artisans ont déjà décidé d’en commander environ cent cinquante. Pour vérifier les comptes de l’exposition, ils ont choisi un pâtissier et un photographe.</p>
+ <h3 class="h-digital" id="heritage-suzanne" tabindex="-1">La médaillée que le journal appelle Pierre</h3>
+ <p class="h-digital">Trois ans après le bronze de papier de Willy, à Merlebach, on retrouve une autre médaille du côté d’Yvette. Elle revient à une femme qui pourrait être la tante par alliance de Marie Kupper, la mère d’Yvette. Le journal l’appelle <strong>«&nbsp;Kupper Pierre&nbsp;»</strong>.</p>
+ <p class="h-digital">Dimanche 27 mai 1934, onze heures et demie. Dans la salle des séances de la mairie, l’Harmonie de la Ligue française joue l’ouverture. Des écoliers récitent des poèmes et chantent. Le maire Colson prend la parole. Le palmarès compte quatre mères. Une médaille d’argent, trois de bronze. Voici la dernière ligne.</p>
+ ${feteSuzanne()}
+ <p class="h-digital">Pierre, c’est le mari. Pour trouver le prénom de la médaillée, il faut revenir au ${heritageLink('KUX27','Messin du 3 mai')}. Après le nom d’Hector, écrit cette fois avec un <i>k</i> en plus, on lit enfin <strong>Suzanne</strong>. La ${heritageLink('KUX80','liste du 3 juin')} reprend la même distinction. ${heritagePassage('deuxpierrekupper','Lequel des deux Pierre avait-elle épousé&nbsp;?')} Le frère cadet de Nicolas, grand-père d’Yvette, si le rapprochement avec le Pierre né en 1875 est juste.</p>
+ <p class="h-digital">La cérémonie se termine par <i>La Marseillaise</i>. Pour la suite, le programme du dimanche annonce un concert devant la mairie. On ignore si Suzanne a pu assister à la fête. Quant aux six enfants, les relevés d’état civil permettent de proposer ${heritagePassage('sixhector','six prénoms, d’Amélie à Étienne')}.</p>
  <h3 class="h-digital" id="heritage-mairie" tabindex="-1">À la mairie, un Pieper entre Dome et Ehl</h3>
  <p class="h-digital">Le 18 avril 1932, à dix heures, on ouvre ${heritagePassage('offremairie','les plis du bureau n° 4')}. Merlebach va transformer l’ancien presbytère en mairie. Pour la ferblanterie, quatre entreprises ont proposé un prix. Tout au bas de la ${heritageLink('PPM2','liste publiée trois jours plus tard')}, une offre de <strong>1&nbsp;197,50 francs</strong>. C’est la moins chère. On lit «&nbsp;Pieper, Merlebach&nbsp;».</p>
  <p class="h-digital">Qui a eu le travail&nbsp;? La réponse tient en trois mots, dans la ${heritageLink('PPM40','cinquième colonne du 2 septembre')}, entre l’installation confiée à Dome et le chauffage à vapeur d’Ehl.</p>
@@ -517,6 +556,9 @@ function heritagePage(){
  <p class="h-digital">Les deux filles, Anna Maria et Brigitte, ont gardé leur prénom. Pour chacun des quatre garçons, on lit simplement «&nbsp;filius&nbsp;», un fils. C’est même ${heritageLink('WYP20','la date du quatrième baptême')} qu’on avait donnée à George dans notre arbre. ${heritagePassage('filsdeweyer','Un autre Jean pourrait la revendiquer.')} Le registre ne permet pas de trancher.</p>
  <p class="h-digital">Brigitte nous laisse tout de même un indice. Le 9 juillet 1697, sa marraine s’appelle ${heritageLink('WYP22','Marguerite Pfeiffer')}. Elle est célibataire. Quatorze ans plus tard, George épouse ${heritageLink('WYP14','une veuve de ce nom')}. Et si sa future femme avait déjà tenu sa petite sœur dans ses bras&nbsp;? ${heritagePassage('deuxmarraines','Suivre Marguerite d’une noce à l’autre.')}</p>
  <p class="h-digital">Entre-temps, ${heritagePassage('deuxnocesfrederic','Élisabeth est morte et Frédéric s’est remarié')}. Sa seconde épouse, Bastienne, vient d’avoir une fille. À quelques jours des noces de George, le prêtre ouvre son registre pour ${heritageLink('WYP27','le baptême du 12 avril 1711')}. Encore une fois, la petite et la marraine s’appellent toutes les deux Anne Marie.</p>
+ <p class="h-digital">L’année suivante, ${heritagePassage('marrainepifer','encore deux Anne Marguerite')}. De quoi donner envie de regarder les autres enfants de Bastienne, un par un.</p>
+ ${prenomsSchirmann()}
+ <p class="h-digital">Regardez la ligne de 1716. Cette fois, la filleule et sa marraine ont seulement leur second prénom en commun. Le 19 mars, Anne Barbe Gall laisse sa marque sous le baptême de ${heritageLink('WYP38','Marie Barbe')}. Près de vingt-cinq ans plus tard, ${heritageLink('WYP44','au bas du mariage')}, cherchez la marque de Marie Barbe elle-même. La croix à gauche est celle de Jean, son mari. Dans l’ovale suivant, ${heritagePassage('mariebarbe','sa main a dessiné une petite boucle')}.</p>
  <h3 class="h-digital" id="heritage-bouquenom" tabindex="-1">Le Tyrol en un mot, Mathias en trois traits</h3>
  <p class="h-digital">Sur une piste encore incertaine du côté d’Yvette Breyer, on cherchait un homme appelé Veit Bircker. Le 20 mai 1674, à Bouquenom, Marie Friedrich de Siewiller épouse un homme dont le nom se lit <strong>Vitus Bürger</strong>. Repérez son prénom à droite, puis revenez vers la gauche à la ligne suivante. Le curé a écrit <em lang="la">tyrolensis</em>. Le marié vient du Tyrol.</p>
  <figure class="h-digital h-bouquenom">

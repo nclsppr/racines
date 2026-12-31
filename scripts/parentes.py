@@ -252,16 +252,16 @@ people.extend([
  (960287,964004,True,'Marie Anne','BREYER','F',('28 JAN 1938','Freyming'),('1 MAY 2012','Metz'),'','BRX3 BRX4 BRX5 BRX6 BRX7 BRR4 BRE5 BRR7 YKM13','Marianne Wucher née Breyer dans le faire-part du 3 mai 2012. Le fichier des décès confirme l’âge, la date et la commune du décès n° 961. L’arbre de Philippe Breyer la rattache vraisemblablement à Philippe et Elfriede Hildegarde Schmitt. Le faire-part de 2012 cite Valérie, Marianne et quatre petits-enfants. Les obsèques sont annoncées à la Grange-aux-Bois le 4 mai, avant l’inhumation au cimetière de l’Est à Metz.'),
  (960288,None,False,'Egisto','CAVALLINI','M',('1880',''),None,'','CAV1 CAV2 CAV3 CAV9 CAV15 CAV16 CAV18 CAV19 CAV20','Père probable de Zina. Son prénom revient pour trois mariages à Freyming. Les arbres de Caroline Maury et Perotin – Allbach donnent 1880 pour sa naissance. L’identité de la mère reste à établir.'),
  (960289,964006,True,'Alba Marie','CAVALLINI','F',('20 MAR 1911','Modène, Italie'),('3 OCT 2000','Biot'),'','CAV3 CAV4 CAV5 CAV6 CAV8 CAV15 CAV18 BRR27','Le mariage n° 9 est inscrit deux fois sur la même page, pour Charles et Alba Marie. Le décès à Biot porte le n° 43. Le prénom du père et sa naissance à Modène suggèrent une sœur de Zina.'),
- (960290,964006,True,'Charles Otello Mario','CAVALLINI','M',('1908','Italie'),None,'','CAV3 CAV7 CAV9 BRR3 CAV13 CAV19','Carlo dans l’arbre Perotin – Allbach. La table de Freyming inscrit son mariage au n° 18 le 29 mars 1933, juste au-dessus de celui de Zina. Egisto est le père probable des deux.'),
+ (960290,964006,True,'Charles Otello Mario','CAVALLINI','M',('1908','Italie'),None,'','CAV3 CAV7 CAV9 BRR3 CAV13 CAV19 CAV22 CAV23 CAV24', 'Carlo dans l’arbre Perotin – Allbach. La table de Freyming inscrit son mariage au n° 18 le 29 mars 1933, juste au-dessus de celui de Zina. Egisto est le père probable des deux. Le relevé de 1933 donne le nom de sa femme, Ottelia Benetti. Les prénoms de ses parents correspondent aussi quand on cherche le mariage par le nom d’Ottelia.'),
  (960291,None,False,'Charles Ferruccio','CARLI','M',('1902','Italie'),None,'','CAV5 CAV8 CAV15','Époux d’Alba Marie Cavallini. Le relevé emploie Ferruccio et l’arbre de Caroline Maury Ferrucio.'),
  (960292,964006,True,'Angeline','CAVALLINI','F',('26 AUG 1918','Modène, Italie'),('2 JUN 2015','Vence'),'','CAV3 CAV12 CAV14 BRR27','L’année de naissance et le décès dans les Alpes-Maritimes concordent avec l’arbre de Caroline Maury. Le décès n° 95 situe sa naissance à Modène. Sa parenté avec Alba Marie et Zina reste à vérifier.'),
  (960293,964006,True,'Albert','CAVALLINI','M',('3 MAR 1921','Modène, Italie'),('15 AUG 1996','Pont-à-Mousson (Meurthe-et-Moselle)'),'','CAV3 CIN1996 CAV21', 'Le fichier des décès ne contient en 1996 qu’un Albert Cavallini sous ce prénom seul. Né à Modène le 3 mars 1921, il meurt à Pont-à-Mousson le 15 août 1996, acte n° 155. L’année, l’Italie et le département du décès concordent avec l’arbre de Caroline Maury. Il reste à vérifier dans l’acte si son père est bien Egisto.'),
- (960294,964008,True,'Iris Jeanne Marie','CAVALLINI','F',('5 DEC 1934','Freyming'),('13 JAN 2005','Vence'),'','CAV10 CAV11 CAV13 BRR27 CAV7','Naissance n° 177 et décès n° 9. On retrouve Iris dans l’arbre Perotin – Allbach en cherchant les enfants de Carlo Otello Mario Cavallini. Ce lien avec Charles reste à vérifier dans l’acte.')
+ (960294,964008,True,'Iris Jeanne Marie','CAVALLINI','F',('5 DEC 1934','Freyming'),('13 JAN 2005','Vence'),'','CAV10 CAV11 CAV13 BRR27 CAV7 CAV22 CAV23 CAV25 VS05', 'Naissance n° 177 et décès n° 9. On retrouve Iris dans l’arbre Perotin – Allbach en cherchant les enfants de Carlo Otello Mario Cavallini. Ce lien avec Charles reste à vérifier dans l’acte. Le même arbre la retrouve si l’on ajoute Ottelia Benetti comme mère. La double inscription au fichier des décès renvoie au seul acte n° 9 à Vence. Il reste à vérifier les parents dans l’acte de naissance n° 177 de Freyming.')
 ])
 unions.extend([
  (964006,960288,None,None,None,'CAV1 CAV2 CAV3 CAV6 CAV7 CAV14 CAV15 CAV16'),
  (964007,960291,960289,'4 FEB 1929','Freyming','CAV5 CAV8 CAV15'),
- (964008,960290,None,None,None,'CAV7 CAV10 CAV11 CAV13')
+ (964008,960290,974967,'29 MAR 1933','Freyming','BRR3 CAV22 CAV23 CAV24 CAV25 CAV7 CAV10 CAV11 CAV13 CAV9')
 ])
 # Les deux unions de Nikolaus Langenfeld et les couples de Limbach.
 people.extend([
@@ -1323,12 +1323,12 @@ unions.extend([
 # Les noms des parents et conjoints saisis dans les recherches Filae restent masqués.
 people.extend([
  (965717,22,True,'André','KUPPER','M',('1874',''),None,'','KUX10','En cherchant les enfants d’André Kupper et de Suzanne Vachs, on retrouve un décès au nom d’André, né en 1874. Le lien avec le couple reste à vérifier dans l’acte.'),
- (965718,22,True,'Pierre','KUPPER','M',('1875',''),('27 NOV 1947','Merlebach'),'','KUX11 KUX16 KUX28 KUX29 KUX30 KUX31 KUX27','Le relevé du décès de 1947 est le seul à réunir les noms proposés pour ses parents et son épouse Suzanne Hector. Le mariage de 1907 se retrouve par les deux époux seuls. La table de Merlebach donne le décès n° 96. La filiation reste à confirmer, car un autre Pierre, né en 1863, est aussi rattaché à André et Suzanne Vachs.'),
+ (965718,22,True,'Pierre','KUPPER','M',('1875',''),('27 NOV 1947','Merlebach'),'','KUX11 KUX16 KUX28 KUX29 KUX30 KUX31 KUX27 KUX89 KUX80', 'Le relevé du décès de 1947 est le seul à réunir les noms proposés pour ses parents et son épouse Suzanne Hector. Le mariage de 1907 se retrouve par les deux époux seuls. La table de Merlebach donne le décès n° 96. La filiation reste à confirmer, car un autre Pierre, né en 1863, est aussi rattaché à André et Suzanne Vachs. Le compte rendu de la fête du 27 mai 1934 emploie son prénom pour désigner la médaillée née Hector. Deux listes donnent à celle-ci son propre prénom, Suzanne.'),
  (965719,22,True,'Élisabeth','KUPPER','F',('1877',''),('1953',''),'','KUX12 KUX17 KUX50 KUX51','Les recherches par André Kupper et Suzanne Vachs retrouvent une Élisabeth née en 1877. Avec les prénoms Jean Pierre pour son mari, on retrouve un mariage en 1907 et un décès en 1953. Les actes permettraient de vérifier cette filiation et de connaître le nom de famille de l’époux.'),
  (965720,22,True,'Barbe','KUPPER','F',('1878',''),None,'','KUX13','Le relevé de décès retrouvé par les noms d’André Kupper et de Suzanne Vachs donne 1878 comme année de naissance de Barbe. Sa filiation reste à confirmer.'),
  # La famille 930006 réunit déjà Pierre, né en 1863, et Madeleine Becker.
  (965721,930006,True,'Anne','KUPPER','F',('1908',''),None,'','KUX15 KUX49 KUX48 KUX14','Une naissance de 1908 au prénom d’Anne se retrouve avec Pierre Kupper et Madeleine Becker comme parents, y compris en cherchant les deux prénoms Madeleine Hélène. L’acte reste à lire pour confirmer cette filiation.'),
- (965722,None,False,'Suzanne','HECTOR','F',('1874',''),('7 JUL 1951','Merlebach'),'','KUX29 KUX28 KUX30 KUX31 KUX32 KUX33 KUX27 KUX80 KUX34','En 1934, Le Messin compte six enfants chez Pierre Kupper et Suzanne, inscrite sous le nom de Hecktor parmi les mères décorées de la médaille de bronze de la Famille française. Son décès figure deux fois dans la table de Merlebach, sous Hector et sous Kupper, au même n° 88.'),
+ (965722,None,False,'Suzanne','HECTOR','F',('1874',''),('7 JUL 1951','Merlebach'),'','KUX29 KUX28 KUX30 KUX31 KUX32 KUX33 KUX27 KUX80 KUX34 KUX87 KUX88 KUX89', 'En 1934, Le Messin compte six enfants chez Pierre Kupper et Suzanne, inscrite sous le nom de Hecktor parmi les mères décorées de la médaille de bronze de la Famille française. Son décès figure deux fois dans la table de Merlebach, sous Hector et sous Kupper, au même n° 88. Le 27 mai à 11 h 30, les écoliers récitent des poèmes et chantent dans la salle des séances de la mairie de Merlebach. Le compte rendu du 30 mai donne à la dernière des trois médaillées de bronze le nom de son mari, Pierre Kupper, puis son nom de naissance, Hector, et le nombre de ses enfants, six.'),
  (965723,None,False,'Jean Pierre','','M',None,None,'','KUX17 KUX50 KUX51','Époux possible d’Élisabeth Kupper. Les recherches sur le mariage de 1907 et le décès de 1953 aboutissent avec ces deux prénoms pour le conjoint. Les résultats publics ne donnent pas son nom de famille.'),
 ])
 
@@ -3876,7 +3876,7 @@ people.extend([
  (974947, None, False, 'Jean Jacques', 'BLEICHNER', 'M', None, None, '', 'BIR73', 'À Siewiller en 1748, Hans Jacob signe sous les deux Jean. Le prêtre l’appelle « frater patris sponsi », frère du père du marié.'),
  (974948, 1478, True, 'Anne Marie', 'SCHIRMANN', 'F', None, None, '', 'WYP21 WYP17 WYP14', 'Le 8 décembre 1695, le prêtre écrit Anna Maria pour l’enfant puis pour sa marraine, Anna Maria Untereiner. Le nom de famille de sa mère ne figure pas dans cet acte.'),
  (974949, 1478, True, 'Brigitte', 'SCHIRMANN', 'F', None, None, '', 'WYP22 WYP14', 'Fille de Frédéric et d’Élisabeth de Veckersviller. La marraine, Marguerite Pfeiffer, porte le même nom que la future épouse de George. Rien ne dit encore si les deux mentions désignent la même femme.'),
- (974950, 974628, False, 'Bastienne', 'KINDICH', 'F', None, None, '', 'WYP24 WYP25 WYP26 WYP27 WYP28 WYP29 WYP30 WYP35', 'En 1704, à son mariage avec Fridrich, l’acte nomme sa mère Charlotte, veuve. Marie Ève et Étienne sont aussi dits enfants de ce couple à leurs mariages. On lit Kundig à la sépulture d’une Sebastiana le 1ᵉʳ juin 1733. Son époux n’y est pas nommé.'),
+ (974950, 974628, False, 'Bastienne', 'KINDICH', 'F', None, None, '', 'WYP24 WYP25 WYP26 WYP27 WYP28 WYP29 WYP30 WYP35 WYP37 WYP38 WYP39 WYP40 WYP41 WYP42 WYP43 WYP44', 'En 1704, à son mariage avec Fridrich, l’acte nomme sa mère Charlotte, veuve. Marie Ève et Étienne sont aussi dits enfants de ce couple à leurs mariages. On lit Kundig à la sépulture d’une Sebastiana le 1ᵉʳ juin 1733. Son époux n’y est pas nommé. Le mariage de Marie Barbe donne un repère certain. Le 17 janvier 1741, la mère et le père de la mariée sont déjà morts.'),
  (974951, None, False, 'Charlotte', 'RATIN', 'F', None, None, '', 'WYP24', 'Le 4 novembre 1704, sa fille Bastienne épouse le veuf d’Élisabeth Thibault. Le prêtre inscrit le nom de Charlotte avec la mention de son veuvage.'),
  (974952, 974629, False, 'Marie Ève', 'SCHIRMANN', 'F', None, None, '', 'WYP28 WYP24', 'Elle épouse Conrad Mih en 1726. Sous l’acte, la croix de la mariée et celle de Frédéric, son père, ont chacune leur cadre. Sa mère est appelée Sebastiana Kindig.'),
  (974953, None, False, 'Conrad', 'MIH', 'M', None, None, '', 'WYP28', 'Le 4 juin 1726 à Veckersviller, il épouse Marie Ève. L’acte le dit fils de feu Jean Mih et d’Ursule Manegold, de la paroisse de Rahling.'),
@@ -3890,7 +3890,7 @@ unions.extend([
  (974626, 974942, 974943, None, None, 'BIR66 BIR80'),
  (974627, 974944, 974945, None, None, 'BIR66 BIR81'),
  (974628, None, 974951, None, None, 'WYP24'),
- (974629, 2956, 974950, '4 NOV 1704', 'Veckersviller', 'WYP24 WYP25 WYP26 WYP27 WYP28 WYP29'),
+ (974629, 2956, 974950, '4 NOV 1704', 'Veckersviller', 'WYP24 WYP25 WYP26 WYP27 WYP28 WYP29 WYP37 WYP38 WYP40 WYP41 WYP42 WYP43 WYP44'),
  (974630, 974953, 974952, '4 JUN 1726', 'Veckersviller', 'WYP28'),
  (974631, 974954, 974955, '14 APR 1733', 'Veckersviller', 'WYP29'),
 ])
@@ -3914,4 +3914,33 @@ baptismes_schirmann={
 people.extend([
  (974958, 974609, False, 'Jean Baptiste', 'GARNIER', 'M', ('31 MAR 1774', 'Badonvilliers (Meuse)'), None, '', 'HLG34 HLG23 HLG28', 'Né et baptisé le même jour. Le curé nomme son père Jean Hubert Garnier et sa mère Catherine Caboret. Le parrain est Jean Garnier. La marraine, Magdeleine Garnier, déclare ne pas savoir signer.'),
  (974959, 974624, False, 'Marie', 'PEZET', 'F', ('11 APR 1774', 'Badonvilliers (Meuse)'), None, '', 'HLG34 HLG30 HLG35 HLG31', 'Fille d’Éloy Pezet et de Marie Anne Étienne, baptisée le jour de sa naissance. Joseph Pezet et Marie Étienne signent comme parrain et marraine. Peut-être la témoin de Mauvages à la naissance de Marie Garnier en 1801. Un an d’écart, aucun lien explicite. Rechercher un mariage ou une sépulture pour la distinguer des homonymes.'),
+])
+
+people.extend([
+ (974960, 974629, False, 'Anne Marguerite', 'SCHIRMANN', 'F', None, None, '', 'WYP37 WYP46 WYP27 WYP14 WYP16', 'À Schalbach, le 13 novembre 1712, la marraine Anne Marguerite Pifer donne ses deux prénoms à l’enfant. William Gann la fait naître le 12. La deuxième ligne semble plutôt indiquer une naissance le jour même du baptême. Seul le jour du baptême est retenu.'),
+ (974961, 974629, False, 'Marie Barbe', 'SCHIRMANN', 'F', ('17 MAR 1716', 'Veckersviller'), None, '', 'WYP38 WYP39 WYP43 WYP44 WYP45 WYP24', 'Née le 17 mars 1716 et baptisée le 19. La marraine Anne Barbe Gall fait une marque sous l’acte. Le nom des deux parents permet de reconnaître très probablement la future épouse de Jean Hinsberger. L’année 1717 donnée par un arbre est en désaccord avec le registre. À son mariage, la marque de la mariée est une courbe qui se termine par une boucle.'),
+ (974962, 974629, False, 'Jean Adam', 'SCHIRMANN', 'M', ('26 JAN 1718', 'Veckersviller'), None, '', 'WYP40 WYP41', 'Le curé donne le 26 janvier pour la naissance. Le parrain s’appelle aussi Jean Adam. En bas, trois marques entourées, dont celle du père. Le texte visible ne donne pas de date distincte pour le baptême.'),
+ (974963, 974629, False, 'Jean Jacques', 'SCHIRMANN', 'M', ('5 JUN 1722', 'Veckersviller'), ('BEF 4 AUG 1725', ''), '', 'WYP41 WYP42', 'Le 7 juin 1722, deux jours après sa naissance, Jean Jacques est baptisé en présence de son parrain et de sa marraine de Siewiller. Le registre de Veckersviller donne sa sépulture le 3 août 1725, à environ trois ans. Le texte mentionne le juge, mais la fin de plusieurs lignes manque sur l’image.'),
+ (974964, 974633, False, 'Jean', 'HINSBERGER', 'M', None, None, '', 'WYP43 WYP44', 'Fils de Pierre Hinsberger et d’Élisabeth Marchal. Le 17 janvier 1741, l’acte de ses noces avec Marie Barbe mentionne une dispense de consanguinité. Une croix se trouve dans l’ovale du marié.'),
+ (974965, None, False, 'Pierre', 'HINSBERGER', 'M', None, None, '', 'WYP44', 'Père de Jean, nommé avec Élisabeth Marchal au mariage de leur fils à Veckersviller en 1741.'),
+ (974966, None, False, 'Élisabeth', 'MARCHAL', 'F', None, None, '', 'WYP44', 'Le mariage de son fils Jean avec Marie Barbe Schirman donne son nom et celui de Pierre Hinsberger. La dispense laisse à trouver de quel côté passe la parenté des deux époux.'),
+])
+
+unions.extend([
+ (974632, 974964, 974961, '17 JAN 1741', 'Veckersviller', 'WYP43 WYP44'),
+ (974633, 974965, 974966, None, None, 'WYP44'),
+])
+
+relations.extend([
+ (974960, 1479, 'Filleule possible', 'Marraine possible', 'WYP37 WYP14 WYP16'),
+])
+
+baptismes_schirmann.update({
+ 974960:('13 NOV 1712','Schalbach','WYP37'),
+ 974961:('19 MAR 1716','Veckersviller','WYP38'),
+ 974963:('7 JUN 1722','Veckersviller','WYP41'),
+})
+
+people.extend([
+ (974967, None, False, 'Ottelia', 'BENETTI', 'F', ('5 APR 1914', 'Pressana, Italie'), ('16 OCT 2004', 'Pont-à-Mousson (Meurthe-et-Moselle)'), '', 'CAV22 CAV23 BRR3 BREI2004 CAV24 CAV25', 'Ottelia Benetti figure avec Charles Cavallini dans le relevé de leur mariage de 1933. Son prénom, l’année de naissance et le nom du mari dans l’arbre Perotin – Allbach permettent de proposer un rapprochement avec la défunte de Pont-à-Mousson, acte n° 200. Les lieux et dates exactes de naissance et de décès dépendent de cette identification. La naissance d’Iris en 1934 reste à vérifier dans l’acte n° 177.'),
 ])

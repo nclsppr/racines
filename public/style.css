@@ -2326,3 +2326,31 @@ figure.h-francis{clear:both;margin:1.55em auto;max-width:620px}
 @media(max-width:680px){
  .rol-hall>a,.rol-sortie>div{grid-template-columns:1fr}
 }
+
+/* Trois numéros du journal et sept actes. Les années donnent accès aux documents. */
+.heritage .h-suzanne,.heritage .h-filleuls{margin:1.55em 0;clear:both;max-width:100%;border-block:3px double var(--link);padding:19px 0}
+.heritage .h-suzanne blockquote{margin:0 0 16px;padding:0;border:0;text-align:center;font:500 clamp(23px,3vw,30px)/1.18 var(--big);text-wrap:balance}
+.heritage .h-suzanne blockquote span{display:block;color:var(--muted);font:italic 18px/1.35 var(--read);margin-top:7px}
+.h-suzanne ol{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:0;padding:0;list-style:none}
+.h-suzanne li{margin:0;padding:0}
+.h-suzanne li+li{border-left:1px solid var(--line)}
+.heritage .h-suzanne figcaption{font:500 16px/1.4 Barlow,Arial,sans-serif;padding:9px 0;margin:0 0 13px;border-block:1px solid var(--line);text-align:center}
+.heritage .h-suzanne li a{display:grid;gap:3px;justify-items:center;text-align:center;text-decoration:none;padding:2px 6px;font:400 18px/1.2 var(--read);text-wrap:balance}
+.h-suzanne li a strong{font:600 23px/1.25 var(--big);text-decoration:underline;text-underline-offset:3px}
+.h-suzanne li a span{color:var(--ink)}
+.heritage .h-filleuls small,.h-suzanne li small{display:block;font:400 15px/1.4 Barlow,Arial,sans-serif;color:var(--muted)}
+.heritage .h-filleuls figcaption{font:400 20px/1.35 var(--read);margin:0}
+.heritage .h-filleuls table{width:100%;margin:16px 0 13px;font:400 18px/1.25 var(--read);border-collapse:collapse}
+.h-filleuls td,.h-filleuls th{padding:9px 3px;border-block:1px solid var(--line);text-align:left;vertical-align:middle}
+.h-filleuls th{font:500 16px/1.2 Barlow,Arial,sans-serif}
+.h-filleuls tbody th{width:16%}
+.h-filleuls td{width:42%}
+.h-filleuls tbody th a{text-decoration:underline;text-underline-offset:3px}
+@media(max-width:600px){
+ .h-suzanne ol{display:block}
+ .h-suzanne li+li{border:0;border-top:1px solid var(--line)}
+ .heritage .h-suzanne li a{grid-template-columns:58px 1fr;justify-items:start;text-align:left;align-items:center;padding:8px 0;gap:1px 9px}
+ .h-suzanne li a strong{grid-row:span 2;font-size:19px}
+ .heritage .h-filleuls table{font-size:16px}
+ .h-filleuls th{font-size:15px}
+}
