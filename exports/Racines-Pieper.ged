@@ -8242,9 +8242,11 @@
 2 DATE 1760
 1 FAMC @F316@
 1 FAMS @F158@
-1 NOTE Laboureur. Également nommé BOUR.
+1 NOTE Laboureur selon la famille, également appelé Bour. Le relevé du mariage présumé avec Anne Catherine Lapp en 1743 ressort sous la forme Henri Baur.
 1 NOTE Liste Muller, numéro d’origine 444. Filiation familiale à vérifier par les actes.
 1 SOUR @SE@
+1 SOUR @SLAP6@
+1 SOUR @SBTF20@
 0 @I317@ INDI
 1 NAME Anne Catherine /LAPP/
 2 GIVN Anne Catherine
@@ -8252,10 +8254,16 @@
 1 SEX F
 1 BIRT
 2 DATE 1717
+2 SOUR @SE@
 1 FAMC @F317@
 1 FAMS @F158@
+1 NOTE La liste familiale indique 1717. C’est aussi l’année proposée pour les noces de ses parents. Le relevé du mariage de 1743 retrouvé avec Henri Baur, André Lapp et Adam en critères donne 1720 pour la naissance de la mariée. Cher
+2 CONC cher son baptême et vérifier le nom des parents dans le mariage avant de retenir cette seconde date.
 1 NOTE Liste Muller, numéro d’origine 445. Filiation familiale à vérifier par les actes.
 1 SOUR @SE@
+1 SOUR @SLAP4@
+1 SOUR @SLAP6@
+1 SOUR @SBTF20@
 0 @I318@ INDI
 1 NAME Pierre /WEIRICH/
 2 GIVN Pierre
@@ -11916,9 +11924,12 @@
 2 DATE 1753
 1 FAMC @F634@
 1 FAMS @F317@
-1 NOTE Maître tailleur d’habits et maire.
+1 NOTE Maître tailleur d’habits et maire selon la famille. Un mariage en 1717 et un décès en 1753 ressortent avec Anne Élisabeth Adam pour épouse et Jean Lapp et Glad en critères de parenté. Les actes restent à lire.
 1 NOTE Liste Muller, numéro d’origine 890. Filiation familiale à vérifier par les actes.
 1 SOUR @SE@
+1 SOUR @SLAP4@
+1 SOUR @SLAP5@
+1 SOUR @SLAP6@
 0 @I635@ INDI
 1 NAME Anne Elisabeth /ADAM/
 2 GIVN Anne Elisabeth
@@ -11930,8 +11941,12 @@
 2 DATE 1769
 1 FAMC @F635@
 1 FAMS @F317@
+1 NOTE Le mariage proposé en 1717 et celui d’Anne Catherine en 1743 restent à vérifier dans les registres. Les noms des parents ne sont pas affichés dans les relevés publics.
 1 NOTE Liste Muller, numéro d’origine 891. Filiation familiale à vérifier par les actes.
 1 SOUR @SE@
+1 SOUR @SLAP4@
+1 SOUR @SLAP5@
+1 SOUR @SLAP6@
 0 @I638@ INDI
 1 NAME Jean Pierre /HAMANN/
 2 GIVN Jean Pierre
@@ -16617,11 +16632,18 @@
 2 DATE 1663
 1 DEAT
 2 DATE 1716
+2 SOUR @SE@
+2 SOUR @SLAP2@
+2 SOUR @SLAP1@
 1 FAMC @F1268@
 1 FAMS @F634@
-1 NOTE Mort frappé par la foudre près de Forbach.
+1 NOTE La liste familiale rapporte que Jean aurait été foudroyé près de Forbach en 1716. Un relevé de décès à Forbach donne un Jean Lapp né vers 1663. Un arbre propose le 9 juin et deux unions successives, avec Anne Marie Glad puis Èv
+2 CONC e Klein. La date exacte, les circonstances et le lien avec André restent à vérifier dans les registres.
 1 NOTE Liste Muller, numéro d’origine 1780. Filiation familiale à vérifier par les actes.
 1 SOUR @SE@
+1 SOUR @SLAP1@
+1 SOUR @SLAP2@
+1 SOUR @SLAP3@
 0 @I1269@ INDI
 1 NAME Anne Marie /GLAD/
 2 GIVN Anne Marie
@@ -16629,8 +16651,11 @@
 1 SEX F
 1 FAMC @F1269@
 1 FAMS @F634@
+1 NOTE Première épouse proposée de Jean Lapp. C’est le mariage de leur fils présumé André en 1717 qui pourrait confirmer son nom.
 1 NOTE Liste Muller, numéro d’origine 1781. Filiation familiale à vérifier par les actes.
 1 SOUR @SE@
+1 SOUR @SLAP1@
+1 SOUR @SLAP4@
 0 @I1270@ INDI
 1 NAME Georges /ADAM/
 2 GIVN Georges
@@ -18829,11 +18854,15 @@
 1 SEX M
 1 BIRT
 2 DATE ABT 1678
-2 SOUR @SEP1500@
+2 SOUR @SBIR93@
 1 DEAT
 2 DATE 13 JAN 1742
 2 PLAC Siewiller, Bas-Rhin, France
-2 SOUR @SEP1500@
+2 SOUR @SBIR93@
+1 BURI
+2 DATE 15 JAN 1742
+2 PLAC Siewiller, Bas-Rhin, France
+2 SOUR @SBIR93@
 1 ASSO @I965936@
 2 RELA Mère possible
 2 SOUR @STYS54@
@@ -18843,8 +18872,9 @@
 2 STAT challenged
 1 FAMS @F750@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Le mariage de Jean Jacques Bircker avec Anne Marguerite Wagner en 1729 ressort sous les prénoms de parents Henri et Catherine. L’identité de la mère d’Henri reste ouverte. Éric Pfeiffer propose Agnès Sins. Marie Friedrich, qui a
-2 CONC urait épousé Veit en 1674, s’accorde mieux avec une naissance vers 1678. La date de naissance et les deux unions avancées viennent d’arbres.
+1 NOTE À Siewiller, le prêtre note le décès d’Henri le 13 janvier 1742 et son inhumation le 15. Il lui donne environ 64 ans. Sa naissance vers 1678 se déduit donc aussi du registre. Le mariage de Jean Jacques Bircker avec Anne Marguerit
+2 CONC e Wagner en 1729 ressort sous les prénoms de parents Henri et Catherine. L’identité de la mère d’Henri reste ouverte. Marie Friedrich, qui aurait épousé Veit en 1674, s’accorde mieux avec cette chronologie qu’Agnès Sins, do
+2 CONC nt les noces sont situées en 1683. Aucun parent n’est nommé à la sépulture.
 1 SOUR @SEP1500@
 1 SOUR @SEP3000@
 1 SOUR @SEP3001@
@@ -18856,6 +18886,7 @@
 1 SOUR @STYS82@
 1 SOUR @STYS83@
 1 SOUR @STYS84@
+1 SOUR @SBIR93@
 0 @I1501@ INDI
 1 NAME Catherine /BUCHHOLTZER/
 2 GIVN Catherine
@@ -92415,10 +92446,24 @@
 2 GIVN Joseph
 2 SURN GARNIER
 1 SEX M
+1 BIRT
+2 DATE 6 MAR 1782
+2 PLAC Badonvilliers (Meuse)
+2 SOUR @SHLG23@
+2 SOUR @SHLG20@
+1 BAPM
+2 DATE 6 MAR 1782
+2 PLAC Badonvilliers (Meuse)
+2 SOUR @SHLG23@
 1 OCCU Cultivateur
 2 DATE 2 JUL 1819
 2 PLAC Badonvilliers (Meuse)
 2 SOUR @SHLG13@
+1 OCCU Garde forestier
+2 DATE 11 MAR 1823
+2 PLAC Luméville-en-Ornois (Meuse)
+2 SOUR @SHLG26@
+2 SOUR @SHLG24@
 1 OCCU Garde forestier
 2 DATE 27 AUG 1825
 2 PLAC Luméville-en-Ornois (Meuse)
@@ -92447,11 +92492,14 @@
 2 DATE 5 NOV 1849
 2 PLAC Luméville-en-Ornois (Meuse)
 2 SOUR @SPMTV25@
+1 FAMC @F974609@
 1 FAMS @F974573@
 1 FAMS @F974595@
-1 NOTE Sa première femme, Marie Anne Pesey, meurt le 27 août 1825 à Luméville. Le 29 mars 1826, le garde forestier se remarie à Dainville avec Magdelaine Courtois. Le texte paraît renvoyer au 6 mars 1782 pour sa naissance, ce qui ferait 4
-2 CONC 4 ans au lieu des 45 indiqués. Lieu et jour à vérifier au baptême. Père de Félicité, puis de Magdelaine Ursule et de Victor Céleste. Cultivateur à Badonvilliers en 1819, garde forestier à Luméville puis à Horville, coquetie
-2 CONC r en 1844 et 1847, manouvrier au mariage de Victor en 1849.
+1 NOTE Sa première femme, Marie Anne Pesey, meurt le 27 août 1825 à Luméville. Le 29 mars 1826, le garde forestier se remarie à Dainville avec Magdelaine Courtois. L’extrait lu à ce mariage renvoie au 6 mars 1782. À Badonvilliers, le r
+2 CONC egistre confirme la naissance et le baptême ce jour-là. Cela donne 44 ans au lieu des 45 annoncés en 1826, et bien 37 à la déclaration de Félicité en 1819. Père de Marie et de Félicité, puis de Magdelaine Ursule et de Victor C
+2 CONC éleste. Cultivateur à Badonvilliers en 1819, garde forestier à Luméville puis à Horville, coquetier en 1844 et 1847, manouvrier au mariage de Victor en 1849. Son père et sa mère, Jean Hubert Garnier et Catherine Caboret, sont nomm
+2 CONC és au baptême. La marraine porte le même nom que la mère. Les publications du mariage de Marie le disent déjà garde forestier en 1823. Le 11 mars 1823, il signe au mariage de Marie. L’acte distingue son poste à Luméville du dom
+2 CONC icile à Badonvilliers.
 1 SOUR @SPMTV25@
 1 SOUR @SPMTV26@
 1 SOUR @SHLG1@
@@ -92467,6 +92515,10 @@
 1 SOUR @SHLG20@
 1 SOUR @SHLG21@
 1 SOUR @SHLG22@
+1 SOUR @SHLG23@
+1 SOUR @SHLG24@
+1 SOUR @SHLG25@
+1 SOUR @SHLG26@
 0 @I974787@ INDI
 1 NAME Madelaine /COURTOIS/
 2 GIVN Madelaine
@@ -93484,25 +93536,32 @@
 2 SURN GAVÉRIAUX
 1 SEX M
 1 DEAT
-2 DATE BEF 20 MAY 1920
-2 SOUR @SJGA3@
+2 DATE BEF 7 AUG 1915
+2 SOUR @SJVR1@
 1 OCCU Tisseur
 2 DATE 23 OCT 1896
 2 PLAC Paris 11ᵉ
 2 SOUR @SJGA2@
+1 OCCU Tisseur
+2 DATE 10 OCT 1901
+2 PLAC Paris 20ᵉ
+2 SOUR @SJVR4@
 1 FAMS @F974591@
-1 NOTE Âgé de 27 ans en octobre 1896. Au décès de son épouse Eugénie, le registre la dit veuve de lui en premières noces.
+1 NOTE Il signe à la naissance de Jeanne en 1896 et à celle de son fils Oscar en 1901. Il a alors respectivement 27 et 32 ans. Eugénie est dite veuve à son remariage le 7 août 1915.
 1 SOUR @SJGA2@
 1 SOUR @SJGA3@
 1 SOUR @SJGA1@
+1 SOUR @SJVR4@
+1 SOUR @SJVR1@
 0 @I974838@ INDI
 1 NAME Eugénie Adolphine /RICHEZ/
 2 GIVN Eugénie Adolphine
 2 SURN RICHEZ
 1 SEX F
 1 BIRT
-2 DATE 28 FEB 1877
+2 DATE 23 FEB 1877
 2 PLAC Bohain, Aisne, France
+2 SOUR @SJVR1@
 2 SOUR @SJGA3@
 1 DEAT
 2 DATE 20 MAY 1920
@@ -93512,18 +93571,31 @@
 2 DATE 23 OCT 1896
 2 PLAC Paris 11ᵉ
 2 SOUR @SJGA2@
+1 OCCU Tisseuse
+2 DATE 10 OCT 1901
+2 PLAC Paris 20ᵉ
+2 SOUR @SJVR4@
+1 OCCU Passementière
+2 DATE 7 AUG 1915
+2 PLAC Paris 20ᵉ
+2 SOUR @SJVR1@
 1 OCCU Passementière
 2 DATE 20 MAY 1920
 2 PLAC Paris 20ᵉ
 2 SOUR @SJGA3@
+1 FAMC @F974610@
 1 FAMS @F974591@
 1 FAMS @F974592@
-1 NOTE Elle habite rue Moret au moment de la naissance de Jeanne. Remariée à Julien Jouve, elle meurt à quatre heures du matin, au 43 rue des Panoyaux. Sa fille donne cette adresse 86 jours plus tard. Sa date de naissance est donnée par so
-2 CONC n décès.
+1 NOTE Les actes de mariage et de décès se lisent tous deux « vingt trois » pour le jour de sa naissance à Bohain. Rue Moret en 1896, rue des Partants en 1901, elle se remarie le 7 août 1915 avec Julien Jouve. Les deux époux donnent le 4
+2 CONC 3 rue des Panoyaux. Elle y meurt à quatre heures du matin. Jeanne donne cette adresse 86 jours plus tard.
 1 SOUR @SJGA3@
 1 SOUR @SJGA2@
 1 SOUR @SJGA1@
 1 SOUR @SJGA5@
+1 SOUR @SJVR1@
+1 SOUR @SJVR2@
+1 SOUR @SJVR3@
+1 SOUR @SJVR4@
 0 @I974839@ INDI
 1 NAME Jeanne /GAVÉRIAUX/
 2 GIVN Jeanne
@@ -93547,22 +93619,38 @@
 1 FAMC @F974591@
 1 FAMS @F974593@
 1 NOTE Née à quinze heures, avenue Parmentier. L’acte de naissance n° 4643 renvoie au mariage du 14 août 1920 et au décès à Quimper. Le fichier national donne le même jour et le même arrondissement de naissance. Le Georges Gavériau
-2 CONC x né en 1902 dans le 20ᵉ a d’autres parents.
+2 CONC x né en 1902 dans le 20ᵉ a d’autres parents. En 1901, son père déclare son frère Oscar. À son mariage, le témoin Julien Jouve est très probablement le second mari de sa mère.
 1 SOUR @SJGA2@
 1 SOUR @SJGA1@
 1 SOUR @SJGA3@
 1 SOUR @SVS80@
 1 SOUR @SJGA6@
 1 SOUR @SJGA8@
+1 SOUR @SJVR4@
+1 SOUR @SJVR1@
 0 @I974840@ INDI
 1 NAME Julien /JOUVE/
 2 GIVN Julien
 2 SURN JOUVE
 1 SEX M
+1 BIRT
+2 DATE 7 MAY 1878
+2 PLAC Paris 11ᵉ
+2 SOUR @SJVR3@
+2 SOUR @SJVR1@
+1 OCCU Limonadier
+2 DATE 7 AUG 1915
+2 PLAC Paris 20ᵉ
+2 SOUR @SJVR1@
+1 FAMC @F974611@
 1 FAMS @F974592@
-1 NOTE Second mari d’Eugénie Richez. Au mariage de Jeanne, un témoin du même nom est limonadier rue des Panoyaux. L’identité paraît probable. Comparer les signatures avant de lui attribuer le métier.
+1 NOTE À sa naissance, son père précise ne pas savoir signer. Julien signe à son mariage avec Eugénie Richez, le 7 août 1915. Un témoin du mariage de Jeanne en 1920 porte le même nom, exerce le même métier et habite la même rue. Le
+2 CONC s signatures se ressemblent. Il s’agit très probablement de lui.
 1 SOUR @SJGA3@
 1 SOUR @SJGA1@
+1 SOUR @SJVR3@
+1 SOUR @SJVR1@
+1 SOUR @SJVR2@
 0 @I974841@ INDI
 1 NAME Marie Emélie /GARNIER/
 2 GIVN Marie Emélie
@@ -93595,7 +93683,8 @@
 2 SOUR @SHLG20@
 1 FAMS @F974595@
 1 NOTE Marie Anne à la naissance de Félicité, Marianne au remariage de Joseph. Son nom se lit Pesey dans les tables de Luméville, Peset ou Pezet dans les actes de mariage. Le garde forestier déclare son décès rue de l’Église le 27 ao
-2 CONC ût 1825. À Dainville, il est à nouveau question du 27 août 1825 et de sa première femme.
+2 CONC ût 1825. À Dainville, il est à nouveau question du 27 août 1825 et de sa première femme. Les bans de 1823 nomment Marie Anne Pezet comme mère de Marie Garnier. Nicolas Pezet, qui signe au mariage de sa fille en 1823, y est dit oncl
+2 CONC e de la mariée. En 1826, un témoin du même nom est beau-frère de Joseph Garnier.
 1 SOUR @SHLG8@
 1 SOUR @SHLG9@
 1 SOUR @SHLG13@
@@ -93603,6 +93692,9 @@
 1 SOUR @SHLG15@
 1 SOUR @SHLG16@
 1 SOUR @SHLG20@
+1 SOUR @SHLG24@
+1 SOUR @SHLG25@
+1 SOUR @SHLG26@
 0 @I974843@ INDI
 1 NAME Marie Félicité /GARNIER/
 2 GIVN Marie Félicité
@@ -93620,7 +93712,7 @@
 1 FAMC @F974595@
 1 FAMS @F974596@
 1 NOTE Déclarée par son père à Badonvilliers le 2 juillet 1819, le lendemain de sa naissance. Elle signe avec lui au mariage du 23 juillet 1844. Cet acte et celui du remariage de Joseph à Dainville renvoient tous deux au décès de sa mèr
-2 CONC e le 27 août 1825. Victor Céleste et Magdelaine Ursule sont ses demi-frère et demi-sœur.
+2 CONC e le 27 août 1825. Victor Céleste et Magdelaine Ursule sont ses demi-frère et demi-sœur. Sa sœur Marie se marie en 1823, quand Félicité a trois ans.
 1 SOUR @SHLG7@
 1 SOUR @SHLG8@
 1 SOUR @SHLG9@
@@ -93632,6 +93724,8 @@
 1 SOUR @SHLG15@
 1 SOUR @SHLG16@
 1 SOUR @SHLG20@
+1 SOUR @SHLG24@
+1 SOUR @SHLG25@
 0 @I974844@ INDI
 1 NAME Jean Baptiste /MILLET/
 2 GIVN Jean Baptiste
@@ -94719,6 +94813,162 @@
 1 SOUR @SKMC21@
 1 SOUR @SKMC16@
 1 SOUR @SKMC15@
+0 @I974902@ INDI
+1 NAME Jean Hubert /GARNIER/
+2 GIVN Jean Hubert
+2 SURN GARNIER
+1 SEX M
+1 FAMS @F974609@
+1 NOTE Nommé avec Catherine Caboret au baptême de leur fils Joseph à Badonvilliers.
+1 SOUR @SHLG23@
+0 @I974903@ INDI
+1 NAME Catherine /CABORET/
+2 GIVN Catherine
+2 SURN CABORET
+1 SEX F
+1 FAMS @F974609@
+1 NOTE Épouse de Jean Hubert Garnier. La marraine qui signe le baptême de Joseph est son homonyme.
+1 SOUR @SHLG23@
+0 @I974904@ INDI
+1 NAME Oscar /GAVÉRIAUX/
+2 GIVN Oscar
+2 SURN GAVÉRIAUX
+1 SEX M
+1 BIRT
+2 DATE 7 OCT 1901
+2 PLAC Paris 20ᵉ
+2 SOUR @SJVR4@
+2 SOUR @SJVR5@
+1 DEAT
+2 DATE 4 NOV 1971
+2 PLAC Paris 13ᵉ
+2 SOUR @SJVR4@
+2 SOUR @SJVR5@
+1 FAMC @F974591@
+1 NOTE Né à neuf heures du soir au 19 rue des Partants. Son père, également nommé Oscar, le déclare trois jours plus tard. Deux mariages et le décès figurent en marge. Le 16 novembre est la date de la mention.
+1 SOUR @SJVR4@
+1 SOUR @SJVR5@
+1 SOUR @SJGA2@
+0 @I974905@ INDI
+1 NAME Eugène /RICHEZ/
+2 GIVN Eugène
+2 SURN RICHEZ
+1 SEX M
+1 DEAT
+2 DATE BEF 7 AUG 1915
+2 SOUR @SJVR1@
+1 FAMS @F974610@
+1 NOTE Déjà décédé au second mariage de sa fille Eugénie.
+1 SOUR @SJVR1@
+1 SOUR @SJGA3@
+0 @I974906@ INDI
+1 NAME Julia /PRÉAT/
+2 GIVN Julia
+2 SURN PRÉAT
+1 SEX F
+1 DEAT
+2 DATE BEF 7 AUG 1915
+2 SOUR @SJVR1@
+1 FAMS @F974610@
+1 NOTE Le remariage et le décès de sa fille Eugénie donnent son nom.
+1 SOUR @SJVR1@
+1 SOUR @SJGA3@
+0 @I974907@ INDI
+1 NAME Jean /JOUVE/
+2 GIVN Jean
+2 SURN JOUVE
+1 SEX M
+1 DEAT
+2 DATE BEF 7 AUG 1915
+2 SOUR @SJVR1@
+1 FAMS @F974611@
+1 NOTE Le 9 mai 1878 il déclare la naissance de son fils Julien. L’acte lui donne soixante-dix ans. Il dit ne pas savoir signer. Deux ans plus tard, la déclaration de naissance de Jean Paul Alphonse lui donne encore 70 ans. Les deux actes p
+2 CONC ortent la même adresse.
+1 SOUR @SJVR3@
+1 SOUR @SJVR1@
+1 SOUR @SJVR8@
+0 @I974908@ INDI
+1 NAME Anne /PARENT/
+2 GIVN Anne
+2 SURN PARENT
+1 SEX F
+1 DEAT
+2 DATE BEF 7 AUG 1915
+2 SOUR @SJVR1@
+1 FAMS @F974611@
+1 NOTE Âgée de 36 ans selon l’acte de naissance de son fils Julien en 1878. Les deux parents sont morts avant le mariage de 1915. À la naissance de Jean Paul Alphonse en 1880, le registre lui en donne 41. Son âge exact reste à vérifier.
+1 SOUR @SJVR3@
+1 SOUR @SJVR1@
+1 SOUR @SJVR8@
+0 @I974909@ INDI
+1 NAME Marie /GARNIER/
+2 GIVN Marie
+2 SURN GARNIER
+1 SEX F
+1 BIRT
+2 DATE 24 MAR 1801
+2 PLAC Badonvilliers (Meuse)
+2 SOUR @SHLG26@
+1 FAMC @F974595@
+1 FAMS @F974612@
+1 NOTE Pour sa naissance à Badonvilliers, on lit dans son mariage le 3 germinal an IX, soit le 24 mars 1801. Les 22 ans annoncés anticipent de treize jours son anniversaire. Marie signe avec son père. Sa sœur Félicité a alors trois ans e
+2 CONC t huit mois.
+1 SOUR @SHLG24@
+1 SOUR @SHLG25@
+1 SOUR @SHLG20@
+1 SOUR @SHLG13@
+1 SOUR @SHLG26@
+0 @I974910@ INDI
+1 NAME Claude François /AURY/
+2 GIVN Claude François
+2 SURN AURY
+1 SEX M
+1 BIRT
+2 DATE 23 OCT 1799
+2 PLAC Montigny-lès-Vaucouleurs (Meuse)
+2 SOUR @SHLG26@
+1 FAMC @F974613@
+1 FAMS @F974612@
+1 NOTE Le mariage indique une naissance le premier brumaire an VIII à Montigny-lès-Vaucouleurs. Les deux actes de 1823 et 1826 concordent sur le prénom, le lieu et la parenté. La forme Ory figure dans le remariage de son beau-père.
+1 SOUR @SHLG24@
+1 SOUR @SHLG25@
+1 SOUR @SHLG20@
+1 SOUR @SHLG21@
+1 SOUR @SHLG26@
+0 @I974911@ INDI
+1 NAME François /AURY/
+2 GIVN François
+2 SURN AURY
+1 SEX M
+1 OCCU Manœuvre
+2 SOUR @SHLG24@
+1 FAMS @F974613@
+1 NOTE Les deux publications de mars 1823 le disent père de Claude François.
+1 SOUR @SHLG24@
+0 @I974912@ INDI
+1 NAME Élisabeth /GÉRARD/
+2 GIVN Élisabeth
+2 SURN GÉRARD
+1 SEX F
+1 DEAT
+2 DATE BEF 2 MAR 1823
+2 SOUR @SHLG24@
+1 FAMS @F974613@
+1 NOTE Déjà décédée à la première publication du mariage de son fils.
+1 SOUR @SHLG24@
+0 @I974913@ INDI
+1 NAME Jean Paul Alphonse /JOUVE/
+2 GIVN Jean Paul Alphonse
+2 SURN JOUVE
+1 SEX M
+1 BIRT
+2 DATE 8 SEP 1880
+2 PLAC Paris 11ᵉ
+2 SOUR @SJVR8@
+1 FAMC @F974611@
+1 NOTE Né à quatre heures du matin au 16 passage de Ménilmontant. Son frère Julien est né à la même adresse deux ans plus tôt. Un mariage avec Gabrielle Émilie Thomas est porté en marge.
+1 SOUR @SJVR8@
+1 SOUR @SJVR3@
 0 @I940026@ INDI
 1 NAME Thomas /ANDRES/
 2 GIVN Thomas
@@ -107481,17 +107731,30 @@
 1 HUSB @I974837@
 1 WIFE @I974838@
 1 MARR Y
+2 SOUR @SJVR4@
+2 SOUR @SJVR1@
 2 SOUR @SJGA3@
 1 CHIL @I974839@
+1 CHIL @I974904@
 1 SOUR @SJGA2@
 1 SOUR @SJGA3@
 1 SOUR @SJGA1@
+1 SOUR @SJVR4@
+1 SOUR @SJVR1@
 0 @F974592@ FAM
 1 HUSB @I974840@
 1 WIFE @I974838@
-1 MARR Y
+1 MARR
+2 DATE 7 AUG 1915
+2 PLAC Paris 20ᵉ
 2 SOUR @SJGA3@
+2 SOUR @SJVR1@
+2 SOUR @SJVR2@
+2 SOUR @SJVR3@
 1 SOUR @SJGA3@
+1 SOUR @SJVR1@
+1 SOUR @SJVR2@
+1 SOUR @SJVR3@
 0 @F974593@ FAM
 1 HUSB @I974796@
 1 WIFE @I974839@
@@ -107518,6 +107781,7 @@
 2 SOUR @SHLG20@
 2 NOTE Joseph est veuf de sa première épouse, décédée le 27 août 1825, à son remariage. Date et lieu des premières noces à retrouver.
 1 CHIL @I974843@
+1 CHIL @I974909@
 1 SOUR @SHLG9@
 1 SOUR @SHLG8@
 1 SOUR @SHLG2@
@@ -107706,6 +107970,56 @@
 2 NOTE Mariage à confirmer. Les recherches réciproques renvoient au même relevé. Vérifier la date de naissance de l’épouse.
 1 SOUR @SKMC15@
 1 SOUR @SKMC16@
+0 @F974609@ FAM
+1 HUSB @I974902@
+1 WIFE @I974903@
+1 MARR Y
+2 SOUR @SHLG23@
+1 CHIL @I974786@
+1 SOUR @SHLG23@
+0 @F974610@ FAM
+1 HUSB @I974905@
+1 WIFE @I974906@
+1 CHIL @I974838@
+1 SOUR @SJVR1@
+1 SOUR @SJGA3@
+0 @F974611@ FAM
+1 HUSB @I974907@
+1 WIFE @I974908@
+1 MARR Y
+2 SOUR @SJVR3@
+2 SOUR @SJVR1@
+1 CHIL @I974840@
+1 CHIL @I974913@
+1 SOUR @SJVR3@
+1 SOUR @SJVR1@
+0 @F974612@ FAM
+1 HUSB @I974910@
+1 WIFE @I974909@
+1 MARR
+2 DATE 11 MAR 1823
+2 PLAC Badonvilliers (Meuse)
+2 SOUR @SHLG25@
+2 SOUR @SHLG24@
+2 SOUR @SHLG26@
+2 NOTE Mariage en page de gauche, vue 176. Les publications donnent aussi les parents.
+1 MARB
+2 DATE 2 MAR 1823
+2 PLAC Badonvilliers (Meuse)
+2 SOUR @SHLG24@
+1 MARB
+2 DATE 9 MAR 1823
+2 PLAC Badonvilliers (Meuse)
+2 SOUR @SHLG24@
+1 SOUR @SHLG25@
+1 SOUR @SHLG24@
+1 SOUR @SHLG26@
+0 @F974613@ FAM
+1 HUSB @I974911@
+1 WIFE @I974912@
+1 CHIL @I974910@
+1 SOUR @SHLG24@
+1 SOUR @SHLG26@
 0 @F940036@ FAM
 1 HUSB @I940036@
 1 WIFE @I197@
@@ -110696,6 +111010,9 @@
 1 WIFE @I317@
 1 CHIL @I158@
 1 SOUR @SE@
+1 SOUR @SLAP6@
+1 SOUR @SBTF20@
+1 SOUR @SLAP4@
 0 @F159@ FAM
 1 HUSB @I318@
 1 WIFE @I319@
@@ -111921,6 +112238,9 @@
 1 WIFE @I635@
 1 CHIL @I317@
 1 SOUR @SE@
+1 SOUR @SLAP4@
+1 SOUR @SLAP5@
+1 SOUR @SLAP6@
 0 @F319@ FAM
 1 HUSB @I638@
 1 WIFE @I639@
@@ -113409,6 +113729,10 @@
 1 WIFE @I1269@
 1 CHIL @I634@
 1 SOUR @SE@
+1 SOUR @SLAP1@
+1 SOUR @SLAP2@
+1 SOUR @SLAP3@
+1 SOUR @SLAP4@
 0 @F635@ FAM
 1 HUSB @I1270@
 1 WIFE @I1271@
@@ -114191,6 +114515,7 @@
 1 SOUR @STYS82@
 1 SOUR @STYS83@
 1 SOUR @STYS84@
+1 SOUR @SBIR93@
 1 SOUR @SEP1501@
 1 SOUR @STYS85@
 0 @F751@ FAM
@@ -140858,7 +141183,7 @@
 1 TITL Filae • Betting, 1808 à 1811, homonymes dans les index des naissances. Résultats publics, détails de l’acte à vérifier
 1 NOTE https://www.filae.com/search?ln=Foltz&fn=Catherine&sy=1808&ey=1811&lon=6.81647&lat=49.12677&gid=3032967&fc=PPL&di=2991627&ri=11071622&pn=Betting%2C+Moselle%2C+Grand+Est%2C+France&pf=1
 0 @SBTF20@ SOUR
-1 TITL Cercle généalogique de la Moselle • Liste des microfilms, vue 5, Betting-lès-Saint-Avold et Betting et Gongelfang, 1 859 863 et 1 882 492
+1 TITL Cercle généalogique de la Moselle • Liste des microfilms, vue 5, Betting-lès-Saint-Avold et Betting et Gongelfang, 1 859 863 et 1 882 492 et Béning-lès-Saint-Avold, paroisse, 1685–1791, films 625 520 et 625 521
 1 NOTE https://genealogie-metz-moselle.fr/wp-content/uploads/2023/10/Microfilms-site.pdf#page=5
 0 @SBTF21@ SOUR
 1 TITL Cercle généalogique de la Moselle • Liste des microfilms, vue 20, Henriville, registres paroissiaux, 625 586 et 1 423 065
@@ -144912,4 +145237,62 @@
 0 @SKMC22@ SOUR
 1 TITL Geneanet • Mariages de Meurthe-et-Moselle, index du couple Jean Michel Kissel et Adélaïde André à Vého en 1858
 1 NOTE https://www.geneanet.org/fonds/individus/?go=1&nom=KISSEL&prenom=Michel&size=50
+0 @SLAP1@ SOUR
+1 TITL Geneanet • schweikert, Jean Lapp, Anne Marie Glad et Ève Klein, date proposée du 9 juin 1716 à Forbach
+1 NOTE https://gw.geneanet.org/schweikert?lang=fr&n=lapp&p=jean
+0 @SLAP2@ SOUR
+1 TITL Filae • Forbach en 1716, décès de Jean Lapp, né vers 1663. Ève Klein, Jean Lapp et Ève Schwartz en critères
+1 NOTE https://www.filae.com/search?ln=Lapp&fn=Jean&sy=1716&ey=1716&pln=Klein&pfn=Eve&fln=Lapp&ffn=Jean&mln=Schwartz&mfn=Eve&yf=5&lon=6.89255&lat=49.18848&gid=3017805&fc=PPLA3&di=2991627&ri=11071622&pn=Forbach%2C+Moselle%2C+Grand+Est%2C+France
+2 CONC &pf=1
+0 @SLAP3@ SOUR
+1 TITL Cercle généalogique de la Moselle • Liste des microfilms p. 16, Forbach, paroisse, 1690–1792, films 1 170 297 et 1 170 298
+1 NOTE https://genealogie-metz-moselle.fr/wp-content/uploads/2023/10/Microfilms-site.pdf#page=16
+0 @SLAP4@ SOUR
+1 TITL Filae • Mariage d’André Lapp en 1717, Anne Élisabeth Adam, Jean Lapp et Glad en critères
+1 NOTE https://www.filae.com/search?ln=Lapp&fn=Andr%C3%A9&pln=Adam&pfn=Anne+Elisabeth&ffn=Jean&mln=Glad&sy=1717&ey=1717&yf=5
+0 @SLAP5@ SOUR
+1 TITL Filae • Décès d’André Lapp en 1753, mêmes critères de conjoint et de parents
+1 NOTE https://www.filae.com/search?ln=Lapp&fn=Andr%C3%A9&pln=Adam&pfn=Anne+Elisabeth&ffn=Jean&mln=Glad&sy=1753&ey=1753&yf=5
+0 @SLAP6@ SOUR
+1 TITL Filae • Mariage d’Anne Catherine Lapp en 1743, naissance en 1720, Henri Baur, André et Adam en critères
+1 NOTE https://www.filae.com/search?ln=Lapp&fn=Anne+Catherine&pln=Baur&pfn=Henri&ffn=Andr%C3%A9&mln=Adam&sy=1743&ey=1743&yf=5
+0 @SHLG23@ SOUR
+1 TITL AD Meuse • Badonvilliers, E dépôt 18 (1 E 7), vue 71 sur 75, feuillet 72, en bas à droite, naissance et baptême de Joseph Garnier le 6 mars 1782
+1 NOTE https://archives.meuse.fr/ark:/52669/084snbfgrxh7/76cbfe43-4293-4978-942b-6f2cf67a9846
+0 @SJVR1@ SOUR
+1 TITL Archives de Paris • 20M 308, n° 794, vue 9, fin de la page gauche et début de la droite, Julien Jouve et Eugénie Adolphine Richez, 7 août 1915
+1 NOTE https://archives.paris.fr/_recherche-images/show/448615/image/325736/8/full/full/0/default.jpg
+0 @SJVR2@ SOUR
+1 TITL Archives de Paris • V11E 715, XXᵉ, table décennale des mariages, Richez, vue 11, sixième ligne de gauche
+1 NOTE https://archives.paris.fr/_recherche-images/show/96773/image/91308/10/full/1930,/0/default.jpg
+0 @SJVR3@ SOUR
+1 TITL Archives de Paris • V4E 3979, XIᵉ, n° 2003, vue 6 en haut à droite, naissance de Julien Jouve le 7 mai 1878, déclaration du 9 et mention de mariage
+1 NOTE https://archives.paris.fr/_recherche-images/show/375878/image/252999/5/full/3310,/0/default.jpg
+0 @SJVR4@ SOUR
+1 TITL Archives de Paris • V4E 10805, XXᵉ, n° 3954, vue 10 à droite, naissance d’Oscar Gavériaux le 7 octobre 1901, déclaration du 10 et mentions marginales
+1 NOTE https://archives.paris.fr/_recherche-images/show/411328/image/288449/9/full/3450,/0/default.jpg
+0 @SJVR5@ SOUR
+1 TITL Insee via MatchID • Oscar Gavériaux, né à Paris XXᵉ le 7 octobre 1901, mort à Paris XIIIᵉ le 4 novembre 1971, acte n° 3343
+1 NOTE https://deces.matchid.io/id/RF5CMga2C95E
+0 @SJVR6@ SOUR
+1 TITL Archives de Paris • 20M 308, n° 794, détail des signatures du mariage Jouve et Richez, 7 août 1915
+1 NOTE https://archives.paris.fr/_recherche-images/show/448615/image/325736/8/2002,723,1064,196/full/0/default.jpg
+0 @SJVR7@ SOUR
+1 TITL Archives de Paris • 20M 337, n° 2433, détail des signatures du mariage Garnier et Gavériaux, 14 août 1920
+1 NOTE https://archives.paris.fr/_recherche-images/show/448739/image/325860/28/2002,2006,1024,268/full/0/default.jpg
+0 @SHLG24@ SOUR
+1 TITL AD Meuse • Badonvilliers, 2 E 26 (4), vue 186, bas des deux pages, publications Aury et Garnier des 2 et 9 mars 1823
+1 NOTE https://archives.meuse.fr/ark:/52669/4l31q8hr7cx5/54d27612-866a-4d47-9b95-99ee9bc7d26d
+0 @SHLG25@ SOUR
+1 TITL AD Meuse • Badonvilliers, 1 E 26, vue 11, table décennale, première ligne à droite, mariage Aury et Garnier du 11 mars 1823
+1 NOTE https://archives.meuse.fr/ark:/52669/rkc40dmlg1vb/6b89a00c-4446-4012-a063-11c21ab61a7a
+0 @SJVR8@ SOUR
+1 TITL Archives de Paris • V4E 4022, XIᵉ, n° 4140, vue 30 en haut à gauche, naissance de Jean Paul Alphonse Jouve le 8 septembre 1880
+1 NOTE https://archives.paris.fr/_recherche-images/show/376112/image/253233/29/full/3260,/0/default.jpg
+0 @SHLG26@ SOUR
+1 TITL AD Meuse • Badonvilliers, 2 E 26 (4), vue 176, page de gauche, mariage du 11 mars 1823, Aury et Garnier
+1 NOTE https://archives.meuse.fr/ark:/52669/4l31q8hr7cx5/2179b73d-90ca-4021-a2c1-b73b12b5c2d2
+0 @SBIR93@ SOUR
+1 TITL Archives d’Alsace • Siewiller, 3 E 467 /1, vue 93 sur 108, Henri Bircker, mort le 13 et inhumé le 15 janvier 1742
+1 NOTE https://archives67.alsace.eu/ark:/78665/2091272/dao/0/93
 0 TRLR

@@ -3505,7 +3505,7 @@ relations.append((965477,974780,'Identité possible','Identité possible','CIN19
 people.append((974785,968302,False,'Jean Charles Simon','GOUSSIER','M',('8 DEC 1736','Châlons-en-Champagne (Marne)'),None,'','CHAL4 CHAL5 CHAL1 CHAL2','Baptisé à Saint-Alpin le 9 décembre. Une tache masque une partie des prénoms, lisibles en marge. Son parrain Simon Goussier est dit son oncle.'))
 
 people.extend([
- (974786,None,False,'Joseph','GARNIER','M',None,None,'Garde forestier, coquetier puis manouvrier','PMTV25 PMTV26 HLG1 HLG2 HLG3 HLG9 HLG10 HLG12 HLG13 HLG14 HLG15 HLG17 HLG20 HLG21 HLG22', 'Sa première femme, Marie Anne Pesey, meurt le 27 août 1825 à Luméville. Le 29 mars 1826, le garde forestier se remarie à Dainville avec Magdelaine Courtois. Le texte paraît renvoyer au 6 mars 1782 pour sa naissance, ce qui ferait 44 ans au lieu des 45 indiqués. Lieu et jour à vérifier au baptême. Père de Félicité, puis de Magdelaine Ursule et de Victor Céleste. Cultivateur à Badonvilliers en 1819, garde forestier à Luméville puis à Horville, coquetier en 1844 et 1847, manouvrier au mariage de Victor en 1849.'),
+ (974786,974609,False,'Joseph','GARNIER','M',('6 MAR 1782','Badonvilliers (Meuse)'),None,'Garde forestier, coquetier puis manouvrier','PMTV25 PMTV26 HLG1 HLG2 HLG3 HLG9 HLG10 HLG12 HLG13 HLG14 HLG15 HLG17 HLG20 HLG21 HLG22 HLG23 HLG24 HLG25 HLG26', 'Sa première femme, Marie Anne Pesey, meurt le 27 août 1825 à Luméville. Le 29 mars 1826, le garde forestier se remarie à Dainville avec Magdelaine Courtois. L’extrait lu à ce mariage renvoie au 6 mars 1782. À Badonvilliers, le registre confirme la naissance et le baptême ce jour-là. Cela donne 44 ans au lieu des 45 annoncés en 1826, et bien 37 à la déclaration de Félicité en 1819. Père de Marie et de Félicité, puis de Magdelaine Ursule et de Victor Céleste. Cultivateur à Badonvilliers en 1819, garde forestier à Luméville puis à Horville, coquetier en 1844 et 1847, manouvrier au mariage de Victor en 1849. Son père et sa mère, Jean Hubert Garnier et Catherine Caboret, sont nommés au baptême. La marraine porte le même nom que la mère. Les publications du mariage de Marie le disent déjà garde forestier en 1823. Le 11 mars 1823, il signe au mariage de Marie. L’acte distingue son poste à Luméville du domicile à Badonvilliers.'),
  (974787,974594,False,'Madelaine','COURTOIS','F',('20 FEB 1790','Dainville-aux-Forges (Meuse)'),('10 MAR 1847','Luméville-en-Ornois (Meuse)'),'','PMTV25 PMTV26 HLG1 HLG2 HLG6 HLG17 HLG20 HLG21 HLG22', 'Sa naissance et son baptême à Dainville sont du 20 février 1790. À son mariage, le 29 mars 1826, on lit la même date et les mêmes parents. Son père Nicolas, son frère Pierre et son cousin Nicolas Henry sont présents. Elle déclare ne pas savoir signer. Sa fille Magdelaine Ursule porte son prénom et celui de sa propre mère, Ursule Parmentier. Le décès à Luméville, le 10 mars 1847 à trois heures du matin, est aussi cité au mariage de son fils Victor.'),
  (974788,None,False,'Nicolas','SALME','M',None,None,'Cloutier','PMTV22 PMTV25 PMTV26 PMTV27','Il déclare la naissance de Marguerite Victoire en 1825 et signe au mariage en 1849.'),
  (974789,None,False,'Jeanne','BUSSY','F',None,None,'Cloutière','PMTV22 PMTV25 PMTV26 PMTV27','Âgée de 28 ans à la naissance de sa fille en 1825. Au mariage de 1849, le mot cloutiers s’applique aux deux parents. Elle signe Jeanne Bussy.'),
@@ -3626,22 +3626,22 @@ relations.append((974834,965464,'Identité possible','Identité possible','KJD8 
 
 # Paris XXe. Les renvois du mariage de Georges et Jeanne conduisent à deux actes distincts.
 people.extend([
- (974837,None,False,'Oscar','GAVÉRIAUX','M',None,('BEF 20 MAY 1920',''),'Tisseur','JGA2 JGA3 JGA1','Âgé de 27 ans en octobre 1896. Au décès de son épouse Eugénie, le registre la dit veuve de lui en premières noces.'),
- (974838,None,False,'Eugénie Adolphine','RICHEZ','F',('28 FEB 1877','Bohain (Aisne)'),('20 MAY 1920','Paris 20ᵉ'),'Ourdisseuse puis passementière','JGA3 JGA2 JGA1 JGA5','Elle habite rue Moret au moment de la naissance de Jeanne. Remariée à Julien Jouve, elle meurt à quatre heures du matin, au 43 rue des Panoyaux. Sa fille donne cette adresse 86 jours plus tard. Sa date de naissance est donnée par son décès.'),
- (974839,974591,False,'Jeanne','GAVÉRIAUX','F',('21 OCT 1896','Paris 11ᵉ'),('1 NOV 1980','Quimper (Finistère)'),'Brunisseuse','JGA2 JGA1 JGA3 VS80 JGA6 JGA8','Née à quinze heures, avenue Parmentier. L’acte de naissance n° 4643 renvoie au mariage du 14 août 1920 et au décès à Quimper. Le fichier national donne le même jour et le même arrondissement de naissance. Le Georges Gavériaux né en 1902 dans le 20ᵉ a d’autres parents.'),
- (974840,None,False,'Julien','JOUVE','M',None,None,'','JGA3 JGA1','Second mari d’Eugénie Richez. Au mariage de Jeanne, un témoin du même nom est limonadier rue des Panoyaux. L’identité paraît probable. Comparer les signatures avant de lui attribuer le métier.')
+ (974837,None,False,'Oscar','GAVÉRIAUX','M',None,('BEF 7 AUG 1915',''),'Tisseur','JGA2 JGA3 JGA1 JVR4 JVR1', 'Il signe à la naissance de Jeanne en 1896 et à celle de son fils Oscar en 1901. Il a alors respectivement 27 et 32 ans. Eugénie est dite veuve à son remariage le 7 août 1915.'),
+ (974838,974610,False,'Eugénie Adolphine','RICHEZ','F',('23 FEB 1877','Bohain (Aisne)'),('20 MAY 1920','Paris 20ᵉ'),'Ourdisseuse, tisseuse puis passementière','JGA3 JGA2 JGA1 JGA5 JVR1 JVR2 JVR3 JVR4', 'Les actes de mariage et de décès se lisent tous deux « vingt trois » pour le jour de sa naissance à Bohain. Rue Moret en 1896, rue des Partants en 1901, elle se remarie le 7 août 1915 avec Julien Jouve. Les deux époux donnent le 43 rue des Panoyaux. Elle y meurt à quatre heures du matin. Jeanne donne cette adresse 86 jours plus tard.'),
+ (974839,974591,False,'Jeanne','GAVÉRIAUX','F',('21 OCT 1896','Paris 11ᵉ'),('1 NOV 1980','Quimper (Finistère)'),'Brunisseuse','JGA2 JGA1 JGA3 VS80 JGA6 JGA8 JVR4 JVR1', 'Née à quinze heures, avenue Parmentier. L’acte de naissance n° 4643 renvoie au mariage du 14 août 1920 et au décès à Quimper. Le fichier national donne le même jour et le même arrondissement de naissance. Le Georges Gavériaux né en 1902 dans le 20ᵉ a d’autres parents. En 1901, son père déclare son frère Oscar. À son mariage, le témoin Julien Jouve est très probablement le second mari de sa mère.'),
+ (974840,974611,False,'Julien','JOUVE','M',('7 MAY 1878','Paris 11ᵉ'),None,'Limonadier','JGA3 JGA1 JVR3 JVR1 JVR2', 'À sa naissance, son père précise ne pas savoir signer. Julien signe à son mariage avec Eugénie Richez, le 7 août 1915. Un témoin du mariage de Jeanne en 1920 porte le même nom, exerce le même métier et habite la même rue. Les signatures se ressemblent. Il s’agit très probablement de lui.')
 ])
 unions.extend([
- (974591,974837,974838,None,None,'JGA2 JGA3 JGA1'),
- (974592,974840,974838,None,None,'JGA3'),
+ (974591,974837,974838,None,None,'JGA2 JGA3 JGA1 JVR4 JVR1'),
+ (974592,974840,974838,'7 AUG 1915','Paris 20ᵉ','JGA3 JVR1 JVR2 JVR3'),
  (974593,974796,974839,'14 AUG 1920','Paris 20ᵉ','JGA1 JGA2')
 ])
 
 # Luméville. Le second mariage de Joseph à Dainville identifie sa première épouse.
 people.extend([
  (974841,974410,False,'Marie Emélie','GARNIER','F',('16 MAR 1850','Luméville-en-Ornois (Meuse)'),None,'','HLG3 HLG4 HLG5 PMTV27','Née à vingt heures et déclarée le lendemain. Acte n° 2 sur cinq naissances de l’année. Son nom aux deux tables ne désigne qu’une enfant. Rien n’indique si elle vit encore au décès de sa mère.'),
- (974842,None,False,'Marie Anne','PESEY','F',None,('27 AUG 1825','Luméville-en-Ornois (Meuse)'),'','HLG8 HLG9 HLG13 HLG14 HLG15 HLG16 HLG20', 'Marie Anne à la naissance de Félicité, Marianne au remariage de Joseph. Son nom se lit Pesey dans les tables de Luméville, Peset ou Pezet dans les actes de mariage. Le garde forestier déclare son décès rue de l’Église le 27 août 1825. À Dainville, il est à nouveau question du 27 août 1825 et de sa première femme.'),
- (974843,974595,False,'Marie Félicité','GARNIER','F',('1 JUL 1819','Badonvilliers (Meuse)'),None,'Lingère','HLG7 HLG8 HLG9 HLG10 PMTV24 HLG2 HLG13 HLG14 HLG15 HLG16 HLG20', 'Déclarée par son père à Badonvilliers le 2 juillet 1819, le lendemain de sa naissance. Elle signe avec lui au mariage du 23 juillet 1844. Cet acte et celui du remariage de Joseph à Dainville renvoient tous deux au décès de sa mère le 27 août 1825. Victor Céleste et Magdelaine Ursule sont ses demi-frère et demi-sœur.'),
+ (974842,None,False,'Marie Anne','PESEY','F',None,('27 AUG 1825','Luméville-en-Ornois (Meuse)'),'','HLG8 HLG9 HLG13 HLG14 HLG15 HLG16 HLG20 HLG24 HLG25 HLG26', 'Marie Anne à la naissance de Félicité, Marianne au remariage de Joseph. Son nom se lit Pesey dans les tables de Luméville, Peset ou Pezet dans les actes de mariage. Le garde forestier déclare son décès rue de l’Église le 27 août 1825. À Dainville, il est à nouveau question du 27 août 1825 et de sa première femme. Les bans de 1823 nomment Marie Anne Pezet comme mère de Marie Garnier. Nicolas Pezet, qui signe au mariage de sa fille en 1823, y est dit oncle de la mariée. En 1826, un témoin du même nom est beau-frère de Joseph Garnier.'),
+ (974843,974595,False,'Marie Félicité','GARNIER','F',('1 JUL 1819','Badonvilliers (Meuse)'),None,'Lingère','HLG7 HLG8 HLG9 HLG10 PMTV24 HLG2 HLG13 HLG14 HLG15 HLG16 HLG20 HLG24 HLG25', 'Déclarée par son père à Badonvilliers le 2 juillet 1819, le lendemain de sa naissance. Elle signe avec lui au mariage du 23 juillet 1844. Cet acte et celui du remariage de Joseph à Dainville renvoient tous deux au décès de sa mère le 27 août 1825. Victor Céleste et Magdelaine Ursule sont ses demi-frère et demi-sœur. Sa sœur Marie se marie en 1823, quand Félicité a trois ans.'),
  (974844,None,False,'Jean Baptiste','MILLET','M',None,None,'Scieur de long','HLG9 HLG10 PMTV24 HLG2 HLG3 HLG20', 'Il épouse Marie Félicité Garnier, le 23 juillet 1844 à dix heures. Un homonyme figure sous une autre date dans la table. Gendre par alliance de Magdelaine Courtois en 1847 et probablement témoin à la naissance de Marie Emélie. Le remariage de Joseph explique le lien par alliance. Félicité est née de son premier mariage.'),
  (974845,None,False,'Nicolas','COURTOIS','M',None,None,'Cultivateur','HLG6 HLG2 HLG20', 'Nicolas le jeune au baptême de Magdelaine le 20 février 1790. Cultivateur, présent au mariage de sa fille en 1826 avec Pierre, le frère de la mariée.'),
  (974846,None,False,'Ursule','PARMENTIER','F',None,None,'','HLG6 HLG2 HLG20', 'Son nom figure au baptême de sa fille Magdelaine le 20 février 1790 puis au mariage de celle-ci en 1826. Sa petite-fille née à Horville en 1827 porte le prénom d’Ursule en second.')
@@ -3748,4 +3748,33 @@ people.extend([
 unions.extend([
  (974607, 974894, 974896, '1900', 'Laneuveville-aux-Bois (Meurthe-et-Moselle)', 'KMC8 KMC9 KMC20'),
  (974608, 974897, 974901, None, None, 'KMC15 KMC16'),
+])
+
+people.extend([
+ (974902, None, False, 'Jean Hubert', 'GARNIER', 'M', None, None, '', 'HLG23', 'Nommé avec Catherine Caboret au baptême de leur fils Joseph à Badonvilliers.'),
+ (974903, None, False, 'Catherine', 'CABORET', 'F', None, None, '', 'HLG23', 'Épouse de Jean Hubert Garnier. La marraine qui signe le baptême de Joseph est son homonyme.'),
+ (974904, 974591, False, 'Oscar', 'GAVÉRIAUX', 'M', ('7 OCT 1901', 'Paris 20ᵉ'), ('4 NOV 1971', 'Paris 13ᵉ'), '', 'JVR4 JVR5 JGA2', 'Né à neuf heures du soir au 19 rue des Partants. Son père, également nommé Oscar, le déclare trois jours plus tard. Deux mariages et le décès figurent en marge. Le 16 novembre est la date de la mention.'),
+ (974905, None, False, 'Eugène', 'RICHEZ', 'M', None, ('BEF 7 AUG 1915', ''), '', 'JVR1 JGA3', 'Déjà décédé au second mariage de sa fille Eugénie.'),
+ (974906, None, False, 'Julia', 'PRÉAT', 'F', None, ('BEF 7 AUG 1915', ''), '', 'JVR1 JGA3', 'Le remariage et le décès de sa fille Eugénie donnent son nom.'),
+ (974907, None, False, 'Jean', 'JOUVE', 'M', None, ('BEF 7 AUG 1915', ''), '', 'JVR3 JVR1 JVR8', 'Le 9 mai 1878 il déclare la naissance de son fils Julien. L’acte lui donne soixante-dix ans. Il dit ne pas savoir signer. Deux ans plus tard, la déclaration de naissance de Jean Paul Alphonse lui donne encore 70 ans. Les deux actes portent la même adresse.'),
+ (974908, None, False, 'Anne', 'PARENT', 'F', None, ('BEF 7 AUG 1915', ''), '', 'JVR3 JVR1 JVR8', 'Âgée de 36 ans selon l’acte de naissance de son fils Julien en 1878. Les deux parents sont morts avant le mariage de 1915. À la naissance de Jean Paul Alphonse en 1880, le registre lui en donne 41. Son âge exact reste à vérifier.'),
+])
+
+unions.extend([
+ (974609, 974902, 974903, None, None, 'HLG23'),
+ (974610, 974905, 974906, None, None, 'JVR1 JGA3'),
+ (974611, 974907, 974908, None, None, 'JVR3 JVR1'),
+])
+
+people.extend([
+ (974909, 974595, False, 'Marie', 'GARNIER', 'F', ('24 MAR 1801', 'Badonvilliers (Meuse)'), None, '', 'HLG24 HLG25 HLG20 HLG13 HLG26', 'Pour sa naissance à Badonvilliers, on lit dans son mariage le 3 germinal an IX, soit le 24 mars 1801. Les 22 ans annoncés anticipent de treize jours son anniversaire. Marie signe avec son père. Sa sœur Félicité a alors trois ans et huit mois.'),
+ (974910, 974613, False, 'Claude François', 'AURY', 'M', ('23 OCT 1799', 'Montigny-lès-Vaucouleurs (Meuse)'), None, '', 'HLG24 HLG25 HLG20 HLG21 HLG26', 'Le mariage indique une naissance le premier brumaire an VIII à Montigny-lès-Vaucouleurs. Les deux actes de 1823 et 1826 concordent sur le prénom, le lieu et la parenté. La forme Ory figure dans le remariage de son beau-père.'),
+ (974911, None, False, 'François', 'AURY', 'M', None, None, 'Manœuvre', 'HLG24', 'Les deux publications de mars 1823 le disent père de Claude François.'),
+ (974912, None, False, 'Élisabeth', 'GÉRARD', 'F', None, ('BEF 2 MAR 1823', ''), '', 'HLG24', 'Déjà décédée à la première publication du mariage de son fils.'),
+ (974913, 974611, False, 'Jean Paul Alphonse', 'JOUVE', 'M', ('8 SEP 1880', 'Paris 11ᵉ'), None, '', 'JVR8 JVR3', 'Né à quatre heures du matin au 16 passage de Ménilmontant. Son frère Julien est né à la même adresse deux ans plus tôt. Un mariage avec Gabrielle Émilie Thomas est porté en marge.'),
+])
+
+unions.extend([
+ (974612, 974910, 974909, '11 MAR 1823', 'Badonvilliers (Meuse)', 'HLG25 HLG24 HLG26'),
+ (974613, 974911, 974912, None, None, 'HLG24 HLG26'),
 ])

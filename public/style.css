@@ -2219,3 +2219,8 @@ figure.h-francis{clear:both;margin:1.55em auto;max-width:620px}
 .h-fontaine details[open] summary span:first-child,.h-fontaine details:not([open]) summary span+span{display:none}
 .heritage .h-fontaine figcaption{font:400 15px/1.45 Barlow,Arial,sans-serif;text-align:left;margin-top:12px}
 .heritage .h-fontaine figcaption strong{font:600 20px/1.4 var(--read);display:block;color:var(--link);margin-bottom:6px}
+
+.heritage .h-panoyaux{margin:1.55em 0;clear:both;max-width:100%}
+.h-panoyaux a{display:block;font:600 16px/1.45 Barlow,Arial,sans-serif}
+.h-panoyaux a+a{margin-top:1.1em}
+.h-panoyaux img{display:block;width:100%;height:auto;margin-top:.35em}

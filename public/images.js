@@ -136,3 +136,7 @@ images.fontaine46="assets/sheldon-1870-p46.jpg";
 images.fontaine47="assets/sheldon-1870-p47.jpg";
 
 images.fontaine80="assets/sheldon-1880-p32.jpg";
+
+images.richez1915="assets/richez-jouve-1915.jpg";
+
+images.jouvetemoin="assets/gaveriaux-garnier-1920.jpg";
