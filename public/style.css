@@ -2382,3 +2382,9 @@ figure.h-francis{clear:both;margin:1.55em auto;max-width:620px}
 .lhp :is(.lhp-all,.lhp-ville,.lhp-deux){display:none}
 .lhp:has([value=all]:checked) .lhp-all,.lhp:has([value=ville]:checked) .lhp-ville,.lhp:has([value=deux]:checked) .lhp-deux{display:inline}
 .lhp-text{font-weight:400;margin:16px 0 10px}
+.lhp details{font-size:16px;font-weight:400;margin:4px 0 8px}
+.lhp summary{color:var(--link);font-weight:600;padding:11px 0}
+.lhp table{border-collapse:collapse;table-layout:fixed;width:100%;margin:12px 0;font:inherit;font-variant-numeric:tabular-nums}
+.lhp caption{text-align:left;font-weight:600;margin-bottom:6px}
+.lhp :is(th,td){text-align:center;padding:5px 1px;border-bottom:1px solid var(--line);font-size:clamp(14px,3.8vw,16px)}
+.lhp th:first-child{text-align:left}

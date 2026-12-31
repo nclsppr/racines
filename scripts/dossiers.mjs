@@ -274,6 +274,9 @@ const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,eva
     assert.equal(new Set(points.map(m=>m[1])).size,94);
     assert.equal(points.filter(m=>m[2].includes('locale')).length,13);
     assert.deepEqual(points.filter(m=>m[2].includes('elise')).map(m=>Number(m[1])),[14,26]);
+    for(const [colonne,huit,neuf,ville] of [['Gauche',17,4,3],['Milieu',26,18,6],['Droite',19,10,4]]){
+      assert(article.includes('<th scope="row">'+colonne+'</th><td>'+huit+'</td><td>'+neuf+'</td><td>'+ville+'</td>'),colonne);
+    }
     for(const value of ['62 sur 94','32 sur 94','9 sur 13','4 sur 13'])assert(article.includes(value),value);
     assert.deepEqual(passagesDirects.franciswilliam,['originesleydinger',248]);
     assert.deepEqual(passagesDirects.helenasuhm,['parentsrose',446]);

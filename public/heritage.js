@@ -10,7 +10,14 @@ function argentMoselle(){
  const neuf=new Set([5,9,14,20,22,26,32,33,37,40,41,42,48,50,51,52,54,55,58,61,62,63,66,67,68,76,77,78,80,84,87,93]);
  const hopital=new Set([14,16,18,26,27,34,39,41,54,81,88,89,94]);
  const elise=new Set([14,26]);
- const rangs=Array.from({length:21+44+29},(_,i)=>i+1);
+ const colonnes=[['Gauche',21],['Milieu',44],['Droite',29]];
+ const rangs=Array.from({length:colonnes.reduce((n,[,taille])=>n+taille,0)},(_,i)=>i+1);
+ const lignes=colonnes.map(([nom,taille],i)=>{
+  const debut=colonnes.slice(0,i).reduce((n,[,nb])=>n+nb,0);
+  const noms=rangs.slice(debut,debut+taille);
+  const n=noms.filter(r=>neuf.has(r)).length;
+  return `<tr><th scope="row">${nom}</th><td>${taille-n}</td><td>${n}</td><td>${noms.filter(r=>hopital.has(r)).length}</td></tr>`;
+ });
  const groupe=(n,places)=>{
   const score=set=>places.filter(i=>set.has(i)).length;
   return `<div class="lhp-group"><div>${n} enfants <span class="lhp-all">${places.length} sur 94</span><span class="lhp-ville">${score(hopital)} sur 13</span><span class="lhp-deux">${score(elise)} sur 2</span></div>
@@ -32,6 +39,16 @@ function argentMoselle(){
     <span class="lhp-deux">La 14ᵉ de la liste est née Grill. La 26ᵉ est inscrite sous le nom de Crouvoisier, née Hubch.</span>
    </div>
   </div>
+  <details>
+   <summary>Retrouver les deux noms sur la page</summary>
+   <div>À gauche, comptez 14 femmes à partir du titre « Médaille d’argent ». Au milieu, repartez de 1 et arrêtez-vous à la 5ᵉ. Une femme occupe parfois deux lignes.</div>
+   <table>
+    <caption>Les trois colonnes du journal, jusqu’au bronze</caption>
+    <thead><tr><th scope="col">Colonne</th><th scope="col">8 enfants</th><th scope="col">9 enfants</th><th scope="col">Dont à L’Hôpital</th></tr></thead>
+    <tbody>${lignes.join('')}</tbody>
+   </table>
+   <div>La dernière colonne du tableau réunit les femmes de L’Hôpital déjà comptées dans les deux précédentes.</div>
+  </details>
   <small>${heritageLink('JCR8','Lire les trois colonnes du Journal officiel, p. 62 F. F.')}</small>
  </figure>`;
 }
