@@ -214,7 +214,15 @@ const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,eva
     assert(article.includes('id="heritage-august"')&&article.includes('data-section="196"')&&article.includes('data-section="197"'));
     assert(article.includes('id="heritage-freres"')&&article.includes('href="#heritage-freres"'));
     assert(dossiers.crouvoisier.sections[6][2].includes('HAG76'));
-    assert([S.JCR14,S.JCR1,S.JCR8,S.JCR9,S.BCM16,S.BCM17].every(src=>article.includes(e(src.url))));
+    assert([S.JCR14,S.JCR1,S.JCR8,S.JCR9,S.JCR17,S.JCR18,S.BCM16,S.BCM17,S.BCM19,S.BCM20,S.ICR27,S.ICR28].every(src=>article.includes(e(src.url))));
+    assert(dossiers.juvelize.sections[38][2].includes('BCM20'));
+    assert(dossiers.crouvoisier.sections[81][2].includes('JCR18'));
+    assert(dossiers.crouvoisier.sections[60][2].includes('ICR28'));
+    const legion=tableauEugene();
+    assert.equal((legion.match(/<i[ >]/g)||[]).length,38+1+19);
+    assert.equal((legion.match(/class="rang-huit"/g)||[]).length,2);
+    assert.equal((legion.match(/class="rang-vide"/g)||[]).length,1);
+    assert(legion.includes('<td>8</td><th scope="row">Crouvoisier</th><td>21 ans</td>'));
     assert.equal((palmaresMeres().match(/<i>/g)||[]).length,9+6+5);
     assert.equal((septRecensements().match(/<i>/g)||[]).length,6*2+3);
     assert(!article.includes('il manque encore l’acte de mariage de Bar-le-Duc'));

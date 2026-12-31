@@ -1384,8 +1384,8 @@ relative_birth_refs.update({
 relative_death_refs.update({965479:['GHC45'],965481:['CIN1984'],974233:['JRF2','JRF12'],974528:['VS80']})
 relative_birth_refs.update({974549: ['AVS18', 'AVS21'], 974550: ['AVS10', 'AVS13', 'AVS11'], 974551: ['AVS15'], 974552: ['AVE1', 'AVE5'], 974553: ['AVE5'], 974554: ['AVS22'], 974555: ['AVS23', 'VS73'], 974556: ['AVS24'], 974557: ['AVS25'], 974558: ['AVS26', 'PPI88']})
 relative_death_refs.update({974547: ['AVS1', 'AVS15'], 974548: ['AVS1', 'AVS15'], 974549: ['AVS18', 'AVS19', 'AVS20'], 974550: ['AVS13', 'AVS14'], 974555: ['AVS23', 'VS73'], 974556: ['AVS24'], 974557: ['AVS25'], 974558: ['AVS26', 'PPI88']})
-relative_birth_refs.update({974571:['BCM16','BCM17'],974520:['BCM1','BCN2','BCN4','MNC19'],974537:['BCM1','BCN3','BCN14']})
-relative_death_refs.update({974538:['BCM1'],974571:['BCM16','BCM17']})
+relative_birth_refs.update({974571:['BCM19','BCM16','BCM17'],974520:['BCM1','BCN2','BCN4','MNC19'],974537:['BCM1','BCN3','BCN14']})
+relative_death_refs.update({974538:['BCM1'],974571:['BCM19','BCM16','BCM17']})
 relative_birth_refs.update({974264:['MLD14'],974517:['MLD49','MLD72'],974561:['MLD16'],974562:['MLD16','MLD47'],974563:['MLD43'],974564:['MLD43'],974565:['MLD43'],974566:['MLD43'],974567:['MLD50'],974568:['MLD43']})
 relative_death_refs.update({974264:['MLD20'],974517:['MLD49'],974562:['MLD48'],974563:['MLD44'],974564:['MLD55'],974565:['MLD44'],974568:['MLD55'],974567:['MLD50']})
 relative_birth_refs[965758]=['JTR4']
@@ -1617,6 +1617,9 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     elif i==974563:occupation(job,['MLD43'],'1950')
     elif i==974565:occupation(job,['MLD44','MLD45','MLD46'])
     elif i==974566:occupation(job,['MLD43','MLD44'])
+    elif i==974571:
+        occupation('Commis de greffe civil',['BCM11'],'1901','Bar-le-Duc')
+        occupation('Comptable',['BCM13','BCM16'],'1911','Bar-le-Duc')
     elif i==974568:occupation(job,['MLD55'])
     elif i==974453:occupation(job,['BIS8'])
     elif i==974221:occupation(job,['SM1831'],'16 MAY 1831','Schwarzenholz (Sarre)')
@@ -1641,8 +1644,9 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     if i==960040:
         raw('1 EVEN')
         text_line(2,'TYPE','Médaille militaire')
-        text_line(2,'NOTE','L’acte de décès indique la distinction sans date d’attribution.')
-        cite(['HAG76'],2)
+        raw('2 DATE 11 JUL 1947')
+        text_line(2,'NOTE','Date du décret. La liste parue les 18 et 19 août donne le grade de gendarme, 21 ans de services et une campagne. La date de remise reste inconnue.')
+        cite(['JCR17','JCR18','HAG76'],2)
     if i==967042:
         event('RESI','21 JAN 1973','Batzendorf (Bas-Rhin)',['HAG73'])
     if i==972010:
@@ -2680,7 +2684,9 @@ assert '1 CHIL @I974200@' in records['@F43@']
 assert '1 CHIL @I974202@' in records['@F974300@']
 assert '1 CHIL @I974204@' in records['@F974301@']
 assert '1 CHIL @I974205@' in records['@F964249@']
-assert {'1 FAMC @F14@','2 SOUR @SHAG76@','2 TYPE Médaille militaire'} <= set(records['@I960040@'])
+assert {'1 FAMC @F14@','2 SOUR @SHAG76@','2 TYPE Médaille militaire','2 DATE 11 JUL 1947','2 SOUR @SJCR17@','2 SOUR @SJCR18@'} <= set(records['@I960040@'])
+assert records['@I974571@'].count('2 SOUR @SBCM19@')>=2
+assert {'1 OCCU Commis de greffe civil','2 DATE 1901','2 SOUR @SBCM11@','1 OCCU Comptable','2 DATE 1911','2 SOUR @SBCM13@'}<=set(records['@I974571@'])
 assert {'1 FAMC @F15@','2 DATE 21 JAN 1973','2 SOUR @SHAG73@'} <= set(records['@I967042@'])
 assert {'1 HUSB @I967053@','1 WIFE @I967042@','1 SOUR @SHAG73@'} <= set(records['@F967521@'])
 assert '1 MARR' not in records['@F967521@']
