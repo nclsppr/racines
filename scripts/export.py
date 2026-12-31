@@ -847,8 +847,8 @@ for n in sorted(ppl):
         text_line(2,'NOTE','Les dates encadrent les captures de toute la liste. La liste prussienne du 14 mars 1919 place Josef Crouvoisier sous la 1ʳᵉ compagnie de mitrailleuses du 425ᵉ. La liste française P 53898 et la fiche qui en dérive portent 45. La compagnie, la naissance et le rapprochement de trois autres noms du 425ᵉ sur les deux listes font préférer le 425ᵉ. La 38ᵉ division de Landwehr, à laquelle les Américains rattachent le 425ᵉ en 1918, est en Flandre. La 221ᵉ, celle du 45ᵉ, est vers Saint-Quentin et Wassigny en octobre. Le 17 février 1919 est la date de la liste n° 603. Jour de capture et date de libération inconnus.')
         cite(['ICR1','ICR2','ICR3','ICR14','ICR15','ICR16','JFL1','JFL2','JFL3','JFL4','JFL5','JFL6','JFL7'],2)
         occupation('Garde républicain, peloton 91',['DIE31'],'5 MAR 1931','Dieuze')
-        text_line(2,'NOTE','La famille se souvient de Joseph à cheval. Dès mai 1930, la presse parle du peloton à cheval n° 91 de Dieuze. Rien ne dit si Joseph participait à ses fêtes.')
-        cite(['GRM1','GRM10','GRM11','GRM12','GRM13'],2)
+        text_line(2,'NOTE','La famille se souvient de Joseph à cheval. En mai 1930, la presse désigne le 91 de Dieuze comme un peloton à cheval. La remise du fanion annoncée pour le 25 mai est reportée d’une semaine. Rien ne dit si Joseph participait à ses fêtes.')
+        cite(['GRM1','GRM10','GRM11','GRM12','GRM13','GRM30','GRM31','GRM14'],2)
         occupation('Garde républicain',['DIE33','CPR9','CPR10'],'17 NOV 1933','Dieuze')
         raw('1 EVEN')
         raw('2 TYPE Médaille militaire')
@@ -1601,7 +1601,7 @@ relative_birth_refs[974970]=['EG10', 'RSP3']
 relative_birth_refs[974971]=['PFD12', 'RSP4']
 relative_birth_refs[974972]=['BREI2004', 'RSP5']
 relative_birth_refs[974973]=['ESO1']
-relative_birth_refs[974974]=['ESO2']
+relative_birth_refs[974974]=['ESO20','ESO9','ESO12','ESO16','ESO2']
 relative_birth_refs[974975]=['ESO7', 'ESO3']
 relative_birth_refs[974976]=['RSV17', 'RSV13', 'RSV9', 'RSV7']
 relative_birth_refs[974977]=['RSV1', 'RSV14']
@@ -1641,6 +1641,17 @@ relative_death_refs[975000]=['YKM22']
 relative_birth_refs[974268]=['MLD14', 'MLD15']
 relative_birth_refs[974269]=['MLD14', 'MLD15']
 relative_birth_refs[975003]=['MSO2']
+relative_birth_refs[967046]=['HPA1']
+relative_birth_refs[967041]=['HPA6', 'CH2', 'H8']
+relative_birth_refs[975004]=['HPA2', 'HPA1']
+relative_birth_refs[975007]=['HPA7']
+relative_birth_refs[975008]=['EG10', 'HPA8']
+relative_death_refs[967046]=['H8']
+relative_death_refs[967041]=['CH2', 'H8']
+relative_death_refs[975004]=['HPA2']
+relative_death_refs[975005]=['HPA1']
+relative_death_refs[975008]=['EG10']
+relative_birth_refs[975009]=['GCE7', 'GCE8']
 relative_birth_refs[974882]=['VNT10','MLD21']
 relative_death_refs[974882]=['MLD21','VNT10']
 relative_birth_refs[974828]=['SHB18']
@@ -1685,6 +1696,12 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
         text_line(2,'TYPE','École dans l’année du recensement')
     if i in (974269,974882):event('RESI','8 APR 1940',parentes.MALDEN_MA,['MSO1'])
     if i in (974270,974516):event('RESI','16 APR 1940',parentes.MALDEN_MA,['MSO3'])
+    if i in (967046,975004):
+        event('RESI','1926','Paris 11ᵉ',['HPA3'])
+        text_line(2,'ADDR','52, rue de Malte')
+    if i in (965493,965494,975009):
+        event('RESI','1901','Ceyzérieu (Ain)',[{965493:'GCE1',965494:'GCE2',975009:'GCE3'}[i]])
+        event('RESI','1906','Ceyzérieu (Ain)',[{965493:'GCE5',965494:'GCE6',975009:'GCE7'}[i]])
     if i==975003:event('RESI','APR 1940',parentes.MALDEN_MA,['MSO2'])
     if i in (974269,974882):event('RESI','APR 1950','Malden, Massachusetts, États-Unis',['VNT1','VNT2'])
     if i in (960020,974873):event('RESI','21 SEP 1874','Sarreguemines (Moselle)',['ANNL1'])
@@ -2129,6 +2146,11 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     elif i==965523:occupation(job,['PTD8'],'1925','Nancy (Meurthe-et-Moselle)')
     elif i==965525:occupation(job,['PTD10'],'1926','Nancy (Meurthe-et-Moselle)')
     elif i==974516:occupation(job,['MLD32','JMS3'],'APR 1950',parentes.MALDEN_MA)
+    elif i in (967046,975004):occupation(job,['HPA1'],'29 MAY 1923','Paris 4ᵉ')
+    elif i in (975005,975006):
+        occupation(job,['HPA2'],'30 NOV 1902','Brecé (Mayenne)')
+        if i==975006:occupation(job,['HPA1'],'29 MAY 1923','Brecé (Mayenne)')
+    elif i==975009:occupation('Serrurier',['GCE7'],'1906','Ceyzérieu (Ain)')
     elif i==975003:occupation(job,['MSO2'],'APR 1940',parentes.MALDEN_MA)
     elif i==974269:occupation(job,['MLD1','MLD89','MLD90','MLD91'],'JAN 1920','Malden, Massachusetts, États-Unis')
     elif i==974883:occupation(job,['FNY4','FNY5','FNY1'],'1870','Sheldon (New York, États-Unis)')
@@ -2260,7 +2282,7 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
         965779:['HWM2','HWM4'],965766:['MLE10','MLE11'],966050:['MZMPARIS'],960364:['PLG5'],960320:['SAL29'],902121:['PMH46','PMH48','PLU3','PLU12','PLU14','PLU20'],
         960379:['ROS45'],968009:['ROS9'],968010:['ROS10'],968024:['ROS24','ROS44'],
         968028:['ROS28'],968031:['ROS31'],968203:['GOU26'],
-        960040:['CPR1','CPR6','HAG76'],967042:['HAG73'],
+        960040:['CPR1','CPR6','HAG76'],967042:['HAG73'],967046:['HPA1'],
         968217:['GOU33'],968225:['GOU38'],967030:['CH28','CH14','CH15'],
         969004:['BWJ1','RWG30'],969006:['RWG7'],969008:['GWB8']
     }.get(i,refs))
@@ -2827,6 +2849,10 @@ for f,dad,mum,when,where,ref in parentes.unions:
             text_line(2,'NOTE','N° 18. Date et marié dans la table, épouse identifiée par le relevé de mariage.')
             text_line(1,'NOTE','Filiation d’Iris proposée par un arbre et à contrôler dans l’acte de naissance n° 177 de Freyming en 1934.')
 
+    if f==975002:
+        text_line(2,'NOTE','Acte n° 590, 11 h 40. Autorisation du conseil d’administration de la Garde républicaine le 8 mai.')
+    if f==975004:
+        text_line(2,'NOTE','Année du relevé. Date complète et attribution à Hagondange à vérifier sur acte.')
     if f==974612:
         text_line(2,'NOTE','Mariage en page de gauche, vue 176. Les publications donnent aussi les parents.')
         for day in (2,9):event('MARB',f'{day} MAR 1823','Badonvilliers (Meuse)',['HLG24'])
@@ -2921,7 +2947,7 @@ for f,dad,mum,when,where,ref in parentes.unions:
         event('MARC','19 MAR 1937','Houdan (Yvelines)',['GEN37M'])
         text_line(2,'NOTE','Contrat reçu par Mᵉ Pierre Denize, mentionné dans l’acte de mariage.')
     if f in (964145,964149,964150):
-        text_line(2,'NOTE',{964145:'Acte n° 1515 à 11 h 15. Les époux et les deux témoins résident au 20, rue Bénard. Le cuisinier porte la médaille militaire et la croix de guerre. Marius Genin est voyageur.',964149:'Acte n° 435 à 10 h.',964150:'Acte n° 436 à 10 h 05.'}[f])
+        text_line(2,'NOTE',{964145:'Acte n° 1515 à 11 h 15. Les époux et les deux témoins résident au 20, rue Bénard. Le cuisinier porte la médaille militaire et la croix de guerre. Marius Genin est voyageur. Le frère probable de Léon, serrurier à Ceyzérieu en 1906, porte le même nom. Témoin à identifier.',964149:'Acte n° 435 à 10 h.',964150:'Acte n° 436 à 10 h 05.'}[f])
     if f==964150:
         event('DIV','JUN 1936','Tribunal civil de la Seine',['APC2'])
         text_line(2,'NOTE','Mention marginale du mariage. Transcription le 4 février 1937.')
@@ -3530,6 +3556,11 @@ assert '1 CHIL @I974205@' in records['@F964249@']
 assert {'1 FAMC @F14@','2 SOUR @SHAG76@','2 TYPE Médaille militaire','2 DATE 11 JUL 1947','2 SOUR @SJCR17@','2 SOUR @SJCR18@'} <= set(records['@I960040@'])
 assert records['@I974571@'].count('2 SOUR @SBCM19@')>=2
 assert {'1 OCCU Commis de greffe civil','2 DATE 1901','2 SOUR @SBCM11@','1 OCCU Comptable','2 DATE 1911','2 SOUR @SBCM13@'}<=set(records['@I974571@'])
+assert {'1 FAMC @F15@','1 FAMS @F975002@','2 SOUR @SHPA1@','1 OCCU Garde républicain'} <= set(records['@I967046@'])
+assert '2 STAT challenged' not in records['@I967046@']
+assert {'2 DATE 29 NOV 1902','2 DATE 28 MAR 1965','2 SOUR @SHPA2@'} <= set(records['@I975004@'])
+assert {'1 HUSB @I967046@','1 WIFE @I975004@','2 DATE 29 MAY 1923','2 SOUR @SHPA1@','2 SOUR @SHPA2@'} <= set(records['@F975002@'])
+assert all('2 STAT challenged' in records[f'@I{i}@'] for i in [975008,975009])
 assert {'1 FAMC @F15@','2 DATE 21 JAN 1973','2 SOUR @SHAG73@'} <= set(records['@I967042@'])
 assert {'1 HUSB @I967053@','1 WIFE @I967042@','1 SOUR @SHAG73@'} <= set(records['@F967521@'])
 assert '1 MARR' not in records['@F967521@']

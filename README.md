@@ -4,6 +4,8 @@ Arbre généalogique de la famille de Gérard et Chantal Pieper.
 
 ## À lire
 
+- [Les deux mardis d’Élise et de Laurent](https://racines.pieper.fr/recits/willy#heritage-deuxmardis). En mai 1923, un frère et une sœur se marient à une semaine d’intervalle. La signature d’Alice corrige son nom et deux lignes du registre rapprochent les mères des mariés, l’une en Alsace, l’autre en Mayenne. [Les actes et les trois pistes militaires](archives/Dieuze-et-Auberive.md#les-deux-mardis).
+
 - [La voiture qui repliait ses ailes](https://racines.pieper.fr/recits/willy#heritage-maykemper) et [les deux noms de Maria](https://racines.pieper.fr/recits/willy#heritage-merker). Un bureau d’aviation à Francfort, un appareil absent au départ de Berlin et [deux lignes au Congrès américain](archives/Maria-Merker.md). Sur une piste d’Yvette Breyer.
 
 - [Elle signe Victoire](https://racines.pieper.fr/recits/willy#heritage-victoire). Du mariage de deux jeunes gens de Luméville à [quatre décès à la même adresse](https://racines.pieper.fr/recits/muller#quatretenon) dans les familles des deux épouses de Jean Baptiste Hector. Une piste du côté de Willy.
@@ -248,8 +250,8 @@ Le fichier `data.js` réunit les ascendants, sources, positions géographiques e
 
 ## Exports et sauvegarde
 
-- [Index des 9144 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
-- [GEDCOM de travail](exports/Racines-Pieper.ged) avec 4773 fiches, dont 1429 dans l’ascendance et 3344 parmi les proches, réparties sur 1764 familles
+- [Index des 9180 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
+- [GEDCOM de travail](exports/Racines-Pieper.ged) avec 4779 fiches, dont 1429 dans l’ascendance et 3350 parmi les proches, réparties sur 1767 familles
 - [Documents de famille](archives/fonds/Famille/README.md), [23 tirages photographiques](archives/fonds/Famille/Photographies.md) et [extraits des deux actes](archives/fonds/Famille/Filiation.pdf)
 - [Fonds de recherche en clair](archives/fonds/README.md) et [inventaire des 886 fichiers](archives/fonds/Inventaire.csv)
 - [Notes de recherche et illustrations originales](archives/README.md)

@@ -178,3 +178,9 @@ images.beauchet1909="assets/beauchet-jouve-1909.jpg";
 images.plumes1931="assets/beauchet-melingue-1931.jpg";
 
 images.etudesMasters="assets/malden-josephine-etudes.jpg";
+
+images.margueriteParis="assets/paris-hubsch-1923-stubel.jpg";
+
+images.marielouiseParis="assets/paris-hubsch-1923-letourneux.jpg";
+
+images.nocesParis="assets/paris-hubsch-1923-signatures.jpg";

@@ -1279,12 +1279,14 @@ for(const i of [960089,960134]){
 }
 assert.notEqual(relatives[960133].given,P[7].given);
 assert(!disputed.has(960043) && !disputed.has(960044));
-for(const [a,b] of [[967042,15],[960040,14],[967042,967053]]){
+for(const [a,b] of [[967042,15],[960040,14],[967042,967053],[967046,15],[967046,975004],[975004,975006]]){
  assert.equal(kinship.get(a).get(b).possible,false);
 }
 for(const n of [967042,967053,960040,960041,960042,960043,960044]){
  assert(!familyTrail.get(n).localDoubt);
 }
+assert(kinship.get(975008).get(967041).possible);
+assert(kinship.get(975009).get(965493).possible);
 assert(kinship.get(965077).get(14).possible);
 for(const n of [960049,960050,960051,960052,960053,960054,960055]){
  assert(familyTrail.get(n).localDoubt);

@@ -220,7 +220,7 @@ const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,eva
     for(const k of ['LXR1','LXR2','LXR9','LXR10','DJB1','DJB2'])assert(article.includes(e(S[k].url)),k);
     assert.deepEqual(dossiers.crouvoisier.sections[33][2].slice(-4),['CXB1','VPT21','BRX5','CXB2']);
     assert(article.includes(chantierMerlebach())&&article.includes(e(S.PPM41.url)));
-    assert.equal(ancres.length,66);
+    assert.equal(ancres.length,67);
     for(const k of ['BJO1','BJO2','BJO3','BJO7','BJO8'])assert(article.includes(e(S[k].url)),k);
     assert.deepEqual(passagesDirects.enfantscivray,['sarre',269]);
     assert.deepEqual(passagesDirects.decesguillaume,['journaux',44]);
@@ -229,7 +229,7 @@ const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,eva
     assert(dossiers.journaux.sections[44][2].includes('BJO1'));
     assert(dossiers.civray.sections[15][2].includes('BJO3'));
     assert(dossiers.sarre.sections[41][2].includes('BJO7'));
-    assert(article.includes('aria-label="Soixante-six histoires à découvrir"'));
+    assert(article.includes('aria-label="Soixante-sept histoires à découvrir"'));
     for(const src of ['TLP2','TLP5','HLG3','HLG4','JGA1','JGA3','JGA4'])assert(article.includes(e(S[src].url)),src);
     for(const pic of ['roseGeorges','roseAlice','pragherPlace'])assert(images[pic]&&article.includes(images[pic]));
     assert.deepEqual(passagesDirects.garnier1920,['muller',50]);
@@ -249,7 +249,7 @@ const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,eva
     for(const src of ['KGE1','KGE3','KGE7','KGE9'])assert(article.includes(e(S[src].url)));
     assert(article.includes('7 décès sur 24')&&article.includes(images.wochenblatt1813));
     assert(dossiers.sarrelouis.sections[4][2].includes('HVR1'));
-    assert.deepEqual(ancres.slice(0,11),['heritage-catherine','heritage-breyer1947','heritage-eugenie','heritage-elise','heritage-frances','heritage-suzanne','heritage-mairie','heritage-leintrey','heritage-panoyaux','heritage-dentellemoncourt','heritage-toul']);
+    assert.deepEqual(ancres.slice(0,12),['heritage-deuxmardis','heritage-catherine','heritage-breyer1947','heritage-eugenie','heritage-elise','heritage-frances','heritage-suzanne','heritage-mairie','heritage-leintrey','heritage-panoyaux','heritage-dentellemoncourt','heritage-toul']);
     for(const k of ['panoyaux1926','panoyaux1931','panoyaux1936','plaqueJouve'])assert(images[k]&&article.includes(images[k]));
     for(const k of ['JVR9','JVR10','JVR13','JVR14','JVR15','JVR18','JVR19','JVR20','JVR21','JVR22','JVR23','JVR24','JVR27','JVR28','HLG28'])assert(article.includes(e(S[k].url)),k);
     for(const k of ['JVR29','JVR30','JVR25'])assert(article.includes(e(S[k].url)),k);
@@ -262,8 +262,8 @@ const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,eva
     assert.deepEqual(passagesDirects.cinquantecinqmois,['crouvoisier',100]);
     assert.deepEqual(passagesDirects.troisdossiers,['crouvoisier',105]);
     assert.deepEqual(passagesDirects.deuxbarbara,['hubsch',24]);
-    assert.equal(ancres[11],'heritage-lampes');
-    assert.equal(ancres[12],'heritage-weyer');
+    assert.equal(ancres[12],'heritage-lampes');
+    assert.equal(ancres[13],'heritage-weyer');
     assert.equal((Date.UTC(1844,9,3)-Date.UTC(1844,8,15))/86400000,18);
     assert(article.includes(e(S.SHB27.url)));
     assert.deepEqual(passagesDirects.nicolassheldon,['hubsch',25]);
@@ -306,7 +306,7 @@ const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,eva
     assert.deepEqual(passagesDirects.placepere,['originesbreyer',180]);
     assert.equal((Date.UTC(1733,5,1)-Date.UTC(1733,3,14))/86400000,48);
     assert.equal((Date.UTC(1921,2,20)-Date.UTC(1921,2,3))/86400000,17);
-    assert.equal(ancres[13],'heritage-bouquenom');
+    assert.equal(ancres[14],'heritage-bouquenom');
     for(const src of ['SBK4','SBK5','SBK6','SBK7','BIR62','BIR73','BIR74'])assert(article.includes(e(S[src].url)),src);
     assert.equal(1770-1674,96);
     assert(article.includes('96 ans')&&article.includes('Laudeck'));
@@ -325,8 +325,8 @@ const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,eva
     assert.equal((Date.UTC(1920,7,14)-Date.UTC(1920,4,20))/86400000,86);
     assert(dossiers.muller.sections[51][1].includes('Deux seulement signent'));
     assert(dossiers.muller.sections[55][1].includes('pas visibles'));
-    assert.equal(ancres[14],'heritage-fontaine');
-    assert.equal(ancres[15],'heritage-elisabeth');
+    assert.equal(ancres[15],'heritage-fontaine');
+    assert.equal(ancres[16],'heritage-elisabeth');
     const grm=campagnesJoseph();
     assert.equal(grm.split('<b></b>').length-1,79);
     assert.equal(grm.split('<i></i>').length-1,2);
@@ -334,12 +334,12 @@ const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,eva
     for(const src of ['JCR19','FNY1','FNY2','FNY6'])assert(article.includes(e(S[src].url)),src);
     for(const pic of ['fontaine46','fontaine47','fontaine80'])assert(images[pic]&&article.includes(images[pic]));
     assert(article.includes('Quatre des sept enfants'));
-    assert.equal(ancres[16],'heritage-hiver');
+    assert.equal(ancres[17],'heritage-hiver');
     assert.equal((Date.UTC(1874,8,21)-Date.UTC(1873,11,23))/86400000,272);
     assert.equal((Date.UTC(1874,9,3)-Date.UTC(1874,8,21))/86400000,12);
     for(const src of ['LY27','ANNL1','LF1'])assert(article.includes(e(S[src].url)));
     for(const src of ['ANN1','ANN2','ANN3','ANN5','ANN16','ANN17'])assert(article.includes(e(S[src].url)));
-    assert.equal(new Set(ancres).size,66);
+    assert.equal(new Set(ancres).size,67);
     for(const id of ancres){
       assert(article.includes('id="'+id+'"'),id);
       assert(routes.includes("'"+id+"'"),'Lien direct manquant dans route.js pour '+id);
@@ -485,6 +485,17 @@ const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,eva
     assert.equal((septRecensements().match(/<i>/g)||[]).length,6*2+3);
     assert(!article.includes('il manque encore l’acte de mariage de Bar-le-Duc'));
     assert(dossiers.liliane.sections[11][2].includes('HAG96'));
+    assert.deepEqual(passagesDirects.hubschlaurent,['hubsch',4]);
+    assert.equal((Date.UTC(1923,4,29)-Date.UTC(1923,4,22))/86400000,7);
+    assert.equal(new Date(Date.UTC(1930,4,25)).getUTCDay(),0);
+    assert.equal(new Date(Date.UTC(1930,5,1)).getUTCDay(),0);
+    const mardis=article.split('id="heritage-deuxmardis"')[1].split('</figure>')[0];
+    assert.equal((mardis.match(/<img /g)||[]).length,3);
+    for(const src of ['HPA1','HPA2','HPA3','HPA4','CF61','GRM13','GRM14','GRM30','GRM31'])assert(article.includes(e(S[src].url)),src);
+    for(const src of ['HPA1','HPA2','HPA3','HPA4','HPA5'])assert(dossiers.hubsch.sections[4][2].includes(src));
+    assert(dossiers.hubsch.sections[1][2].includes('HPA8'));
+    assert(dossiers.crouvoisier.sections[114][2].includes('ESO22'));
+    assert(dossiers.crouvoisier.sections[9][2].includes('GCE7'));
     assert(dossiers.hubsch.sections[1][2].includes('HAG73'));
     assert.equal(actesHaguenau().split('class="insee"').length-1,6);
     assert.equal(actesHaguenau().split('class="absent"').length-1,3);
@@ -682,7 +693,7 @@ for(const [alias,keys] of Object.entries({
   freresbavarois:['FK28','FK29','FK121','FK139'],
   soldatteterchen:['TE43','TE44','TE45'],
   gardemoscou:['GRM5','GRM6','GRM7','CJ1','CF61'],
-  garderepublicain:['GRM12','GRM13','GRM14','CPR9','CPR10','CF2','GRM2','GRM3','GRM4'],
+  garderepublicain:['GRM12','GRM13','GRM14','CPR9','CPR10','CF2','GRM2','GRM3','GRM4', 'GRM30', 'GRM31'],
   flandre1918:['CJ1','ICR1','ICR14','ICR2','ICR3','ICR15','ICR16','ICR17','ICR18','ICR19','ICR20','JFL1','JFL2','JFL3','JFL4','JFL5','JFL6','JFL7'],julesthionville:['GLZ1','GLZ2','GLZ3','APC19'],
   zoufftgen:['GLZ1','GLZ4','KTC11','APC19'],evade1928:['GLZ1','EVD1','EVD2','EVD3','EVD4','EVD5','JCR5'],
   pictor:['MZ14','MZ16','MZ1'],annamariamenzinger:['MZ14','MZ15','MZ16','MZ18'],
@@ -853,7 +864,7 @@ for(const [alias,keys] of Object.entries({
   agescure:['CTN1', 'CTN2', 'MLD15', 'MLD1', 'MLD41', 'MLD32', 'MLD17', 'MLD71', 'MSO3'],
   helenasuhm:['SVL3', 'SVL4', 'SHT9', 'SVL5', 'SVL1', 'VWL33', 'VWL20', 'VWL35', 'SVL7', 'SVL8', 'SVL9', 'WAI19'],
   neufelise:['LHP3', 'LHP4', 'JCR8', 'LHP1', 'DIE33', 'CF7', 'CRE46', 'DEF1', 'LHP5', 'LF11', 'L3', 'L4', 'L5'],
-  deuxpagesessey:['ESO1', 'ESO2', 'ESO3', 'ESO4', 'ESO5', 'ESO6', 'ESO7', 'GTD11'],
+  deuxpagesessey:['ESO1', 'ESO2', 'ESO3', 'ESO4', 'ESO5', 'ESO6', 'ESO7', 'GTD11', 'ESO8', 'ESO9', 'ESO10', 'ESO11', 'ESO12', 'ESO13', 'ESO14', 'ESO15', 'ESO16', 'ESO17', 'ESO18', 'ESO19', 'ESO20', 'ESO21', 'ESO22'],
   pensionnairerosieres:['RSV5', 'RSV4', 'RSV1', 'RSV2', 'RSV6', 'RSV7', 'RSV8', 'RSV9', 'RSV10', 'RSV11', 'RSV18', 'RSV19', 'LVC9', 'GTD10'],
   mariaber:['RSV13', 'RSV14', 'RSV15', 'RSV16', 'RSV17', 'RSV12', 'RSV1', 'RSV2', 'RSV3', 'RSV4', 'RSV5', 'RSV9', 'RSV10'],
   troiscronvoisier:['RSP1', 'RSP2', 'RSP3', 'RSP4', 'RSP5', 'EG10', 'PFD12', 'BREI2004', 'RSP10', 'RSP11', 'LVC10', 'VPT9'],
@@ -1115,7 +1126,7 @@ for(const [anchor,refs] of Object.entries({
 for(const [anchor,refs] of Object.entries({
   quatrestoll:['CJT1','CJT2','CJT3','KTC20','KTC21','CF63'],
   leacourteau:['GEN36','LEA40','APC1','GEN37M','LIV16','PPI00'],
-  genin:['GEN36','POU31','POU36','APC1','APC12','GEN37T','GEN37M','GEN37X','EG10'],
+  genin:['GEN36','POU31','POU36','APC1','APC12','GEN37T','GEN37M','GEN37X','EG10', 'GCE1', 'GCE2', 'GCE3', 'GCE4', 'GCE5', 'GCE6', 'GCE7', 'GCE8', 'GCE9'],
   maquislasalle:['FFI52A','FFI52M','DEF2','FFI52G','FFI52S'], apolline1953:['CJA1','CJA2','CIV29G','CIV29P','CIN1996','CF4'], tombolafalck:['CJF1','CJF2','EVD1','STD1','GLZ1', 'DJB1', 'DJB2'], noeldieuze:['GRM8','GRM9'], polodieuze:['GRM11','GRM10','CPR9']
 })){
   const [book,i]=passagesDirects[anchor];
