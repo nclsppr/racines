@@ -628,6 +628,15 @@ for(const i of [974511,974549])assert.deepEqual(parentsOf(i),[974547,974548]);
 for(const i of [974554,974555,974556,974557,974558])assert.deepEqual(parentsOf(i),[974551,974511]);
 assert.deepEqual(parentsOf(974608),[974559,974508]);
 assert.deepEqual(parentsOf(974609),[974560,974509]);
+for(const id of [974970,974971,974972]){
+ assert.deepEqual(parentsOf(id),[965519,974969]);
+ assert(disputed.has(id));
+}
+for(const id of [965516,974975])assert.deepEqual(parentsOf(id),[974973,974974]);
+assert.deepEqual(parentsOf(974976),[974977,974978]);
+for(const [a,b] of [[965515,974976],[965521,974979]])assert(kinship.get(a).get(b).possible);
+assert.equal(relatives[965520].died,'6 août 1980');
+assert.equal(relatives[974971].died,'25 avril 1978');
 assert.deepEqual(parentsOf(974968),[974263,974750]);
 assert(disputed.has(974968));
 assert.equal(relatives[974968].died,'24 octobre 1914');
@@ -1192,7 +1201,7 @@ assert.deepEqual(parentsOf(960020),parentsOf(960019));
 assert.equal(relatives[960020].occupation,'Servante');
 assert.deepEqual(parentsOf(974874),[974924,974925]);
 assert.deepEqual(parentsOf(974875),[974926,974927]);
-for(const id of [969347,969777,969778,969779])assert.deepEqual(parentsOf(id),[969764,969766]);
+for(const id of [969347,969777,969778,969779,969780])assert.deepEqual(parentsOf(id),[969764,969766]);
 for(const id of [969764,969756])assert.deepEqual(parentsOf(id),[969758,969759]);
 assert.deepEqual(parentsOf(969753),[969756,969757]);
 assert.deepEqual([...cousinesOberdorf().matchAll(/data-relative="([0-9]+)"/g)].map(m=>Number(m[1])),[969758,969759,969764,969347,969306,969302,969756,969753,969310,969304]);

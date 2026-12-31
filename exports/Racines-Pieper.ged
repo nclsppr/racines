@@ -1269,7 +1269,8 @@
 2 CONC h. Son verso porte un cachet du 24 mars 1919. La date de son retour reste à établir. Le décret du 29 juin 1934 lui confère la Médaille militaire. Le Journal officiel du 8 juillet donne ses trois prénoms, son grade de garde et dix-h
 2 CONC uit ans de services dans la liste de la 4ᵉ légion de garde républicaine mobile. Deux des 81 notices des huit légions de garde républicaine mobile, dont la sienne, s’arrêtent aux années de services. Le nombre de campagnes n’es
 2 CONC t pas indiqué. On ignore la date de remise. Le prisonnier Joseph Crouvizier de la liste du 23 octobre 1940 est né le 16 mars 1896 à Vého. Les deux hommes ne doivent pas être confondus. Les dossiers de regroupement des gardes et de r
-2 CONC etour des gendarmes restent à vérifier.
+2 CONC etour des gendarmes restent à vérifier. Les recherches par nom et variantes dans les cent numéros de la Liste officielle des prisonniers français n’ont donné aucune identification sûre. Les lacunes de lecture empêchent de conclu
+2 CONC re.
 1 SOUR @SJCR1@
 1 SOUR @SJCR19@
 1 SOUR @SJCR14@
@@ -1339,6 +1340,10 @@
 1 SOUR @SJCX1@
 1 SOUR @SJCX2@
 1 SOUR @SJCX3@
+1 SOUR @SJCX6@
+1 SOUR @SJCX7@
+1 SOUR @SJCX8@
+1 SOUR @SJCX9@
 0 @I15@ INDI
 1 NAME Élise /HUBSCH/
 2 GIVN Élise
@@ -1365,7 +1370,8 @@
 2 CONC t pas de confirmer le décès attribué à sa sœur présumée Anne Marie le 21 janvier à Haguenau. Le 4 septembre 1946, l’acte de naissance de Jean-Marie à Creutzwald nomme les deux parents, domiciliés à L’Hôpital. Joseph y es
 2 CONC t dit garde. À la naissance d’Élise, sa sœur Anne Marie a déjà seize ans. L’acte de décès de cette dernière à Haguenau nomme leurs deux parents. Très probablement la médaillée d’argent de la Famille française publié
 2 CONC e le 18 avril 1948 sous le nom de Crouvoisier née Hubch, Élise, à L’Hôpital. Le palmarès compte neuf enfants sans les nommer. Le domicile concorde avec celui de 1946. La graphie et le lien restent à vérifier dans le dossier de p
-2 CONC roposition.
+2 CONC roposition. Une autre Élise de L’Hôpital, née Grill, figure aussi avec neuf enfants. Le décret d’octobre 1947 tient compte du nombre d’enfants vivants en même temps. François Laurent est mort en 1944, avant la naissance de Je
+2 CONC an-Marie en 1946.
 1 SOUR @SJCR8@
 1 SOUR @SDIE31@
 1 SOUR @SDIE33@
@@ -1399,6 +1405,12 @@
 1 SOUR @SRZH73@
 1 SOUR @SCRE46@
 1 SOUR @SHAG73@
+1 SOUR @SLHP1@
+1 SOUR @SLHP2@
+1 SOUR @SLHP3@
+1 SOUR @SLHP4@
+1 SOUR @SLHP5@
+1 SOUR @SLF11@
 0 @I16@ INDI
 1 NAME Guillaume /PIEPER/
 2 GIVN Guillaume
@@ -33943,6 +33955,9 @@
 2 SOUR @SCPR9@
 2 SOUR @SCPR10@
 2 SOUR @SGRM1@
+2 SOUR @SLHP3@
+2 SOUR @SLHP4@
+2 SOUR @SCRE46@
 1 DEAT
 2 DATE 19 DEC 1944
 2 PLAC Freistroff
@@ -33957,9 +33972,13 @@
 2 SOUR @SCPR9@
 2 SOUR @SCPR10@
 2 SOUR @SGRM1@
+2 SOUR @SLHP3@
+2 SOUR @SLHP4@
+2 SOUR @SCRE46@
 1 FAMC @F7@
 1 NOTE Né à 1 h 30 au quartier Boussat. L’acte n° 56 le dit fils de Joseph Jean Baptiste Crouvoisier, garde républicain, et d’Élise Hubsch. La marge donne Freistroff le 19 décembre 1944. Victime civile à onze ans, dossier AC 21 P 329
-2 CONC 660 à Caen. La table de Bouzonville renvoie au n° 12/1953.
+2 CONC 660 à Caen. La table de Bouzonville renvoie au n° 12/1953. Jean-Marie est né après sa mort. Le décret de 1947 prévoit une exception pour les enfants morts pour la France. La notice de victime civile ne précise pas si François a r
+2 CONC eçu cette mention.
 1 SOUR @SDIE33@
 1 SOUR @SDEF1@
 1 SOUR @SCF2@
@@ -33971,6 +33990,9 @@
 1 SOUR @SCPR9@
 1 SOUR @SCPR10@
 1 SOUR @SGRM1@
+1 SOUR @SLHP3@
+1 SOUR @SLHP4@
+1 SOUR @SCRE46@
 0 @I960052@ INDI
 1 NAME Denise Antoinette /CROUVOISIER/
 2 GIVN Denise Antoinette
@@ -46736,13 +46758,34 @@
 2 SOUR @SLVC11@
 2 SOUR @SLVC12@
 2 SOUR @SLVC13@
+2 SOUR @SRSV5@
+2 SOUR @SRSV4@
+2 SOUR @SRSV2@
+2 SOUR @SRSV6@
+2 SOUR @SRSV7@
+2 SOUR @SRSV8@
+2 SOUR @SRSV9@
+2 SOUR @SRSV10@
+2 SOUR @SRSV18@
+2 SOUR @SRSV19@
 1 FAMC @F964160@
 2 STAT challenged
+1 ASSO @I974976@
+2 RELA Épouse possible
+2 SOUR @SRSV5@
+2 SOUR @SRSV6@
+2 SOUR @SRSV7@
+2 SOUR @SRSV8@
+2 SOUR @SRSV9@
+2 SOUR @SRSV10@
+2 SOUR @SRSV18@
+2 SOUR @SRSV19@
 1 FAMS @F964164@
 1 NOTE Le relevé de naissance sous les noms de Paul et de Vanière et l’index du mariage avec Louise Oberle donnent 1870. Le 24 novembre, également attribué à Paul, est la date proposée par l’arbre hthomas. La gémellité reste à vér
 2 CONC ifier dans les deux actes. En 1896, les noms de Victor et Paul, garçons jardiniers âgés de 25 ans, se suivent dans un ménage de Toul. L’âge commun renforce la piste des deux frères sans prouver leur gémellité. À Lay-Saint-Chri
 2 CONC stophe, la transcription indique jardinier en 1901 et en 1906, avec l’hospice comme employeur. En 1911, le père de Pierre, Jeanne et Marie semble devenu vigneron chez Parisot à Rosières-aux-Salines. Distinguer le Victor de Dombasle
-2 CONC , né en 1875.
+2 CONC , né en 1875. Pensionnaire probable de Jules Ber en 1921. Le jardinier de Rosières est transcrit Crouvoitier en 1931 puis Crouvoisier en 1936, aux côtés de Maria Ber. Une table des successions avec Marie Ber oriente vers un décès e
+2 CONC n 1938. Vérifier l’acte avant de retenir cette date.
 1 SOUR @SGTD10@
 1 SOUR @SGTD8@
 1 SOUR @SGTD9@
@@ -46763,6 +46806,16 @@
 1 SOUR @SLVC11@
 1 SOUR @SLVC12@
 1 SOUR @SLVC13@
+1 SOUR @SRSV5@
+1 SOUR @SRSV4@
+1 SOUR @SRSV2@
+1 SOUR @SRSV6@
+1 SOUR @SRSV7@
+1 SOUR @SRSV8@
+1 SOUR @SRSV9@
+1 SOUR @SRSV10@
+1 SOUR @SRSV18@
+1 SOUR @SRSV19@
 0 @I965516@ INDI
 1 NAME Louise /OBERLE/
 2 GIVN Louise
@@ -46772,16 +46825,15 @@
 2 DATE 10 SEP 1879
 2 PLAC Essey-lès-Nancy
 2 SOUR @SGTD11@
-2 SOUR @SGTD10@
-2 SOUR @SFTD12@
-2 SOUR @SLVC2@
-2 SOUR @SLVC5@
-2 SOUR @SLVC1@
-2 SOUR @SLVC3@
-2 SOUR @SLVC9@
+2 SOUR @SESO4@
+2 SOUR @SESO5@
+2 SOUR @SESO6@
+1 FAMC @F974635@
+2 STAT challenged
 1 FAMS @F964164@
 1 NOTE L’arbre hthomas donne son mariage à Saint-Max. Les relevés d’état civil permettent de retrouver trois enfants du couple. À Lay-Saint-Christophe, la transcription du recensement de 1901 la donne âgée de vingt et un ans auprès d
-2 CONC e Victor et du petit Pierre. En 1906, on lit « Essey les Mancy » pour sa naissance en 1879. Vérifier Essey-lès-Nancy. Son absence du ménage transcrit à Rosières en 1911 ne dit rien du sort de Louise.
+2 CONC e Victor et du petit Pierre. En 1906, on lit « Essey les Mancy » pour sa naissance en 1879. Vérifier Essey-lès-Nancy. Son absence du ménage transcrit à Rosières en 1911 ne dit rien du sort de Louise. En 1881, à Essey, une Louis
+2 CONC e de deux ans suit Joséphine, sept ans. La page précédente donne Joseph Oberlé, jardinier, et Catherine Wogel. Les relevés de naissance et de mariage concordent avec ces parents sous la graphie Vogel. Vérifier les actes.
 1 SOUR @SGTD11@
 1 SOUR @SGTD10@
 1 SOUR @SFTD12@
@@ -46790,6 +46842,12 @@
 1 SOUR @SLVC1@
 1 SOUR @SLVC3@
 1 SOUR @SLVC9@
+1 SOUR @SESO1@
+1 SOUR @SESO2@
+1 SOUR @SESO3@
+1 SOUR @SESO4@
+1 SOUR @SESO5@
+1 SOUR @SESO6@
 0 @I965517@ INDI
 1 NAME Paul /CROUVOISIER/
 2 GIVN Paul
@@ -46884,6 +46942,12 @@
 2 DATE 17 JUL 1900
 2 PLAC Toul, Meurthe-et-Moselle, France
 2 SOUR @SGTD12@
+2 SOUR @SVPT9@
+2 SOUR @SVPT10@
+2 SOUR @SVPT22@
+2 SOUR @SRSP10@
+1 OCCU Ouvrier à Rosières-aux-Salines
+2 SOUR @SGTD12@
 2 SOUR @SGTD10@
 2 SOUR @SGTD11@
 2 SOUR @SFTD12@
@@ -46894,10 +46958,19 @@
 2 SOUR @SLVC3@
 2 SOUR @SLVC6@
 2 SOUR @SLVC10@
+2 SOUR @SRSP10@
+2 SOUR @SRSP11@
+2 SOUR @SRSP1@
+2 SOUR @SRSP2@
+2 SOUR @SRSP3@
+2 SOUR @SRSP4@
+2 SOUR @SRSP5@
 1 FAMC @F964164@
 2 STAT challenged
+1 FAMS @F974634@
 1 NOTE Deux journaux de juillet 1900 annoncent sa naissance à Toul sous ses trois prénoms. On les retrouve dans le répertoire militaire de la classe 1920 à Nancy. Un acte de décès au seul prénom de Pierre est indexé à Paris. Son identi
-2 CONC té reste à établir. À Lay-Saint-Christophe, Pierre a huit mois en 1901. En 1906 puis en 1911 à Rosières-aux-Salines, la mention de Toul et de 1900 accompagne son prénom.
+2 CONC té reste à établir. À Lay-Saint-Christophe, Pierre a huit mois en 1901. En 1906 puis en 1911 à Rosières-aux-Salines, la mention de Toul et de 1900 accompagne son prénom. Les relevés du mariage avec Georgette Julia Ber en 1922 ret
+2 CONC rouvent ses trois prénoms et répondent aux noms de Victor et Oberlé. À Rosières en 1931, Pierre est ouvrier. Son fils présumé, prénommé lui aussi Pierre, est né en 1925. Le décès de Besançon en 1978 concerne ce dernier.
 1 SOUR @SGTD12@
 1 SOUR @SGTD10@
 1 SOUR @SGTD11@
@@ -46909,25 +46982,33 @@
 1 SOUR @SLVC3@
 1 SOUR @SLVC6@
 1 SOUR @SLVC10@
+1 SOUR @SRSP10@
+1 SOUR @SRSP11@
+1 SOUR @SRSP1@
+1 SOUR @SRSP2@
+1 SOUR @SRSP3@
+1 SOUR @SRSP4@
+1 SOUR @SRSP5@
 0 @I965520@ INDI
 1 NAME Jeanne Marie /CROUVOISIER/
 2 GIVN Jeanne Marie
 2 SURN CROUVOISIER
 1 SEX F
 1 BIRT
-2 DATE 1901
-2 PLAC Meurthe-et-Moselle
-2 SOUR @SFTD12@
-2 SOUR @SGTD10@
-2 SOUR @SGTD11@
+2 DATE 26 NOV 1901
+2 PLAC Lay-Saint-Christophe, Meurthe-et-Moselle, France
+2 SOUR @SVS80@
+2 SOUR @SRSP12@
 2 SOUR @SLVC7@
 2 SOUR @SLVC11@
-2 SOUR @SLVC4@
-2 SOUR @SLVC9@
+1 DEAT
+2 DATE 6 AUG 1980
+2 PLAC Albigny-sur-Saône (Rhône)
+2 SOUR @SVS80@
 1 FAMC @F964164@
 2 STAT challenged
-1 NOTE Le relevé de sa naissance apparaît sous le nom de Victor Crouvoisier et le patronyme maternel Oberle. Vérifier la filiation sur l’acte. Lieu de naissance probable au vu des deux transcriptions du ménage de Victor, « Lay st Julie
-2 CONC n » en 1906 puis « Lay s Chaitophe » en 1911. Chercher à Lay-Saint-Christophe, où résidait le couple en 1901 et en 1906.
+1 NOTE Le fichier des décès donne Lay-Saint-Christophe et le 26 novembre 1901, puis Albigny-sur-Saône le 6 août 1980, acte n° 112. Les deux prénoms et l’année concordent avec le relevé de naissance sous les noms de Victor et Oberlé
+2 CONC . L’acte reste à vérifier pour la filiation.
 1 SOUR @SFTD12@
 1 SOUR @SGTD10@
 1 SOUR @SGTD11@
@@ -46935,6 +47016,8 @@
 1 SOUR @SLVC11@
 1 SOUR @SLVC4@
 1 SOUR @SLVC9@
+1 SOUR @SVS80@
+1 SOUR @SRSP12@
 0 @I965521@ INDI
 1 NAME Marie Louise Charlotte /CROUVOISIER/
 2 GIVN Marie Louise Charlotte
@@ -46943,19 +47026,22 @@
 1 BIRT
 2 DATE 1903
 2 PLAC Meurthe-et-Moselle
-2 SOUR @SFTD12@
-2 SOUR @SPTD12@
-2 SOUR @SGTD10@
-2 SOUR @SGTD11@
+2 SOUR @SRSP13@
 2 SOUR @SLVC8@
 2 SOUR @SLVC12@
-2 SOUR @SLVC4@
-2 SOUR @SLVC9@
+2 SOUR @SRSP9@
 1 FAMC @F964164@
 2 STAT challenged
+1 ASSO @I974979@
+2 RELA Époux possible
+2 SOUR @SPTD12@
+2 SOUR @SRSP8@
+2 SOUR @SRSP9@
+2 SOUR @SRSP13@
 1 NOTE Le relevé de sa naissance apparaît sous le nom de Victor Crouvoisier et le patronyme maternel Oberle. Le 20 janvier 1924, le journal de Nancy publie les bans d’une jeune femme de ces trois prénoms, domiciliée à Rosières-aux-Salin
 2 CONC es, avec Nicolas Eugène Augustin Leloup, sapeur-pompier. Lieu de naissance probable au vu des deux transcriptions du ménage de Victor, « Lay st Julien » en 1906 puis « Lay s Chaitophe » en 1911. Chercher à Lay-Saint-Christophe, o
-2 CONC ù résidait le couple en 1901 et en 1906.
+2 CONC ù résidait le couple en 1901 et en 1906. En 1931 à Nancy, Marie Louise, épouse de Nicolas Eugène Leloup, est née en 1903 à « Cay St Christophe » selon la transcription. La naissance de sa sœur probable Jeanne Marie renforce l
+2 CONC a lecture Lay-Saint-Christophe. Vérifier la naissance et le mariage.
 1 SOUR @SFTD12@
 1 SOUR @SPTD12@
 1 SOUR @SGTD10@
@@ -46964,6 +47050,10 @@
 1 SOUR @SLVC12@
 1 SOUR @SLVC4@
 1 SOUR @SLVC9@
+1 SOUR @SRSP13@
+1 SOUR @SRSP8@
+1 SOUR @SRSP9@
+1 SOUR @SVS80@
 0 @I965522@ INDI
 1 NAME Georges Paul Benoît /CROUVOISIER/
 2 GIVN Georges Paul Benoît
@@ -75167,7 +75257,7 @@
 1 FAMC @F969433@
 1 FAMS @F969435@
 1 NOTE Frère de Joseph Alois et de Valentin. Le témoin et le parrain homonymes pourraient être cet oncle. À Oberdorf, son fils Benedict porte son prénom. Le petit Ciprian meurt à neuf jours en mai 1842. Sa fille M. Anna naît en 1826. Le
-2 CONC s noms des deux parents reparaissent à son mariage en 1853. En novembre 1828, à la naissance de sa fille Helena, il est journalier à Oberdorf.
+2 CONC s noms des deux parents reparaissent à son mariage en 1853. En novembre 1828, à la naissance de sa fille Helena, il est journalier à Oberdorf. Le même métier figure au baptême de Johanna en mars 1836.
 1 SOUR @SSHT9@
 1 SOUR @SSHT8@
 1 SOUR @SKLS10@
@@ -75178,6 +75268,7 @@
 1 SOUR @SSVL1@
 1 SOUR @SVWL33@
 1 SOUR @SSVL3@
+1 SOUR @SSVL7@
 0 @I969765@ INDI
 1 NAME Joseph Alois /SUHM/
 2 GIVN Joseph Alois
@@ -75211,7 +75302,7 @@
 1 FAMC @F969437@
 1 FAMS @F969435@
 1 NOTE À son mariage, la famille Geiger est d’Ohlsbach. Le relevé aide à lire le nom de sa mère. Appelée Theresia dans les actes des deux garçons, elle est à Oberdorf en 1840 et en 1842. Le curé la nomme déjà au baptême de sa fill
-2 CONC e M. Anna en mars 1826. Le 3 novembre 1828, elle met au monde une autre fille, Helena, à cinq heures du matin.
+2 CONC e M. Anna en mars 1826. Le 3 novembre 1828, elle met au monde une autre fille, Helena, à cinq heures du matin. Le 23 mars 1836, elle a une fille prénommée Johanna. La marraine porte le nom de Geiger.
 1 SOUR @SSHT9@
 1 SOUR @SSHT10@
 1 SOUR @SSFA13@
@@ -75220,6 +75311,7 @@
 1 SOUR @SSVL1@
 1 SOUR @SVWL33@
 1 SOUR @SSVL3@
+1 SOUR @SSVL7@
 0 @I969767@ INDI
 1 NAME M. Franziska /FAIST/
 2 GIVN M. Franziska
@@ -75443,6 +75535,26 @@
 1 SOUR @SSVL3@
 1 SOUR @SSVL4@
 1 SOUR @SSHT9@
+1 SOUR @SSVL1@
+0 @I969780@ INDI
+1 NAME Johanna /SUHM/
+2 GIVN Johanna
+2 SURN SUHM
+1 SEX F
+1 BIRT
+2 DATE 23 MAR 1836
+2 PLAC Oberdorf, Gengenbach, Bade, Allemagne
+2 SOUR @SSVL7@
+1 BAPM
+2 DATE 23 MAR 1836
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SSVL7@
+1 FAMC @F969435@
+1 NOTE Acte n° 63. Naissance vers dix heures du matin, baptême le jour même à cinq heures du soir. Les parents sont Benedict Suhm, journalier à Oberdorf, et Theresia Geiger. Le prénom de la marraine Geiger reste à déchiffrer.
+1 SOUR @SSVL7@
+1 SOUR @SSVL8@
+1 SOUR @SSHT9@
+1 SOUR @SSVL3@
 1 SOUR @SSVL1@
 0 @I965812@ INDI
 1 NAME Pierre /MANCK/
@@ -96426,6 +96538,254 @@
 1 SOUR @SMLD92@
 1 SOUR @SMLD1@
 1 SOUR @SMLD18@
+0 @I974969@ INDI
+1 NAME Georgette Julia /BER/
+2 GIVN Georgette Julia
+2 SURN BER
+1 SEX F
+1 BIRT
+2 DATE 1904
+2 SOUR @SRSP2@
+2 SOUR @SRSP6@
+2 SOUR @SRSP7@
+1 FAMS @F974634@
+1 NOTE Georgette Ber à Rosières en 1931. Les relevés du mariage de 1922 lui donnent le second prénom Julia. Une Georgette née en 1904 vit à Rosières en 1911 et en 1921 auprès de Louise. Les trois lieux de naissance transcrits diffèrent
+2 CONC . Comparer les noms des parents sur l’acte de mariage.
+1 SOUR @SRSP11@
+1 SOUR @SRSP10@
+1 SOUR @SRSP2@
+1 SOUR @SRSP1@
+1 SOUR @SRSP6@
+1 SOUR @SRSP7@
+0 @I974970@ INDI
+1 NAME Georgina /CROUVOISIER/
+2 GIVN Georgina
+2 SURN CROUVOISIER
+1 SEX F
+1 BIRT
+2 DATE 19 JAN 1923
+2 PLAC Rosières-aux-Salines, Meurthe-et-Moselle, France
+2 SOUR @SEG10@
+2 SOUR @SRSP3@
+1 DEAT
+2 DATE 9 JUN 2003
+2 PLAC Dole (Jura)
+2 SOUR @SEG10@
+1 FAMC @F974634@
+2 STAT challenged
+1 NOTE Georgina Cronvoisier dans la transcription de 1931, fille du chef de ménage. L’année et le prénom concordent, mais le lieu transcrit est « Mont de l’Arche ». Le fichier des décès indique Rosières-aux-Salines. Vérifier la fil
+2 CONC iation sur la naissance du 19 janvier. Décès n° 263 à Dole.
+1 SOUR @SEG10@
+1 SOUR @SRSP3@
+1 SOUR @SRSP1@
+1 SOUR @SRSP2@
+1 SOUR @SRSP10@
+0 @I974971@ INDI
+1 NAME Pierre /CROUVOISIER/
+2 GIVN Pierre
+2 SURN CROUVOISIER
+1 SEX M
+1 BIRT
+2 DATE 7 MAY 1925
+2 PLAC Rosières-aux-Salines, Meurthe-et-Moselle, France
+2 SOUR @SPFD12@
+2 SOUR @SRSP4@
+1 DEAT
+2 DATE 25 APR 1978
+2 PLAC Besançon (Doubs)
+2 SOUR @SPFD12@
+1 FAMC @F974634@
+2 STAT challenged
+1 NOTE Le fils de la ligne 15 porte le prénom du père. Dans la transcription, son nom est Cronvoisier. Rosières et 1925 concordent avec le fichier des décès. Ne pas le confondre avec le Pierre né à Toul en 1900. Décès n° 629 à Besan
+2 CONC çon.
+1 SOUR @SPFD12@
+1 SOUR @SRSP4@
+1 SOUR @SRSP1@
+1 SOUR @SRSP2@
+1 SOUR @SRSP10@
+0 @I974972@ INDI
+1 NAME Mauricette Louise /CROUVOISIER/
+2 GIVN Mauricette Louise
+2 SURN CROUVOISIER
+1 SEX F
+1 BIRT
+2 DATE 10 JUN 1929
+2 PLAC Rosières-aux-Salines, Meurthe-et-Moselle, France
+2 SOUR @SBREI2004@
+2 SOUR @SRSP5@
+1 DEAT
+2 DATE 7 OCT 2004
+2 PLAC Besançon (Doubs)
+2 SOUR @SBREI2004@
+1 FAMC @F974634@
+2 STAT challenged
+1 NOTE Dans la transcription de Rosières, Mauricette Cronvoisier, née en 1929, est inscrite juste après le petit Pierre. L’Insee donne aussi le prénom Louise. Décès n° 1412 à Besançon. Vérifier les parents sur l’acte de naissance.
+1 SOUR @SBREI2004@
+1 SOUR @SRSP5@
+1 SOUR @SRSP1@
+1 SOUR @SRSP2@
+1 SOUR @SRSP10@
+0 @I974973@ INDI
+1 NAME Joseph /OBERLÉ/
+2 GIVN Joseph
+2 SURN OBERLÉ
+1 SEX M
+1 BIRT
+2 DATE ABT 1842
+2 SOUR @SESO1@
+1 OCCU Jardinier
+2 SOUR @SESO1@
+2 SOUR @SESO2@
+2 SOUR @SESO3@
+2 SOUR @SESO4@
+2 SOUR @SESO5@
+2 SOUR @SESO6@
+2 SOUR @SESO7@
+1 FAMS @F974635@
+1 NOTE À Essey-lès-Nancy en 1881, il a 39 ans et la transcription indique jardinier. Le nom de ses filles est sur la page suivante. Le rapprochement avec le père de la mariée de Saint-Max repose sur les relevés.
+1 SOUR @SESO1@
+1 SOUR @SESO2@
+1 SOUR @SESO3@
+1 SOUR @SESO4@
+1 SOUR @SESO5@
+1 SOUR @SESO6@
+1 SOUR @SESO7@
+0 @I974974@ INDI
+1 NAME Catherine /VOGEL/
+2 GIVN Catherine
+2 SURN VOGEL
+1 SEX F
+1 BIRT
+2 DATE ABT 1844
+2 SOUR @SESO2@
+1 FAMS @F974635@
+1 NOTE Catherine Wogel dans la transcription de 1881, âgée de 37 ans. La recherche avec Vogel retrouve les relevés des deux filles. Le mot jardinier se répète devant plusieurs membres du ménage, y compris une enfant. Son activité personn
+2 CONC elle reste incertaine.
+1 SOUR @SESO2@
+1 SOUR @SESO1@
+1 SOUR @SESO3@
+1 SOUR @SESO4@
+1 SOUR @SESO5@
+1 SOUR @SESO6@
+1 SOUR @SESO7@
+0 @I974975@ INDI
+1 NAME Joséphine /OBERLÉ/
+2 GIVN Joséphine
+2 SURN OBERLÉ
+1 SEX F
+1 BIRT
+2 DATE 1874
+2 PLAC Meurthe-et-Moselle
+2 SOUR @SESO7@
+2 SOUR @SESO3@
+1 FAMC @F974635@
+2 STAT challenged
+1 NOTE Sept ans en 1881, inscrite au début de la page 7-1 avant Louise. Un relevé de naissance en 1874 répond aux noms de Joseph Oberlé et Catherine Vogel. Vérifier le lieu précis et l’acte.
+1 SOUR @SESO7@
+1 SOUR @SESO3@
+1 SOUR @SESO4@
+1 SOUR @SESO2@
+1 SOUR @SESO1@
+0 @I974976@ INDI
+1 NAME Maria /BER/
+2 GIVN Maria
+2 SURN BER
+1 SEX F
+1 BIRT
+2 DATE 1880
+2 PLAC Rosières-aux-Salines, Meurthe-et-Moselle, France
+2 SOUR @SRSV17@
+2 SOUR @SRSV13@
+2 SOUR @SRSV9@
+2 SOUR @SRSV7@
+1 FAMC @F974636@
+2 STAT challenged
+1 ASSO @I965515@
+2 RELA Époux possible
+2 SOUR @SRSV5@
+2 SOUR @SRSV6@
+2 SOUR @SRSV7@
+2 SOUR @SRSV8@
+2 SOUR @SRSV9@
+2 SOUR @SRSV10@
+2 SOUR @SRSV18@
+2 SOUR @SRSV19@
+1 NOTE Fille probable de Jules Ber et de Françoise Henry. En 1901, Maria Ber, vingt ans, est journalière auprès de Joseph Martin. En 1921, la fille de Jules née en 1880 s’appelle Marie Martin. Renée Martin, née en 1920, permet de rappro
+2 CONC cher cette femme de Maria Ber, épouse de Victor en 1936. Vérifier ses unions avant de réunir ces mentions avec certitude.
+1 SOUR @SRSV17@
+1 SOUR @SRSV13@
+1 SOUR @SRSV14@
+1 SOUR @SRSV15@
+1 SOUR @SRSV16@
+1 SOUR @SRSV12@
+1 SOUR @SRSV1@
+1 SOUR @SRSV2@
+1 SOUR @SRSV4@
+1 SOUR @SRSV5@
+1 SOUR @SRSV7@
+1 SOUR @SRSV6@
+1 SOUR @SRSV9@
+1 SOUR @SRSV10@
+1 SOUR @SRSV18@
+1 SOUR @SRSV19@
+0 @I974977@ INDI
+1 NAME Jules /BER/
+2 GIVN Jules
+2 SURN BER
+1 SEX M
+1 BIRT
+2 DATE 1848
+2 PLAC Rosières-aux-Salines, Meurthe-et-Moselle, France
+2 SOUR @SRSV1@
+2 SOUR @SRSV14@
+1 FAMS @F974636@
+1 NOTE En 1881, le chef de ménage a 33 ans et travaille à la journée. En 1921, un Jules Ber né à Rosières en 1848 héberge comme pensionnaire un journalier prénommé Victor. Vérifier le lien avec le ménage de 1881.
+1 SOUR @SRSV14@
+1 SOUR @SRSV15@
+1 SOUR @SRSV13@
+1 SOUR @SRSV16@
+1 SOUR @SRSV1@
+1 SOUR @SRSV2@
+1 SOUR @SRSV5@
+1 SOUR @SRSV17@
+0 @I974978@ INDI
+1 NAME Françoise /HENRY/
+2 GIVN Françoise
+2 SURN HENRY
+1 SEX F
+1 BIRT
+2 DATE ABT 1851
+2 SOUR @SRSV15@
+1 FAMS @F974636@
+1 NOTE Âgée de trente ans dans la transcription du recensement de 1881. La petite Maria a un an. Dix ans plus tard, Françoise et Jules sont à nouveau cités auprès de leur fille.
+1 SOUR @SRSV15@
+1 SOUR @SRSV14@
+1 SOUR @SRSV13@
+1 SOUR @SRSV16@
+1 SOUR @SRSV17@
+0 @I974979@ INDI
+1 NAME Nicolas Eugène Augustin /LELOUP/
+2 GIVN Nicolas Eugène Augustin
+2 SURN LELOUP
+1 SEX M
+1 BIRT
+2 DATE 1900
+2 SOUR @SRSP8@
+1 OCCU Sapeur-pompier
+2 SOUR @SPTD12@
+2 SOUR @SRSP8@
+2 SOUR @SRSP9@
+1 ASSO @I965521@
+2 RELA Épouse possible
+2 SOUR @SPTD12@
+2 SOUR @SRSP8@
+2 SOUR @SRSP9@
+2 SOUR @SRSP13@
+1 NOTE Les bans de Nancy en janvier 1924 donnent ses trois prénoms et son métier. En 1931, Nicolas Eugène Leloup a pour épouse Marie Louise, née en 1903. Le lieu de naissance transcrit pour lui, « Barisey au Fain », reste à vérifier. I
+2 CONC l faut retrouver leur mariage.
+1 SOUR @SPTD12@
+1 SOUR @SRSP8@
+1 SOUR @SRSP9@
 0 @I940026@ INDI
 1 NAME Thomas /ANDRES/
 2 GIVN Thomas
@@ -106091,6 +106451,7 @@
 1 CHIL @I969777@
 1 CHIL @I969778@
 1 CHIL @I969779@
+1 CHIL @I969780@
 1 MARR
 2 DATE 25 NOV 1824
 2 PLAC Gengenbach, Bade, Allemagne
@@ -106102,6 +106463,7 @@
 2 SOUR @SSFA15@
 2 SOUR @SSFA16@
 2 SOUR @SSVL3@
+2 SOUR @SSVL7@
 1 SOUR @SSHT9@
 1 SOUR @SSHT10@
 1 SOUR @SSVL1@
@@ -106110,6 +106472,7 @@
 1 SOUR @SSFA15@
 1 SOUR @SSFA16@
 1 SOUR @SSVL3@
+1 SOUR @SSVL7@
 0 @F969436@ FAM
 1 HUSB @I969765@
 1 WIFE @I969767@
@@ -109756,6 +110119,43 @@
 1 WIFE @I974966@
 1 CHIL @I974964@
 1 SOUR @SWYP44@
+0 @F974634@ FAM
+1 HUSB @I965519@
+1 WIFE @I974969@
+1 CHIL @I974970@
+1 CHIL @I974971@
+1 CHIL @I974972@
+1 MARR
+2 DATE 1922
+2 SOUR @SRSP10@
+2 SOUR @SRSP11@
+2 SOUR @SRSP1@
+2 SOUR @SRSP2@
+1 SOUR @SRSP10@
+1 SOUR @SRSP11@
+1 SOUR @SRSP1@
+1 SOUR @SRSP2@
+0 @F974635@ FAM
+1 HUSB @I974973@
+1 WIFE @I974974@
+1 CHIL @I965516@
+1 CHIL @I974975@
+1 SOUR @SESO1@
+1 SOUR @SESO2@
+1 SOUR @SESO3@
+1 SOUR @SESO4@
+1 SOUR @SESO5@
+1 SOUR @SESO6@
+1 SOUR @SESO7@
+0 @F974636@ FAM
+1 HUSB @I974977@
+1 WIFE @I974978@
+1 CHIL @I974976@
+1 SOUR @SRSV13@
+1 SOUR @SRSV14@
+1 SOUR @SRSV15@
+1 SOUR @SRSV16@
+1 SOUR @SRSV17@
 0 @F940036@ FAM
 1 HUSB @I940036@
 1 WIFE @I197@
@@ -123413,7 +123813,7 @@
 1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-183159/deces-1975.txt
 0 @SVS80@ SOUR
 1 TITL Insee • Fichier des décès de 1980, Anne Schmitt, Chartres, n° 656 (fichier texte annuel) • Marie Victoire Mercy, ligne 225 897, Vic-sur-Seille n° 7 et Marie Joséphine Anne Barbier, ligne 227 957, Dieuze n° 70 • Jeanne Gavéri
-2 CONC aux, Quimper, n° 1191, ligne 348 012
+2 CONC aux, Quimper, n° 1191, ligne 348 012 • Jeanne Marie Crouvoisier, Lay-Saint-Christophe, 26 novembre 1901, Albigny-sur-Saône, n° 112, ligne 209 278
 1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-184308/deces-1980.txt
 0 @SVS05@ SOUR
 1 TITL Insee • Fichier des décès de 2005, Charles Schmitt, Metz, n° 2080 (fichier texte annuel) · Lignes 46421 et 76496, Iris Jeanne Marie Cavallini, Vence le 13 janvier 2005, un seul acte n° 9
@@ -123866,7 +124266,8 @@
 1 TITL Insee • Fichier des décès de 1989, Louis Leydinger n° 142
 1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-184929/deces-1989.txt
 0 @SEG10@ SOUR
-1 TITL Insee • Décès 2003, Marie Amélie Genin, Dreux n° 245 (ligne 188890), Anne Leydinger n° 316 et Anne Barbe Mohr, Sarrebruck 21 décembre 1914, Paris 15ᵉ n° 2364
+1 TITL Insee • Décès 2003, Marie Amélie Genin, Dreux n° 245 (ligne 188890), Anne Leydinger n° 316 et Anne Barbe Mohr, Sarrebruck 21 décembre 1914, Paris 15ᵉ n° 2364 • Georgina Crouvoisier, Rosières-aux-Salines, 19 janvier 1923, Do
+2 CONC le, n° 263, ligne 259 760
 1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-190755/deces-2003.txt
 0 @SBE1@ SOUR
 1 TITL Généalogie Demoulin et Mormont • Henri Jean Joseph DEFESCHE et Elisabeth LEIDINGER
@@ -125270,7 +125671,8 @@
 1 TITL Insee • Fichier des personnes décédées en 1971, Marthe Pfeiffer, décès n° 1 à Saverne (fichier texte annuel)
 1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-182944/deces-1971.txt
 0 @SPFD12@ SOUR
-1 TITL Insee • Fichier des décès de 1978, Aloise Pfeiffer à Saverne, acte n° 349, et Jeanne Marie Louise Rouault à Paris XVIIIᵉ, acte n° 1175, ligne 130247
+1 TITL Insee • Fichier des décès de 1978, Aloise Pfeiffer à Saverne, acte n° 349, et Jeanne Marie Louise Rouault à Paris XVIIIᵉ, acte n° 1175, ligne 130247 • Pierre Crouvoisier, Rosières-aux-Salines, 7 mai 1925, Besançon, n° 629
+2 CONC , ligne 203 228
 1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-183422/deces-1978.txt
 0 @SPFD13@ SOUR
 1 TITL AD Moselle • Merlebach, table des mariages, Léon Alfred Pfeiffer le 15 octobre 1932, n° 53 · 9 NUM /8E462, vue 313
@@ -126666,7 +127068,8 @@
 1 TITL Insee • Fichier des personnes décédées en 2011, Alphonsine Françoise Martine, Grostenquin n° 14 et Madeleine Charlotte Kreuz, ligne 525 348, Sarralbe n° 89
 1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-191745/deces-2011.txt
 0 @SBREI2004@ SOUR
-1 TITL Insee • Fichier des personnes décédées en 2004, Zina Cavallini, Moyeuvre-Grande n° 66 · Ligne 435114, Ottelia Benetti, Pressana le 5 avril 1914, Pont-à-Mousson le 16 octobre 2004, acte n° 200
+1 TITL Insee • Fichier des personnes décédées en 2004, Zina Cavallini, Moyeuvre-Grande n° 66 · Ligne 435114, Ottelia Benetti, Pressana le 5 avril 1914, Pont-à-Mousson le 16 octobre 2004, acte n° 200 • Mauricette Louise Crouvoisier, R
+2 CONC osières-aux-Salines, 10 juin 1929, Besançon, n° 1412, ligne 419 521
 1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-190852/deces-2004.txt
 0 @SBRR20@ SOUR
 1 TITL AD Moselle • Freyming, table des naissances, Mathilde Rauschenberger, 27 avril 1929, n° 87 et Paul Rauschenberger, 3 janvier 1931, n° 3, à gauche · 9 NUM /8E243, vue 265
@@ -147756,4 +148159,157 @@
 0 @SSVL6@ SOUR
 1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 Nr. 1629, 1842, p. 60, n° 176. À Fußbach, le décès d’un autre Bernhard Suhm, fils de Joseph, à trois ans
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482261-269
+0 @SRSV1@ SOUR
+1 TITL AD54 • Recensement de Rosières-aux-Salines, 1921, 6 M 33/461, p. 28-1, l. 10, Jules Ber. Transcription automatique SocFace sur FranceArchives
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/dee768ee4d6f4c717d064118d6e09d78aaa4bf7b
+0 @SRSV2@ SOUR
+1 TITL AD54 • Recensement de Rosières-aux-Salines, 1921, 6 M 33/461, p. 28-1, l. 11, Marie Martin. Transcription automatique SocFace sur FranceArchives
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/1147d88ad780e4179cc5bdaee4bef4c0de57a5b3
+0 @SRSV3@ SOUR
+1 TITL AD54 • Recensement de Rosières-aux-Salines, 1921, 6 M 33/461, p. 28-1, l. 12, André Jeanne Martin. Transcription automatique SocFace sur FranceArchives
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/be10ecbe19a137c81643031fbff0d688bcbb2b6c
+0 @SRSV4@ SOUR
+1 TITL AD54 • Recensement de Rosières-aux-Salines, 1921, 6 M 33/461, p. 28-1, l. 13, Renée Martin. Transcription automatique SocFace sur FranceArchives
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/1d388f16b47508de50b7e91a3a4cc71efce4b05c
+0 @SRSV5@ SOUR
+1 TITL AD54 • Recensement de Rosières-aux-Salines, 1921, 6 M 33/461, p. 28-1, l. 14, Victor Prouvoisier. Transcription automatique SocFace sur FranceArchives
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/a051d2b18e7e6369b59ead96e9c60fe3bbfbd6cd
+0 @SRSV6@ SOUR
+1 TITL AD54 • Recensement de Rosières-aux-Salines, 1931, 6 M 33/461, p. 37-1, l. 3, Victor Crouvoitier. Transcription automatique SocFace sur FranceArchives
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/f6ab6b727914c8e515221fef8a44a45df80c45ed
+0 @SRSV7@ SOUR
+1 TITL AD54 • Recensement de Rosières-aux-Salines, 1931, 6 M 33/461, p. 37-1, l. 4, Maria Ber. Transcription automatique SocFace sur FranceArchives
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/499ad8e267ac593faa1999518cb37bbf1baaf891
+0 @SRSV8@ SOUR
+1 TITL AD54 • Recensement de Rosières-aux-Salines, 1936, 6 M 33/461, p. 30-1, l. 15, Victor Crouvoisier. Transcription automatique SocFace sur FranceArchives
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/50d42d1df5ef22e9718cc4e924c713f36c4c5a88
+0 @SRSV9@ SOUR
+1 TITL AD54 • Recensement de Rosières-aux-Salines, 1936, 6 M 33/461, p. 30-1, l. 16, Maria Ber. Transcription automatique SocFace sur FranceArchives
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/4e556f2143e239ec57ba76c60cc05377cc995870
+0 @SRSV10@ SOUR
+1 TITL AD54 • Recensement de Rosières-aux-Salines, 1936, 6 M 33/461, p. 30-1, l. 17, Renée Martin. Transcription automatique SocFace sur FranceArchives
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/e7bdd7266ada87777bba39f9ce864fdd2fdf6570
+0 @SRSV11@ SOUR
+1 TITL AD54 • Recensement de Rosières-aux-Salines, 1921, 6 M 33/461, p. 11-1, l. 27, Renée Martin. Transcription automatique SocFace sur FranceArchives
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/3c64ee34c7cbe25bf763468545031a9991b5d383
+0 @SRSV12@ SOUR
+1 TITL AD54 • Recensement de Rosières-aux-Salines, 1901, 6 M 33/461, p. 31-1, l. 23, Maria Ber, 20 ans. Transcription automatique SocFace sur FranceArchives
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/d7756fae7a6545e15b1f0fd749eaf4e3da1bdb64
+0 @SRSV13@ SOUR
+1 TITL AD54 • Recensement de Rosières-aux-Salines, 1881, 6 M 33/461, p. 29-1, l. 13, Maria Ber, 1 ans. Transcription automatique SocFace sur FranceArchives
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/5020c57d93e0fcb72470e792714eba9944df1b72
+0 @SRSV14@ SOUR
+1 TITL AD54 • Recensement de Rosières-aux-Salines, 1881, 6 M 33/461, p. 29-1, l. 8, Jules Ber, 33 ans. Transcription automatique SocFace sur FranceArchives
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/4b8f6dfb4225d432608a4aea6ea240950dd63130
+0 @SRSV15@ SOUR
+1 TITL AD54 • Recensement de Rosières-aux-Salines, 1881, 6 M 33/461, p. 29-1, l. 9, Françoise Henry, 30 ans. Transcription automatique SocFace sur FranceArchives
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/b534c6c11592f0a1bc7e8b5ee441dd7f35c303c0
+0 @SRSV16@ SOUR
+1 TITL AD54 • Recensement de Rosières-aux-Salines, 1891, 6 M 33/461, p. 23-1, l. 27, Maria Ber, 10 ans. Transcription automatique SocFace sur FranceArchives
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/70b231d6f3ff6cd15813a00e309ede3c4416dfa9
+0 @SRSP1@ SOUR
+1 TITL AD54 • Recensement de Rosières-aux-Salines, 1931, 6 M 33/461, p. 8-1, l. 12, Pierre Crouvoisier. Transcription automatique SocFace sur FranceArchives
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/404cf27e69d90da55570e5e89065c334bef9ad7e
+0 @SRSP2@ SOUR
+1 TITL AD54 • Recensement de Rosières-aux-Salines, 1931, 6 M 33/461, p. 8-1, l. 13, Georgette Ber. Transcription automatique SocFace sur FranceArchives
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/3e25388fd61430aac2921db96db387a4cb3a9c14
+0 @SRSP3@ SOUR
+1 TITL AD54 • Recensement de Rosières-aux-Salines, 1931, 6 M 33/461, p. 8-1, l. 14, Georgina Cronvoisier. Transcription automatique SocFace sur FranceArchives
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/6903242fad0a7a14c21eca3af39899e9134cb88e
+0 @SRSP4@ SOUR
+1 TITL AD54 • Recensement de Rosières-aux-Salines, 1931, 6 M 33/461, p. 8-1, l. 15, Pierre Cronvoisier. Transcription automatique SocFace sur FranceArchives
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/08aad871b99c4a794bb4782b323aef7eef97c79e
+0 @SRSP5@ SOUR
+1 TITL AD54 • Recensement de Rosières-aux-Salines, 1931, 6 M 33/461, p. 8-1, l. 16, Mauricette Cronvoisier. Transcription automatique SocFace sur FranceArchives
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/3978a1f88ca6f229f8e6f73f81ca6077726242f9
+0 @SRSP6@ SOUR
+1 TITL AD54 • Recensement de Rosières-aux-Salines, 1911, 6 M 33/461, p. 28-1, l. 27, Georgette Ber. Transcription automatique SocFace sur FranceArchives
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/675609a4e0107db99e1bc768433977a256e7a2cd
+0 @SRSP7@ SOUR
+1 TITL AD54 • Recensement de Rosières-aux-Salines, 1921, 6 M 33/461, p. 23-1, l. 16, Georgette Ber. Transcription automatique SocFace sur FranceArchives
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/9d251286678cb575056c3691001d5fef7be4bd74
+0 @SRSP8@ SOUR
+1 TITL AD54 • Recensement de Nancy, 1931, 6 M 33/394, p. 1573-1, l. 19, Nicolas Eugène Leloup. Transcription automatique SocFace sur FranceArchives
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/5e3e7864fe3e0d1c61a23ec36bb8ec290478b07f
+0 @SRSP9@ SOUR
+1 TITL AD54 • Recensement de Nancy, 1931, 6 M 33/394, p. 1573-1, l. 20, Marie Louise Leloup. Transcription automatique SocFace sur FranceArchives
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/205d65e7a6a716a2d878df93d2382875cbd2a164
+0 @SESO1@ SOUR
+1 TITL AD54 • Recensement de Essey-lès-Nancy, 1881, 6 M 33/182, p. 6-2, l. 29, Joseph Oberlé, 39 ans. Transcription automatique SocFace sur FranceArchives
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/b627917bbdd36c0c631c4fc832c7e87c0dd264f7
+0 @SESO2@ SOUR
+1 TITL AD54 • Recensement de Essey-lès-Nancy, 1881, 6 M 33/182, p. 6-2, l. 30, Catherine Wogel, 37 ans. Transcription automatique SocFace sur FranceArchives
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/5ae6d5a48c7492ae91caf53f670c619438361d26
+0 @SESO3@ SOUR
+1 TITL AD54 • Recensement de Essey-lès-Nancy, 1881, 6 M 33/182, p. 7-1, l. 1, Joséphine Oberlé, 7 ans. Transcription automatique SocFace sur FranceArchives
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/525502dd75c71d1bfdb8ad83041d0a3a32933cb1
+0 @SESO4@ SOUR
+1 TITL AD54 • Recensement de Essey-lès-Nancy, 1881, 6 M 33/182, p. 7-1, l. 2, Louise Oberlé, 2 ans. Transcription automatique SocFace sur FranceArchives
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/56b0841c27c18ba650aa5aeff759558d121643d2
+0 @SESO5@ SOUR
+1 TITL Filae • Louise Oberlé, naissance en 1879 avec Joseph et Catherine Vogel. Index filtré, original à vérifier
+1 NOTE https://www.filae.com/search?ln=Oberle&fn=Louise&ffn=Joseph&mln=Vogel&mfn=Catherine&sy=1879&ey=1879&yf=5
+0 @SESO6@ SOUR
+1 TITL Filae • Louise Oberlé, mariage en 1899 avec Victor Crouvoisier, recherche avec les noms de Joseph et Catherine Vogel. Index filtré, original à vérifier
+1 NOTE https://www.filae.com/search?ln=Oberle&fn=Louise&ffn=Joseph&mln=Vogel&mfn=Catherine&pln=Crouvoisier&pfn=Victor&sy=1899&ey=1899&yf=5
+0 @SESO7@ SOUR
+1 TITL Filae • Joséphine Oberlé, naissance en 1874 avec Joseph et Catherine Vogel. Index filtré, original à vérifier
+1 NOTE https://www.filae.com/search?ln=Oberle&fn=Josephine&ffn=Joseph&mln=Vogel&mfn=Catherine&sy=1873&ey=1875&yf=5
+0 @SRSV17@ SOUR
+1 TITL Filae • Maria Ber, naissance en 1880 avec les noms de Jules et de Françoise Henry. Index filtré, original à vérifier
+1 NOTE https://www.filae.com/search?ln=Ber&fn=Maria&ffn=Jules&mln=Henry&mfn=Francoise&sy=1880&ey=1880&yf=5
+0 @SRSV18@ SOUR
+1 TITL Filae • Tables des successions et absences, Meurthe-et-Moselle, Victor Crouvoisier vers 1871, décès filtré sur 1938 avec Marie Ber. Index filtré, original à vérifier
+1 NOTE https://www.filae.com/search?ln=Crouvoisier&fn=Victor&pln=Ber&pfn=Marie&sy=1938&ey=1938&yf=5
+0 @SRSV19@ SOUR
+1 TITL Filae • Victor Crouvoisier avec une épouse Ber, recensement de 1931 et table des successions. Index filtré, original à vérifier
+1 NOTE https://www.filae.com/search?ln=Crouvoisier&fn=Victor&pln=Ber
+0 @SRSP10@ SOUR
+1 TITL Filae • Mariage en 1922, Pierre Marie Joseph Crouvoisier né en 1900, recherche avec Georgette Ber et les parents Victor et Oberlé. Index filtré, original à vérifier
+1 NOTE https://www.filae.com/search?ln=Crouvoisier&fn=Pierre&pln=Ber&pfn=Georgette&ffn=Victor&mln=Oberle&sy=1922&ey=1922&yf=5
+0 @SRSP11@ SOUR
+1 TITL Filae • Georgette Julia Ber et Pierre Crouvoisier, mariage en 1922, recherche au nom de la mariée. Index filtré, original à vérifier
+1 NOTE https://www.filae.com/search?ln=Ber&fn=Georgette&pln=Crouvoisier&pfn=Pierre&sy=1922&ey=1922&yf=5
+0 @SRSP12@ SOUR
+1 TITL Filae • Jeanne Marie Crouvoisier, 1901, recherche avec les parents Victor et Oberlé. Index filtré, original à vérifier
+1 NOTE https://www.filae.com/search?ln=Crouvoisier&fn=Jeanne&ffn=Victor&mln=Oberle&sy=1901&ey=1901&yf=5
+0 @SRSP13@ SOUR
+1 TITL Filae • Marie Louise Charlotte Crouvoisier, 1903, recherche avec les parents Victor et Oberlé. Index filtré, original à vérifier
+1 NOTE https://www.filae.com/search?ln=Crouvoisier&fn=Marie&ffn=Victor&mln=Oberle&sy=1903&ey=1903&yf=5
+0 @SLHP1@ SOUR
+1 TITL Journal officiel • 18 avril 1948, p. 3817 col. 3, sommaire du décret du 10 avril, première promotion de la Famille française, suite p. 33 à 64 F. F. · RetroNews, BnF
+1 NOTE https://www.retronews.fr/journal/journal-officiel-de-la-republique-francaise/18-avril-1948/1/bd866ed2-2fb5-45a8-9a50-d89c6c45573d
+0 @SLHP2@ SOUR
+1 TITL Journal officiel • 18 avril 1948, p. 61 F. F. col. 3, début de la Moselle avant les médailles d’argent de la page suivante · RetroNews, BnF
+1 NOTE https://www.retronews.fr/journal/journal-officiel-de-la-republique-francaise/18-avril-1948/77/bd866ed2-2fb5-45a8-9a50-d89c6c45573d
+0 @SLHP3@ SOUR
+1 TITL Journal officiel • 31 octobre 1947, p. 10840 col. 3, décret n° 47-2109 du 22 octobre, article 2, nombre d’enfants vivants simultanément · RetroNews, BnF
+1 NOTE https://www.retronews.fr/journal/journal-officiel-de-la-republique-francaise/31-octobre-1947/12/6809051d-4773-4baf-b94b-5d16113b1429
+0 @SLHP4@ SOUR
+1 TITL Journal officiel • 31 octobre 1947, p. 10841 col. 1, fin de l’article 2, enfants morts pour la France · RetroNews, BnF
+1 NOTE https://www.retronews.fr/journal/journal-officiel-de-la-republique-francaise/31-octobre-1947/13/6809051d-4773-4baf-b94b-5d16113b1429
+0 @SLHP5@ SOUR
+1 TITL Journal officiel • 18 novembre 1947, p. 11395, arrêté du 22 octobre, articles 1, 4 et 7, pièces du dossier et proclamation. Numéro classé au 17 novembre · RetroNews, BnF
+1 NOTE https://www.retronews.fr/journal/journal-officiel-de-la-republique-francaise/17-novembre-1947/39/f172cb2b-fb66-4645-bec9-2d39bdf7b71e
+0 @SLHP6@ SOUR
+1 TITL Journal officiel • 18 novembre 1947, p. 11396, article 8, modèle de la médaille, du ruban et de la rosette. Numéro classé au 17 novembre · RetroNews, BnF
+1 NOTE https://www.retronews.fr/journal/journal-officiel-de-la-republique-francaise/17-novembre-1947/40/f172cb2b-fb66-4645-bec9-2d39bdf7b71e
+0 @SJCX6@ SOUR
+1 TITL Liste officielle des prisonniers français • n° 6, vue 4, avis aux familles. BnF, reproduction Stalags.org
+1 NOTE https://stalags.org/_donotlist/lopg/06.pdf#page=4
+0 @SJCX7@ SOUR
+1 TITL Liste officielle des prisonniers français • n° 6, vue 12, p. 9, Gaston Crouvezier né en 1909 à Épinal. BnF, reproduction Stalags.org
+1 NOTE https://stalags.org/_donotlist/lopg/06.pdf#page=12
+0 @SJCX8@ SOUR
+1 TITL Liste officielle des prisonniers français • n° 12, vue 21, René Courvoisier, né en 1915 à Levier. BnF, reproduction Stalags.org
+1 NOTE https://stalags.org/_donotlist/lopg/12.pdf#page=21
+0 @SJCX9@ SOUR
+1 TITL Liste officielle des prisonniers français • n° 15, vue 29, p. 26, Joseph Gedda, même jour de naissance que Joseph Crouvoisier, autre lieu et autre nom. BnF, reproduction Stalags.org
+1 NOTE https://stalags.org/_donotlist/lopg/15.pdf#page=29
+0 @SSVL7@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 Nr. 1625, 1836, p. 22, acte 63 en haut à gauche. Johanna Suhm, fille de Benedict et de Theresia Geiger à Oberdorf
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482257-224
+0 @SSVL8@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 Nr. 1625, table de 1836, Johanna Suhm, p. 22
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482257-252
 0 TRLR

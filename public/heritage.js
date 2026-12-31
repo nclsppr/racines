@@ -4,6 +4,37 @@ const heritageTitle='La médaille de papier de Willy Pieper';
 const heritageDays=['lundi','mardi','mercredi','jeudi','vendredi','samedi','dimanche'];
 const heritagePhoto=(n,alt)=>`<button data-photo="${n}" aria-label="Agrandir · ${e(alt)}">${img(gallery[n][0],alt,'loading="lazy"')}</button>`;
 const heritageLink=(key,label)=>`<a href="${e(S[key].url)}" target="_blank" rel="noopener noreferrer">${label}</a>`;
+// JCR8, p. 62 F. F. La numérotation commence au premier nom sous « Médaille d’argent ».
+// 21 noms dans la première colonne, 44 dans la deuxième, 29 avant le bronze.
+function argentMoselle(){
+ const neuf=new Set([5,9,14,20,22,26,32,33,37,40,41,42,48,50,51,52,54,55,58,61,62,63,66,67,68,76,77,78,80,84,87,93]);
+ const hopital=new Set([14,16,18,26,27,34,39,41,54,81,88,89,94]);
+ const elise=new Set([14,26]);
+ const rangs=Array.from({length:21+44+29},(_,i)=>i+1);
+ const groupe=(n,places)=>{
+  const score=set=>places.filter(i=>set.has(i)).length;
+  return `<div class="lhp-group"><div>${n} enfants <span class="lhp-all">${places.length} sur 94</span><span class="lhp-ville">${score(hopital)} sur 13</span><span class="lhp-deux">${score(elise)} sur 2</span></div>
+   <div class="lhp-grid" aria-hidden="true">${places.map(i=>`<i data-rang="${i}" class="${hopital.has(i)?'locale':''}${elise.has(i)?' elise':''}"></i>`).join('')}</div></div>`;
+ };
+ return `<figure class="lhp h-digital">
+  <figcaption>Les 94 médaillées d’argent de Moselle<small>Première promotion de 1948 · Un point par femme</small></figcaption>
+  <div role="radiogroup" aria-label="Mettre en évidence les médaillées">
+   <label><input type="radio" name="lhp" value="all">Moselle</label>
+   <label><input type="radio" name="lhp" value="ville" checked>L’Hôpital</label>
+   <label><input type="radio" name="lhp" value="deux">Les deux Élise</label>
+  </div>
+  <div aria-live="polite" aria-atomic="true">
+   ${groupe(8,rangs.filter(i=>!neuf.has(i)))}
+   ${groupe(9,rangs.filter(i=>neuf.has(i)))}
+   <div class="lhp-text">
+    <span class="lhp-all">62 femmes avec huit enfants, 32 avec neuf. Le décompte s’arrête au titre «&nbsp;Médaille de bronze&nbsp;».</span>
+    <span class="lhp-ville">13 des 94 femmes habitent L’Hôpital. Parmi les quatre qui ont neuf enfants, deux se prénomment Élise.</span>
+    <span class="lhp-deux">La 14ᵉ de la liste est née Grill. La 26ᵉ est inscrite sous le nom de Crouvoisier, née Hubch.</span>
+   </div>
+  </div>
+  <small>${heritageLink('JCR8','Lire les trois colonnes du Journal officiel, p. 62 F. F.')}</small>
+ </figure>`;
+}
 function photoLampes(){
  return `<figure class="rol-hall">
   <a href="${e(S.ROL99586.url)}" target="_blank" rel="noopener noreferrer">
@@ -446,7 +477,8 @@ function heritagePage(){
  <h1 id="h-title">La médaille de papier de Willy Pieper</h1>
  <p>En 1931, un apprenti ferblantier de Merlebach remporte le bronze. Quatre jours après le palmarès, le journal prévient qu’aucune médaille ne sera distribuée.</p>
  <div class="h-tools"><button class="btn" data-tour>Lire l’histoire ${ic('down')}</button><button data-heritage-copy>Partager</button><button data-act="print">Imprimer</button><span role="status" id="h-status"></span></div>
- <div role="navigation" class="h-picks h-digital" aria-label="Soixante-quatre histoires à découvrir">
+ <div role="navigation" class="h-picks h-digital" aria-label="Soixante-cinq histoires à découvrir">
+ <a href="#heritage-elise"><span>1948</span>Les deux Élise de L’Hôpital · piste côté Liliane ${ic('arrow')}</a>
  <a href="#heritage-frances"><span>1914</span>Le petit garçon du 12 Silver Street · piste côté Lucien ${ic('arrow')}</a>
  <a href="#heritage-suzanne"><span>1934</span>La médaillée que le journal appelle Pierre · piste côté Yvette ${ic('arrow')}</a>
  <a href="#heritage-mairie"><span>1932</span>Un Pieper sur le chantier de la mairie ${ic('arrow')}</a>
@@ -1205,7 +1237,7 @@ function heritagePage(){
  <p class="h-digital">En mars 1931, Joseph déclare la naissance de sa fille ${heritagePassage('dieuzemarie','Marie-Thérèse')}. Le maire note son unité, le peloton 91. Dix mois plus tôt, les femmes de Dieuze avaient réuni de quoi lui offrir un ${heritageLink('GRM13','fanion')}. Le ${heritageLink('GRM12','programme de la fête')} annonce de la voltige au galop et du polo. Il parle bien d’un «&nbsp;peloton à cheval&nbsp;». À Dieuze, en août 1932, les cors de chasse sonnent à la lisière du bois. Après une heure de polo, les cavaliers de la garde ont battu les dragons de Lunéville ${heritagePassage('polodieuze','six à un')}. En juillet 1933, les deux équipes se retrouvent. Six gardes croisent le sabre à cheval et Dieuze gagne encore. Le lendemain de Noël 1938, les trompettes alternent avec les danses des enfants. Les gardes font ${heritagePassage('noeldieuze','des tours de magie')}. À la fin de la matinée, 138 enfants reçoivent des jouets et des friandises. On ignore si Joseph a pris part à l’une ou l’autre fête.</p>
  <details class="h-proof h-digital"><summary>Quarante hommes, trente-neuf chevaux. Qui n’avait pas de monture&nbsp;?</summary>
  <p>Le quarantième avait une camionnette. Dans un ${heritageLink('GRM28','peloton à cheval')}, le conducteur était le seul des quarante sous-officiers sans monture. À Vouziers, le garde ${heritageLink('GRM7','Pierre Tourteaux')} se souvenait qu’un homme dormait chaque nuit à l’écurie. Il veillait à ce que les chevaux ne se blessent en ruant ou en se détachant. Reste à savoir comment les hommes du 91 se partageaient les nuits à Dieuze.</p></details>
- <p class="h-digital">En septembre 1939, on retrouve le peloton près du ${heritagePassage('bliesbruck','pont de Bliesbruck')}. Il reste à savoir si Joseph en faisait encore partie. Le ${heritagePassage('josephduss','16 juillet 1941')}, on le retrouve à Dieuze. Il vient déclarer son fils Roland, né quatre jours plus tôt. Un Joseph apparaît bien dans une ${heritageLink('JCX1','liste de prisonniers de 1940')}. Né à Vého en mars, il ne peut être ${heritageLink('CJ1','celui de Juvelize, né en novembre')}. Le récit familial d’une déportation à Auschwitz reste à documenter. Le 19 décembre 1944, son fils ${heritagePassage('francoislaurent','François Laurent')} meurt à Freistroff. Il vient d’avoir onze ans.</p>
+ <p class="h-digital">En septembre 1939, on retrouve le peloton près du ${heritagePassage('bliesbruck','pont de Bliesbruck')}. Il reste à savoir si Joseph en faisait encore partie. Le ${heritagePassage('josephduss','16 juillet 1941')}, on le retrouve à Dieuze. Il vient déclarer son fils Roland, né quatre jours plus tôt. Un Joseph apparaît bien dans une ${heritageLink('JCX1','liste de prisonniers de 1940')}. Né à Vého en mars, il ne peut être ${heritageLink('CJ1','celui de Juvelize, né en novembre')}. Les recherches dans les cent numéros de la liste, avec plusieurs orthographes, n’ont donné aucune identification sûre. La ${heritageLink('JCX7','lecture des noms')} est parfois incertaine. Le récit familial d’une capture puis d’une déportation à Auschwitz reste à documenter. Le 19 décembre 1944, son fils ${heritagePassage('francoislaurent','François Laurent')} meurt à Freistroff. Il vient d’avoir onze ans.</p>
  <h3 class="h-digital" id="heritage-relais" tabindex="-1">Qui leur a donné l’adresse&nbsp;?</h3>
  <p class="h-digital">Pour les deux sœurs Crouvoisier de Juvelize, dont la parenté avec Joseph reste à établir, on connaît jusqu’à l’heure de la noce. Ouvrez ${heritageLink('APC2','le registre du 9 mai 1925')}. Eugénie se marie à 10&nbsp;h. À 10&nbsp;h&nbsp;05, c’est au tour de Constance. Un employé d’autobus, un employé de tramways. Et sur chacune des deux fiches militaires des époux, le même métier ajouté à la main. Receveur.</p>
  <p class="h-digital">En 1926, à Montrouge, ${heritageLink('POU96','la dernière ligne de la page')} est pour Michel Pougetoux, machiniste. Tournez. ${heritageLink('POU97','Les deux premières')} sont pour sa femme Eugénie et leur fils Jean. Si c’est bien ${heritageLink('POU98','Jean Raymond, né à Paris le 3 mars')}, il avait <strong>quatre jours</strong> à la date du ${heritageLink('POU100','recensement du 7 mars')}. Il faut encore lire l’acte de naissance pour en être sûr. ${heritagePassage('nocesparis','Suivre ce foyer de Montrouge à Paris')}</p>
@@ -1339,12 +1371,19 @@ function heritagePage(){
  <p class="h-digital">À Metz, un mot allemand aide à distinguer deux des frères. Dans ${heritageLink('CPR44','les bans de Suzanne Marie Adam et d’Alphonse Edmond')}, à la dernière colonne du journal, on lit <i lang="de">Fussgendarm</i>. Alphonse était gendarme à pied. C’est Joseph que la famille se rappelle à cheval. ${heritagePassage('suzanneadam','Retrouver Suzanne à Nancy')}</p>
  <p class="h-digital">En janvier 1937, le décret de Joseph remonte déjà à deux ans et demi. Pour Eugène, il faudra attendre encore dix ans. Et Alphonse Edmond&nbsp;? Son ${heritageLink('JCR16','décret du 10 décembre 1936')} a tout juste quatre semaines. Le <em>Journal officiel</em> donne ${heritageLink('JCR4','ses deux prénoms')}, dix-sept ans de services et une campagne. C’est très probablement ${heritagePassage('medaillemetz','lui que fête la brigade')}.</p>
  ${heritageProof('Les trois frères, la revue de Metz et la Médaille militaire','JCR14 JCR1 JCR19 ICR2 ICR3 JCR4 JCR16 JCR6 JCR15 JCR17 JCR18 JCR10 CJ1 CJ5 CJ9 HAG76 DIE31 GRM12 CPR15 CPR44 CPR1 CPR6 APC23 APC24 APC25 APC26')}
- <h3 class="h-digital">Le nom d’Élise a perdu un s</h3>
- <p class="h-digital">Entre les noms de Charlotte et d’Élisabeth, le palmarès du 18 avril 1948 s’arrête sur ${heritagePassage('medailleelise','une Élise Crouvoisier née Hubch')}. Avec un s de plus, c’est le nom de la femme de Joseph. L’acte de naissance de leur fils en 1946 situe déjà le couple à L’Hôpital. Très probablement, c’est elle qui reçoit la médaille d’argent de la Famille française. Juste au-dessous, on lit «&nbsp;9 enfants&nbsp;».</p>
+ <h3 class="h-digital" id="heritage-elise" tabindex="-1">Les deux Élise de L’Hôpital</h3>
+ <p class="h-digital">Pour retrouver la mère présumée de Liliane dans le <i>Journal officiel</i> du 18 avril 1948, on aurait pu donner trois indices. Elle s’appelle Élise, elle habite L’Hôpital et on lui compte neuf enfants. Ouvrez la ${heritageLink('JCR8','page 62 du supplément')}. <strong>Deux femmes répondent aux trois indices.</strong></p>
+ <p class="h-digital">Dans la première colonne, on tombe sur Élise née Grill. Il faut remonter tout en haut de la colonne voisine. Entre Charlotte et Élisabeth se trouve ${heritagePassage('medailleelise','«&nbsp;Crouvoisier, née Hubch (Elise)&nbsp;»')}. Il manque un <i>s</i> à Hubsch. Le nom du mari et le domicile des époux dans ${heritageLink('CRE46','l’acte de naissance de Jean-Marie')} permettent de reconnaître, très probablement, la femme de Joseph.</p>
+ ${argentMoselle()}
+ <p class="h-digital">Neuf enfants dans le palmarès, dix dans ${heritagePassage('fratriecl','les arbres de la famille')}. Comment lire cet écart&nbsp;? Dans le ${heritageLink('LHP3','décret qui fixe les règles')}, un mot compte autant que les chiffres. Il fallait avoir eu des enfants vivants <strong>simultanément</strong>. Le seuil était de huit pour l’argent, de dix pour l’or.</p>
+ <p class="h-digital">Le 19 décembre 1944, ${heritageLink('DIE33','François Laurent')} meurt à Freistroff. Il a onze ans. À Creutzwald, <strong>624 jours plus tard</strong>, le 4 septembre 1946, Jean-Marie vient au monde. Ces deux frères ne se sont jamais connus.</p>
+ <p class="h-digital">Si les dix enfants proposés sont bien ceux de Joseph et d’Élise, au plus neuf des dix ont pu vivre en même temps. Le décret prévoyait aussi ${heritageLink('LHP4','une exception pour les enfants morts pour la France')}. La ${heritageLink('DEF1','fiche de François Laurent')} indique «&nbsp;victime civile&nbsp;». Elle ne précise pas si cette mention lui a été accordée.</p>
+ <p class="h-digital">Le ${heritageLink('LHP5','dossier de candidature')} devait donner l’état civil des enfants vivants et décédés. ${heritagePassage('neufelise','C’est là qu’on aimerait lire leurs prénoms.')} Quatre filiations sont établies par les actes de Dieuze et de Creutzwald. Celle de Liliane reste à vérifier.</p>
+ <p class="h-digital">Et si un jour vous retrouvez une médaille dans les affaires de famille, regardez le ruban. Le ${heritageLink('LHP6','modèle d’argent de 1948')} portait une rosette de 18&nbsp;mm et une bande vert lumière entre deux bandes rouge ponceau. On ignore si Élise a reçu l’insigne en main propre.</p>
  <p class="h-digital">Neuf mois plus tard, ${heritagePassage('medailleanne','Anne Beringer, à Haguenau')}, figure au palmarès de bronze. Tout indique qu’il s’agit de sa belle-sœur, la femme d’Eugène. Avec Marie, la veuve de Louis Mercy, voilà trois lignes où les enfants se comptent sans qu’apparaisse un seul de leurs prénoms.</p>
  ${palmaresMeres()}
- <p class="h-digital">Pour Élise, ${heritagePassage('fratriecl','trois arbres proposent dix enfants')}. Les actes de Dieuze et de Creutzwald établissent quatre filiations. Le chiffre neuf appartient au palmarès de 1948. À lui seul, il ne permet pas de décider qui faisait partie de la fratrie.</p>
- ${heritageProof('Les trois palmarès et les actes des familles','JCR8 CRE46 CH1 CJ1 JCR9 CF34 HAG76 HAG96 JCR3 MRC1 L3 L4 L5')}
+
+ ${heritageProof('Les palmarès, les règles de 1947 et les quatre filiations','JCR8 LHP1 LHP2 LHP3 LHP4 LHP5 LHP6 DIE31 DIE33 DIE41 CRE46 DEF1 CF7 LF11 CH1 CJ1 JCR9 CF34 HAG76 HAG96 JCR3 MRC1 L3 L4 L5')}
  <h3 class="h-digital" id="heritage-lea" tabindex="-1">La tante avait six mois de plus que sa nièce</h3>
  <p class="h-digital">Une autre famille Crouvoisier de Juvelize, dont le lien avec Joseph reste à établir, nous emmène à Paris. Au 148, avenue Jean-Jaurès, en 1936, le recenseur écrit deux fois «&nbsp;vendeuse&nbsp;». Les deux jeunes femmes ont presque le même âge. Sur ${heritageLink('GEN36','la feuille de droite')}, on croit reconnaître Marie Amélie, la fille du boulanger, puis Léa Crouvoisier. Pour préciser le lien de Léa avec cette famille, trois lettres suffisent. «&nbsp;Par.&nbsp;»</p>
  <p class="h-digital">Le 1ᵉʳ avril 1937, à 11&nbsp;h&nbsp;55, Marie Amélie se marie. Ouvrez ${heritageLink('GEN37M','l’acte n° 343')} en bas à droite. André est charcutier, comme son père et sa mère. Marie Amélie est boulangère, comme ses parents. ${heritagePassage('genin','Trois boulangers, trois charcutiers')}.</p>

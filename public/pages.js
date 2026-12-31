@@ -200,12 +200,12 @@ function comingBlock(){
 }
 // For readers who come back, newest first: a day, a title, one line, then the story, the person or the page it opens. Add each publication at the top and keep six.
 const news=[
+ ['31 décembre 2026', 'Les deux Élise de L’Hôpital', 'Même prénom, même ville, neuf enfants chacune. Le palmarès de 1948 et deux actes éclairent le nombre d’enfants de la mère présumée de Liliane.', 'neufelise'],
+ ['31 décembre 2026', 'Le pensionnaire de Jules Ber', 'En 1921 à Rosières, une petite Renée précède Victor. Quinze ans plus tard, elle est lingère. C’est elle qui nous aide à retrouver le jardinier.', 'pensionnairerosieres'],
+ ['31 décembre 2026', 'Le père a un u, les enfants un n', 'À Rosières, Georgina, Pierre et Mauricette se cachent sous le nom de Cronvoisier. Trois années de naissance concordent. Un lieu résiste.', 'troiscronvoisier'],
  ['31 décembre 2026', 'Le dimanche du 12 Silver Street', 'Sur une piste américaine de Lucien, le journal de Malden raconte les obsèques d’un petit garçon de deux ans. Il s’appelait Francis William.', 'franciswilliam'],
  ['31 décembre 2026', 'Frances a-t-elle changé de nom ?', 'Deux lignes de l’index de Providence renvoient au même mariage en août 1927. La mariée pourrait être la contremaîtresse de Malden.', 'francesanderson'],
- ['31 décembre 2026', 'Onze heures après sa naissance', 'Sur une piste de Rose Walter, le registre d’Oberdorf donne l’heure de la naissance et celle du baptême d’Helena, la petite sœur de Maria Anna.', 'helenasuhm'],
- ['31 décembre 2026', 'La médaillée que le journal appelle Pierre', 'À Merlebach, les écoliers chantent pour la fête des mères de 1934. Trois numéros du journal racontent la fête. Un autre donne le prénom de Suzanne.', 'sixhector'],
- ['31 décembre 2026', 'La boucle de Marie Barbe', 'À ses noces en 1741, sa marque se distingue de la croix du marié. Plus haut sur la page, une dispense de parenté pose une question aux deux familles.', 'mariebarbe'],
- ['31 décembre 2026', 'Ottelia, une semaine avant ses dix-neuf ans ?', 'Le relevé des noces de Charles à Freyming nomme la mariée. La date de naissance vient d’une piste à Pressana, en Italie. Reste à vérifier si Iris était leur fille.', 'iris']
+ ['31 décembre 2026', 'Onze heures après sa naissance', 'Sur une piste de Rose Walter, le registre d’Oberdorf donne l’heure de la naissance et celle du baptême d’Helena, la petite sœur de Maria Anna.', 'helenasuhm']
 ];
 const newsPages={search:'data-act="search"',questions:'data-archive="3"',dossiers:'data-kin="1"',lucien:'data-act="story"'};
 const newsAction=to=>newsPages[to]?newsPages[to]:typeof to==='number'?`data-id="${to}"`:(([file,i])=>`data-dossier="${file}" data-section="${i}"`)(passagesDirects[to]);
