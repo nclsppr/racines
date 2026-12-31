@@ -171,6 +171,12 @@ const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,eva
     }
     assert(pieperVoyages(54).includes(images.bremen1929));
     assert.equal(gallery[25][0],'palais-bosphore');
+    assert(article.includes('id="heritage-mesnil"')&&article.includes('href="#heritage-mesnil"'));
+    const mesnil=article.match(/<div class="h-mesnil-casse"[^>]*>(.*?)<\\/div>/)[1];
+    assert.deepEqual([...mesnil.matchAll(/<span class="[^"]*">([0-9]+)/g)].map(m=>+m[1]),Array.from({length:30},(_,i)=>91+i));
+    assert.deepEqual([...mesnil.matchAll(/class="typo">([0-9]+)/g)].map(m=>+m[1]),[92,96,98,101]);
+    assert.deepEqual([...mesnil.matchAll(/class="temoin">([0-9]+)/g)].map(m=>+m[1]),[99,100]);
+    for(const k of ['AVP1','AVP2','AVP3','AVP5','AVP6','AVP8','AVP13','AVP14','AVM6'])assert(article.includes(e(S[k].url)));
     assert(article.includes('heritage-hatice')&&article.includes(e(S.MZ47.url)));
     assert(article.includes(images.hector1893)&&article.includes(images.muller1893));
     for(const [name,i,k] of [['deuxnomshector',35,'PMT22'],['nocevacon',36,'PMT34'],['hectorvoid',37,'PMT28'],['ruechambon',38,'PMT44'],['jeanandrehector',39,'PMT52'],['anniversairehector',40,'PMT47'],['hatice',19,'MZ47']]){
@@ -462,6 +468,15 @@ for(const [alias,keys] of Object.entries({
   lignequinze:['MLD32','MLD41','MLD42'],frontierescure:['MLD32','MLD1','MLD15'],ethelparker:['MLD11','MLD36'],deuxusines:['MLD23','MLD35'],
   portelance:['SHZMAN','SWG30035'],nocesrollar:['KBT155','KBT405'],dixjoursweis:['SWG8848','SWG19491'],palmareswendel:['EMV39','EMV3'],
   deuxhorlogers:['AVS27','AVS28','AVS29','AVS31','AVS32'],paulinebund:['AVS33','AVS25','AVS24','AVS36','MLE18','ROS57'],
+  imprimeriemesnil:['AVP1', 'AVP6', 'AVP5', 'AVE8', 'AVE9'],
+  cecilelesueur:['AVP5', 'AVP6', 'AVP4', 'AVP2', 'AVP3'],
+  brocheuse:['AVP2', 'AVP3', 'AVP13', 'AVP7', 'AVE8', 'AVP6', 'AVP8', 'AVP14'],
+  mauriceherve:['AVP9', 'AVP10', 'AVE7', 'AVP11', 'AVP12', 'AVF22'],
+  chefdinan:['AVM6', 'AVM1', 'AVM4'],
+  nocesdinan:['AVM7', 'AVM4'],
+  quatremuller:['AVS38', 'AVS1', 'AVS15', 'AVS18', 'AVS21', 'AVS45', 'AVS46'],
+  noceslaroche:['AVS39', 'AVS40', 'AVS2', 'AVS10', 'AVS13', 'AVS18'],
+  barbeholving:['AVS41', 'AVS42', 'AVS43', 'AVS44', 'AVS18', 'AVS15'],
   juliettet:['AVM1','AVM4','AVM5','CIN1982','PPI90'],verdunbreyer:['FKU13','BMP1','BMP35A'],
   mariemerker:['AVS15','AVS16','AVS22','AVS26'],soeursmuller:['AVS18','AVS19','AVS20','AVS23'],
   deuxjosephleger:['AVE1','AVE5','AVE6'],ruedefrance:['AVE2','AVE3','AVE4','AVE11','AVE12','AVE13'],pavemorin:['AVM1','AVM2','AVM3','AVE13','AVF30','AVF31','AVF32'],rouerug:['RUG10','RUG26','RUG27'],

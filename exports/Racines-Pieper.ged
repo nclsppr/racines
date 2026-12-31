@@ -85455,12 +85455,16 @@
 2 SOUR @SAVE7@
 2 SOUR @SAVE8@
 2 SOUR @SAVE9@
+2 SOUR @SAVP9@
+2 SOUR @SAVP10@
+2 SOUR @SAVP11@
 1 FAMC @F964129@
 2 STAT challenged
 1 FAMS @F974374@
 1 NOTE Johann dans la liste des enfants de Werbeln. Le mariage de 1854 le distingue de son frère du même prénom mort en 1827. Chercher son ménage dans la liste nominative de Saint-Rémy en 1872. Le témoin homonyme à Saint-Germain-sur-Avr
 2 CONC e en 1884 est une piste. En 1891 et 1896, le mari d’Amélie est bien horloger à Saint-Germain-sur-Avre. Le rapprochement avec le témoin de 1884 est très probable malgré un an d’écart. Une demande de naturalisation est signalé
-2 CONC e en 1891. Le recenseur le compte parmi les Français en 1901. Rechercher la décision. Le métier et la résidence sont établis dès 1883. En 1887, Philippe est nommé oncle de sa fille Héloïse.
+2 CONC e en 1891. Le recenseur le compte parmi les Français en 1901. Rechercher la décision. Le métier et la résidence sont établis dès 1883. En 1887, Philippe est nommé oncle de sa fille Héloïse. En avril 1884, Jean Fritz, horloger d
+2 CONC e la rue de France, présente à la mairie le fils de Rose. Sa signature figure sous l’acte n° 5.
 1 SOUR @SAVS2@
 1 SOUR @SAVR1@
 1 SOUR @SAVR2@
@@ -85478,6 +85482,9 @@
 1 SOUR @SAVE7@
 1 SOUR @SAVE8@
 1 SOUR @SAVE9@
+1 SOUR @SAVP9@
+1 SOUR @SAVP10@
+1 SOUR @SAVP11@
 0 @I974495@ INDI
 1 NAME Michael /FRITZ/
 2 GIVN Michael
@@ -85777,43 +85784,82 @@
 2 SOUR @SAVE7@
 2 SOUR @SAVF21@
 2 SOUR @SAVF22@
-1 OCCU Domestique à Dreux
-2 SOUR @SAVE7@
-2 SOUR @SAVF16@
-2 SOUR @SAVF21@
-2 SOUR @SAVF22@
+1 OCCU Domestique
+2 DATE 5 APR 1884
+2 PLAC Dreux (Eure-et-Loir)
+2 SOUR @SAVP9@
 1 FAMC @F974374@
 1 FAMS @F974390@
-1 NOTE À dix-huit ans, elle épouse Pierre Maurice Hervé. Ses parents sont présents. On reconnaît sa signature en bas de la page de droite.
+1 NOTE À dix-huit ans, elle épouse Pierre Maurice Hervé. Ses parents sont présents. On reconnaît sa signature en bas de la page de droite. À dix-neuf ans, elle accouche chez son père à Saint-Germain-sur-Avre. Deux recensements à contr
+2 CONC ôler sur image. En 1866 à Corbeil, la transcription donne à Rose quinze mois et la qualifie de fils. À Saint-Rémy en 1906, elle indique 1863 au lieu de 1865.
 1 SOUR @SAVE7@
 1 SOUR @SAVF16@
 1 SOUR @SAVF21@
 1 SOUR @SAVF22@
+1 SOUR @SAVP9@
+1 SOUR @SAVP10@
+1 SOUR @SAVP11@
+1 SOUR @SAVP12@
 0 @I974509@ INDI
 1 NAME Héloïse Prudence /FRITZ/
 2 GIVN Héloïse Prudence
 2 SURN FRITZ
 1 SEX F
+1 RESI
+2 DATE 1891
+2 PLAC Le Mesnil-sur-l’Estrée (Eure)
+2 SOUR @SAVP1@
+2 SOUR @SAVP6@
+1 RESI
+2 DATE 1896
+2 PLAC Le Mesnil-sur-l’Estrée (Eure)
+2 SOUR @SAVP2@
+1 RESI
+2 DATE 1901
+2 PLAC Le Mesnil-sur-l’Estrée (Eure)
+2 SOUR @SAVP3@
 1 BIRT
 2 DATE 7 DEC 1868
 2 PLAC Corbeil (Essonne)
 2 SOUR @SAVE8@
 2 SOUR @SAVF21@
 2 SOUR @SAVF23@
+2 SOUR @SAVP13@
+1 DEAT
+2 DATE 1 AUG 1902
+2 PLAC Le Mesnil-sur-l’Estrée (Eure)
+2 SOUR @SAVP13@
+2 SOUR @SAVP7@
 1 OCCU Ouvrière de fabrique
+2 DATE 3 FEB 1887
+2 PLAC Saint-Germain-sur-Avre (Eure)
 2 SOUR @SAVE8@
-2 SOUR @SAVE9@
-2 SOUR @SAVF16@
-2 SOUR @SAVF21@
-2 SOUR @SAVF23@
+1 OCCU Ouvrière d’imprimerie
+2 DATE 15 JUN 1891
+2 PLAC Le Mesnil-sur-l’Estrée (Eure)
+2 SOUR @SAVP6@
+2 SOUR @SAVP1@
+1 OCCU Brocheuse
+2 DATE 1896
+2 PLAC Le Mesnil-sur-l’Estrée (Eure)
+2 SOUR @SAVP2@
 1 FAMC @F974374@
 1 FAMS @F974391@
-1 NOTE Elle épouse Jean Émile Lesueur en présence de ses parents. Le dernier témoin, Philippe Fritz, est dit oncle de la mariée. Elle signe Fritz Héloïse.
+1 NOTE Elle épouse Jean Émile Lesueur en présence de ses parents. Le dernier témoin, Philippe Fritz, est dit oncle de la mariée. Elle signe Fritz Héloïse. Au Mesnil-sur-l’Estrée, l’acte de naissance de Cécile Jeanne précise le mé
+2 CONC tier de sa mère en 1891. Le recenseur la dit brocheuse en 1896. À son décès à domicile à 33 ans, le garde champêtre et l’instituteur la disent sans profession particulière. L’acte rappelle son jour de naissance, ses parents e
+2 CONC t son mari.
 1 SOUR @SAVE8@
 1 SOUR @SAVE9@
 1 SOUR @SAVF16@
 1 SOUR @SAVF21@
 1 SOUR @SAVF23@
+1 SOUR @SAVP1@
+1 SOUR @SAVP2@
+1 SOUR @SAVP3@
+1 SOUR @SAVP5@
+1 SOUR @SAVP6@
+1 SOUR @SAVP7@
+1 SOUR @SAVP13@
 0 @I974510@ INDI
 1 NAME Étienne Victor /FRITZ/
 2 GIVN Étienne Victor
@@ -85888,7 +85934,8 @@
 1 FAMS @F974375@
 1 FAMS @F974388@
 1 NOTE Les deux mariages donnent le même jour de naissance et les mêmes parents. En 1893, la veuve de Johann Fritz tient un commerce. Elle épouse Adam Merker, lui aussi horloger. Les deux dernières naissances donnent Maria Luise au lieu d
-2 CONC e Marie. Vérifier ce second prénom à Puttelange. En 1913, Adam déclare le décès de sa femme, veuve de Johann Fritz et fille du boulanger Michel Müller et de Barbe Houvig. Le second prénom revient en 1925 au mariage de Paula.
+2 CONC e Marie. Vérifier ce second prénom à Puttelange. En 1913, Adam déclare le décès de sa femme, veuve de Johann Fritz et fille du boulanger Michel Müller et de Barbe Houvig. Le second prénom revient en 1925 au mariage de Paula. Le f
+2 CONC iltre sur Michel Muller et Barbe Huvig fait ressortir les naissances de Marie en 1857 et Marguerite en 1859. Leur lien de sœurs est très probable.
 1 SOUR @SAVS1@
 1 SOUR @SAVS2@
 1 SOUR @SAVS4@
@@ -85907,6 +85954,8 @@
 1 SOUR @SAVS29@
 1 SOUR @SAVS31@
 1 SOUR @SAVS33@
+1 SOUR @SAVS38@
+1 SOUR @SAVS39@
 0 @I974512@ INDI
 1 NAME Karl /ROLLAR/
 2 GIVN Karl
@@ -86916,11 +86965,18 @@
 2 SOUR @SAVS1@
 2 SOUR @SAVS15@
 2 SOUR @SAVS18@
+2 SOUR @SAVS38@
+2 SOUR @SAVS41@
+2 SOUR @SAVS44@
 1 FAMS @F974386@
-1 NOTE Michael en 1884, Michel en 1893. Au décès de Marguerite, deux métiers sont indiqués, Bäcker und Wirt, boulanger et aubergiste.
+1 NOTE Michael en 1884, Michel en 1893. Au décès de Marguerite, deux métiers sont indiqués, Bäcker und Wirt, boulanger et aubergiste. À vérifier sur les registres, un mariage à Holving en 1855 et un décès à Puttelange en 1869 pour u
+2 CONC n Michel Muller né en 1816.
 1 SOUR @SAVS1@
 1 SOUR @SAVS15@
 1 SOUR @SAVS18@
+1 SOUR @SAVS38@
+1 SOUR @SAVS41@
+1 SOUR @SAVS44@
 0 @I974548@ INDI
 1 NAME Barbe /HOUVIG/
 2 GIVN Barbe
@@ -86932,11 +86988,17 @@
 2 SOUR @SAVS1@
 2 SOUR @SAVS15@
 1 FAMS @F974386@
-1 NOTE Barbara dans les trois actes. Le v de Houvig peut se lire r. Le relevé du décès retrouvé sous Houvig soutient cette lecture. Contrôler à Puttelange.
+1 NOTE Barbara dans les trois actes. Le v de Houvig peut se lire r. Le relevé du décès retrouvé sous Houvig soutient cette lecture. Contrôler à Puttelange. Sous la graphie Huvig, les relevés conduisent à Holving en 1826 et à Puttelang
+2 CONC e en 1879. Jean Huvig et Élisabeth Weber seraient ses parents. Le mariage de 1855 doit encore le confirmer.
 1 SOUR @SAVS1@
 1 SOUR @SAVS15@
 1 SOUR @SAVS18@
 1 SOUR @SAVS21@
+1 SOUR @SAVS38@
+1 SOUR @SAVS41@
+1 SOUR @SAVS42@
+1 SOUR @SAVS43@
+1 SOUR @SAVS44@
 0 @I974549@ INDI
 1 NAME Marguerite /MÜLLER/
 2 GIVN Marguerite
@@ -86960,17 +87022,23 @@
 2 SOUR @SAVS13@
 2 SOUR @SAVS21@
 2 SOUR @SAVS15@
+2 SOUR @SAVS38@
+2 SOUR @SAVS39@
+2 SOUR @SAVS40@
 1 FAMC @F974386@
 2 STAT challenged
 1 FAMS @F974387@
 1 NOTE Margaretha dans la rectification du décès de Ferdinand, Margareta dans son propre acte. Veuve du sculpteur, elle meurt à trois heures du matin, à 60 ans. Les noms des deux parents et le lieu de naissance concordent avec ceux de Marie
-2 CONC . Rechercher les deux naissances pour confirmer leur parenté.
+2 CONC . Rechercher les deux naissances pour confirmer leur parenté. Les index font remonter sa naissance en 1859 et son mariage avec Ferdinand en 1882. Les deux recherches sur cette union renvoient au même événement.
 1 SOUR @SAVS18@
 1 SOUR @SAVS19@
 1 SOUR @SAVS20@
 1 SOUR @SAVS13@
 1 SOUR @SAVS21@
 1 SOUR @SAVS15@
+1 SOUR @SAVS38@
+1 SOUR @SAVS39@
+1 SOUR @SAVS40@
 0 @I974550@ INDI
 1 NAME Ferdinand /LAROCHE/
 2 GIVN Ferdinand
@@ -86995,8 +87063,11 @@
 2 SOUR @SAVS2@
 2 SOUR @SAVS4@
 2 SOUR @SAVS11@
+2 SOUR @SAVS39@
+2 SOUR @SAVS40@
 1 FAMS @F974387@
-1 NOTE Ferdinand Julien dans le bulletin de Kédange, fils de Pierre et d’Anne Jung. Très probablement le témoin de 1884 et le déclarant de 1892. La rectification de mai 1912 donne le prénom de son épouse.
+1 NOTE Ferdinand Julien dans le bulletin de Kédange, fils de Pierre et d’Anne Jung. Très probablement le témoin de 1884 et le déclarant de 1892. La rectification de mai 1912 donne le prénom de son épouse. Un mariage à Puttelange en 188
+2 CONC 2 ressort des recherches aux noms des deux époux. Vérifier l’original.
 1 SOUR @SAVS13@
 1 SOUR @SAVS14@
 1 SOUR @SAVS18@
@@ -87004,6 +87075,8 @@
 1 SOUR @SAVS2@
 1 SOUR @SAVS4@
 1 SOUR @SAVS11@
+1 SOUR @SAVS39@
+1 SOUR @SAVS40@
 0 @I974551@ INDI
 1 NAME Adam /MERKER/
 2 GIVN Adam
@@ -87183,28 +87256,67 @@
 2 SURN HERVÉ
 1 SEX M
 1 BIRT
-2 DATE 1853
+2 DATE 18 JUL 1853
+2 PLAC Eure-et-Loir
 2 SOUR @SAVE7@
-1 OCCU Jardinier
-2 SOUR @SAVE7@
+1 OCCU Domestique
+2 DATE 5 APR 1884
+2 PLAC Dreux (Eure-et-Loir)
+2 SOUR @SAVP9@
 1 FAMS @F974390@
-1 NOTE Domicilié à Dreux à son mariage avec Rose Fritz.
+1 NOTE Domicilié à Dreux à son mariage avec Rose Fritz. En 1884, l’acte de naissance de son fils le dit domestique comme Rose. Revoir la désignation de son métier en 1883.
 1 SOUR @SAVE7@
+1 SOUR @SAVP9@
+1 SOUR @SAVP12@
 0 @I974560@ INDI
 1 NAME Jean Émile /LESUEUR/
 2 GIVN Jean Émile
 2 SURN LESUEUR
 1 SEX M
+1 RESI
+2 DATE 1891
+2 PLAC Le Mesnil-sur-l’Estrée (Eure)
+2 SOUR @SAVP1@
+2 SOUR @SAVP6@
+1 RESI
+2 DATE 1896
+2 PLAC Le Mesnil-sur-l’Estrée (Eure)
+2 SOUR @SAVP2@
+1 RESI
+2 DATE 1901
+2 PLAC Le Mesnil-sur-l’Estrée (Eure)
+2 SOUR @SAVP3@
 1 BIRT
-2 DATE 1860
+2 DATE 27 MAR 1860
+2 PLAC Le Plessis, Vert-en-Drouais (Eure-et-Loir)
 2 SOUR @SAVE8@
 1 OCCU Ouvrier typographe
+2 DATE 3 FEB 1887
+2 PLAC Saint-Germain-sur-Avre (Eure)
 2 SOUR @SAVE8@
-2 SOUR @SAVE9@
+1 OCCU Ouvrier typographe
+2 DATE 1891
+2 PLAC Le Mesnil-sur-l’Estrée (Eure)
+2 SOUR @SAVP1@
+2 SOUR @SAVP6@
+1 OCCU Ouvrier typographe
+2 DATE 1896
+2 PLAC Le Mesnil-sur-l’Estrée (Eure)
+2 SOUR @SAVP2@
+1 OCCU Ouvrier typographe
+2 DATE 1901
+2 PLAC Le Mesnil-sur-l’Estrée (Eure)
+2 SOUR @SAVP3@
 1 FAMS @F974391@
-1 NOTE Il a 26 ans lors de son mariage avec Héloïse Prudence Fritz.
+1 NOTE Il a 26 ans lors de son mariage avec Héloïse Prudence Fritz. Il signe Émile Lesueur à la naissance de Cécile Jeanne. En 1901, le recenseur inverse les prénoms du père. Dans la colonne de l’employeur, un signe de répétition rep
+2 CONC rend Didot et Cie, écrit juste au-dessus.
 1 SOUR @SAVE8@
 1 SOUR @SAVE9@
+1 SOUR @SAVP1@
+1 SOUR @SAVP2@
+1 SOUR @SAVP3@
+1 SOUR @SAVP5@
+1 SOUR @SAVP6@
 0 @I974561@ INDI
 1 NAME Anna /CHISHOLM/
 2 GIVN Anna
@@ -87693,11 +87805,13 @@
 1 FAMC @F974398@
 1 FAMS @F974406@
 1 NOTE Né au Pavé Morin le 11 mai à 21 h 30. Son père le présente le lendemain à 11 h 30. En marge, mariage le 6 mai 1924 au Mans et décès le 18 octobre 1948 à Lanvallay, alors dans les Côtes-du-Nord. La même date et le nom de Marce
-2 CONC l en marge de la naissance de Juliette Renée Antoinette Théfenne à Fougères identifient son épouse.
+2 CONC l en marge de la naissance de Juliette Renée Antoinette Théfenne à Fougères identifient son épouse. Piste à Dinan. Le 7 octobre 1939, un chef cuisinier nommé Marcel Fritz cherche une place. Il a le même âge que le mari de Juliet
+2 CONC te, 42 ans. Vérifier le foyer du 25 rue de Brest avant de lui attribuer ce métier.
 1 SOUR @SAVM1@
 1 SOUR @SAVM2@
 1 SOUR @SAVM3@
 1 SOUR @SAVM4@
+1 SOUR @SAVM6@
 0 @I974575@ INDI
 1 NAME Louis Félix /OURSEL/
 2 GIVN Louis Félix
@@ -87993,11 +88107,13 @@
 1 FAMS @F974406@
 1 FAMS @F974407@
 1 NOTE Née à dix heures et déclarée à seize heures par son père, comptable. Les mentions en marge de trois naissances confirment les mariages avec Marcel Fritz puis André Piron. Renée dans les actes, Reine dans le fichier de l’Insee
-2 CONC . Les dates et les lieux de naissance et de décès coïncident.
+2 CONC . Les dates et les lieux de naissance et de décès coïncident. À Dinan en août 1903, le journal annonce le mariage de Louis Théfenne, employé de commerce à Fougères, et Louise Planchette. Vérifier leurs prénoms complets dans l
+2 CONC ’acte avant de les rattacher ici.
 1 SOUR @SAVM4@
 1 SOUR @SAVM1@
 1 SOUR @SAVM5@
 1 SOUR @SCIN1982@
+1 SOUR @SAVM7@
 0 @I974594@ INDI
 1 NAME André Pierre /PIRON/
 2 GIVN André Pierre
@@ -89012,6 +89128,49 @@
 1 SOUR @SPMT54@
 1 SOUR @SPMT47@
 1 SOUR @SPMT55@
+0 @I974608@ INDI
+1 NAME Maurice René /HERVÉ/
+2 GIVN Maurice René
+2 SURN HERVÉ
+1 SEX M
+1 BIRT
+2 DATE 5 APR 1884
+2 PLAC Saint-Germain-sur-Avre (Eure)
+2 SOUR @SAVP9@
+2 SOUR @SAVP10@
+1 FAMC @F974390@
+1 NOTE Né à neuf heures du soir chez Jean Fritz, horloger, dans le hameau de la rue de France. Ses parents sont domestiques à Dreux. Le 7 avril est la date de la déclaration.
+1 SOUR @SAVP9@
+1 SOUR @SAVP10@
+1 SOUR @SAVE7@
+0 @I974609@ INDI
+1 NAME Cécile Jeanne /LESUEUR/
+2 GIVN Cécile Jeanne
+2 SURN LESUEUR
+1 SEX F
+1 RESI
+2 DATE 1896
+2 PLAC Le Mesnil-sur-l’Estrée (Eure)
+2 SOUR @SAVP2@
+1 RESI
+2 DATE 1901
+2 PLAC Le Mesnil-sur-l’Estrée (Eure)
+2 SOUR @SAVP3@
+1 BIRT
+2 DATE 15 JUN 1891
+2 PLAC Le Mesnil-sur-l’Estrée (Eure)
+2 SOUR @SAVP5@
+2 SOUR @SAVP6@
+2 SOUR @SAVP4@
+1 FAMC @F974391@
+1 NOTE Née à midi et demi. Son père déclare sa naissance à seize heures. Jeanne Cécile en 1896, Cécile Jeanne en 1901. En marge de l’acte, un mariage au Mesnil le 22 juin 1907, une semaine après ses seize ans. Retrouver l’acte de ma
+2 CONC riage pour vérifier le nom du mari.
+1 SOUR @SAVP5@
+1 SOUR @SAVP6@
+1 SOUR @SAVP4@
+1 SOUR @SAVP2@
+1 SOUR @SAVP3@
+1 SOUR @SAVE8@
 0 @I940026@ INDI
 1 NAME Thomas /ANDRES/
 2 GIVN Thomas
@@ -100757,7 +100916,8 @@
 2 SOUR @SAVS1@
 2 SOUR @SAVS15@
 2 SOUR @SAVS18@
-2 NOTE Époux nommés dans les actes. Date et lieu du mariage à rechercher.
+2 NOTE Piste à vérifier dans le registre des mariages de Holving en 1855.
+2 SOUR @SAVS41@
 1 CHIL @I974511@
 1 CHIL @I974549@
 1 SOUR @SAVS1@
@@ -100771,7 +100931,9 @@
 2 SOUR @SAVS18@
 2 SOUR @SAVS19@
 2 SOUR @SAVS20@
-2 NOTE Époux nommés dans les actes. Date et lieu du mariage à rechercher.
+2 NOTE Piste à vérifier dans le registre de Puttelange en 1882. Les deux recherches désignent la même union.
+2 SOUR @SAVS39@
+2 SOUR @SAVS40@
 1 SOUR @SAVS13@
 1 SOUR @SAVS18@
 1 SOUR @SAVS19@
@@ -100810,6 +100972,7 @@
 0 @F974390@ FAM
 1 HUSB @I974559@
 1 WIFE @I974508@
+1 CHIL @I974608@
 1 MARR
 2 DATE 10 JUL 1883
 2 PLAC Saint-Germain-sur-Avre (Eure)
@@ -100818,6 +100981,7 @@
 0 @F974391@ FAM
 1 HUSB @I974560@
 1 WIFE @I974509@
+1 CHIL @I974609@
 1 MARR
 2 DATE 3 FEB 1887
 2 PLAC Saint-Germain-sur-Avre (Eure)
@@ -135947,4 +136111,82 @@
 0 @SPMT55@ SOUR
 1 TITL Insee via MatchID • Joseph Charles Mourot, décès du 2 novembre 1981 à Commercy, acte n° 169, ligne 223195
 1 NOTE https://deces.matchid.io/id/eIwAOGpDWV5b
+0 @SAVP1@ SOUR
+1 TITL AD Eure • Le Mesnil-sur-l’Estrée, 6 M 335, dénombrement de 1891, vue 3 à droite, lignes 91 à 120. Jean Émile Lesueur et Héloïse Prudence Fritz aux lignes 98 et 99
+1 NOTE https://archives.eure.fr/ark:/26335/b09s7jr2wfq3/ea9c029d-bb1d-4367-8008-4bb0039b62b8
+0 @SAVP2@ SOUR
+1 TITL AD Eure • Le Mesnil-sur-l’Estrée, 6 M 336, dénombrement de 1896, vue 4 à gauche, lignes 134 à 136. Jean Émile, Héloïse Prudence et Jeanne Cécile
+1 NOTE https://archives.eure.fr/ark:/26335/0k58cznp9mdt/56cfb6ee-13b6-49c0-b8a8-8e62f46dfabf
+0 @SAVP3@ SOUR
+1 TITL AD Eure • Le Mesnil-sur-l’Estrée, 6 M 337, dénombrement de 1901, vue 6 en bas à gauche, ménage 92, lignes 268 à 270. Émile Jean, Héloïse Prudence et Cécile Jeanne
+1 NOTE https://archives.eure.fr/ark:/26335/kgcw1rmv0p5s/4b01b91d-2fc8-4398-938b-8e60d2769e42
+0 @SAVP4@ SOUR
+1 TITL AD Eure • Le Mesnil-sur-l’Estrée, 8 Mi 2615-4, table décennale, vue 68, en haut à gauche. Cécile Jeanne Lesueur, juin 1891
+1 NOTE https://archives.eure.fr/ark:/26335/lj5mvq964pdc/c7e56a0d-ee96-4297-bdbc-6f6db6bae28f
+0 @SAVP6@ SOUR
+1 TITL AD Eure • Le Mesnil-sur-l’Estrée, 8 Mi 4934, vue 610 en haut à gauche. Naissance de Cécile Jeanne Lesueur, professions, signatures et mention marginale de mariage en 1907
+1 NOTE https://archives.eure.fr/ark:/26335/jwc3pm6vtrf0/8666ee9f-2ca2-4029-bf0b-9e3805ed2e06
+0 @SAVP7@ SOUR
+1 TITL AD Eure • Le Mesnil-sur-l’Estrée, 8 Mi 2615-4, table décennale des décès, vue 77 à droite, Héloïse Prudence Fritz. Date de l’acte au 1er août 1902
+1 NOTE https://archives.eure.fr/ark:/26335/lj5mvq964pdc/5ee02fdc-e3f6-46c3-ab58-4ff5ee4a4347
+0 @SAVP8@ SOUR
+1 TITL AD Eure • Le Mesnil-sur-l’Estrée, 8 Fi 406-19. Carte postale de l’entrée des établissements Firmin Didot, datée entre 1890 et 1950
+1 NOTE https://archives.eure.fr/ark:/26335/28mnqzgfvkrs/5a12ee92-d056-4cae-9cfe-7b1e4f467f7d
+0 @SAVP9@ SOUR
+1 TITL AD Eure • Saint-Germain-sur-Avre, 8 Mi 5034, vue 555 à droite. Naissance n° 5 de Maurice René Hervé le 5 avril 1884, déclarée le 7 par Jean Fritz
+1 NOTE https://archives.eure.fr/ark:/26335/hfsdvgk4l128/9ae75ea3-53e3-4b3b-9c3e-7015b54ef8e5
+0 @SAVP10@ SOUR
+1 TITL AD Eure • Saint-Germain-sur-Avre, 8 Mi 5034, vue 569 à gauche, table annuelle de 1884. Maurice René Hervé, ligne 9, n° 5, date de l’acte
+1 NOTE https://archives.eure.fr/ark:/26335/hfsdvgk4l128/e730e047-1014-4471-bfa7-5ae63adb12bb
+0 @SAVP11@ SOUR
+1 TITL FranceArchives • SocFace, transcription automatique, AD Essonne, Corbeil, 1866, p. 164, ligne 21, Rose Fritz, quinze mois, genre et lien discordants
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/187d726220ca155e7d8ab7d6a019fd1500ea7ce0
+0 @SAVP12@ SOUR
+1 TITL FranceArchives • SocFace, transcription automatique, AD Eure-et-Loir, Saint-Rémy-sur-Avre, 2 MI 123, 1906, p. 5-2, ligne 2. Rose Fritz et le ménage Hervé, année de naissance à vérifier
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/7713f795f3a98500deaef0bb860e031d4e1b6278
+0 @SAVM6@ SOUR
+1 TITL L’Ouest-Éclair • Rennes, 7 octobre 1939, p. 6, 3ᵉ colonne, Demandes d’emplois. Fritz Marcel, chef cuisinier à Dinan, 42 ans. Identification probable
+1 NOTE https://www.retronews.fr/journal/louest-eclair-rennes/07-octobre-1939/6/6073e9bd-6ad9-4d04-b338-ab254deb4e03
+0 @SAVM7@ SOUR
+1 TITL L’Ouest-Éclair • Rennes, 16 août 1903, p. 3, 5ᵉ colonne, Dinan, état civil du 6 au 13 août. Mariage de Louis Théfenne et Louise Planchette
+1 NOTE https://www.retronews.fr/journal/louest-eclair-rennes/16-aout-1903/3/a8a3871f-6ad1-4388-aabb-ff8b30508d92
+0 @SAVS38@ SOUR
+1 TITL Filae • Relevés de naissances, Puttelange, 1856 à 1863, père Michel Muller, mère Barbe Huvig. Recherche filtrée, à vérifier sur l’acte
+1 NOTE https://www.filae.com/search?ln=Muller&ffn=Michel&mln=Huvig&mfn=Barbe&sy=1856&ey=1863&lon=6.927906&lat=49.05252&gid=2985028&fc=PPL&di=2991627&ri=11071622&pn=Puttelange-aux-Lacs%2C+Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SAVS39@ SOUR
+1 TITL Filae • Mariage, Puttelange, 1882. Marguerite Muller, parents Michel et Barbe Huvig, conjoint Ferdinand Laroche. Recherche filtrée, à vérifier sur l’acte
+1 NOTE https://www.filae.com/search?ln=Muller&ffn=Michel&mln=Huvig&mfn=Barbe&fn=Marguerite&pln=Laroche&pfn=Ferdinand&sy=1882&ey=1882&lon=6.927906&lat=49.05252&gid=2985028&fc=PPL&di=2991627&ri=11071622&pn=Puttelange-aux-Lacs%2C+Moselle%2C+Grand
+2 CONC +Est%2C+France&pf=1
+0 @SAVS40@ SOUR
+1 TITL Filae • Même mariage vu par le mari, Ferdinand Laroche, parents Pierre et Anne Jung, épouse Marguerite Muller, Puttelange, 1882. Recherche filtrée, à vérifier sur l’acte
+1 NOTE https://www.filae.com/search?ln=Laroche&fn=Ferdinand&ffn=Pierre&mln=Jung&mfn=Anne&pln=Muller&pfn=Marguerite&sy=1882&ey=1882&lon=6.927906&lat=49.05252&gid=2985028&fc=PPL&di=2991627&ri=11071622&pn=Puttelange-aux-Lacs%2C+Moselle%2C+Grand+E
+2 CONC st%2C+France&pf=1
+0 @SAVS41@ SOUR
+1 TITL Filae • Index de l’état civil de la Moselle, mariage, Holving, 1855. Barbe Huvig et Michel Muller. Recherche filtrée, à vérifier sur l’acte
+1 NOTE https://www.filae.com/search?ln=Huvig&fn=Barbe&pln=Muller&pfn=Michel&sy=1855&ey=1855&lon=6.96608&lat=49.01089&gid=3013204&fc=PPL&di=2991627&ri=11071622&pn=Holving%2C+Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SAVS42@ SOUR
+1 TITL Filae • Relevé de naissance, Holving, 1826. Barbe Huvig, père Jean, mère Élisabeth Weber. Recherche filtrée, à vérifier sur l’acte
+1 NOTE https://www.filae.com/search?ln=Huvig&fn=Barbe&ffn=Jean&mln=Weber&mfn=Elisabeth&sy=1826&ey=1826&lon=6.96608&lat=49.01089&gid=3013204&fc=PPL&di=2991627&ri=11071622&pn=Holving%2C+Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SAVS43@ SOUR
+1 TITL Filae • Relevé de décès, Puttelange, 1879. Barbe Huvig, parents Jean et Élisabeth Weber, conjoint Michel Muller. Recherche filtrée, à vérifier sur l’acte
+1 NOTE https://www.filae.com/search?ln=Huvig&fn=Barbe&ffn=Jean&mln=Weber&mfn=Elisabeth&pln=Muller&pfn=Michel&sy=1879&ey=1879&lon=6.927906&lat=49.05252&gid=2985028&fc=PPL&di=2991627&ri=11071622&pn=Puttelange-aux-Lacs%2C+Moselle%2C+Grand+Est%2C+
+2 CONC France&pf=1
+0 @SAVS44@ SOUR
+1 TITL Filae • Relevé de décès, Puttelange, 1869. Michel Muller, conjoint de Barbe Huvig. Recherche filtrée, à vérifier sur l’acte
+1 NOTE https://www.filae.com/search?ln=Muller&fn=Michel&pln=Huvig&pfn=Barbe&sy=1869&ey=1869&lon=6.927906&lat=49.05252&gid=2985028&fc=PPL&di=2991627&ri=11071622&pn=Puttelange-aux-Lacs%2C+Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SAVS45@ SOUR
+1 TITL Filae • Relevé de décès, Puttelange, 1871. Julie Catherine Muller, née en 1863, parents Michel et Barbe Huvig. Recherche filtrée, à vérifier sur l’acte
+1 NOTE https://www.filae.com/search?ln=Muller&fn=Julie+Catherine&ffn=Michel&mln=Huvig&mfn=Barbe&sy=1871&ey=1871&lon=6.927906&lat=49.05252&gid=2985028&fc=PPL&di=2991627&ri=11071622&pn=Puttelange-aux-Lacs%2C+Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SAVS46@ SOUR
+1 TITL Filae • Relevé de mariage, Puttelange, 1884. Victor Muller, parents Michel et Barbe Huvig. Recherche filtrée, à vérifier sur l’acte
+1 NOTE https://www.filae.com/search?ln=Muller&ffn=Michel&mln=Huvig&mfn=Barbe&fn=Victor&sy=1884&ey=1884&lon=6.927906&lat=49.05252&gid=2985028&fc=PPL&di=2991627&ri=11071622&pn=Puttelange-aux-Lacs%2C+Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SAVP5@ SOUR
+1 TITL AD Eure • Le Mesnil-sur-l’Estrée, 8 Mi 4934, vue 609 en bas à droite. Naissance n° 10 de Cécile Jeanne Lesueur, le 15 juin 1891, déclaration à seize heures
+1 NOTE https://archives.eure.fr/ark:/26335/jwc3pm6vtrf0/027df80d-1ff2-4dae-a34d-73ec82db985d
+0 @SAVP13@ SOUR
+1 TITL AD Eure • Le Mesnil-sur-l’Estrée, 8 Mi 4934, vue 782 à cheval sur les deux pages, décès n° 12 d’Héloïse Prudence Fritz, épouse Lesueur, le 1er août 1902 à 18 h 15
+1 NOTE https://archives.eure.fr/ark:/26335/jwc3pm6vtrf0/fa3ca091-cbcf-442e-b001-f2931c6727cc
+0 @SAVP14@ SOUR
+1 TITL Gwladys Longeard • Les femmes de l’Imprimerie nationale, Actes du 131ᵉ Congrès national des sociétés historiques et scientifiques, 2010, p. 95-106. Le travail des brocheuses, pour le contexte du métier
+1 NOTE https://www.persee.fr/doc/acths_1764-7355_2010_act_131_4_1746?pageId=T8_97
 0 TRLR

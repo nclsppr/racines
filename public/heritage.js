@@ -10,6 +10,20 @@ const heritagePassage=(key,label)=>{
  return `<button class="h-link" data-dossier="${book}" data-section="${i}">${label}</button>`;
 };
 
+function pageDuMesnil(){
+ // Page de droite de la vue 3, 6 M 335. Uniquement les mentions en toutes lettres.
+ const typographes=[[92,'Louise','fille'],[96,'Adèle Eugénie','épouse'],[98,'Jean Émile','chef de ménage'],[101,'Eugénie','épouse']];
+ const cases=Array.from({length:30},(_,i)=>i+91);
+ const femmes=typographes.filter(([,,lien])=>lien==='fille'||lien==='épouse');
+ return `<figure class="h-digital h-mesnil">
+  <div class="h-mesnil-titre"><span>Le Mesnil-sur-l’Estrée · 1891</span>Qui est typographe sur cette page&nbsp;?</div>
+  <div class="h-mesnil-casse" aria-hidden="true">${cases.map(n=>`<span class="${typographes.some(([ligne])=>ligne===n)?'typo':n===99||n===100?'temoin':''}">${n}</span>`).join('')}</div>
+  <p>Sur ${cases.length} personnes, le recenseur écrit ${typographes.length} fois «&nbsp;typographe&nbsp;» en toutes lettres. Il s’agit de ${femmes.length} femmes et d’un homme.</p>
+  <ul>${typographes.map(([ligne,prenom,lien])=>`<li><b>${ligne}</b> ${prenom}, ${lien}</li>`).join('')}</ul>
+  <figcaption>${heritageLink('AVP1','Lire la page de droite, lignes 91 à 120')}. Les deux cases soulignées, 99 et 100, portent une abréviation différente. Elles sont exclues du compte. Chaque case représente une personne de cette page.</figcaption>
+ </figure>`;
+}
+
 function premierSalaire(){
  const [,,,homme,femme]=vente1939[0];
  const ligne=(libellé,n)=>`<div><span>${libellé}</span><i aria-hidden="true" style="width:${100*n/homme}%"></i><b>${String(n/2).replace('.5',',50')}</b></div>`;
@@ -102,7 +116,8 @@ function heritagePage(){
  <h1 id="h-title">La médaille de papier de Willy Pieper</h1>
  <p>En 1931, un apprenti ferblantier de Merlebach remporte le bronze. Quatre jours après le palmarès, le journal prévient qu’aucune médaille ne sera distribuée.</p>
  <div class="h-tools"><button class="btn" data-tour>Lire l’histoire ${ic('down')}</button><button data-heritage-copy>Partager</button><button data-act="print">Imprimer</button><span role="status" id="h-status"></span></div>
- <div role="navigation" class="h-picks h-digital" aria-label="Trente histoires à découvrir">
+ <div role="navigation" class="h-picks h-digital" aria-label="Trente et une histoires à découvrir">
+ <a href="#heritage-mesnil"><span>1891</span>Héloïse et le témoin de la ligne 100 ${ic('arrow')}</a>
  <a href="#heritage-hatice"><span>XVIIIᵉ</span>Les quatre-vingts diamants de Hatice, une piste côté Willy ${ic('arrow')}</a>
  <a href="#heritage-dries"><span>1906</span>Le futur peintre de la ligne 917, une piste côté Liliane ${ic('arrow')}</a>
  <a href="#heritage-dentelle"><span>1886</span>Les trois dentellières, une piste côté Liliane ${ic('arrow')}</a>
@@ -238,16 +253,24 @@ function heritagePage(){
  <p class="h-digital">Dans une branche probable d’Yvette, il y a un mariage à lire en commençant par la fin. Regardez ${heritageLink('AVS2','les quatre signatures')}, tout en bas à gauche. La première et la troisième disent «&nbsp;Fritz&nbsp;». Entre les deux, Marie Müller vient d’écrire son nom.</p>
  <p class="h-digital">Revenez ${heritageLink('AVS1','une page en arrière')}. Nous sommes à Sarreguemines, le 22 septembre 1884. Marie épouse Johann Fritz, horloger comme son père Philippe. Pour retrouver l’autre Fritz, tournez de nouveau la page. C’est le premier témoin. Lui aussi s’appelle Johann. Lui aussi est horloger.</p>
  <p class="h-digital">Le témoin a fait le voyage depuis Saint-Germain-sur-Avre. Est-ce l’oncle du marié&nbsp;? L’âge diffère d’un an. En 1887, on retrouve Philippe, le père du marié, au bout du chemin inverse. Il a quitté Sarreguemines pour assister aux noces d’Héloïse, fille de Jean, horloger à Saint-Germain. Cette fois, le registre précise ${heritageLink('AVE8','«&nbsp;oncle de la future&nbsp;»')}. ${heritagePassage('corbeilfritz','Regarder comment signent Héloïse et sa sœur Rose')}.</p>
+ <h3 class="h-digital" id="heritage-mesnil" tabindex="-1">Héloïse et le témoin de la ligne 100</h3>
+ <p class="h-digital">Sur cette branche probable d’Yvette, on connaissait le métier du mari d’Héloïse Fritz. Jean Émile Lesueur était typographe. Pour elle, on avait deux mots, «&nbsp;ouvrière de fabrique&nbsp;». Et puis, au Mesnil-sur-l’Estrée, on a tourné une page.</p>
+ <p class="h-digital">Le 15 juin 1891, à quatre heures de l’après-midi, Émile vient déclarer la naissance de Cécile Jeanne. La petite a trois heures et demie. ${heritageLink('AVP5','En bas à droite')}, le maire a tout juste la place d’écrire la date et l’heure de la déclaration. ${heritageLink('AVP6','De l’autre côté du feuillet')}, il donne le métier d’Héloïse en toutes lettres. Elle est ouvrière d’imprimerie.</p>
+ <p class="h-digital">Tout en bas, à côté de la signature d’Émile, on lit «&nbsp;Décambos&nbsp;». L’un des témoins, Alexandre Jules Décambos, est ouvrier imprimeur. Ouvrons ${heritageLink('AVP1','le recensement de cette même année')}. Maison 32, ménage 36, ligne 99, Héloïse. Maison 33, ménage 37, ligne 100, un Décambos, lui aussi dans l’imprimerie. Deux prénoms en commun et un an d’écart. ${heritagePassage('imprimeriemesnil','Comparer le témoin et le voisin probable')}.</p>
+ ${pageDuMesnil()}
+ <p class="h-digital">Cinq ans plus tard, ${heritageLink('AVP2','le métier d’Héloïse tient en un mot')}, «&nbsp;brocheuse&nbsp;». Le travail des brocheuses consiste à ${heritageLink('AVP14','coudre ensemble les cahiers d’un livre')}. En 1901, on lit ${heritageLink('AVP3','le nom de Didot dans la colonne du patron')}, pour Émile cette fois. Voici ${heritageLink('AVP8','l’entrée des ateliers sur une carte postale')}.</p>
+ <p class="h-digital">Le 1<sup>er</sup> août 1902, à six heures et quart du soir, ${heritageLink('AVP13','Héloïse meurt chez elle')}. Elle a trente-trois ans. Cécile en a onze. Il reste une ligne à lire dans la marge de la naissance de sa fille. ${heritagePassage('cecilelesueur','Sept jours après ses seize ans, Cécile se marie au Mesnil')}.</p>
  <p class="h-digital">Étienne, le frère d’Héloïse, est typographe comme son beau-frère. Une coquille se serait-elle glissée dans ${heritageLink('AVE13','les deux annonces de son mariage')} avec Alexandrine Oursel, une tisseuse&nbsp;? En haut de la page de gauche, il a 22 ans. En bas, il en a 23.</p>
  <p class="h-digital">Le maire a tout bon. Il a lu les bans à midi deux dimanches de suite, ${heritageLink('AVE12','le 22')} et le 29 décembre 1895. Entre les deux, le lendemain de Noël, Étienne a fêté ${heritageLink('AVE11','son anniversaire')}. ${heritagePassage('ruedefrance','Retrouver sa famille rue de France')}.</p>
  <p class="h-digital" id="heritage-mayenne" tabindex="-1">Dans la famille de Jean l’horloger, sur cette branche possible d’Yvette, il faut aussi surveiller les aiguilles. À Mayenne, la ${heritageLink('AVM2','table de 1897')} et celle ${heritageLink('AVM3','des dix années réunies')} donnent toutes deux le 12 mai pour Marcel, le fils d’Étienne. Il est pourtant né le 11, au Pavé Morin.</p>
  ${heuresMarcel()}
  <p class="h-digital">Étienne a présenté le bébé à la mairie le lendemain matin. Il se dit imprimeur. À côté du nom d’Alexandrine, on lit désormais «&nbsp;brodeuse&nbsp;». En marge, une autre main nous emmène ${heritagePassage('pavemorin','au Mans, le jour des noces de Marcel')}. Pour retrouver la mariée, il a fallu ouvrir le registre de ${heritageLink('AVM4','Fougères')}. La même date, le 6 mai 1924, y figure à côté du nom de Marcel. ${heritagePassage('juliettet','Juliette Théfenne a dix-sept ans')}.</p>
+ <p class="h-digital">Le 7 octobre 1939, un Marcel Fritz de Dinan passe ${heritageLink('AVM6','une petite annonce dans <i>L’Ouest-Éclair</i>')}. Chef cuisinier, il cherche une place dans un hôtel, un hôpital ou un collège. Il a quarante-deux ans, exactement l’âge du fils d’Étienne. ${heritagePassage('chefdinan','Comment vérifier que c’est lui ?')}</p>
  <p class="h-digital">Revenons à la dernière signature du mariage de Marie en 1884. Ferdinand Laroche, sculpteur. Le 26 avril 1892, c’est très probablement lui qui vient ${heritageLink('AVS4','déclarer la mort de Johann')}. Le 29 juillet de l’année suivante, ${heritageLink('AVS16','Marie signe à nouveau')}. Son deuxième mari s’appelle Adam Merker. Encore un horloger&nbsp;!</p>
  <p class="h-digital">Cette fois, juste avant le prénom de Marie, le registre dit ${heritageLink('AVS15','<i lang="de">Geschäftsinhaberin</i>')}. Elle tient un commerce. La page ne dit pas ce qu’on y vend.</p>
  <p class="h-digital">Vingt ans jour pour jour après la déclaration de 1892, Ferdinand meurt à son tour. Dans l’acte, on a donné à sa femme le prénom de Marie. Une ${heritageLink('AVS13','décision du tribunal')} le remplace par Marguerite. Qui est-elle&nbsp;?</p>
  <div class="h-digital">${tableLaroche()}</div>
- <p class="h-digital">Les deux lignes mènent à ${heritageLink('AVS18','la même page')}. On y lit les noms de ses parents, Michel Müller et Barbe Houvig. Ce sont aussi ceux de Marie. Même village de naissance, Puttelange. En inscrivant Marie au lieu de Marguerite, on avait très probablement donné à la veuve le prénom de sa sœur. ${heritagePassage('soeursmuller','Comparer les trois actes et retrouver Anna Merker')} · ${heritagePassage('temoindessin','Les trois frères sculpteurs')}.</p>
+ <p class="h-digital">Les deux lignes mènent à ${heritageLink('AVS18','la même page')}. On y lit les noms de ses parents, Michel Müller et Barbe Houvig. Ce sont aussi ceux de Marie. Même village de naissance, Puttelange. En inscrivant Marie au lieu de Marguerite, on avait très probablement donné à la veuve le prénom de sa sœur. ${heritagePassage('quatremuller','Quatre naissances sous le nom de Huvig')} · ${heritagePassage('soeursmuller','Comparer les trois actes et retrouver Anna Merker')} · ${heritagePassage('temoindessin','Les trois frères sculpteurs')}.</p>
  <p class="h-digital">Johann, le premier mari de Marie, est né le 5 juin 1848. En remontant de quarante jours dans ${heritageLink('AVR1','le relevé des actes de Saint-Rémy')}, on trouve le mariage de ses parents. Et, à la même date, les deux mêmes noms de famille dans l’autre sens.</p>
  ${nocesAvre()}
  <p class="h-digital">${heritagePassage('neuffritz','Les neuf enfants Fritz')} · ${heritagePassage('troiscorbeil','Où sont restés les grands-parents ?')}</p>

@@ -1422,6 +1422,10 @@ relative_death_refs[974582]=['MLD76']
 relative_birth_refs[974577]=relative_birth_refs[974578]=['MLD65']
 relative_birth_refs[974573]=['AVE13','AVM1','AVF30']
 relative_birth_refs[974574]=relative_death_refs[974574]=['AVM1']
+relative_birth_refs[974608]=['AVP9','AVP10']
+relative_birth_refs[974609]=['AVP5','AVP6','AVP4']
+relative_birth_refs[974509].append('AVP13')
+relative_death_refs[974509]=['AVP13','AVP7']
 relative_birth_refs.update({
     974591:['AVS31'],974592:['AVS36','AVS33'],974593:['AVM4','CIN1982'],974594:['AVM5','PPI90']
 })
@@ -1478,6 +1482,10 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
         raw('2 DATE 13 NOV 1894')
         text_line(2,'NOTE','Bureau d’Évreux, classe 1892, matricule 337.')
         cite(['AVE10','AVE11'],2)
+    if i in (974509,974560,974609):
+        if i!=974609:event('RESI','1891','Le Mesnil-sur-l’Estrée (Eure)',['AVP1','AVP6'])
+        event('RESI','1896','Le Mesnil-sur-l’Estrée (Eure)',['AVP2'])
+        event('RESI','1901','Le Mesnil-sur-l’Estrée (Eure)',['AVP3'])
     if i in (974494,974502,974510):
         event('RESI','1891','Saint-Germain-sur-Avre (Eure)',['AVE2'])
         if i==974494:text_line(2,'NOTE','Le recenseur signale une demande de naturalisation, sans en donner l’issue.')
@@ -1679,6 +1687,16 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     elif i==974602:occupation(job,['PMT28'],'1931','Void (Meuse)')
     elif i in (960019,970001):occupation(job,['BEX13'],'23 DEC 1873','Sarreguemines (Moselle)')
     elif i==970096:occupation(job,['BEX13'],'23 DEC 1873','Beauraing, Belgique')
+    elif i==974509:
+        occupation('Ouvrière de fabrique',['AVE8'],'3 FEB 1887','Saint-Germain-sur-Avre (Eure)')
+        occupation('Ouvrière d’imprimerie',['AVP6','AVP1'],'15 JUN 1891','Le Mesnil-sur-l’Estrée (Eure)')
+        occupation('Brocheuse',['AVP2'],'1896','Le Mesnil-sur-l’Estrée (Eure)')
+    elif i==974560:
+        occupation(job,['AVE8'],'3 FEB 1887','Saint-Germain-sur-Avre (Eure)')
+        occupation(job,['AVP1','AVP6'],'1891','Le Mesnil-sur-l’Estrée (Eure)')
+        occupation(job,['AVP2'],'1896','Le Mesnil-sur-l’Estrée (Eure)')
+        occupation(job,['AVP3'],'1901','Le Mesnil-sur-l’Estrée (Eure)')
+    elif i in (974508,974559):occupation('Domestique',['AVP9'],'5 APR 1884','Dreux (Eure-et-Loir)')
     elif i==974511:occupation(job,['AVS15'],'29 JUL 1893','Sarreguemines (Moselle)')
     elif i==974551:
         occupation(job,['AVS15'],'29 JUL 1893','Sarreguemines (Moselle)')
@@ -2166,7 +2184,12 @@ for f,dad,mum,when,where,ref in parentes.unions:
         text_line(2,'NOTE','Époux dans l’acte du fils. L’index suggère 1896, vérifier le jour et le lieu dans le registre.')
     if f in (974386,974387):
         event('MARR',refs=ref.split())
-        text_line(2,'NOTE','Époux nommés dans les actes. Date et lieu du mariage à rechercher.')
+        if f==974386:
+            text_line(2,'NOTE','Piste à vérifier dans le registre des mariages de Holving en 1855.')
+            cite(['AVS41'],2)
+        else:
+            text_line(2,'NOTE','Piste à vérifier dans le registre de Puttelange en 1882. Les deux recherches désignent la même union.')
+            cite(['AVS39','AVS40'],2)
     if f in (974378,974392,974393,974395):
         event('MARR',refs=ref.split())
         text_line(2,'NOTE','Date et lieu du mariage à retrouver.')
@@ -2537,6 +2560,10 @@ for k in (974517,974581):
 assert '2 DATE 26 MAR 1975' in records['@I974517@'] and '1 WIFE @I974517@' in records['@F974395@']
 assert '1 MARR' not in records['@F974394@']
 assert '1 MARR Y' in records['@F974398@'] and '1 CHIL @I974574@' in records['@F974398@']
+assert '2 DATE 5 APR 1884' in records['@I974608@'] and '1 CHIL @I974608@' in records['@F974390@']
+assert '2 DATE 15 JUN 1891' in records['@I974609@'] and '1 CHIL @I974609@' in records['@F974391@']
+assert '2 DATE 1 AUG 1902' in records['@I974509@'] and '1 OCCU Brocheuse' in records['@I974509@']
+assert '1 OCCU Chef cuisinier' not in records['@I974574@']
 assert '2 DATE 11 MAY 1897' in records['@I974574@'] and '2 DATE 18 OCT 1948' in records['@I974574@']
 for number,husband,wife,day in [(974404,974591,974554,'21 MAY 1918'),(974405,974592,974557,'30 SEP 1925'),
                                (974406,974574,974593,'6 MAY 1924'),(974407,974594,974593,'9 JUN 1950')]:
