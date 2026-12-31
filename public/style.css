@@ -2044,3 +2044,10 @@ main :focus:not(:focus-visible){outline:none}
 .h-hudnut-bar i:first-child,.h-hudnut dl div:first-child dt:before{background:#904736}
 .h-hudnut-bar i:nth-child(2),.h-hudnut dl div:nth-child(2) dt:before{background:#486762}
 .h-hudnut-bar i:last-child,.h-hudnut dl div:last-child dt:before{background:#c59748}
+
+/* Temps par voyageur dans les deux cas décrits par L’Écho de la STCRP, octobre 1929, p. 12. */
+.h-timing{margin:1em 0;font-size:16px;line-height:1.35}
+.h-timing div{display:grid;grid-template-columns:1fr auto;align-items:baseline;gap:4px 12px;margin-bottom:12px}
+.h-timing div:after{content:"";grid-column:1/-1;background:#906636;height:7px}
+.h-timing div+div:after{width:calc(100% * 7 / 25);background:#486762}
+.h-timing b{font-variant-numeric:tabular-nums}

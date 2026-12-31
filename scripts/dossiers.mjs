@@ -185,6 +185,7 @@ const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,eva
     assert(article.includes(images.broadwayNoms)&&article.includes(images.broadwayAtelier));
     for(const id of ['heritage-coldharbor','heritage-relais'])assert(article.includes('id="'+id+'"')&&article.includes('href="#'+id+'"'));
     for(const photo of ['browner','coldHarbor','coldCamp'])assert(images[photo]&&article.includes(images[photo]));
+    assert(article.includes(e(S.PCH7.url))&&article.includes('≈ 7 s')&&article.includes('25 s'));
     const bilan=bilanHudnut();
     assert(bilan.includes('219fr 255fr 17fr')&&bilan.includes('491 hommes')&&bilan.includes('475'));
     assert.deepEqual(passagesDirects.coldharbor,['hubsch',16]);
@@ -563,7 +564,7 @@ for(const [alias,keys] of Object.entries({
   neumann:['SHB2','SHB5','SHB6','SHB7','SHB8','SHB9','SHB10','SHB11'],
   coldharbor:['SHB18','SHB19','SHB20','HUD13','HUD20','HUD21','SHB26'],
   deuxbrowner:['SHB2','SHB7','SHB25'],fontainesheldon:['SHB15','SHB16','SHB17'],
-  relaisparis:['PCH1','PCH2','PCH3','APC2','POU96'],deuxreceveurs:['PCH1','PCH2','PCH5'],
+  relaisparis:['PCH1','PCH2','PCH3','APC2','POU96'],deuxreceveurs:['PCH1','PCH2','PCH5','PCH7'],
   einsiedeln:['BER27','BER30','BER32','BER34'],
   oblat:['BER33','BER28','CF54','BER15','BER25','BER26','BER16'],
   louismercerie:['PLU8'],franklin:['FB35A','FB35B','SMR1','SMR2','SMR3','SMR4']

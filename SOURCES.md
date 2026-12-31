@@ -8285,6 +8285,7 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | HUD20 | [James M. Hudnut • Casualties by Battles and by Names in the Eighth New York Heavy Artillery, 1913, Cold Harbor, p. 20, liste des prisonniers, d’Anthony à Kidder](https://archive.org/details/casualtiesbybatt00hudn/page/n48/mode/1up) | 0 |
 | HUD21 | [James M. Hudnut • Casualties by Battles and by Names in the Eighth New York Heavy Artillery, 1913, Cold Harbor, p. 21, fin de la liste, récapitulatif et onze doubles comptes](https://archive.org/details/casualtiesbybatt00hudn/page/n50/mode/1up) | 0 |
 | HUD0 | [James M. Hudnut • Sources du décompte de 1913, utilisation des états militaires de New York](https://archive.org/details/casualtiesbybatt00hudn/page/n14/mode/1up) | 0 |
+| PCH7 | [Archives historiques de la RATP • L’Écho de la STCRP n° 1, octobre 1929, PER6, p. 12, deux photographies de receveurs et temps de perception](https://ratp.histolab.fr/uploads/r/null/4/f/c/4fc427da08eb4923c0640f6a8c46b29dae67b32325b719df1b5d5110a8469d0c/FRAHRATP_PER6_192910.pdf#page=12) | 0 |
 
 ## Pistes annexes
 
