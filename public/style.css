@@ -1968,3 +1968,16 @@ main :focus:not(:focus-visible){outline:none}
 .h-school-view span img{display:block;position:absolute;max-width:none;width:461.932%;height:auto;left:-85.227%;top:-765%}
 .h-school-view span+span img{width:3781.395%;left:-3000%}
 .h-school figcaption{color:var(--muted);font:400 15px/1.45 Barlow,Arial,sans-serif;margin:12px 0 0;text-align:left}
+
+.h-clerget>div{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(7px,2vw,20px)}
+.h-gaube img,.h-clerget img{cursor:zoom-in}
+.h-vis{margin:28px 0}
+.h-vis fieldset{margin:0;padding:16px 8px;min-width:0;border:1px solid #b590537a;text-align:center;font:500 16px/1.45 Barlow,Arial,sans-serif}
+.h-vis legend{padding:0 10px;font-weight:600}
+.h-vis input{margin:0 5px 0 6px;accent-color:var(--link);cursor:pointer}
+.h-vis label{padding:9px 5px 9px 0;cursor:pointer}
+.h-vis svg{width:100%;max-width:410px;margin:6px auto;height:auto}
+.h-vis span{max-width:38ch;margin:auto;text-wrap:pretty}
+.h-vis-0,.h-vis-1{display:none}
+#h-vis-0:checked~.h-vis-0,#h-vis-1:checked~.h-vis-1{display:block}
+.h-vis input:checked+label{color:var(--link);text-decoration:underline;text-underline-offset:4px}

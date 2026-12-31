@@ -101,3 +101,7 @@ images.rueQuinze="assets/kurz-quinze.jpg";
 images.rueDeux="assets/kurz-deux.jpg";
 images.neumann="assets/neumann.jpg";
 images.sheldon1850="assets/sheldon-1850.jpg";
+images.hector65="assets/hector-65e.jpg";
+images.adeleGaube="assets/adele-gaube.jpg";
+images.clerget1813="assets/clerget-1813.jpg";
+images.clerget1819="assets/clerget-1819.jpg";

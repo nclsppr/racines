@@ -308,10 +308,10 @@ pieper = [
      'Jumeau mort-né de Pierre Auguste. Prénom de mémoire familiale. Le tableau simplifié précise qu’il n’avait pas reçu de prénom à la naissance.'),
     (901004,'Pauline Marie','PIEPER','F','OCT 1905','Merlebach','5 OCT 1997','Freyming-Merlebach','C D PP8 PPI97',
      'Dite Paula. Marie Pauline dans le tableau et au mariage, Pauline Marie au décès. Son mari Jacob Kreuz pourrait être Jean Jacques. Le fichier des décès donne le 9 octobre, les tableaux le 7.'),
-    (901005,'Joséphine Élisabeth','PIEPER','F','12 DEC 1907','Merlebach','1954','','C D PPM17','Dite Élise. Un relevé de décès en 1954 sous les critères Auguste et Muller renvoie à Joséphine Elisabeth née vers 1907. L’avis du 28 janvier donne 46 ans. Le jour reste à vérifier.'),
+    (901005,'Joséphine Élisabeth','PIEPER','F','12 DEC 1907','Merlebach','1954','','C D PPM17 PJE20 PJE21','Dite Élise. Le relevé de naissance de 1907 et celui du décès en 1954 donnent Joséphine Elisabeth avec les mêmes filtres sur les parents. Le jour de naissance vient de la famille. Au 26 janvier annoncé dans le journal du 28, elle aurait 46 ans révolus, dans sa 47ᵉ année. Jour du décès à vérifier.'),
     (901006,'Paula Jeanne','PIEPER','F','22 SEP 1917','Merlebach','16 FEB 2006','Freyming-Merlebach','C D PP8 PPI06',
      'Dite Jeanne ou Jeannelé. W06 nomme son mari Jean Jules Meneghetti, W12 l’appelle Hans. Les relevés du mariage recoupent les prénoms. Les deux enfants du premier mariage de son époux ont un foyer séparé. Pour le marchand du 11, rue de Forbach, il reste à établir le métier de Jean Jules.'),
-    (901007,'Madeleine Catherine','BABILON','F','5 JUN 1904','Merlebach','21 FEB 1983','Freyming-Merlebach','BR9 PP2 PP3 PP9 PPM16 PPI83 PPM37 PPM38 YKM7 PPM39','En 1933, Auguste est dit gendre d’un cheminot Babilon. Michel Babilon, facteur enregistrant à Merlebach, figure au palmarès de 1932. Le père de Madeleine reste à identifier par sa naissance ou son mariage, n° 19 en 1927. Le décès du mari de Marie Catherine Bernecker en 1937 ne suffit pas à établir la filiation. Le 11 août 1937, la nécrologie donne 58 ans au cheminot retraité, un an de moins que le relevé. Elle mentionne trois enfants adultes sans les nommer.'),
+    (901007,'Madeleine Catherine','BABILON','F','5 JUN 1904','Merlebach','21 FEB 1983','Freyming-Merlebach','BR9 PP2 PP3 PP9 PPM16 PPI83 PPM37 PPM38 YKM7 PPM39 PJB1 PJB2 PJB3','En 1933, Auguste est dit gendre d’un cheminot Babilon. Michel Babilon, facteur enregistrant à Merlebach, figure au palmarès de 1932. Dans le relevé du mariage de 1927, on trouve Madeleine Catherine Babillon avec deux l. Les entrées du père et de la mère donnent Michel Babillon et Marie Catherine Bernecker. La presse cite le même couple en 1937. Filiation très probable à vérifier sur l’acte n° 19 ou la naissance de 1904. Le 11 août 1937, la nécrologie donne 58 ans au cheminot retraité, un an de moins que le relevé. Elle mentionne trois enfants adultes sans les nommer.'),
     (901008,'Micheline Catherine Madeleine Augustine','PIEPER','F','18 MAR 1928','Merlebach','6 MAY 2026','Freyming-Merlebach','PP4 PP8 PP12 BR9 D2 ECO1 ECO2 PPI26 PPV26',
      'Camarade de classe puis nièce par alliance d’Yvette Breyer. Naissance n° 66 et décès n° 87.'),
     (901009,'Albert Michel Auguste','PIEPER','M','18 MAR 1933','Merlebach','3 MAY 2021','Sarreguemines','BR9 PP8 PP9 PPM16 BUC3 PPI21A',
@@ -327,7 +327,7 @@ pieper = [
      'Le tableau familial et l’avis de sa mère précisent qu’il est mort à trois ans.'),
 ]
 pieper_families = [
-    (901020,901002,901007,[901008,901009],'9 MAY 1927','PP2 PP3 BR9 PP9'),
+    (901020,901002,901007,[901008,901009],'9 MAY 1927','PP2 PP3 BR9 PP9 PJB1 PJB2 PJB3'),
     (901021,901010,901008,[910021,901014,910022,910023],'21 MAY 1948','W04 PP5 BR9 PP12'),
     (901022,901009,901011,[901012,901013,910032],'','W02 PP9 PP10 BR9'),
 ]
@@ -1328,11 +1328,13 @@ relative_death_refs[974587]=['PMT11']
 relative_death_refs[974588]=['PMT17']
 relative_death_refs[974589]=['PMT18']
 relative_birth_refs[974596]=relative_death_refs[974596]=['PMT39','PMT40']
-relative_birth_refs[974597]=['PMT34']
+relative_birth_refs[974597]=['PMTV1','PMT34']
+relative_birth_refs[974691]=['PMTV3']
+relative_birth_refs[974690]=relative_death_refs[974690]=['PMTV8']
 relative_birth_refs[974602]=['PMT29','PMT30']
 relative_death_refs[974602]=['PMT30','PMT31']
 relative_birth_refs.update({974604:['PMT45','PMT46'],974605:['PMT47','PMT48'],974606:['PMT49'],974607:['PMT53','PMT54']})
-relative_death_refs.update({974604:['PMT51','PMT52'],974606:['PMT50'],974607:['PMT54','PMT55']})
+relative_death_refs.update({974604:['PMT51','PMT52','PMTJ6'],974606:['PMT50'],974607:['PMT54','PMT55']})
 relative_birth_refs[902122]=['PMH47']
 relative_birth_refs[960138]=['PFD23','PFD22']
 relative_death_refs[960138]=['PFD23','PFD4']
@@ -1440,6 +1442,8 @@ for child in (968420,968421,968422):relative_birth_refs[child]=['SMR1']
 for child in range(968423,968427):relative_birth_refs[child]=['SHB2']
 relative_birth_refs[960067]=['CF54']
 relative_death_refs[960067]=['CF54','CF33','BER25','BER26']
+relative_birth_refs.update({974701:['MEL1','MZ25'],974702:['MZ46','MEL5'],974704:['MEL2'],974705:['MEL2'],974706:['MEL11','MEL14']})
+relative_death_refs.update({974701:['MEL1'],974702:['MEL5','MEL6'],974703:['MEL8'],974704:['MEL8'],974705:['MEL8'],974706:['MEL12']})
 relative_birth_refs[969358]=['BAW4','BAW17']
 for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     refs=sources.split()
@@ -1450,6 +1454,7 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     if i in (970096,970097):event('RESI','23 DEC 1873','Beauraing, Belgique',['BEX13'])
     if i in (902107,902113):event('RESI','31 JAN 1891','41 rue des Amandiers, Paris 20ᵉ',['PMT4'])
     if i in (974598,974599):event('RESI','MAY 1896','Écluse n° 11, Vacon (Meuse)',['PMT36','PMT34'])
+    if i in (974602,974690):event('RESI','1936','15 rue Notre-Dame, Void (Meuse)',['PMTV6','PMTV7'])
     if i in (974583,974597):event('RESI','14 MAR 1901','7 rue Chambon, Void (Meuse)',['PMT29','PMT30'])
     if i in (902135,974583):
         event('RESI','20 APR 1889','21 rue Duris, Paris 20ᵉ',['PMT9'])
@@ -1688,10 +1693,23 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     elif i==974595:
         occupation('Laboureur',['PMT41'],'10 SEP 1859','Farschviller (Moselle)')
         occupation('Cultivateur',['PMT34'],'23 MAY 1896','Farschviller (Moselle)')
-    elif i==974598:occupation(job,['PMT34','PMT36'],'MAY 1896','Vacon (Meuse)')
+    elif i==974598:
+        occupation(job,['PMTV1'],'27 MAY 1864','Vacon (Meuse)')
+        occupation(job,['PMTV3'],'21 NOV 1866','Vacon (Meuse)')
+        occupation(job,['PMT34','PMT36'],'MAY 1896','Vacon (Meuse)')
     elif i==974603:occupation(job,['PMT35'],'23 MAY 1896','Mauvages (Meuse)')
-    elif i==974604:occupation(job,['PMT51','PMT52'],'29 MAR 1918','Courtemanche (Somme)')
-    elif i==974602:occupation(job,['PMT28'],'1931','Void (Meuse)')
+    elif i==974604:
+        occupation('Cultivateur',['PMTJ6'],'','Void (Meuse)')
+        occupation(job,['PMT51','PMT52','PMTJ6'],'29 MAR 1918','Courtemanche (Somme)')
+        event('EVEN','8 MAY 1920','Montdidier (Somme)',['PMTJ6'])
+        text_line(2,'TYPE','Transfert au cimetière militaire français')
+        text_line(2,'NOTE','Tombe n° 874 en 1920. Emplacement actuel à vérifier.')
+        event('EVEN','14 APR 1918','',['PMTJ6'])
+        text_line(2,'TYPE','Citation à l’ordre de la brigade n° 33')
+        text_line(2,'NOTE','Croix de guerre avec étoile de bronze selon le registre. La citation donne le 30 mars, la disparition le 29.')
+    elif i==974602:
+        occupation(job,['PMT28'],'1931','Void (Meuse)')
+        occupation('Propriétaire cultivateur',['PMTV6'],'1936','Void (Meuse)')
     elif i in (960019,970001):occupation(job,['BEX13'],'23 DEC 1873','Sarreguemines (Moselle)')
     elif i==970096:occupation(job,['BEX13'],'23 DEC 1873','Beauraing, Belgique')
     elif i==974509:
@@ -1790,6 +1808,10 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     if i in parentes.tyrol_baptisms:
         date,source_id=parentes.tyrol_baptisms[i]
         event('BAPM',date,parentes.UMH,[source_id])
+    if i==974704:event('BAPM','22 DEC 1799','Sainte-Marie, Constantinople',['MEL2'])
+    if i==974706:
+        event('EVEN','30 JUN 1867','',['MEL13','MEL14'])
+        text_line(2,'TYPE','Commandeur de la Légion d’honneur')
     if i==968417:event('BURI','21 AUG 1867','Cimetière Sainte-Cécile, Sheldon, État de New York',['SHB3','SHB4'])
     if i==960067:event('ORDN','1926','',['BER25'])
     if i==965861:event('BURI','11 DEC 1838',parentes.VO,['SF13'])
@@ -2042,7 +2064,7 @@ for i,first,last,sex,birth,town,death,where,refs,note in pieper:
     # Les portraits, la succession commerciale et les bulletins de décès ne datent pas la naissance.
     dates=[c for c in codes if not c.startswith(('ECO','PPV','PPMOUS'))]
     if i==901001:dates=['PSG5','PSG6']
-    if i==901005:dates=['C','D']
+    if i==901005:dates=['C','D','PJE20']
     if i==901007:dates=['BR9','PPI83']
     event('BIRT',birth,town,dates)
     if i==901005:
@@ -2189,6 +2211,9 @@ for f,dad,mum,when,where,ref in parentes.unions:
         text_line(2,'NOTE','Union proposée à vérifier dans le registre. Jour et lieu non établis.')
     if f in (974396,974397):
         text_line(1,'NOTE','Couple recensé à Bar-le-Duc. Identification de la sœur Camus à confirmer par le mariage.')
+    if f in (974460,974472):
+        event('MARR',refs=ref.split())
+        text_line(2,'NOTE','Épouse dans le recensement de 1936. Date et lieu du mariage à retrouver.' if f==974460 else 'Époux dans l’acte de mariage de leur fille en 1819. Date et lieu de leur mariage à retrouver.')
     if f==974398:
         event('MARR',refs=['AVM1','AVE13','AVF31'])
         text_line(2,'NOTE','Époux dans l’acte du fils. L’index suggère 1896, vérifier le jour et le lieu dans le registre.')
@@ -2923,7 +2948,9 @@ assert {'2 DATE 11 APR 1821','2 SOUR @SAPCH1@'}<=set(records['@I39@'])
 assert {'2 DATE 11 APR 1962','2 SOUR @SR7@','2 SOUR @SR8@'}<=set(records['@I6@'])
 assert '1 CHIL @I974021@' in records['@F974109@'] and '1 CHIL @I974021@' not in records['@F974110@']
 assert {'2 DATE SEP 1916','2 DATE JUN 1917','2 SOUR @SICR5@','2 SOUR @SICR6@'}<=set(records['@I968031@'])
-assert '1 SOUR @SPPM37@' in records['@I901007@']
+assert {'1 SOUR @SPPM37@','1 SOUR @SPJB1@','1 SOUR @SPJB2@','1 SOUR @SPJB3@'}<=set(records['@I901007@'])
+assert not any(v.startswith('1 FAMC ') for v in records['@I901007@'])
+assert {'2 DATE 12 DEC 1907','2 DATE 1954','2 SOUR @SPJE20@','2 SOUR @SPJE10@'}<=set(records['@I901005@'])
 for child,born,died,source in [(974586,'30 MAY 1887','2 JUL 1887','PMT19'),(974588,'19 JUN 1890','7 SEP 1890','PMT17'),(974589,'26 JUN 1891','17 JUL 1891','PMT18')]:
     record=records[f'@I{child}@']
     assert {'1 FAMC @F974402@','2 DATE '+born,'2 DATE '+died,'2 SOUR @S'+source+'@'}<=set(record)

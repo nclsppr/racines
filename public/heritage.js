@@ -104,6 +104,39 @@ const heritageHead=(i,anchor)=>{
  const [,title,place,folk]=heritageChapters[i];
  return `<h2 tabindex="-1"${anchor?` id="heritage-${anchor}"`:''}>${title}</h2><p class="h-place">${place}</p>${folk.length?`<div class="h-folk" role="group" aria-label="Les personnes de ce chapitre">${folk.map(heritagePerson).join('')}</div>`:''}`;
 };
+// Les masses entières sont celles de cet exemple historique simplifié.
+function visTellurique(){
+ const families=[[[7,'Lithium'],[23,'Sodium'],[39,'Potassium']],[[16,'Oxygène'],[32,'Soufre']]];
+ const cylinder=(group,index)=>{
+  const phase=group[0][0];
+  const point=m=>{
+   const a=(m-phase)*Math.PI/8;
+   return [(92+64*Math.sin(a)).toFixed(2),(23+4*m+11*Math.cos(a)).toFixed(2)];
+  };
+  const path=front=>Array.from({length:42*4},(_,i)=>{
+   const m=i/4;
+   if((Math.cos((m+.125-phase)*Math.PI/8)>0)!==front)return '';
+   return 'M'+point(m)+'L'+point(m+.25);
+  }).join('');
+  return `<svg class="h-vis-${index}" viewBox="0 0 295 215" aria-hidden="true" focusable="false">
+   <path d="M28 23a64 11 0 0 1 128 0v168a64 11 0 0 1-128 0Z" fill="currentColor" opacity=".05"/>
+   <g fill="none" stroke="currentColor"><path d="M28 23v168a64 11 0 0 0 128 0V23" opacity=".35"/><ellipse cx="92" cy="23" rx="64" ry="11" opacity=".35"/>
+   <path d="${path(false)}" stroke-width="1.5" opacity=".24"/><path d="${path(true)}" stroke-linecap="round" stroke-width="2"/>
+   <path d="M92 27V199" stroke-dasharray="3 4" stroke="var(--link)"/></g>
+   ${group.map(([m,label])=>`<g transform="translate(92 ${point(m)[1]})"><path d="M0 0H82" stroke="currentColor" opacity=".55"/><circle r="5" fill="var(--link)"/><text x="89" y="5" fill="currentColor" font-size="15">${label} · ${m}</text></g>`).join('')}
+  </svg>`;
+ };
+ return `<figure class="h-vis h-digital">
+  <fieldset><legend>Faites tourner le cylindre</legend>
+   <input type="radio" name="h-vis" id="h-vis-0" checked><label for="h-vis-0">Lithium</label>
+   <input type="radio" name="h-vis" id="h-vis-1"><label for="h-vis-1">Oxygène</label>
+   ${families.map(cylinder).join('')}
+   <span class="h-vis-0">7, 23, 39. Le lithium, le sodium et le potassium s’alignent à seize unités d’intervalle.</span>
+   <span class="h-vis-1">16, 32. Un tour plus bas, le soufre se retrouve sous l’oxygène.</span>
+  </fieldset>
+  <figcaption>Schéma simplifié de la ${heritageLink('MEL17','vis tellurique')}. Masses arrondies, cinq éléments choisis. Le système de 1862 ne réussit pas tous les rapprochements. ${heritageLink('MEL18','Voir la maquette de Londres')}.</figcaption>
+ </figure>`;
+}
 function heritagePage(){
  const unions=heritageWeddings(P);
  const viaJosephine=unions.filter(({father,mother})=>trunzlerLine.has(father)&&trunzlerLine.has(mother)).length;
@@ -116,7 +149,9 @@ function heritagePage(){
  <h1 id="h-title">La médaille de papier de Willy Pieper</h1>
  <p>En 1931, un apprenti ferblantier de Merlebach remporte le bronze. Quatre jours après le palmarès, le journal prévient qu’aucune médaille ne sera distribuée.</p>
  <div class="h-tools"><button class="btn" data-tour>Lire l’histoire ${ic('down')}</button><button data-heritage-copy>Partager</button><button data-act="print">Imprimer</button><span role="status" id="h-status"></span></div>
- <div role="navigation" class="h-picks h-digital" aria-label="Trente-quatre histoires à découvrir">
+ <div role="navigation" class="h-picks h-digital" aria-label="Trente-six histoires à découvrir">
+ <a href="#heritage-adele"><span>1876</span>La peintre et le neveu qui a enroulé les éléments · piste côté Willy ${ic('arrow')}</a>
+ <a href="#heritage-hector1918"><span>1918</span>Au n° 723, une Croix de guerre · piste côté Willy ${ic('arrow')}</a>
  <a href="#heritage-neumann"><span>1836</span>Un futur saint à côté de Martin&nbsp;? Une piste côté Liliane ${ic('arrow')}</a>
  <a href="#heritage-serafine"><span>1950</span>Les trois anniversaires, sur la piste de Rose ${ic('arrow')}</a>
  <a href="#heritage-beauraing"><span>1932</span>Était-ce notre Jules à la table des Degeimbre ? ${ic('arrow')}</a>
@@ -190,6 +225,23 @@ function heritagePage(){
  <p class="h-digital">Pour voir comment Hatice écrivait, regardez ${heritageLink('MZ49','le billet du jeudi')}. En haut, «&nbsp;Melling Calfa&nbsp;». Le texte est en turc, écrit en caractères latins. Tout en bas, le jour est en italien.</p>
  <p class="h-digital">Et le peintre de Saint-Avold&nbsp;? ${heritageLink('MZ46','Joseph Melling')} était l’oncle d’Antoine et lui avait enseigné la peinture à Strasbourg. C’est par la mère de Joseph, Agnès Metzinger, que ${heritagePassage('hatice','la piste remonte vers les Pieper')}. Le baptême de Marie Marguerite, qui serait la sœur d’Agnès, manque encore.</p>
  ${heritageProof('Les billets de Hatice et la famille des peintres','MZ47 MZ48 MZ49 MZ50 MZ10 MZ46 MZ34 MZ25 MZ1 MZ7 MZ2 MZ11')}
+ <h3 class="h-digital" id="heritage-adele" tabindex="-1">La peintre et le neveu qui a enroulé les éléments</h3>
+ <p class="h-digital">Sur cette piste encore incertaine du côté de Willy, ouvrez d’abord ${heritageLink('MEL8','l’acte de décès n° 923')}. Paris, 28 avril 1876. En haut de la page de droite, à la fin de l’acte, un nom court sous la dernière ligne. L’homme qui signe vient déclarer la mort de sa tante. Quatorze ans plus tôt, il présentait à l’Académie des sciences une invention qu’on retrouve aujourd’hui dans l’histoire du tableau périodique.</p>
+ <p class="h-digital">Sa tante, c’est Adèle. La fille du peintre à qui Hatice confiait ses diamants. Pour la retrouver dans les registres, il faut chercher <strong>Adélaïde Melling</strong>. Pour trouver ses tableaux, essayez <strong>Adèle Clerget</strong>.</p>
+ <figure class="h-landscape h-digital h-gaube">
+  <a href="${e(S.MEL20.url)}" target="_blank" rel="noopener noreferrer"><img src="${e(images.adeleGaube)}" width="1600" height="1390" alt="Deux hommes près de l’eau et des filets suspendus sur la rive, au pied de la montagne" loading="lazy"></a>
+  <figcaption><em>Vue prise dans les Pyrénées</em>. Isidore Laurent Deroy a lithographié ce paysage d’après Adèle. ${heritageLink('MEL20','Voir la feuille en grand')} · domaine public, Wikimedia Commons.</figcaption>
+ </figure>
+ <p class="h-digital">Son père lui donnait même des conseils pour choisir une chambre d’hôtel. À Pau, lui ${heritageLink('MEL19','écrit-il en 1821')}, demandez le deuxième étage de l’hôtel de France, côté midi. De là, elle reconnaîtra le pic à sa forme. On ignore si Adèle a suivi le conseil. Elle savait déjà composer un paysage. Quatre ans plus tôt, elle avait fait tenir ${heritageLink('MEL21','le Pont-Neuf')} sur une aquarelle de la taille d’une carte postale.</p>
+ <p class="h-digital">Le jour de ${heritagePassage('adelemelling','son mariage')}, Adèle doit lever un doute sur sa propre identité. Elle est née à Constantinople. Le papier qui en témoigne la dit fille «&nbsp;de Melling et de Louise&nbsp;». Il faut ${heritageLink('MEL3','son serment et celui des quatre témoins')} pour rétablir les noms complets de ses parents. Ils sont pourtant là, tous les deux.</p>
+ <figure class="h-landscape h-digital h-clerget"><div>
+  <a href="${e(S.MEL9.url)}" target="_blank" rel="noopener noreferrer"><img src="${e(images.clerget1813)}" width="748" height="989" alt="2 octobre 1813. Amélie Louise Clerget et Louis Aimé César Béguyer de Chancourtois" loading="lazy"></a>
+  <a href="${e(S.MEL10.url)}" target="_blank" rel="noopener noreferrer"><img src="${e(images.clerget1819)}" width="748" height="990" alt="29 décembre 1819. Olivier Clerget et Adélaïde Melling" loading="lazy"></a>
+ </div><figcaption>Deux fiches à la suite. À gauche, le mariage des parents du neveu en 1813. À droite, celui d’Adélaïde en 1819. Archives de Paris, V3E/M 212, ${heritageLink('MEL9','vue 46')} et ${heritageLink('MEL10','vue 47')}, consultées le 31 décembre 2026, Licence Ouverte.</figcaption></figure>
+ <p class="h-digital">Avez-vous repéré le nom commun aux deux fiches&nbsp;? Adèle épouse Olivier <strong>Clerget</strong>. La mère du neveu s’appelle Amélie Louise <strong>Clerget</strong>. Frère et sœur&nbsp;? Il manque encore ${heritagePassage('clerget','la preuve de leur filiation commune')}. Sur l’acte de 1876, en revanche, on peut lire en toutes lettres «&nbsp;neveu de la défunte&nbsp;».</p>
+ <p class="h-digital">Ce neveu, ${heritagePassage('chancourtois','Alexandre Émile Béguyer de Chancourtois')}, a eu une idée que vous pouvez essayer avec un rouleau de papier. En 1862, sept ans avant le tableau de Mendeleïev, il range les éléments par masse croissante sur une ligne qui s’enroule autour d’un cylindre. Un tour vaut seize unités de masse. Et voilà que des éléments aux propriétés voisines se retrouvent les uns sous les autres.</p>
+ ${visTellurique()}
+ ${heritageProof('Les Melling, les Clerget et la vis tellurique','MZ25 MZ46 MEL1 MEL2 MEL3 MEL4 MEL5 MEL6 MEL7 MEL8 MEL9 MEL10 MEL11 MEL12 MEL13 MEL14 MEL15 MEL16 MEL17 MEL18 MEL19 MEL20 MEL21 MEL22')}
  <h3 class="h-digital" id="heritage-bernard" tabindex="-1">Deux Marguerite, une signature</h3>
  <p class="h-digital">Une piste du côté de Willy nous mène à la mairie du 20ᵉ arrondissement de Paris. Deux femmes sont là, devant le même registre. Toutes deux s’appellent Marguerite. L’une vient de déclarer qu’elle ne sait pas signer. Juste sous ces mots, l’autre écrit son prénom en toutes lettres.</p>
  ${signatureMuller()}
@@ -205,6 +257,18 @@ function heritagePage(){
  <p class="h-digital">Il faut avancer de trente-huit ans et changer de département pour retrouver le prénom d’Émilie. Sur ${heritagePassage('hectorvoid','une seule double page du village de Void')}, deux foyers Hector se font face.</p>
  <p class="h-digital">À droite, chez le cultivateur Lucien Hector, on lit «&nbsp;sa sœur&nbsp;». C’est très probablement notre Émilie, née à Paris en 1888. Pour comprendre pourquoi ils ont deux mères différentes, il faut ouvrir ${heritagePassage('nocevacon','le seul mariage de Vacon en 1896')}.</p>
  <p class="h-digital">Du second mariage de Jean Baptiste sont nés ${heritagePassage('ruechambon','quatre enfants rue Chambon')}. L’aîné, ${heritageLink('PMT52','Jean André')}, a eu vingt et un ans vingt jours avant de mourir dans la Somme. Sa sœur Marie Amélie ${heritagePassage('anniversairehector','s’est mariée le jour de ses vingt-huit ans')}.</p>
+ <h3 class="h-digital" id="heritage-hector1918" tabindex="-1">La Croix de guerre du numéro 723</h3>
+ <p class="h-digital">Du côté de Willy, notre lien avec Marguerite Muller reste à vérifier. Après sa mort, son mari, Jean Baptiste Hector, a épousé Amélie Eugénie Garnier. Leur fils Jean André a laissé une trace inattendue dans les registres de la Meuse.</p>
+ <p class="h-digital">La fiche des morts pour la France nous envoie au numéro 728. C’est ${heritageLink('PMTJ7','Lucien André Lebrun')} qui nous attend. Cinq numéros plus tôt, au ${heritageLink('PMTJ6','numéro 723')}, le nom, les parents, le jour et le lieu de naissance concordent. Voilà Jean André Hector, cultivateur à Void.</p>
+ <p class="h-digital">Tout en bas à gauche, la plume le dit «&nbsp;mitrailleur d’élite aussi simple que courageux&nbsp;». Il pointait sa pièce pour riposter aux mitrailleuses ennemies. La dernière ligne lui attribue la <strong>Croix de guerre avec étoile de bronze</strong>. Un jour sépare les deux dates du feuillet. La citation le fait tomber le 30 mars. Plus haut, il est porté disparu le 29.</p>
+ <h3 class="h-digital">Les trois visages du journal de marche</h3>
+ <figure class="h-landscape h-digital">
+  <a href="${e(S.PMTJ5.url)}" target="_blank" rel="noopener noreferrer"><img src="${e(images.hector65)}" width="1949" height="1018" loading="lazy" alt="Quatorze militaires du 65ᵉ bataillon autour du drapeau en Alsace en 1917"></a>
+  <figcaption>Les officiers du bataillon de Jean André en Alsace, en 1917. En comptant depuis la gauche, repérez les numéros 10, 11 et 13 de la ${heritageLink('PMTJ5','légende')}. Jean André ne figure pas parmi les hommes nommés. Photo anonyme, BnF, Gallica, vue 135, via Wikimedia Commons. Domaine public.</figcaption>
+ </figure>
+ <p class="h-digital">Le 29 mars 1918, à six heures du soir, le onzième homme de la photo, le commandant de Frayssinet, avance au centre de la deuxième vague. Il est mortellement touché. Le dixième, le lieutenant Brazier, est blessé lui aussi. Il passe le commandement au treizième, le lieutenant Ménard. Le ${heritageLink('PMTJ1','journal du bataillon')} raconte comment, dans la nuit, on cherche les blessés. De Jean André, il ne dit rien.</p>
+ <p class="h-digital">Tournez la page. Tout en haut, à gauche, le rédacteur a fait ${heritageLink('PMTJ2','le compte')}. Sur 648 chasseurs engagés, 225 sont revenus. Ces chiffres ne permettent pas de compter les morts. Pour Jean André, c’est ${heritagePassage('jeanandrehector','sa fiche individuelle')} qui retient le 29 mars, au sud de Courtemanche.</p>
+ ${heritageProof('Le 65ᵉ bataillon dans la Somme','PMT52 PMTJ1 PMTJ2 PMTJ3 PMTJ4 PMTJ5 PMTJ6 PMTJ7')}
  ${heritageProof('Les mariages et les registres de Paris et de la Meuse','PMT8 PMT9 PMT16 PMT10 PMT11 PMT14 PMT15 PMT19 PMT20 PMT21 PMT12 PMT17 PMT13 PMT18 PMT4 PMT5 PMT6 PMT1 PMT2 PMT3 PMH17 PMH18 PMH19 PMH20 PMH64 M11 PMT22 PMT23 PMT24 PMT25 PMT26 PMT27 PMT28 PMT29 PMT30 PMT34 PMT35 PMT44 PMT47 PMT51 PMT52 PMT53')}
  </section>
 

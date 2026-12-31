@@ -89142,10 +89142,12 @@
 1 BIRT
 2 DATE 26 MAY 1864
 2 PLAC Vacon (Meuse)
+2 SOUR @SPMTV1@
 2 SOUR @SPMT34@
 1 FAMC @F974410@
 1 FAMS @F974409@
-1 NOTE Elle signe à Vacon trois jours avant ses 32 ans. Les deux publications à Void sont des dimanches. Son frère Louis est témoin, son père et sa mère sont présents.
+1 NOTE Elle signe à Vacon trois jours avant ses 32 ans. Les deux publications à Void sont des dimanches. Son frère Louis est témoin, son père et sa mère sont présents. Née à sept heures du soir, présentée le lendemain à sept heure
+2 CONC s du matin. En 1864 comme en 1896, l’écluse porte le numéro 11. Sa sœur Marie Eugénie est née en 1866.
 1 SOUR @SPMT34@
 1 SOUR @SPMT35@
 1 SOUR @SPMT36@
@@ -89153,6 +89155,10 @@
 1 SOUR @SPMT43@
 1 SOUR @SPMT29@
 1 SOUR @SPMT30@
+1 SOUR @SPMTV1@
+1 SOUR @SPMTV2@
+1 SOUR @SPMTV3@
+1 SOUR @SPMTV4@
 0 @I974598@ INDI
 1 NAME Victor Céleste /GARNIER/
 2 GIVN Victor Céleste
@@ -89164,15 +89170,26 @@
 2 SOUR @SPMT36@
 2 SOUR @SPMT34@
 1 OCCU Éclusier
+2 DATE 27 MAY 1864
+2 PLAC Vacon (Meuse)
+2 SOUR @SPMTV1@
+1 OCCU Éclusier
+2 DATE 21 NOV 1866
+2 PLAC Vacon (Meuse)
+2 SOUR @SPMTV3@
+1 OCCU Éclusier
 2 DATE MAY 1896
 2 PLAC Vacon (Meuse)
 2 SOUR @SPMT34@
 2 SOUR @SPMT36@
 1 FAMS @F974410@
-1 NOTE À l’écluse n° 11 de Vacon avec Victoire Marguerite en mai 1896. Le frère de la mariée, Louis Garnier, est éclusier à Mauvages.
+1 NOTE À l’écluse n° 11 de Vacon avec Victoire Marguerite en mai 1896. Le frère de la mariée, Louis Garnier, est éclusier à Mauvages. Les actes de naissance de ses filles le disent déjà éclusier en 1864 et en 1866. En 1864 le mair
+2 CONC e précise le n° 11 du canal de la Marne au Rhin.
 1 SOUR @SPMT34@
 1 SOUR @SPMT36@
 1 SOUR @SPMT35@
+1 SOUR @SPMTV1@
+1 SOUR @SPMTV3@
 0 @I974599@ INDI
 1 NAME Victoire Marguerite /SALME/
 2 GIVN Victoire Marguerite
@@ -89184,10 +89201,12 @@
 2 SOUR @SPMT36@
 2 SOUR @SPMT34@
 1 FAMS @F974410@
-1 NOTE Domiciliée à l’écluse n° 11. Présente et consentante à Vacon au mariage de sa fille Amélie Eugénie le 23 mai 1896.
+1 NOTE Domiciliée à l’écluse n° 11. Présente et consentante à Vacon au mariage de sa fille Amélie Eugénie le 23 mai 1896. Les deux naissances de Vacon la donnent âgée de 38 ans en mai 1864 et de 41 ans en novembre 1866.
 1 SOUR @SPMT34@
 1 SOUR @SPMT35@
 1 SOUR @SPMT36@
+1 SOUR @SPMTV1@
+1 SOUR @SPMTV3@
 0 @I974600@ INDI
 1 NAME Antoine /WERNET/
 2 GIVN Antoine
@@ -89211,6 +89230,11 @@
 2 GIVN Lucien Marcel
 2 SURN HECTOR
 1 SEX M
+1 RESI
+2 DATE 1936
+2 PLAC 15 rue Notre-Dame, Void (Meuse)
+2 SOUR @SPMTV6@
+2 SOUR @SPMTV7@
 1 BIRT
 2 DATE 14 MAR 1901
 2 PLAC Void (Meuse)
@@ -89225,15 +89249,22 @@
 2 DATE 1931
 2 PLAC Void (Meuse)
 2 SOUR @SPMT28@
+1 OCCU Propriétaire cultivateur
+2 DATE 1936
+2 PLAC Void (Meuse)
+2 SOUR @SPMTV6@
 1 FAMC @F974409@
+1 FAMS @F974460@
 1 NOTE Né à huit heures du matin, déclaré à quatre heures de l’après-midi. En 1931, au 15 rue Notre-Dame à Void, il vit avec Émilie, donnée pour sa sœur. Ils ont très probablement le même père. Mention de décès en marge, confir
-2 CONC mée par le fichier Insee.
+2 CONC mée par le fichier Insee. En 1936 au même numéro, le ménage continue sur la page suivante. Le recenseur inscrit son épouse Andrée Dérobe, puis leur fille. La date de mariage reste à chercher.
 1 SOUR @SPMT29@
 1 SOUR @SPMT30@
 1 SOUR @SPMT31@
 1 SOUR @SPMT28@
 1 SOUR @SPMT34@
 1 SOUR @SPMT44@
+1 SOUR @SPMTV6@
+1 SOUR @SPMTV7@
 0 @I974603@ INDI
 1 NAME Louis /GARNIER/
 2 GIVN Louis
@@ -89245,9 +89276,11 @@
 2 SOUR @SPMT35@
 1 FAMC @F974410@
 2 STAT challenged
-1 NOTE Frère d’Amélie Eugénie et témoin à son mariage à Vacon. Il a 34 ans et habite Mauvages. Sa naissance doit encore confirmer qu’il a les deux mêmes parents.
+1 NOTE Frère d’Amélie Eugénie et témoin à son mariage à Vacon. Il a 34 ans et habite Mauvages. Sa naissance doit encore confirmer qu’il a les deux mêmes parents. La table donne le mariage de Louis Isidore Garnier le 23 janvier 189
+2 CONC 2 à Vacon. Lire l’acte avant de lui attribuer ce second prénom.
 1 SOUR @SPMT35@
 1 SOUR @SPMT34@
+1 SOUR @SPMTV5@
 0 @I974604@ INDI
 1 NAME Jean André /HECTOR/
 2 GIVN Jean André
@@ -89263,18 +89296,45 @@
 2 PLAC Courtemanche (Somme)
 2 SOUR @SPMT51@
 2 SOUR @SPMT52@
+2 SOUR @SPMTJ6@
+1 OCCU Cultivateur
+2 PLAC Void (Meuse)
+2 SOUR @SPMTJ6@
 1 OCCU Soldat au 65ᵉ bataillon de chasseurs à pied
 2 DATE 29 MAR 1918
 2 PLAC Courtemanche (Somme)
 2 SOUR @SPMT51@
 2 SOUR @SPMT52@
+2 SOUR @SPMTJ6@
+1 EVEN
+2 DATE 8 MAY 1920
+2 PLAC Montdidier (Somme)
+2 SOUR @SPMTJ6@
+2 TYPE Transfert au cimetière militaire français
+2 NOTE Tombe n° 874 en 1920. Emplacement actuel à vérifier.
+1 EVEN
+2 DATE 14 APR 1918
+2 SOUR @SPMTJ6@
+2 TYPE Citation à l’ordre de la brigade n° 33
+2 NOTE Croix de guerre avec étoile de bronze selon le registre. La citation donne le 30 mars, la disparition le 29.
 1 FAMC @F974409@
-1 NOTE Né au 33 rue Chambon. Mort pour la France au sud de Courtemanche, vingt jours après son 21ᵉ anniversaire. Classe 1917, matricule 728 au recrutement de Verdun. Jugement à Saint-Mihiel le 14 décembre 1921, transcrit à Void le 19.
+1 NOTE Né au 33 rue Chambon. Mort pour la France au sud de Courtemanche, vingt jours après son 21ᵉ anniversaire. Classe 1917, matricule 723 dans le registre de la Meuse. Jugement à Saint-Mihiel le 14 décembre 1921, transcrit à Void le 19
+2 CONC . Le 29 mars 1918, son bataillon reçoit l’ordre de prendre la voie ferrée entre le point 65 et le moulin. Le journal rapporte que 225 des 648 chasseurs engagés sont revenus. Il ne précise pas les circonstances individuelles de sa m
+2 CONC ort. La citation à l’ordre de l’armée concerne le bataillon. Cultivateur à Void, fils de Jean Baptiste Hector et d’Amélie Eugénie Garnier. Le numéro 728 lu sur la fiche des morts pour la France correspond à Lucien André Leb
+2 CONC run au registre. La fiche 723 porte le 29 mars pour la disparition. La citation à l’ordre de la brigade n° 33 du 14 avril 1918 indique le 30 mars. Elle le présente comme mitrailleur d’élite. Croix de guerre avec étoile de bronz
+2 CONC e selon la fiche. Elle signale un transfert le 8 mai 1920 au cimetière militaire français de Montdidier, tombe n° 874 à cette date.
 1 SOUR @SPMT45@
 1 SOUR @SPMT46@
 1 SOUR @SPMT51@
 1 SOUR @SPMT52@
 1 SOUR @SPMT44@
+1 SOUR @SPMTJ1@
+1 SOUR @SPMTJ2@
+1 SOUR @SPMTJ3@
+1 SOUR @SPMTJ4@
+1 SOUR @SPMTJ5@
+1 SOUR @SPMTJ6@
+1 SOUR @SPMTJ7@
 0 @I974605@ INDI
 1 NAME Marie Amélie /HECTOR/
 2 GIVN Marie Amélie
@@ -89287,11 +89347,14 @@
 2 SOUR @SPMT48@
 1 FAMC @F974409@
 1 FAMS @F974412@
-1 NOTE Née au 11 rue Chambon. Les deux actes de naissance donnent son mariage à Laneuville-au-Rupt le jour de ses 28 ans. Les prénoms de son mari sont inversés en marge du sien.
+1 NOTE Née au 11 rue Chambon. Les deux actes de naissance donnent son mariage à Laneuville-au-Rupt le jour de ses 28 ans. Les prénoms de son mari sont inversés en marge du sien. À Laneuville, les deux recensements de l’enfance de son mar
+2 CONC i le nomment Charles.
 1 SOUR @SPMT47@
 1 SOUR @SPMT48@
 1 SOUR @SPMT53@
 1 SOUR @SPMT44@
+1 SOUR @SPMTV9@
+1 SOUR @SPMTV10@
 0 @I974606@ INDI
 1 NAME Lucie Marie /HECTOR/
 2 GIVN Lucie Marie
@@ -89310,6 +89373,45 @@
 1 SOUR @SPMT49@
 1 SOUR @SPMT50@
 1 SOUR @SPMT44@
+0 @I974690@ INDI
+1 NAME Andrée /DÉROBE/
+2 GIVN Andrée
+2 SURN DÉROBE
+1 SEX F
+1 RESI
+2 DATE 1936
+2 PLAC 15 rue Notre-Dame, Void (Meuse)
+2 SOUR @SPMTV6@
+2 SOUR @SPMTV7@
+1 BIRT
+2 DATE 18 SEP 1912
+2 PLAC Villeroy-sur-Méholle (Meuse)
+2 SOUR @SPMTV8@
+1 DEAT
+2 DATE 14 SEP 1990
+2 PLAC Void-Vacon (Meuse)
+2 SOUR @SPMTV8@
+1 FAMS @F974460@
+1 NOTE En 1936, Andrée Dérobe est l’épouse de Lucien Hector au 15 rue Notre-Dame. Le prénom, le nom, l’année de naissance et Villeroy concordent avec la défunte de Void-Vacon, acte n° 28 de 1990. Le mariage reste à retrouver.
+1 SOUR @SPMTV6@
+1 SOUR @SPMTV7@
+1 SOUR @SPMTV8@
+0 @I974691@ INDI
+1 NAME Marie Eugénie /GARNIER/
+2 GIVN Marie Eugénie
+2 SURN GARNIER
+1 SEX F
+1 BIRT
+2 DATE 21 NOV 1866
+2 PLAC Vacon (Meuse)
+2 SOUR @SPMTV3@
+1 FAMC @F974410@
+1 NOTE Née à deux heures du matin et présentée à midi. À distinguer de sa sœur Amélie Eugénie. Un mariage avec Joseph Nicolas Joly figure à la table de Vacon le 28 mai 1892. Le beau-frère cité en 1896 renforce cette piste. Vérifie
+2 CONC r la filiation de la mariée.
+1 SOUR @SPMTV3@
+1 SOUR @SPMTV4@
+1 SOUR @SPMTV5@
+1 SOUR @SPMT35@
 0 @I974607@ INDI
 1 NAME Joseph Charles /MOUROT/
 2 GIVN Joseph Charles
@@ -89327,11 +89429,14 @@
 2 SOUR @SPMT55@
 1 FAMS @F974412@
 1 NOTE Fils de Félix Onésime Mourot et Marie Blandine Martin. Charles Joseph sur la mention de mariage à Void, Joseph Charles dans son acte de naissance. Même épouse, date et commune. Les deux mentions de mariage peuvent provenir du mêm
-2 CONC e avis.
+2 CONC e avis. Les recensements de Laneuville-au-Rupt donnent Charles, trois ans en 1901, puis Charles, né en 1898 à Laneuville, en 1911. Chez Onésime Mourot et Blandine Martin, les trois prénoms usuels correspondent aux deuxièmes prénom
+2 CONC s de l’acte de naissance.
 1 SOUR @SPMT53@
 1 SOUR @SPMT54@
 1 SOUR @SPMT47@
 1 SOUR @SPMT55@
+1 SOUR @SPMTV9@
+1 SOUR @SPMTV10@
 0 @I974608@ INDI
 1 NAME Maurice René /HERVÉ/
 2 GIVN Maurice René
@@ -89375,6 +89480,198 @@
 1 SOUR @SAVP2@
 1 SOUR @SAVP3@
 1 SOUR @SAVE8@
+0 @I974701@ INDI
+1 NAME Christophe /MELLING/
+2 GIVN Christophe
+2 SURN MELLING
+1 SEX M
+1 BIRT
+2 DATE 8 SEP 1716
+2 PLAC Saint-Avold
+2 SOUR @SMEL1@
+2 SOUR @SMZ25@
+1 DEAT
+2 DATE 18 MAY 1778
+2 PLAC Karlsruhe, Allemagne
+2 SOUR @SMEL1@
+1 OCCU Sculpteur de cour
+2 SOUR @SMZ25@
+2 SOUR @SMZ34@
+2 SOUR @SMZ46@
+2 SOUR @SMEL1@
+1 FAMC @F960460@
+2 STAT challenged
+1 FAMS @F974471@
+1 NOTE Christoph en allemand. Fils de Nicolas Melling et d’Agnès Metzinger, frère de Joseph. Sculpteur à la cour de Bade en 1749.
+1 SOUR @SMZ25@
+1 SOUR @SMZ34@
+1 SOUR @SMZ46@
+1 SOUR @SMEL1@
+0 @I974702@ INDI
+1 NAME Antoine Ignace /MELLING/
+2 GIVN Antoine Ignace
+2 SURN MELLING
+1 SEX M
+1 BIRT
+2 DATE 1763
+2 PLAC Karlsruhe, Allemagne
+2 SOUR @SMZ46@
+2 SOUR @SMEL5@
+1 DEAT
+2 DATE 21 JUN 1831
+2 PLAC Paris, ancien 11ᵉ
+2 SOUR @SMEL5@
+2 SOUR @SMEL6@
+1 OCCU Peintre paysagiste
+2 SOUR @SMZ46@
+2 SOUR @SMZ34@
+2 SOUR @SMZ47@
+2 SOUR @SMEL2@
+2 SOUR @SMEL3@
+2 SOUR @SMEL5@
+2 SOUR @SMEL6@
+2 SOUR @SMEL7@
+2 SOUR @SMEL19@
+1 FAMC @F974471@
+1 FAMS @F974472@
+1 NOTE Fils de Christophe et neveu de Joseph. Le jour de sa naissance varie selon les notices. Le 22 juin 1831, son cousin Joseph Antoine Cervini déclare le décès survenu la veille à neuf heures du soir au 5 rue de Condé. Ce témoignage pr
+2 CONC ime sur les dates du 25 août et du 15 septembre publiées ailleurs.
+1 SOUR @SMZ46@
+1 SOUR @SMZ34@
+1 SOUR @SMZ47@
+1 SOUR @SMEL2@
+1 SOUR @SMEL3@
+1 SOUR @SMEL5@
+1 SOUR @SMEL6@
+1 SOUR @SMEL7@
+1 SOUR @SMEL19@
+0 @I974703@ INDI
+1 NAME Françoise Louise /COLOMBO/
+2 GIVN Françoise Louise
+2 SURN COLOMBO
+1 SEX F
+1 DEAT
+2 DATE BEF 27 APR 1876
+2 SOUR @SMEL8@
+1 FAMS @F974472@
+1 NOTE Mère d’Adélaïde Melling. Elle assiste au mariage de sa fille en 1819. Le décès de celle-ci inverse ses prénoms.
+1 SOUR @SMEL2@
+1 SOUR @SMEL3@
+1 SOUR @SMEL5@
+1 SOUR @SMEL8@
+0 @I974704@ INDI
+1 NAME Adélaïde /MELLING/
+2 GIVN Adélaïde
+2 SURN MELLING
+1 SEX F
+1 BIRT
+2 DATE 8 DEC 1799
+2 PLAC Constantinople (Empire ottoman)
+2 SOUR @SMEL2@
+1 DEAT
+2 DATE 27 APR 1876
+2 PLAC Paris 7ᵉ
+2 SOUR @SMEL8@
+1 OCCU Aquarelliste
+2 SOUR @SMEL2@
+2 SOUR @SMEL3@
+2 SOUR @SMEL4@
+2 SOUR @SMEL8@
+2 SOUR @SMEL10@
+2 SOUR @SMEL19@
+2 SOUR @SMEL20@
+2 SOUR @SMEL21@
+2 SOUR @SMZ46@
+1 BAPM
+2 DATE 22 DEC 1799
+2 PLAC Sainte-Marie, Constantinople
+2 SOUR @SMEL2@
+1 FAMC @F974472@
+1 ASSO @I974706@
+2 RELA Neveu
+2 SOUR @SMEL8@
+1 FAMS @F974473@
+1 NOTE Adèle Clerget dans les catalogues. Son mariage indique le baptême du 22 décembre 1799. Elle prête serment avec les témoins pour préciser les noms de ses parents. En 1876, elle est rentière, veuve d’Olivier Clerget, au 5 rue du P
+2 CONC ré-aux-Clercs. Son neveu est l’un des déclarants.
+1 SOUR @SMEL2@
+1 SOUR @SMEL3@
+1 SOUR @SMEL4@
+1 SOUR @SMEL8@
+1 SOUR @SMEL10@
+1 SOUR @SMEL19@
+1 SOUR @SMEL20@
+1 SOUR @SMEL21@
+1 SOUR @SMZ46@
+0 @I974705@ INDI
+1 NAME Olivier Thrasibule /CLERGET/
+2 GIVN Olivier Thrasibule
+2 SURN CLERGET
+1 SEX M
+1 BIRT
+2 DATE 4 SEP 1794
+2 PLAC Paris
+2 SOUR @SMEL2@
+1 DEAT
+2 DATE BEF 27 APR 1876
+2 SOUR @SMEL8@
+1 OCCU Employé
+2 SOUR @SMEL2@
+2 SOUR @SMEL4@
+2 SOUR @SMEL8@
+2 SOUR @SMEL10@
+1 FAMS @F974473@
+1 NOTE Le mariage donne le 18 fructidor an II. Fils de Louis Alexandre Claude Clerget, directeur des douanes, et de Marie Louise Delondre. Le second prénom se lit aussi Thrasybule.
+1 SOUR @SMEL2@
+1 SOUR @SMEL4@
+1 SOUR @SMEL8@
+1 SOUR @SMEL10@
+0 @I974706@ INDI
+1 NAME Alexandre Émile /BÉGUYER DE CHANCOURTOIS/
+2 GIVN Alexandre Émile
+2 SURN BÉGUYER DE CHANCOURTOIS
+1 SEX M
+1 BIRT
+2 DATE 2 JAN 1820
+2 PLAC Paris, ancien 11ᵉ
+2 SOUR @SMEL11@
+2 SOUR @SMEL14@
+1 DEAT
+2 DATE 14 NOV 1886
+2 PLAC Paris 7ᵉ
+2 SOUR @SMEL12@
+1 OCCU Ingénieur des mines
+2 SOUR @SMEL8@
+2 SOUR @SMEL9@
+2 SOUR @SMEL11@
+2 SOUR @SMEL12@
+2 SOUR @SMEL13@
+2 SOUR @SMEL14@
+2 SOUR @SMEL15@
+2 SOUR @SMEL16@
+2 SOUR @SMEL17@
+2 SOUR @SMEL18@
+2 SOUR @SMEL22@
+1 EVEN
+2 DATE 30 JUN 1867
+2 SOUR @SMEL13@
+2 SOUR @SMEL14@
+2 TYPE Commandeur de la Légion d’honneur
+1 ASSO @I974704@
+2 RELA Tante
+2 SOUR @SMEL8@
+1 NOTE Fils de Louis Aimé César et d’Amélie Louise Clerget. Le fichier parisien et le dossier de la Légion d’honneur donnent le 2 janvier, les Annales des Mines le 20. Neveu déclaré d’Adélaïde Melling en 1876. La fraternité proba
+2 CONC ble entre sa mère et Olivier Clerget reste à établir par les parents du mariage de 1813.
+1 SOUR @SMEL8@
+1 SOUR @SMEL9@
+1 SOUR @SMEL11@
+1 SOUR @SMEL12@
+1 SOUR @SMEL13@
+1 SOUR @SMEL14@
+1 SOUR @SMEL15@
+1 SOUR @SMEL16@
+1 SOUR @SMEL17@
+1 SOUR @SMEL18@
+1 SOUR @SMEL22@
 0 @I940026@ INDI
 1 NAME Thomas /ANDRES/
 2 GIVN Thomas
@@ -90533,6 +90830,7 @@
 2 PLAC Merlebach
 2 SOUR @SC@
 2 SOUR @SD@
+2 SOUR @SPJE20@
 1 DEAT
 2 DATE 1954
 2 SOUR @SPPM17@
@@ -90540,10 +90838,13 @@
 2 NOTE Identification probable d’après le faire-part et le relevé de décès.
 1 SOUR @SPJE10@
 1 FAMC @F4@
-1 NOTE Dite Élise. Un relevé de décès en 1954 sous les critères Auguste et Muller renvoie à Joséphine Elisabeth née vers 1907. L’avis du 28 janvier donne 46 ans. Le jour reste à vérifier.
+1 NOTE Dite Élise. Le relevé de naissance de 1907 et celui du décès en 1954 donnent Joséphine Elisabeth avec les mêmes filtres sur les parents. Le jour de naissance vient de la famille. Au 26 janvier annoncé dans le journal du 28, elle a
+2 CONC urait 46 ans révolus, dans sa 47ᵉ année. Jour du décès à vérifier.
 1 SOUR @SC@
 1 SOUR @SD@
 1 SOUR @SPPM17@
+1 SOUR @SPJE20@
+1 SOUR @SPJE21@
 0 @I901006@ INDI
 1 NAME Paula Jeanne /PIEPER/
 2 GIVN Paula Jeanne
@@ -90593,9 +90894,9 @@
 2 SOUR @SBR9@
 2 SOUR @SPPI83@
 1 FAMS @F901020@
-1 NOTE En 1933, Auguste est dit gendre d’un cheminot Babilon. Michel Babilon, facteur enregistrant à Merlebach, figure au palmarès de 1932. Le père de Madeleine reste à identifier par sa naissance ou son mariage, n° 19 en 1927. Le décè
-2 CONC s du mari de Marie Catherine Bernecker en 1937 ne suffit pas à établir la filiation. Le 11 août 1937, la nécrologie donne 58 ans au cheminot retraité, un an de moins que le relevé. Elle mentionne trois enfants adultes sans les nomm
-2 CONC er.
+1 NOTE En 1933, Auguste est dit gendre d’un cheminot Babilon. Michel Babilon, facteur enregistrant à Merlebach, figure au palmarès de 1932. Dans le relevé du mariage de 1927, on trouve Madeleine Catherine Babillon avec deux l. Les entrée
+2 CONC s du père et de la mère donnent Michel Babillon et Marie Catherine Bernecker. La presse cite le même couple en 1937. Filiation très probable à vérifier sur l’acte n° 19 ou la naissance de 1904. Le 11 août 1937, la nécrologie d
+2 CONC onne 58 ans au cheminot retraité, un an de moins que le relevé. Elle mentionne trois enfants adultes sans les nommer.
 1 SOUR @SBR9@
 1 SOUR @SPP2@
 1 SOUR @SPP3@
@@ -90606,6 +90907,9 @@
 1 SOUR @SPPM38@
 1 SOUR @SYKM7@
 1 SOUR @SPPM39@
+1 SOUR @SPJB1@
+1 SOUR @SPJB2@
+1 SOUR @SPJB3@
 0 @I901008@ INDI
 1 NAME Micheline Catherine Madeleine Augustine /PIEPER/
 2 GIVN Micheline Catherine Madeleine Augustine
@@ -96036,6 +96340,7 @@
 1 CHIL @I960461@
 1 CHIL @I960462@
 1 CHIL @I960474@
+1 CHIL @I974701@
 1 MARR
 2 DATE 1707
 2 PLAC Saint-Avold
@@ -101482,6 +101787,7 @@
 1 WIFE @I974599@
 1 CHIL @I974597@
 1 CHIL @I974603@
+1 CHIL @I974691@
 1 SOUR @SPMT34@
 1 SOUR @SPMT36@
 0 @F974411@ FAM
@@ -101490,6 +101796,15 @@
 1 CHIL @I974596@
 1 SOUR @SPMT39@
 1 SOUR @SPMT40@
+0 @F974460@ FAM
+1 HUSB @I974602@
+1 WIFE @I974690@
+1 MARR Y
+2 SOUR @SPMTV6@
+2 SOUR @SPMTV7@
+2 NOTE Épouse dans le recensement de 1936. Date et lieu du mariage à retrouver.
+1 SOUR @SPMTV6@
+1 SOUR @SPMTV7@
 0 @F974412@ FAM
 1 HUSB @I974607@
 1 WIFE @I974605@
@@ -101500,6 +101815,37 @@
 2 SOUR @SPMT53@
 1 SOUR @SPMT47@
 1 SOUR @SPMT53@
+0 @F974471@ FAM
+1 HUSB @I974701@
+1 CHIL @I974702@
+1 SOUR @SMZ46@
+1 SOUR @SMZ34@
+0 @F974472@ FAM
+1 HUSB @I974702@
+1 WIFE @I974703@
+1 MARR Y
+2 SOUR @SMEL2@
+2 SOUR @SMEL3@
+2 SOUR @SMEL8@
+2 NOTE Époux dans l’acte de mariage de leur fille en 1819. Date et lieu de leur mariage à retrouver.
+1 CHIL @I974704@
+1 SOUR @SMEL2@
+1 SOUR @SMEL3@
+1 SOUR @SMEL8@
+0 @F974473@ FAM
+1 HUSB @I974705@
+1 WIFE @I974704@
+1 MARR
+2 DATE 29 DEC 1819
+2 PLAC Paris, ancien 11ᵉ
+2 SOUR @SMEL2@
+2 SOUR @SMEL3@
+2 SOUR @SMEL4@
+2 SOUR @SMEL10@
+1 SOUR @SMEL2@
+1 SOUR @SMEL3@
+1 SOUR @SMEL4@
+1 SOUR @SMEL10@
 0 @F940036@ FAM
 1 HUSB @I940036@
 1 WIFE @I197@
@@ -112075,10 +112421,16 @@
 2 SOUR @SPP3@
 2 SOUR @SBR9@
 2 SOUR @SPP9@
+2 SOUR @SPJB1@
+2 SOUR @SPJB2@
+2 SOUR @SPJB3@
 1 SOUR @SPP2@
 1 SOUR @SPP3@
 1 SOUR @SBR9@
 1 SOUR @SPP9@
+1 SOUR @SPJB1@
+1 SOUR @SPJB2@
+1 SOUR @SPJB3@
 0 @F901021@ FAM
 1 RESN privacy
 1 HUSB @I901010@
@@ -136338,7 +136690,7 @@
 1 TITL Archives départementales de la Meuse • Void, 2 E 587 (33), décès n° 11 de Lucie Marie Hector, 16 juin 1900, vue 141
 1 NOTE https://archives.meuse.fr/ark:/52669/r76l43wfmz8x/e57fb2b6-520b-4c12-82c6-736af1d3361e
 0 @SPMT51@ SOUR
-1 TITL Mémoire des hommes • Jean André Hector, 65ᵉ bataillon de chasseurs à pied, fiche des morts pour la France, Verdun, classe 1917, matricule 728
+1 TITL Mémoire des hommes • Jean André Hector, 65ᵉ bataillon de chasseurs à pied, fiche des morts pour la France, Verdun, classe 1917, matricule indiqué 728, à comparer au 723 de la fiche matricule
 1 NOTE https://www.memoiredeshommes.defense.gouv.fr/conflits-et-operations-2/premiere-guerre-mondiale/morts-pour-la-france-de-la-premiere-guerre-mondiale/faire-une-recherche?detail=4586077
 0 @SPMT52@ SOUR
 1 TITL Ministère des Armées • Fiche manuscrite de Jean André Hector, mort au sud de Courtemanche, jugement du 14 décembre 1921 et transcription à Void le 19
@@ -136644,4 +136996,141 @@
 0 @SSHB14@ SOUR
 1 TITL National Archives, États-Unis • Sheldon le 24 juillet 1850, photographie du feuillet entier, voir les trois traits de la colonne 11, lignes 15 à 17
 1 NOTE https://archive.org/download/populationschedu0616unix/page/n64.jpg
+0 @SPJB1@ SOUR
+1 TITL Filae • Freyming-Merlebach, relevés associatifs, mariage de 1927, Madeleine Catherine Babillon née en 1904, filtres sur Pierre Auguste Pieper et les deux parents de la mariée
+1 NOTE https://www.filae.com/search?ln=Babillon&fn=Madeleine&ffn=Michel&mln=Bernecker&mfn=Marie+Catherine&pln=Pieper&pfn=Pierre+Auguste&sy=1927&ey=1927&yf=0&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%
+2 CONC 2C+Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SPJB2@ SOUR
+1 TITL Filae • Freyming-Merlebach, relevés associatifs, même mariage de 1927, entrée de Marie Catherine Bernecker en qualité de mère, filtre sur Michel Babillon
+1 NOTE https://www.filae.com/search?ln=Bernecker&fn=Marie+Catherine&pln=Babillon&pfn=Michel&sy=1927&ey=1927&yf=0&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SPJB3@ SOUR
+1 TITL Filae • Freyming-Merlebach, relevés associatifs, même mariage de 1927, entrée de Michel Babillon en qualité de père, filtre sur Marie Catherine Bernecker
+1 NOTE https://www.filae.com/search?ln=Babillon&fn=Michel&pln=Bernecker&pfn=Marie+Catherine&sy=1927&ey=1927&yf=0&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SPJE20@ SOUR
+1 TITL Filae • Freyming-Merlebach, relevés associatifs, naissance de Joséphine Elisabeth Pieper, 1907, filtres Auguste et Marguerite Muller
+1 NOTE https://www.filae.com/search?ln=Pieper&fn=Josephine&ffn=Auguste&mln=Muller&mfn=Marguerite&sy=1907&ey=1907&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SPJE21@ SOUR
+1 TITL Filae • Freyming-Merlebach, relevés associatifs, Joséphine Elisabeth Pieper, naissance de 1907 et décès associé à une naissance vers 1907, mêmes relevés que PJE20 et PJE10
+1 NOTE https://www.filae.com/search?ln=Pieper&fn=Josephine&ffn=Auguste&mln=Muller&mfn=Marguerite&sy=1901&ey=1954&yf=0&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SPJE22@ SOUR
+1 TITL Filae • Freyming-Merlebach, relevés associatifs, enfants Pieper, 1901–1919, filtres Auguste et Marguerite Muller, distinguer les cinq entrées de naissance des mentions dans les autres actes
+1 NOTE https://www.filae.com/search?ln=Pieper&ffn=Auguste&mln=Muller&mfn=Marguerite&sy=1901&ey=1919&lon=6.78333&lat=49.15&gid=3017059&fc=PPL&di=2991627&ri=11071622&pn=Freyming-Merlebach%2C+Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SPMTV1@ SOUR
+1 TITL Archives départementales de la Meuse • Vacon, 2 E 537 (6), naissance n° 4, présentation d’Amélie Eugénie Garnier le 27 mai 1864, en bas à gauche puis en haut à droite, vue 15
+1 NOTE https://archives.meuse.fr/ark:/52669/sr6djxlnv4wm/f488fddd-5ff8-4119-86ed-c0691e3e1658
+0 @SPMTV2@ SOUR
+1 TITL Archives départementales de la Meuse • Vacon, 2 E 537 (6), table des six naissances de 1864, 26 mai pour Amélie Eugénie Garnier, vue 16
+1 NOTE https://archives.meuse.fr/ark:/52669/sr6djxlnv4wm/31908765-01b6-4752-9092-6bf8e48a58ac
+0 @SPMTV3@ SOUR
+1 TITL Archives départementales de la Meuse • Vacon, 2 E 537 (6), naissance n° 5 de Marie Eugénie Garnier, le 21 novembre 1866, et table annuelle, vue 45
+1 NOTE https://archives.meuse.fr/ark:/52669/sr6djxlnv4wm/2d6e7f4a-b5d3-4a74-b1c6-1dc009dd00b9
+0 @SPMTV4@ SOUR
+1 TITL Archives départementales de la Meuse • Vacon, 1 E 529, table décennale 1863–1872, les deux filles Garnier, vue 28, à droite
+1 NOTE https://archives.meuse.fr/ark:/52669/zb0nqpr76v3h/328b0979-b4da-42dc-bf01-dcab4ff1765b
+0 @SPMTV5@ SOUR
+1 TITL Archives départementales de la Meuse • Vacon, 1 E 529, table décennale 1883–1892, mariages Garnier et Thiébaut puis Joly et Garnier, vue 37, à gauche
+1 NOTE https://archives.meuse.fr/ark:/52669/zb0nqpr76v3h/086ebed7-46c7-4f9c-917b-e14450a2b983
+0 @SPMTV6@ SOUR
+1 TITL Archives départementales de la Meuse • Void, 6 M 64, recensement de 1936, 15 rue Notre-Dame, Lucien Hector et Andrée Dérobe, personnes 123 et 124, vue 3 en bas à droite
+1 NOTE https://archives.meuse.fr/ark:/52669/mh47wf8t3scl/465c546a-275a-4fe3-b0d5-817d7449573c
+0 @SPMTV7@ SOUR
+1 TITL Archives départementales de la Meuse • Void, 6 M 64, recensement de 1936, suite du ménage Hector, personne 125, vue 4 en haut à gauche
+1 NOTE https://archives.meuse.fr/ark:/52669/mh47wf8t3scl/421efe66-146c-417d-a986-e5a48b930624
+0 @SPMTV8@ SOUR
+1 TITL Fichier des décès • Andrée Derobe, naissance à Villeroy-sur-Méholle, décès à Void-Vacon le 14 septembre 1990, n° 28
+1 NOTE https://www.acte-deces.fr/recherche-deces-famille-derobe
+0 @SPMTV9@ SOUR
+1 TITL Archives départementales de la Meuse • Laneuville-au-Rupt, E dépôt 208 / 1 F 2, recensement de 1901, ménage 19, Mourot et Martin, personnes 46 à 50, vue 2, page de droite
+1 NOTE https://archives.meuse.fr/ark:/52669/69mf0ktdnhlw/41f10afe-a14e-4d50-813c-3021d5958690
+0 @SPMTV10@ SOUR
+1 TITL Archives départementales de la Meuse • Laneuville-au-Rupt, E dépôt 208 / 1 F 2, recensement de 1911, ménage 17, Mourot et Martin, personnes 37 à 42, vue 2, page de droite
+1 NOTE https://archives.meuse.fr/ark:/52669/jxvwfgk093zp/4a001e75-74d5-4a9f-aa68-9f033b9e394e
+0 @SPMTJ1@ SOUR
+1 TITL Service historique de la Défense • GR 26 N 833/6, 65ᵉ bataillon de chasseurs à pied, journal des marches et opérations, 28–30 mars 1918, vue 37/52, double page portant le n° 34
+1 NOTE https://www.memoiredeshommes.defense.gouv.fr/ark:40699/e0052841621465a5/52841621ebc3d.fiche=arko_fiche_669e82c7b4aeb.moteur=arko_default_66b362718e88e
+0 @SPMTJ2@ SOUR
+1 TITL Service historique de la Défense • GR 26 N 833/6, 65ᵉ BCP, bilan au 30 mars 1918 au sommet de la page gauche, vue 38/52, double page portant le n° 35
+1 NOTE https://www.memoiredeshommes.defense.gouv.fr/ark:40699/e0052841621465a5/52841621f1e27.fiche=arko_fiche_669e82c7b4aeb.moteur=arko_default_66b362718e88e
+0 @SPMTJ3@ SOUR
+1 TITL Historique du 65ᵉ bataillon de chasseurs à pied • Transcription de Jean-Luc Arnould, chapitre 1918, attaque et citation collective, à confronter au journal de marche
+1 NOTE https://fr.doczz.net/doc/4188477/historique-du-65-bataillon-de-chasseurs-%C3%A0-pied---pages-14-18
+0 @SPMTJ4@ SOUR
+1 TITL Service historique de la Défense • Répertoire de la sous-série 26 N, p. 194, vue 200, historique A2g3707 et journal du 65ᵉ BCP, du 1ᵉʳ juin 1917 au 18 juillet 1918
+1 NOTE https://www.servicehistorique.sga.defense.gouv.fr/sites/default/files/2019-10/SHDGR_REP_26N_1872_1919_2.pdf#page=200
+0 @SPMTJ5@ SOUR
+1 TITL Amicale des 25ᵉ, 65ᵉ et 106ᵉ bataillons de chasseurs à pied • Le drapeau des chasseurs et le corps des officiers du 65ᵉ en Alsace, 1917. BnF, Gallica, bpt6k62257911, vue 135, photographie anonyme, légende et reproduction su
+2 CONC r Wikimedia Commons, domaine public
+1 NOTE https://commons.wikimedia.org/wiki/File:Le_Drapeau_des_Chasseurs_et_le_Corps_des_Officiers_du_65e_BCP_en_Alsace_-_1917_bpt6k62257911.jpg
+0 @SPMTJ6@ SOUR
+1 TITL Archives de la Meuse • 1 R 663, classe 1917, matricule 723, Jean André Hector, vue 432 sur 953, en bas à gauche la citation et la Croix de guerre
+1 NOTE https://archives.meuse.fr/ark:/52669/1cg6n3f82jtl/750aea21-834b-47c0-aeb9-f778496d0d76
+0 @SPMTJ7@ SOUR
+1 TITL Archives de la Meuse • 1 R 663, classe 1917, matricule 728, Lucien André Lebrun, vue 441 sur 953
+1 NOTE https://archives.meuse.fr/ark:/52669/1cg6n3f82jtl/a1e2922c-2860-40cc-b8ae-b3892ba071f0
+0 @SMEL1@ SOUR
+1 TITL Stadtlexikon Karlsruhe • Christoph Melling, sculpteur de la cour de Bade
+1 NOTE https://stadtlexikon2.karlsruhe.de/index.php/De:Lexikon:bio-0451
+0 @SMEL2@ SOUR
+1 TITL Archives de Paris • 5Mi1 2030, ancien 11ᵉ, mariage Clerget et Melling du 29 décembre 1819, naissances, parents et professions, vue 25
+1 NOTE https://archives.paris.fr/_recherche-images/show/737085/image/443520/24/full/2650,/0/default.jpg
+0 @SMEL3@ SOUR
+1 TITL Archives de Paris • 5Mi1 2030, mariage Clerget et Melling, déclaration sous serment sur les noms des parents, vue 26
+1 NOTE https://archives.paris.fr/_recherche-images/show/737085/image/443520/25/full/2380,/0/default.jpg
+0 @SMEL4@ SOUR
+1 TITL Archives de Paris • 5Mi1 2030, mariage Clerget et Melling, fin de la copie et liste des signataires, vue 27
+1 NOTE https://archives.paris.fr/_recherche-images/show/737085/image/443520/26/full/2380,/0/default.jpg
+0 @SMEL5@ SOUR
+1 TITL Archives de Paris • 5Mi1 1236, ancien 11ᵉ, décès d’Antoine Ignace Melling le 21 juin 1831, déclaré le 22, en bas, vue 21
+1 NOTE https://archives.paris.fr/_recherche-images/show/712893/image/419328/20/full/2125,/0/default.jpg
+0 @SMEL6@ SOUR
+1 TITL Société historique du 6ᵉ arrondissement • Du Bosphore à la rue de Condé, Antoine Ignace Melling
+1 NOTE https://www.sh6e.com/activites/conferences/du-bosphore-a-la-rue-de-conde-antoine-ignace-melling-vedutiste-europeen
+0 @SMEL7@ SOUR
+1 TITL Paris Musées • notice d’Antoine Ignace Melling, date de décès à confronter à l’acte
+1 NOTE https://parismuseescollections.paris.fr/de/node/79920
+0 @SMEL8@ SOUR
+1 TITL Archives de Paris • 7ᵉ, V4E 3307, n° 923 du 28 avril 1876, décès d’Adélaïde Melling la veille, son neveu signe à droite, vue 28
+1 NOTE https://archives.paris.fr/_recherche-images/show/372183/image/249306/27/full/4128,/0/default.jpg
+0 @SMEL9@ SOUR
+1 TITL Archives de Paris • V3E/M 212, mariage Clerget et Béguyer de Chancourtois, 2 octobre 1813, rubriques des conjoints inversées, vue 46
+1 NOTE https://archives.paris.fr/_recherche-images/show/613110/image/362250/45/full/748,/0/default.jpg
+0 @SMEL10@ SOUR
+1 TITL Archives de Paris • V3E/M 212, mariage Clerget et Melling, 29 décembre 1819, vue 47
+1 NOTE https://archives.paris.fr/_recherche-images/show/613110/image/362250/46/full/748,/0/default.jpg
+0 @SMEL11@ SOUR
+1 TITL Archives de Paris • V3E/N 138, naissance d’Alexandre Émile Béguyer de Chancourtois, 2 janvier 1820, vue 42
+1 NOTE https://archives.paris.fr/_recherche-images/show/640728/image/389868/41/full/730,/0/default.jpg
+0 @SMEL12@ SOUR
+1 TITL Archives de Paris • 7ᵉ, V4E 6044, décès n° 2119 du 15 novembre 1886, Alexandre Émile Béguyer de Chancourtois, en haut à droite, vue 8
+1 NOTE https://archives.paris.fr/_recherche-images/show/386891/image/264012/7/full/3600,/0/default.jpg
+0 @SMEL13@ SOUR
+1 TITL Archives nationales • Légion d’honneur, LH//164/66, Alexandre Émile Béguyer de Chancourtois
+1 NOTE https://www.leonore.archives-nationales.culture.gouv.fr/ui/notice/24765
+0 @SMEL14@ SOUR
+1 TITL Archives nationales • LH//164/66, état de reconstitution, 20 janvier 1873, domicile et date de naissance
+1 NOTE https://www.leonore.archives-nationales.culture.gouv.fr/archives-images/LH013/FRDAFAN83_OL0164066v002_L.jpg
+0 @SMEL15@ SOUR
+1 TITL Annales des Mines • Alexandre Émile Béguyer de Chancourtois, filiation, carrière et travaux, jour de naissance à vérifier
+1 NOTE https://www.annales.org/archives/x/chancourtois.html
+0 @SMEL16@ SOUR
+1 TITL Bibliothèque nationale de France • Béguyer de Chancourtois, Vis tellurique, mémoire présenté à l’Académie des sciences le 7 avril 1862
+1 NOTE https://catalogue.bnf.fr/ark:/12148/cb30077511j
+0 @SMEL17@ SOUR
+1 TITL Royal Society of Chemistry • Histoire de la classification périodique, le cylindre de 1862 et le tableau de 1869
+1 NOTE https://periodic-table.rsc.org/about
+0 @SMEL18@ SOUR
+1 TITL Science Museum, Londres • maquette de la vis tellurique de Chancourtois, 1925
+1 NOTE https://collection.sciencemuseumgroup.org.uk/objects/co13134/model-of-the-periodic-system-of-de-chancourtois
+0 @SMEL19@ SOUR
+1 TITL Hélène Saule-Sorbé • Ería, p. 264, lettre du peintre à sa fille et voyage dans les Pyrénées en 1821
+1 NOTE https://dialnet.unirioja.es/descarga/articulo/2585384.pdf#page=12
+0 @SMEL20@ SOUR
+1 TITL Isidore Laurent Deroy d’après Adèle Clerget-Melling • Vue prise dans les Pyrénées, lithographie, domaine public, Wikimedia Commons
+1 NOTE https://commons.wikimedia.org/wiki/File:Vue_dans_les_Pyr%C3%A9n%C3%A9es_(Isidore_Laurent_Deroy_after_Ad%C3%A8le_Clerget-Melling).jpg
+0 @SMEL21@ SOUR
+1 TITL De Baecque • Adèle Clerget, née Melling, aquarelle du Pont-Neuf, datée de 1817
+1 NOTE https://www.debaecque.fr/lot/15569/3086782-adele-clerget-nee-adele-melling-ecole-francaise-du-xixeme
+0 @SMEL22@ SOUR
+1 TITL Jacques Touret • Les travaux de Béguyer de Chancourtois, COFRHIGEO, la vis tellurique et les métaux alcalins
+1 NOTE https://www.annales.org/archives/cofrhigeo/touret-beguyer.pdf#page=10
 0 TRLR
