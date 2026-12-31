@@ -2051,3 +2051,17 @@ main :focus:not(:focus-visible){outline:none}
 .h-timing div:after{content:"";grid-column:1/-1;background:#906636;height:7px}
 .h-timing div+div:after{width:calc(100% * 7 / 25);background:#486762}
 .h-timing b{font-variant-numeric:tabular-nums}
+
+/* Deux verres, puis les six lignes du régiment dans l’édition de 1785. */
+.heritage .h-verres,.heritage .h-valogne,.heritage .h-habitants{margin:1.55em 0;break-inside:avoid}
+.h-verres>a{display:grid;justify-items:center;gap:4px;padding:8px 8px 15px;background:#f4efe4;color:#51382a}
+.h-verres svg[viewBox="0 0 506 255"]{display:block;width:min(100%,460px);height:auto}
+.h-verres a span{display:flex;align-items:center;gap:8px;font:600 16px/1.35 Barlow,Arial,sans-serif}
+.h-verres span svg{width:17px;height:17px}
+.h-valogne>a{display:block;position:relative;overflow:hidden;aspect-ratio:1540/600;cursor:zoom-in}
+.heritage .h-valogne img{position:absolute;width:149.48052%;height:auto;max-width:none;left:-41.55844%;top:-290%}
+.h-habitants dl{margin:1em 0;font:500 17px/1.45 Barlow,Arial,sans-serif;font-variant-numeric:tabular-nums}
+.h-habitants dl div{display:grid;grid-template-columns:45px 1fr 55px;gap:10px;align-items:center;margin:.45em 0}
+.h-habitants dd{margin:0;text-align:right}
+.h-habitants i{display:block;height:14px;background:#446762}
+.h-habitants dl div+div i{background:#904736}

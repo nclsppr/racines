@@ -212,6 +212,43 @@ function registreProvins(){
  </fieldset>
  <figcaption>Cinq actes consécutifs, du n° 253 au n° 257. Chacun ouvre sa page du registre. Seuls ces cinq décès à l’hôpital complémentaire n° 3 sont comptés. Les actes ${heritageLink('AVC10','précédent')} et ${heritageLink('AVC13','suivant')} indiquent d’autres lieux.</figcaption></figure>`;
 }
+// Les dates sont gravées sur les verres. Le dessin ne reproduit ni les chiffres entrelacés ni les cartouches.
+function verresGoussiez(id='verre-article'){
+ const verre=(x,y,an,nom,teinte)=>`<g transform="translate(${x} ${y})" stroke="${teinte}" stroke-width="1.6" fill="none">
+   <ellipse cx="9" cy="189" rx="88" ry="11" fill="${teinte}" opacity=".13"/>
+   <path d="M-83 12  -68 177 Q-65 197 0 197 Q65 197 68 177 L83 12Z" fill="url(#${id})"/>
+   <path d="M-69 167 Q0 188 69 167 M-68 175 Q0 195 68 175 M-68 182 Q0 202 68 182" opacity=".8"/>
+   <path d="M-76 21 -62 172 M-62 24 -51 174 M62 24 51 174 M76 21 62 172 M-70 28 Q0 48 70 28" opacity=".48"/>
+   <ellipse cy="12" rx="83" ry="11" fill="#fffaee" fill-opacity=".72"/>
+   <ellipse cy="13" rx="78" ry="8" opacity=".65"/>
+   <path d="M-44 100 Q-62 69 -26 45 M44 100 Q62 69 26 45 M-45 95l-11 -7m10 -1 -11 -11m10 3 -8 -14m11 5 -4 -15m10 6 1 -12m82 46 11 -7m-10 -1 11 -11m-10 3 8 -14m-11 5 4 -15m-10 6 -1 -12" stroke-linecap="round"/>
+   <path d="M-47 117 Q0 110 47 117 L45 147 Q0 154 -45 147Z" fill="#fffdf5" fill-opacity=".64"/>
+   <g stroke="none" fill="${teinte}" text-anchor="middle" font-family="Georgia,serif"><text y="91" font-size="34" font-style="italic">${an}</text><text y="140" font-size="23">${nom}</text></g>
+ </g>`;
+ return `<figure class="h-digital h-verres">
+  <a href="${e(S.GOB1.url)}" target="_blank" rel="noopener noreferrer">
+   <svg viewBox="0 0 506 255" aria-hidden="true">
+   <defs><linearGradient id="${id}"><stop stop-color="#becac9"/><stop offset=".1" stop-color="#fff"/><stop offset=".21" stop-color="#a1b5b4" stop-opacity=".36"/><stop offset=".55" stop-color="#fffffc" stop-opacity=".88"/><stop offset=".84" stop-color="#a1b5b4" stop-opacity=".44"/><stop offset=".93" stop-color="#fff"/><stop offset="1" stop-color="#a4acb5"/></linearGradient></defs>
+   <path d="M25 181H481" stroke="#cec0a3" stroke-width="1"/>
+   ${verre(147,19,1784,'Hentz','#315b55')}${verre(352,40,1781,'Goussiez','#713f37')}
+   </svg>
+   <span>Voir la photographie du lot 38 ${ic('arrow')}</span>
+  </a>
+  <figcaption>Dessin évocateur. Les inscriptions sont abrégées. La photographie de la vente montre les monogrammes et les noms gravés.</figcaption>
+ </figure>`;
+}
+function habitantsMerlebach(){
+ const avant=4746,apres=8447,ecart=apres-avant;
+ const nombre=n=>n.toLocaleString('fr-FR');
+ const ligne=(annee,n)=>`<div><dt>${annee}</dt><dd><i aria-hidden="true" style="width:${100*n/apres}%"></i></dd><dd>${nombre(n)}</dd></div>`;
+ return `<figure class="h-digital h-habitants">
+  <figcaption>Merlebach · Habitants de la commune avant la fusion avec Freyming</figcaption>
+  <dl>${ligne(1921,avant)}${ligne(1931,apres)}</dl>
+  <p>De 1921 à 1931, Merlebach gagne <strong>${nombre(ecart)} habitants</strong>, soit ${Math.round(100*ecart/avant)}&nbsp;% de plus qu’en 1921. Willy a sept ans au début de la décennie, dix-sept à la fin, l’année de son diplôme.</p>
+  <details class="h-proof"><summary>Pourquoi ces deux années&nbsp;?</summary>
+  <p>La ${heritageLink('MBH21','quatrième colonne du journal de 1937')} et le ${heritageLink('MBH22','tableau démographique de Merlebach')} concordent pour 1921 et 1931. Ils diffèrent de 19 habitants pour 1926 et de 21 pour 1936. Le pourcentage arrondi rapporte la hausse aux ${nombre(avant)} habitants de départ.</p></details>
+ </figure>`;
+}
 function heritagePage(){
  const unions=heritageWeddings(P);
  const viaJosephine=unions.filter(({father,mother})=>trunzlerLine.has(father)&&trunzlerLine.has(mother)).length;
@@ -224,7 +261,8 @@ function heritagePage(){
  <h1 id="h-title">La médaille de papier de Willy Pieper</h1>
  <p>En 1931, un apprenti ferblantier de Merlebach remporte le bronze. Quatre jours après le palmarès, le journal prévient qu’aucune médaille ne sera distribuée.</p>
  <div class="h-tools"><button class="btn" data-tour>Lire l’histoire ${ic('down')}</button><button data-heritage-copy>Partager</button><button data-act="print">Imprimer</button><span role="status" id="h-status"></span></div>
- <div role="navigation" class="h-picks h-digital" aria-label="Quarante-deux histoires à découvrir">
+ <div role="navigation" class="h-picks h-digital" aria-label="Quarante-trois histoires à découvrir">
+ <a href="#heritage-gobelets"><span>1784</span>Deux verres gravés, un mariage entre les deux · piste côté Willy ${ic('arrow')}</a>
  <a href="#heritage-coldharbor"><span>1864</span>Martin, de l’école à la guerre de Sécession&nbsp;? · piste côté Liliane ${ic('arrow')}</a>
  <a href="#heritage-relais"><span>1927</span>Deux sœurs, deux noces, une adresse · côté Liliane ${ic('arrow')}</a>
  <a href="#heritage-prince"><span>1967</span>Bill et son chien parachutiste · piste côté Lucien ${ic('arrow')}</a>
@@ -290,10 +328,22 @@ function heritagePage(){
  <p>Sur chaque diplôme, on inscrira le nom du métal. À l’hôtel Union, les artisans ont déjà décidé d’en commander environ cent cinquante. Pour vérifier les comptes de l’exposition, ils ont choisi un pâtissier et un photographe.</p>
  <p class="h-digital">Au printemps suivant, la ville veut transformer son ancien presbytère en mairie. Pour proposer un prix, les artisans doivent déposer ${heritagePassage('offremairie','un pli cacheté au bureau n° 4')}. Le 18 avril 1932, à dix heures, on ouvre les enveloppes. Pour la ferblanterie, le prix le plus bas porte un nom que vous connaissez. «&nbsp;Pieper, Merlebach&nbsp;». Willy a tout juste dix-huit ans. Il nous manque sa signature pour savoir si c’était lui.</p>
  <p>En février 1939, l’apprenti du palmarès siège à son tour au comité des artisans. ${heritageLink('PPM25','Le Messin')} donne son prénom en toutes lettres. En juillet, un Pieper figure parmi cinq délégués désignés pour rencontrer une commission parlementaire. Ripp le peintre et Dolisy l’électricien, les deux dirigeants de février, précèdent son nom. ${heritagePassage('assesseur','C’est très probablement Willy.')} On ignore s’il a fait le voyage à Forbach.</p>
+ ${habitantsMerlebach()}
  <p class="h-digital">Willy avait de qui tenir. Trente ans avant son prix, son père Auguste était déjà ${heritageLink('PSG5','compagnon ferblantier')}. Et les deux grands-pères de Willy&nbsp;? Sur ${heritageLink('PSG1','une même page du mariage de ses parents')}, lisez le métier de Wilhelm Pieper, forgeron, puis celui de Peter Müller, cloutier. La même page nomme aussi la veuve de Wilhelm, Maria née Müller. Est-ce elle qui vendait ${heritagePassage('annamariamuller','des confiseries à Sarrelouis')} en 1905&nbsp;?</p>
  <p class="h-digital">Suzanne Michel, l’arrière-grand-mère de Willy du côté des Pieper, était couturière à Sarrelouis. Son père Antoine était cordonnier. Et Christian, le père présumé de son mari Joachim Pieper&nbsp;? Les généalogistes en font un autre cordonnier, à Lenzen sur l’Elbe. On espérait le reconnaître à son métier. Puis on a ouvert un livre de 1804 et lu, au milieu d’une longue liste, ${heritagePassage('christianpieper','«&nbsp;45 Schuster&nbsp;»')}. Quarante-cinq cordonniers pour 2&#8239;095 habitants.</p>
  ${heritageProof('La couturière et les cordonniers de Lenzen','SAL1 P1 P2 PLZ1 PLZ2 PLZ15 PLZ13 PLZ14')}
  ${heritageProof('Le palmarès, le rectificatif et les artisans','PP1 PPM20 PPM21 PPM22 PPM23 PPM24 PPM19 PPM1 PPM18 PPM32 PPM33 PPM2 PPM30 PPM31 PPM7 PPM25 PPM26 PPM27 PPM28')}
+ <h3 class="h-digital" id="heritage-gobelets" tabindex="-1">Elle a son verre aussi</h3>
+ <p class="h-digital">Une piste encore incertaine du côté de Willy nous mène à Drouot, à Paris. Le 1<sup>er</sup> juin 2012, deux petits gobelets passent en vente ensemble. Huit centimètres et sept millimètres de haut. Quelques éclats. Sur la photo, celui de gauche est un peu en retrait. C’est lui qui va nous donner la clé.</p>
+ ${verresGoussiez()}
+ <p class="h-digital">À droite, on a gravé le nom de <strong>M. Goussiez</strong>, son poste de quartier-maître au régiment de la Reine et une date, 1781. Pas de prénom. À gauche, trois ans plus tard, une femme a droit à ses deux prénoms et à son nom de naissance, <strong>Marie Anne Hentz</strong>. L’inscription précise qu’elle est l’épouse de Goussiez, officier du même régiment.</p>
+ <p class="h-digital">Glissons entre les deux verres une troisième date. D’après le relevé du registre, le ${heritageLink('GOU1','27 août 1783 à Thionville')}, Pierre Marie Goussiez épouse Anne Marie Hentz. Les prénoms de la mariée ont changé de place. Le z de Goussiez, lui, est resté.</p>
+ <figure class="h-digital h-valogne"><a href="${e(S.GOB1785.url)}" target="_blank" rel="noopener noreferrer" aria-label="Ouvrir la page 210 de l’État militaire de 1785">${img('goussiez','XLII. La Reine, à Valogne. Sous le major de Chalup, le quartier-maître trésorier M. Goussiez.','width="2302" height="3712" loading="lazy"')}</a>
+ <figcaption>La dernière ligne donne la fonction de Goussiez. <i>État militaire de France</i> pour 1785, p. 210, détail. John Carter Brown Library, domaine public. ${heritageLink('GOB1785','Lire la page entière')}.</figcaption></figure>
+ <p class="h-digital">Ouvrez aussi ${heritageLink('GOB1783','l’exemplaire de 1783')}. À côté de «&nbsp;La Reine&nbsp;», quelqu’un a barré Metz à la plume. En 1785 et en 1786, l’imprimeur donne «&nbsp;Valogne&nbsp;». C’est là que serait née Charlotte, la fille du couple. Son fils Jacques Charles a épousé ${heritagePassage('gobelets','Gertrude Pieper')}, qui serait la sœur de Guillaume, le grand-père de Willy. Il reste à lire le baptême de Charlotte, son mariage en 1810 et celui de Gertrude pour vérifier cette parenté.</p>
+ <p class="h-digital">Et Marie Anne&nbsp;? Treize ans après la date de son verre, elle se remarie à Metz. Sur le dernier feuillet de son ${heritagePassage('annemetz','troisième mariage')}, cherchez la petite ligne au milieu des grands paraphes. Cette fois, c’est elle qui écrit son nom. Elle signe ${heritageLink('GOU40','«&nbsp;anne hentz&nbsp;»')}.</p>
+ <p class="h-digital">En 2012, <strong>228 ans</strong> après la date du verre de Marie Anne, les deux gobelets se retrouvent côte à côte. Le catalogue donne un résultat de 900&nbsp;€ pour la paire. Qui les a gardés ensemble&nbsp;? Là, le catalogue se tait.</p>
+ ${heritageProof('Les deux verres, les garnisons et la piste de Gertrude','GOB1 GOU1 GOB1778 GOB1780 GOB1783 GOB1785 GOB1786 GOU18 GOU51 GOU37 GOU39 GOU40 PLG4 SAL28 SAL30 P1')}
  <h3 class="h-digital" id="heritage-hatice" tabindex="-1">Les quatre-vingts diamants de Hatice</h3>
  <p class="h-digital">Une piste encore incertaine du côté de Willy nous emmène à Constantinople à la fin du XVIIIᵉ siècle. Un mercredi matin, Hatice Sultan, sœur du sultan Selim III, envoie quatre-vingts diamants à Antoine Ignace Melling. Il doit les faire coudre dès maintenant. Les autres suivront.</p>
  <p class="h-digital">À quoi sont destinés ces diamants&nbsp;? À <strong>un étui à peigne</strong>.</p>
@@ -305,6 +355,7 @@ function heritagePage(){
  <p class="h-digital">On aimerait pouvoir compter les jours de retard. Les deux billets n’ont ni mois ni année. Rien ne garantit même qu’il s’agisse du même étui ou de la même moustiquaire.</p>
  <p class="h-digital">Pour voir comment Hatice écrivait, regardez ${heritageLink('MZ49','le billet du jeudi')}. En haut, «&nbsp;Melling Calfa&nbsp;». Le texte est en turc, écrit en caractères latins. Tout en bas, le jour est en italien.</p>
  <p class="h-digital">Et le peintre de Saint-Avold&nbsp;? ${heritageLink('MZ46','Joseph Melling')} était l’oncle d’Antoine et lui avait enseigné la peinture à Strasbourg. C’est par la mère de Joseph, Agnès Metzinger, que ${heritagePassage('hatice','la piste remonte vers les Pieper')}. Le baptême de Marie Marguerite, qui serait la sœur d’Agnès, manque encore.</p>
+ <p class="h-digital">Un nom rapproche les deux familles. En 1721, à Sarrelouis, le tourneur Jean Nicolas Metzinger aurait eu pour témoin ${heritagePassage('feipel','un certain Valentin Feipel')}. C’est le nom du mari présumé de Marie Marguerite. Pour savoir si les deux hommes étaient beaux-frères, il faut encore lire le mariage de Saint-Avold de 1716.</p>
  ${heritageProof('Les billets de Hatice et la famille des peintres','MZ47 MZ48 MZ49 MZ50 MZ10 MZ46 MZ34 MZ25 MZ1 MZ7 MZ2 MZ11')}
  <h3 class="h-digital" id="heritage-adele" tabindex="-1">La peintre et le neveu qui a enroulé les éléments</h3>
  <p class="h-digital">Sur cette piste encore incertaine du côté de Willy, ouvrez d’abord ${heritageLink('MEL8','l’acte de décès n° 923')}. Paris, 28 avril 1876. En haut de la page de droite, à la fin de l’acte, un nom court sous la dernière ligne. L’homme qui signe vient déclarer la mort de sa tante. Quatorze ans plus tôt, il présentait à l’Académie des sciences une invention qu’on retrouve aujourd’hui dans l’histoire du tableau périodique.</p>
@@ -337,6 +388,7 @@ function heritagePage(){
  <p class="h-digital">Les deux noms conduisent à la même adresse, au 26 rue Duris. Marguerite y meurt le samedi 18 février 1893 à huit heures et demie du soir. Elle a 35 ans. Le lundi, c’est son mari qui signe.</p>
  <p class="h-digital">Il faut avancer de trente-huit ans et changer de département pour retrouver le prénom d’Émilie. Sur ${heritagePassage('hectorvoid','une seule double page du village de Void')}, deux foyers Hector se font face.</p>
  <p class="h-digital">À droite, chez le cultivateur Lucien Hector, on lit «&nbsp;sa sœur&nbsp;». C’est très probablement notre Émilie, née à Paris en 1888. Pour comprendre pourquoi ils ont deux mères différentes, il faut ouvrir ${heritagePassage('nocevacon','le seul mariage de Vacon en 1896')}.</p>
+ <p class="h-digital">Amélie, la seconde épouse de Jean Baptiste, avait déjà une fille. En juillet 1892, à Vacon, c’est le grand-père qui déclare la naissance de Marie Marguerite. En septembre, ${heritagePassage('marievacon','Amélie vient à la mairie avec son père et son frère')} pour reconnaître l’enfant. Aucun des deux actes ne donne le nom du père de la petite fille.</p>
  <p class="h-digital">Du second mariage de Jean Baptiste sont nés ${heritagePassage('ruechambon','quatre enfants rue Chambon')}. L’aîné, ${heritageLink('PMT52','Jean André')}, a eu vingt et un ans vingt jours avant de mourir dans la Somme. Sa sœur Marie Amélie ${heritagePassage('anniversairehector','s’est mariée le jour de ses vingt-huit ans')}.</p>
  <h3 class="h-digital" id="heritage-hector1918" tabindex="-1">La Croix de guerre du numéro 723</h3>
  <p class="h-digital">Du côté de Willy, notre lien avec Marguerite Muller reste à vérifier. Après sa mort, son mari, Jean Baptiste Hector, a épousé Amélie Eugénie Garnier. Leur fils Jean André a laissé une trace inattendue dans les registres de la Meuse.</p>

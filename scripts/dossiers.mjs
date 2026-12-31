@@ -186,6 +186,12 @@ const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,eva
     for(const id of ['heritage-coldharbor','heritage-relais'])assert(article.includes('id="'+id+'"')&&article.includes('href="#'+id+'"'));
     for(const photo of ['browner','coldHarbor','coldCamp'])assert(images[photo]&&article.includes(images[photo]));
     assert(article.includes(e(S.PCH7.url))&&article.includes('≈ 7 s')&&article.includes('25 s'));
+    assert.equal((article.match(/<a href="#heritage-/g)||[]).length,43);
+    assert(article.includes('id="heritage-gobelets"')&&article.includes('href="#heritage-gobelets"'));
+    assert(article.includes(images.goussiez)&&article.includes(e(S.GOB1.url)));
+    assert(article.includes(e(S.GOB1783.url))&&article.includes(e(S.GOB1785.url)));
+    const commune=habitantsMerlebach().replace(/\\s/g,'');
+    assert(commune.includes('3701')&&commune.includes('78&nbsp;%')&&commune.includes('4746')&&commune.includes('8447'));
     const bilan=bilanHudnut();
     assert(bilan.includes('219fr 255fr 17fr')&&bilan.includes('491 hommes')&&bilan.includes('475'));
     assert.deepEqual(passagesDirects.coldharbor,['hubsch',16]);
@@ -562,6 +568,9 @@ for(const [alias,keys] of Object.entries({
   clerget:['MEL9','MEL10','MEL8','MEL12'],chancourtois:['MEL8','MEL11','MEL12','MEL14','MEL16','MEL17','MEL18'],adelepyrenees:['MEL19','MEL20','MEL21'],
   sheldon:['SHB1','SHB2','SHB3','SHB4','SMR1','FB35A'],
   neumann:['SHB2','SHB5','SHB6','SHB7','SHB8','SHB9','SHB10','SHB11'],
+  gobelets:['GOB1','GOU1','GOU18','PLG4'],garnisongoussiez:['GOB1778','GOB1780','GOB1783','GOB1785','GOB1786'],
+  feipel:['MZF1','MZF2','MZF3','MZF4'],marievacon:['PMTV11','PMTV12','PMT34','PMT35'],
+  sabotiermauvages:['PMTV16','PMTV13','PMTV14','PMTV15'],sixgarnier:['PMTV19','PMTV17','PMTV18','PMTV20','PMTV21'],
   coldharbor:['SHB18','SHB19','SHB20','HUD13','HUD20','HUD21','SHB26'],
   deuxbrowner:['SHB2','SHB7','SHB25'],fontainesheldon:['SHB15','SHB16','SHB17'],
   relaisparis:['PCH1','PCH2','PCH3','APC2','POU96'],deuxreceveurs:['PCH1','PCH2','PCH5','PCH7'],
@@ -664,7 +673,7 @@ assert.match(letters[9],/24139\/1 und 24138/);
 for (const [anchor,ref] of Object.entries({joachimpieper:'PLJ5',baptemelenzen:'PLZ3',christianpieper:'PLZ12',
     rheinsberg:'PLR2',pieperrheinsberg:'PLR7',livrespieper:'CGPM54',gertrudepieper:'PLG4',catherinefelicie:'PLG5',
     valeriemichel:'ROS2',mariemichel:'ROS63',stanislaskieffer:'ROS66',michelriche:'ROS52',
-    briestiel:'ROS19',charlottegoussier:'PLG4',reinegoussier:'GOU2',nicolashentz:'GOU3',
+    gobelets:'GOB1',garnisongoussiez:'GOB1783',briestiel:'ROS19',charlottegoussier:'PLG4',reinegoussier:'GOU2',nicolashentz:'GOU3',
     anneparis:'GOU51',demorlant:'GOU50',annemetz:'GOU39',poinsignon:'GOU38',
     ferdinandpoinsignon:'GOU54',annamariamuller:'PLS1',louismercerie:'PLU2',ludwigannuaire:'PLU3',pieperdillingen:'PLU26'})){
   const [key,index]=passagesDirects[anchor];

@@ -112,3 +112,4 @@ images.purpleHeart1943="assets/purple-heart-1943.jpg";
 images.browner="assets/hudnut-1913.jpg";
 images.coldHarbor="assets/cold-harbor-1864.jpg";
 images.coldCamp="assets/forbes-cold-harbor.jpg";
+images.goussiez="assets/goussiez-1785.jpg";

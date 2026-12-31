@@ -222,6 +222,9 @@ def occupation(title,refs,date='',location=''):
     cite(refs,2)
 # Graphies lues dans les actes ou les tables. Les identités en conflit restent en notes.
 recorded_names = {
+    270:('Valentin','FEIPEL',['MZF2','PRHF1']),
+    968201:('Pierre Marie','GOUSSIEZ',['GOU1']),
+    974597:('Emélie Eugénie','GARNIER',['PMTV11']),
     50:('Jacob','MOHR',['SM18821']),
     51:('Anna','WEIẞ',['SM18821']),
     102:('Peter','WEIẞ',['SM18821']),
@@ -476,7 +479,7 @@ for n,refs in prh_refs.items():
         birth_refs[n]=death_refs[n]=refs
 death_refs[310]=['PRHL1']
 death_refs[621]=['PRHL2','PRHL6']
-marriage_refs.update({77:['PRHL42'],135:['MZ11','PRHF3'],155:['PRHL1'],266:['SAL11','PRHP1'],621:['PRHL11','PRHL12']})
+marriage_refs.update({77:['PRHL42'],135:['MZ11','PRHF3','MZF1','MZF2'],155:['PRHL1'],266:['SAL11','PRHP1'],621:['PRHL11','PRHL12']})
 # Dossiers de Juvelize, Ancy et Moncourt. Les relevés de mariage ne prouvent pas à eux seuls les filiations.
 birth_refs.update({118: ['LRTC40', 'LRTB41'], 119: ['LRTC30', 'LRTB32'], 236: ['LRTB41'], 237: ['LRTB41'], 238: ['LRTC30', 'LRTB31', 'LRTB32'], 239: ['LRTC30', 'LRTB31', 'LRTB32'], 472: ['LRM756'], 473: ['LRM756'], 474: ['LRTB41'], 475: ['LRTB41'], 944: ['LRTB41'], 945: ['LRTB41'], 946: ['LRM472'], 947: ['LRM472'], 1888: ['LRTB41'], 1889: ['LRTB41'], 1893: ['LRM172'], 1894: ['LRM184'], 1895: ['LRM184'], 3784: ['LRM157'], 3785: ['LRTB41'], 116: ['LRTD5'], 232: ['LRTC50'], 233: ['LRTD1'], 464: ['LRTC50', 'LRTB51', 'LRTD3', 'LRTE7'], 928: ['LRTD3', 'LRTE7', 'LRTD4'], 929: ['LRTD3', 'LRTE7', 'LRTD4', 'LRTB50'], 466: ['LRTD1', 'LRTD18', 'LRTE8'], 932: ['LRTE8', 'LRTE9', 'LRTH1'], 933: ['LRTD17'], 934: ['LRTE10', 'LRTD17'], 935: ['LRTE10', 'LRTE11', 'LRTD17'], 1870: ['LRAL2'], 1871: ['LRAL6']})
 death_refs.update({118: ['LRTC40', 'C3'], 119: ['LRTC30', 'LRTB32'], 236: ['LRTB41'], 237: ['LRTB41'], 238: ['LRTC30', 'LRTB31', 'LRTB32'], 239: ['LRTC30', 'LRTB31', 'LRTB32'], 472: ['LRTB41'], 473: ['LRTB41'], 474: ['LRTB41'], 475: ['LRTB41'], 944: ['LRTB41'], 945: ['LRTB41'], 946: ['LRM472'], 947: ['LRM472'], 1888: ['LRTB41'], 1889: ['LRTB41'], 1892: ['LRTB41'], 1893: ['LRM172'], 1895: ['LRM184'], 3785: ['LRTB41'], 232: ['LRTC50'], 233: ['LRTD1'], 464: ['LRTC50', 'LRTB51', 'LRTD3', 'LRTE7'], 465: ['LRTC50', 'LRTB51', 'LRTD3', 'LRTE7'], 928: ['LRTD3', 'LRTE7', 'LRTD4'], 929: ['LRTD3', 'LRTE7', 'LRTD4', 'LRTB50'], 466: ['LRTD1', 'LRTD18', 'LRTE8'], 467: ['LRTD1', 'LRTD18', 'LRTE8', 'LRTE10'], 932: ['LRTE8', 'LRTE9', 'LRTH1'], 933: ['LRTD17'], 934: ['LRTE10', 'LRTD17'], 1870: ['LRAL2'], 1871: ['LRAL6'], 3742: ['LRAL1']})
@@ -1329,7 +1332,9 @@ relative_death_refs[974588]=['PMT17']
 relative_death_refs[974589]=['PMT18']
 relative_birth_refs[974596]=relative_death_refs[974596]=['PMT39','PMT40']
 relative_birth_refs[974597]=['PMTV1','PMT34']
-relative_birth_refs[974691]=['PMTV3']
+relative_birth_refs[974691]=['PMTV3','PMTV15']
+relative_birth_refs.update({974603:['PMTV16','PMTV13'],974760:['PMTV11','PMTV12'],974761:['PMTV13'],974762:['PMTV15'],960305:['MZ2','MZF4']})
+relative_death_refs.update({974760:['PMTV11'],960305:['MZF4','MZ2']})
 relative_birth_refs[974690]=relative_death_refs[974690]=['PMTV8']
 relative_birth_refs[974602]=['PMT29','PMT30']
 relative_death_refs[974602]=['PMT30','PMT31']
@@ -1605,6 +1610,9 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
         text_line(2,'SURN',married)
         cite([{965949:'CIV29P',960263:'FAM4',960268:'FAM5',960283:'BRR25',960284:'BRR32',960287:'BRX6',965596:'BRX6',965598:'BRX6',965601:'YKM13',965700:'YKM36',960242:'BRX1'}.get(i,'FAM2')],2)
     if birth:event('BIRT',*birth,relative_birth_refs.get(i,refs))
+    if i==960305:
+        event('BAPM','4 APR 1696','Saint-Avold',['MZF4'])
+        event('BURI','27 JUN 1762','Église des Augustins, Sarrelouis (Saarlouis)',['MZF4'])
     if i==974262:
         text_line(2,'NOTE','Octobre 1887 en 1900, 23 octobre 1888 au décès. Le Michigan vient des recensements.')
         occupation('Bijoutier',['MLD15'],'22 APR 1910',parentes.MALDEN_MA)
@@ -1708,14 +1716,28 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
         occupation('Journalier',['PMT22'],'20 FEB 1893','Paris 20ᵉ')
         occupation('Manœuvre',['PMT34','PMT38'],'23 MAY 1896','Void (Meuse)')
         occupation('Manœuvre',['PMT29'],'14 MAR 1901','Void (Meuse)')
+    elif i==960305:occupation(job,['MZF4'])
     elif i==974595:
         occupation('Laboureur',['PMT41'],'10 SEP 1859','Farschviller (Moselle)')
         occupation('Cultivateur',['PMT34'],'23 MAY 1896','Farschviller (Moselle)')
     elif i==974598:
-        occupation(job,['PMTV1'],'27 MAY 1864','Vacon (Meuse)')
-        occupation(job,['PMTV3'],'21 NOV 1866','Vacon (Meuse)')
-        occupation(job,['PMT34','PMT36'],'MAY 1896','Vacon (Meuse)')
-    elif i==974603:occupation(job,['PMT35'],'23 MAY 1896','Mauvages (Meuse)')
+        occupation('Sabotier',['PMTV17'],'7 JUN 1856','Mauvages (Meuse)')
+        occupation('Sabotier',['PMTV18'],'11 MAY 1859','Mauvages (Meuse)')
+        occupation('Sabotier',['PMTV16'],'6 NOV 1861','Mauvages (Meuse)')
+        occupation('Éclusier',['PMTV1'],'27 MAY 1864','Vacon (Meuse)')
+        occupation('Éclusier',['PMTV3'],'21 NOV 1866','Vacon (Meuse)')
+        occupation('Éclusier',['PMTV11'],'20 JUL 1892','Vacon (Meuse)')
+        occupation('Éclusier',['PMT34','PMT36'],'MAY 1896','Vacon (Meuse)')
+    elif i==974603:
+        occupation('Manœuvre',['PMTV13','PMTV11','PMTV12'],'1892','Vacon (Meuse)')
+        occupation('Éclusier',['PMT35'],'23 MAY 1896','Mauvages (Meuse)')
+    elif i==974691:occupation(job,['PMTV15'],'28 MAY 1892','Vacon (Meuse)')
+    elif i==974762:
+        occupation('Charron',['PMTV15'],'28 MAY 1892','Uriménil (Vosges)')
+        occupation('Manœuvre',['PMT35'],'23 MAY 1896','Void (Meuse)')
+    elif i in (974760,974597):
+        event('EVEN','17 SEP 1892','Vacon (Meuse)',['PMTV12'])
+        text_line(2,'TYPE','Reconnaissance de Marie Marguerite Garnier par sa mère Amélie Eugénie')
     elif i==974604:
         occupation('Cultivateur',['PMTJ6'],'','Void (Meuse)')
         occupation(job,['PMT51','PMT52','PMTJ6'],'29 MAR 1918','Courtemanche (Somme)')
@@ -1806,6 +1828,10 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     elif i==974453:occupation(job,['BIS8'])
     elif i==974221:occupation(job,['SM1831'],'16 MAY 1831','Schwarzenholz (Sarre)')
     elif i==974280:occupation(job,['PLU52'],'FROM 1969','Sarrelouis (Saarlouis)')
+    elif i==968201:
+        for year in (1780,1783,1785,1786):
+            occupation(job,['GOU1','GOB1','GOB'+str(year)],str(year),'Valognes (Manche)' if year>=1785 else '')
+            text_line(2,'NOTE','Année de l’édition. L’annuaire nomme M. Goussiez sans prénom. Lieu de garnison du régiment, présence personnelle à vérifier.')
     elif job:occupation(job,{
         960063:['CF41','BER2'],960067:['BER6','BER25','BER26'],960070:['CF41','BER9'],
         974425:['SWG27991'],974426:['SWG27990'],974427:['SWG28327'],974428:['SWG28326'],974430:['SWG29637'],974432:['SWG28134'],974433:['SWG29635'],974436:['SWG28501'],974438:['SWG28338'],974439:['SWG28720'],974441:['SWG30106'],974442:['SWG29617'],974444:['SWG27977'],974448:['SWG28547'],
@@ -1816,7 +1842,7 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
         965487:['GEN36','LEA40'],972010:['LEA40'],965482:['APC2','POU31'],965483:['APC2','POU96'],965453:['GLZ1'],
         965779:['HWM2','HWM4'],965766:['MLE10','MLE11'],966050:['MZMPARIS'],960364:['PLG5'],960320:['SAL29'],902121:['PMH46','PMH48','PLU3','PLU12','PLU14','PLU20'],
         960379:['ROS45'],968009:['ROS9'],968010:['ROS10'],968024:['ROS24','ROS44'],
-        968028:['ROS28'],968031:['ROS31'],968201:['GOU22'],968203:['GOU26'],
+        968028:['ROS28'],968031:['ROS31'],968203:['GOU26'],
         960040:['CPR1','CPR6','HAG76'],967042:['HAG73'],
         968217:['GOU33'],968225:['GOU38'],967030:['CH28','CH14','CH15'],
         969004:['BWJ1','RWG30'],969006:['RWG7'],969008:['GWB8']
@@ -2715,6 +2741,13 @@ assert all('1 BAPM' not in records[f'@I{i}@'] for i in range(968423,968427))
 assert all('1 DEAT' not in records[f'@I{i}@'] for i in (968423,968424,965080))
 assert '2 DATE JUL 1883' in records['@I968418@']
 assert '2 DATE JAN 1927' in records['@I965484@']
+assert not any(line.startswith('1 HUSB ') for line in records['@F974560@'])
+assert '1 CHIL @I974760@' not in records['@F974409@']
+assert '2 DATE 17 SEP 1892' in records['@I974597@']
+assert {'1 WIFE @I974597@','1 CHIL @I974760@'}<=set(records['@F974560@'])
+assert {'2 DATE 20 JUL 1892','2 DATE 17 SEP 1892','2 DATE 24 JUL 1955','2 SOUR @SPMTV12@'}<=set(records['@I974760@'])
+assert {'2 DATE 5 NOV 1861','2 SOUR @SPMTV16@'}<=set(records['@I974603@'])
+assert {'2 SOUR @SGOB1785@','2 SOUR @SGOB1786@'}<=set(records['@I968201@'])
 assert all('2 SOUR @SPCH3@' in records[f'@I{i}@'] for i in (965472,965484))
 assert '1 BURI' in records['@I2779@'] and '1 DEAT' not in records['@I2779@']
 assert '2 SURN WUSSLER' in records['@I27@']

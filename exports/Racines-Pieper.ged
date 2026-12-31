@@ -5254,7 +5254,7 @@
 1 FAMS @F67@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE Marguerite chez André Thomas. Si sa mère Marie Marguerite est bien la sœur de Valentin Metzinger, Margaretha est la nièce du peintre. Elle quitte Saint-Avold pour Sarrelouis, où elle a quinze enfants avec le boulanger Mathias Kreutz
-2 CONC er.
+2 CONC er. Rechercher le baptême à Saint-Avold autour du 8 avril 1723 pour vérifier également les noms de ses parents.
 1 SOUR @SPRHF1@
 1 SOUR @SPRHF2@
 1 SOUR @SPRHF3@
@@ -5264,6 +5264,7 @@
 1 SOUR @SMZ12@
 1 SOUR @SMZ16@
 1 SOUR @SMZ2@
+1 SOUR @SSAVM1@
 0 @I136@ INDI
 1 NAME Christian /MÜLLER/
 2 GIVN Christian
@@ -7847,17 +7848,28 @@
 1 NAME Valentin /FEIBEL/
 2 GIVN Valentin
 2 SURN FEIBEL
+1 NAME Valentin /FEIPEL/
+2 TYPE aka
+2 GIVN Valentin
+2 SURN FEIPEL
+2 SOUR @SMZF2@
+2 SOUR @SPRHF1@
 1 SEX M
 1 FAMC @F270@
 2 STAT challenged
 1 FAMS @F135@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Le nom se lit aussi Feipel. Trois arbres citent le même couple de parents. Jean-Pierre List reprend la généalogie de Bernard Koeberlé. Lire le mariage de 1716 à Saint-Avold pour vérifier cette filiation.
+1 NOTE Le nom se lit aussi Feipel. Trois arbres citent le même couple de parents. Jean-Pierre List reprend la généalogie de Bernard Koeberlé. Lire le mariage de 1716 à Saint-Avold pour vérifier cette filiation. Le relevé associatif sou
+2 CONC s Feipel indique deux conjointes. Vérifier si l’époux en 1716 est veuf et s’il s’agit du Valentin Feipel marié dans la même ville en 1705. Un Valentin Feipel est aussi cité comme témoin à Sarrelouis en 1721.
 1 SOUR @SPRHF1@
 1 SOUR @SPRHF2@
 1 SOUR @SPRHF3@
 1 SOUR @SP2@
 1 SOUR @SP5@
+1 SOUR @SMZF2@
+1 SOUR @SMZF3@
+1 SOUR @SMZF4@
+1 SOUR @SSAVM1@
 0 @I271@ INDI
 1 NAME Marie Margaretha /METZINGER/
 2 GIVN Marie Margaretha
@@ -7870,12 +7882,18 @@
 1 FAMS @F135@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE Sœur du peintre Valentin Metzinger selon l’arbre de Philippe Pillet. Il la fait naître à Sarrelouis, alors que ses parents vivent à Saint-Avold. La biographie slovène nomme une sœur, Agnès. Pour Marie Marguerite, le baptême res
-2 CONC te à lire. Elle épouse Valentin Feibel à Saint-Avold le 9 juin 1716.
+2 CONC te à lire. Elle épouse Valentin Feibel à Saint-Avold le 9 juin 1716. Le relevé associatif affiche Marie, née en 1691. La recherche aboutit avec François et Marie Goutt pour parents, mais les noms restent masqués. Chercher le bapt
+2 CONC ême dans Saint-Louis de Sarrelouis, registres anciens signalés aux Archives du Land de Sarre.
 1 SOUR @SP2@
 1 SOUR @SP5@
 1 SOUR @SMZ2@
 1 SOUR @SMZ11@
 1 SOUR @SMZ16@
+1 SOUR @SMZF1@
+1 SOUR @SMZF2@
+1 SOUR @SMZF4@
+1 SOUR @SPLS1@
+1 SOUR @SSAVM1@
 0 @I276@ INDI
 1 NAME Jean George /RUMPELER/
 2 GIVN Jean George
@@ -57285,15 +57303,28 @@
 1 BIRT
 2 DATE 1696
 2 SOUR @SMZ2@
-2 SOUR @SMZ1@
+2 SOUR @SMZF4@
+1 BAPM
+2 DATE 4 APR 1696
+2 PLAC Saint-Avold
+2 SOUR @SMZF4@
+1 BURI
+2 DATE 27 JUN 1762
+2 PLAC Église des Augustins, Sarrelouis (Saarlouis)
+2 SOUR @SMZF4@
 1 DEAT
-2 DATE 1762
+2 DATE 26 JUN 1762
+2 PLAC Saarlouis, Sarre, Allemagne
+2 SOUR @SMZF4@
 2 SOUR @SMZ2@
-2 SOUR @SMZ1@
+1 OCCU Tourneur selon barbaras
+2 SOUR @SMZF4@
 1 FAMC @F271@
-1 NOTE Enfant de François Metzinger et de Marie Madeleine Gout selon l’arbre de Philippe Pillet.
+1 NOTE Enfant de François Metzinger et de Marie Madeleine Gout selon l’arbre de Philippe Pillet. La fiche de barbaras donne le baptême le 4 avril 1696 à Saint-Avold, les noces avec Anne Marie Salomé le 10 février 1721 à Sarrelouis et l
+2 CONC a sépulture aux Augustins le 27 juin 1762. Un Valentin Feipel est témoin au mariage. Consulter les registres pour confirmer ces précisions.
 1 SOUR @SMZ2@
 1 SOUR @SMZ1@
+1 SOUR @SMZF4@
 0 @I960306@ INDI
 1 NAME Valentin /METZINGER/
 2 GIVN Valentin
@@ -59263,7 +59294,7 @@
 2 STAT challenged
 1 FAMS @F960087@
 1 NOTE Louise Charlotte Nicole dans le décès de son fils. Roger Ladrat renvoie au baptême de Valognes et au mariage du 7 mai 1810 à Thionville. Pour son décès à Rosselange, laureu indique le 5 février 1860, Pillet et sichel57 le 5 mai
-2 CONC . Les deux dates restent à vérifier.
+2 CONC . Les deux dates restent à vérifier. Le régiment d’un M. Goussiez est bien donné à Valognes dans les éditions de 1785 et 1786. Cette concordance géographique laisse à contrôler les parents dans le baptême.
 1 SOUR @SSAL31@
 1 SOUR @SSAL29@
 1 SOUR @SPLG4@
@@ -59271,6 +59302,8 @@
 1 SOUR @SGOU19@
 1 SOUR @SGOU20@
 1 SOUR @SGOU1@
+1 SOUR @SGOB1785@
+1 SOUR @SGOB1786@
 0 @I960363@ INDI
 1 NAME Christophe /MICHEL/
 2 GIVN Christophe
@@ -64477,6 +64510,11 @@
 1 NAME Pierre Marie /GOUSSIER/
 2 GIVN Pierre Marie
 2 SURN GOUSSIER
+1 NAME Pierre Marie /GOUSSIEZ/
+2 TYPE aka
+2 GIVN Pierre Marie
+2 SURN GOUSSIEZ
+2 SOUR @SGOU1@
 1 SEX M
 1 BIRT
 2 DATE 19 NOV 1735
@@ -64488,19 +64526,53 @@
 2 PLAC Valognes
 2 SOUR @SGOU21@
 2 SOUR @SGOU22@
-1 OCCU Quartier-maître trésorier au régiment de la Reine selon les arbres
-2 SOUR @SGOU22@
+1 OCCU Probablement quartier-maître trésorier au régiment de la Reine
+2 DATE 1780
+2 SOUR @SGOU1@
+2 SOUR @SGOB1@
+2 SOUR @SGOB1780@
+2 NOTE Année de l’édition. L’annuaire nomme M. Goussiez sans prénom. Lieu de garnison du régiment, présence personnelle à vérifier.
+1 OCCU Probablement quartier-maître trésorier au régiment de la Reine
+2 DATE 1783
+2 SOUR @SGOU1@
+2 SOUR @SGOB1@
+2 SOUR @SGOB1783@
+2 NOTE Année de l’édition. L’annuaire nomme M. Goussiez sans prénom. Lieu de garnison du régiment, présence personnelle à vérifier.
+1 OCCU Probablement quartier-maître trésorier au régiment de la Reine
+2 DATE 1785
+2 PLAC Valognes, Manche, France
+2 SOUR @SGOU1@
+2 SOUR @SGOB1@
+2 SOUR @SGOB1785@
+2 NOTE Année de l’édition. L’annuaire nomme M. Goussiez sans prénom. Lieu de garnison du régiment, présence personnelle à vérifier.
+1 OCCU Probablement quartier-maître trésorier au régiment de la Reine
+2 DATE 1786
+2 PLAC Valognes, Manche, France
+2 SOUR @SGOU1@
+2 SOUR @SGOB1@
+2 SOUR @SGOB1786@
+2 NOTE Année de l’édition. L’annuaire nomme M. Goussiez sans prénom. Lieu de garnison du régiment, présence personnelle à vérifier.
 1 FAMC @F968302@
 2 STAT challenged
 1 FAMS @F968301@
 1 NOTE Goussiez dans le relevé du mariage. Les arbres donnent Saint-Alpin pour le baptême, le 21 novembre selon sichel57. Le relevé de m1803 cite Pierre Goussier et Marie Anne Charlier comme parrain et marraine. Roger Ladrat situe son inhuma
-2 CONC tion le 3 mars 1789 à Valognes.
+2 CONC tion le 3 mars 1789 à Valognes. Quatre annuaires nomment M. Goussiez à ce poste. Deux verres gravés, datés de 1781 et 1784, réunissent le régiment, le nom de Goussiez et celui de son épouse Marie Anne Hentz. Son prénom à lui vie
+2 CONC nt du relevé de Thionville. Pour relier le couple à Charlotte, retrouver le baptême de Valognes. Pour 1789, la transcription de l’annuaire donne Cherbourg pour le régiment, Le Passepoil indique Valognes. Aucune de ces indications n
+2 CONC e localise personnellement Goussiez le 1er mars.
 1 SOUR @SGOU1@
 1 SOUR @SGOU21@
 1 SOUR @SGOU22@
 1 SOUR @SGOU23@
 1 SOUR @SGOU18@
 1 SOUR @SGOU2@
+1 SOUR @SGOB1@
+1 SOUR @SGOB1778@
+1 SOUR @SGOB1780@
+1 SOUR @SGOB1783@
+1 SOUR @SGOB1785@
+1 SOUR @SGOB1786@
+1 SOUR @SGOB1789@
+1 SOUR @SGOB1934@
 0 @I968202@ INDI
 1 NAME Anne Marie /HENTZ/
 2 GIVN Anne Marie
@@ -64523,7 +64595,8 @@
 1 FAMS @F968308@
 1 FAMS @F968309@
 1 NOTE Anne à Paris et à Metz. Le relevé de Thionville et la lecture de son acte de naissance lors du mariage à Metz concordent sur le 6 août, contre le 10 chez sichel57. Sa mère est appelée Boeyer dans le relevé, Bayer aux mariages
-2 CONC . À Paris, la table la dit veuve de Pierre Marie Goussier. Elle épouse Louis François Demorlant le 3 mars 1794, divorce le 24 mars 1795 et se remarie à Metz le 27 janvier 1797 avec Jean Baptiste Vincent Cyprien Poinsignon.
+2 CONC . À Paris, la table la dit veuve de Pierre Marie Goussier. Elle épouse Louis François Demorlant le 3 mars 1794, divorce le 24 mars 1795 et se remarie à Metz le 27 janvier 1797 avec Jean Baptiste Vincent Cyprien Poinsignon. Le gobele
+2 CONC t daté de 1784 porte les prénoms dans l’ordre Marie Anne. Le nom de son époux, Goussiez, et le régiment permettent de rapprocher les deux verres de ce couple.
 1 SOUR @SGOU1@
 1 SOUR @SGOU4@
 1 SOUR @SGOU24@
@@ -64538,6 +64611,9 @@
 1 SOUR @SGOU38@
 1 SOUR @SGOU39@
 1 SOUR @SGOU40@
+1 SOUR @SGOB1@
+1 SOUR @SGOB1783@
+1 SOUR @SGOB1786@
 0 @I968203@ INDI
 1 NAME Louis Charles /GOUSSIER/
 2 GIVN Louis Charles
@@ -64556,9 +64632,12 @@
 2 SOUR @SGOU26@
 1 FAMC @F968301@
 2 STAT challenged
-1 NOTE Frère proposé de Charlotte. Selon sichel57, son père, alors en garnison à Valognes, était absent du baptême à Reims.
+1 NOTE Frère proposé de Charlotte. Selon sichel57, son père, alors en garnison à Valognes, était absent du baptême à Reims. Dans un exemplaire de 1783, le lieu de garnison est corrigé à la main. Le nom de Valognes est imprimé en 1785
+2 CONC . Il faut encore lire le baptême pour savoir où était son père le jour même.
 1 SOUR @SGOU26@
 1 SOUR @SGOU27@
+1 SOUR @SGOB1783@
+1 SOUR @SGOB1785@
 0 @I968204@ INDI
 1 NAME Reine Françoise /GOUSSIER/
 2 GIVN Reine Françoise
@@ -89494,6 +89573,11 @@
 1 NAME Amélie Eugénie /GARNIER/
 2 GIVN Amélie Eugénie
 2 SURN GARNIER
+1 NAME Emélie Eugénie /GARNIER/
+2 TYPE aka
+2 GIVN Emélie Eugénie
+2 SURN GARNIER
+2 SOUR @SPMTV11@
 1 SEX F
 1 RESI
 2 DATE 14 MAR 1901
@@ -89505,10 +89589,17 @@
 2 PLAC Vacon (Meuse)
 2 SOUR @SPMTV1@
 2 SOUR @SPMT34@
+1 EVEN
+2 DATE 17 SEP 1892
+2 PLAC Vacon (Meuse)
+2 SOUR @SPMTV12@
+2 TYPE Reconnaissance de Marie Marguerite Garnier par sa mère Amélie Eugénie
 1 FAMC @F974410@
 1 FAMS @F974409@
+1 FAMS @F974560@
 1 NOTE Elle signe à Vacon trois jours avant ses 32 ans. Les deux publications à Void sont des dimanches. Son frère Louis est témoin, son père et sa mère sont présents. Née à sept heures du soir, présentée le lendemain à sept heure
-2 CONC s du matin. En 1864 comme en 1896, l’écluse porte le numéro 11. Sa sœur Marie Eugénie est née en 1866.
+2 CONC s du matin. En 1864 comme en 1896, l’écluse porte le numéro 11. Sa sœur Marie Eugénie est née en 1866. Elle reconnaît Marie Marguerite le 17 septembre 1892, 59 jours après la naissance. À la naissance son prénom se lit Emélie
+2 CONC . La reconnaissance porte Amélie. Aucun père de l’enfant n’est nommé dans ces deux actes.
 1 SOUR @SPMT34@
 1 SOUR @SPMT35@
 1 SOUR @SPMT36@
@@ -89520,6 +89611,10 @@
 1 SOUR @SPMTV2@
 1 SOUR @SPMTV3@
 1 SOUR @SPMTV4@
+1 SOUR @SPMTV11@
+1 SOUR @SPMTV12@
+1 SOUR @SPMTV13@
+1 SOUR @SPMTV15@
 0 @I974598@ INDI
 1 NAME Victor Céleste /GARNIER/
 2 GIVN Victor Céleste
@@ -89530,6 +89625,18 @@
 2 PLAC Écluse n° 11, Vacon (Meuse)
 2 SOUR @SPMT36@
 2 SOUR @SPMT34@
+1 OCCU Sabotier
+2 DATE 7 JUN 1856
+2 PLAC Mauvages (Meuse)
+2 SOUR @SPMTV17@
+1 OCCU Sabotier
+2 DATE 11 MAY 1859
+2 PLAC Mauvages (Meuse)
+2 SOUR @SPMTV18@
+1 OCCU Sabotier
+2 DATE 6 NOV 1861
+2 PLAC Mauvages (Meuse)
+2 SOUR @SPMTV16@
 1 OCCU Éclusier
 2 DATE 27 MAY 1864
 2 PLAC Vacon (Meuse)
@@ -89539,18 +89646,31 @@
 2 PLAC Vacon (Meuse)
 2 SOUR @SPMTV3@
 1 OCCU Éclusier
+2 DATE 20 JUL 1892
+2 PLAC Vacon (Meuse)
+2 SOUR @SPMTV11@
+1 OCCU Éclusier
 2 DATE MAY 1896
 2 PLAC Vacon (Meuse)
 2 SOUR @SPMT34@
 2 SOUR @SPMT36@
 1 FAMS @F974410@
 1 NOTE À l’écluse n° 11 de Vacon avec Victoire Marguerite en mai 1896. Le frère de la mariée, Louis Garnier, est éclusier à Mauvages. Les actes de naissance de ses filles le disent déjà éclusier en 1864 et en 1866. En 1864 le mair
-2 CONC e précise le n° 11 du canal de la Marne au Rhin.
+2 CONC e précise le n° 11 du canal de la Marne au Rhin. En 1861, à Mauvages, le père de Louis Isidore est encore sabotier. En 1892, il déclare la naissance de sa petite-fille Marie Marguerite puis assiste à la reconnaissance. À Mauvages
+2 CONC , les actes le disent sabotier dès juin 1856 et de nouveau en mai 1859.
 1 SOUR @SPMT34@
 1 SOUR @SPMT36@
 1 SOUR @SPMT35@
 1 SOUR @SPMTV1@
 1 SOUR @SPMTV3@
+1 SOUR @SPMTV16@
+1 SOUR @SPMTV11@
+1 SOUR @SPMTV12@
+1 SOUR @SPMTV13@
+1 SOUR @SPMTV15@
+1 SOUR @SPMTV17@
+1 SOUR @SPMTV18@
+1 SOUR @SPMTV19@
 0 @I974599@ INDI
 1 NAME Victoire Marguerite /SALME/
 2 GIVN Victoire Marguerite
@@ -89562,12 +89682,21 @@
 2 SOUR @SPMT36@
 2 SOUR @SPMT34@
 1 FAMS @F974410@
-1 NOTE Domiciliée à l’écluse n° 11. Présente et consentante à Vacon au mariage de sa fille Amélie Eugénie le 23 mai 1896. Les deux naissances de Vacon la donnent âgée de 38 ans en mai 1864 et de 41 ans en novembre 1866.
+1 NOTE Domiciliée à l’écluse n° 11. Présente et consentante à Vacon au mariage de sa fille Amélie Eugénie le 23 mai 1896. Les deux naissances de Vacon la donnent âgée de 38 ans en mai 1864 et de 41 ans en novembre 1866. Isidore Salm
+2 CONC e, garde-pont à Houdelaincourt, est nommé oncle maternel de Louis Isidore dans le mariage du 23 janvier 1892. Les actes de Marie Augustine en 1856 et Paul Victor en 1859 portent à cinq le nombre de ses enfants identifiés.
 1 SOUR @SPMT34@
 1 SOUR @SPMT35@
 1 SOUR @SPMT36@
 1 SOUR @SPMTV1@
 1 SOUR @SPMTV3@
+1 SOUR @SPMTV16@
+1 SOUR @SPMTV11@
+1 SOUR @SPMTV13@
+1 SOUR @SPMTV14@
+1 SOUR @SPMTV15@
+1 SOUR @SPMTV17@
+1 SOUR @SPMTV18@
+1 SOUR @SPMTV19@
 0 @I974600@ INDI
 1 NAME Antoine /WERNET/
 2 GIVN Antoine
@@ -89627,21 +89756,38 @@
 1 SOUR @SPMTV6@
 1 SOUR @SPMTV7@
 0 @I974603@ INDI
-1 NAME Louis /GARNIER/
-2 GIVN Louis
+1 NAME Louis Isidore /GARNIER/
+2 GIVN Louis Isidore
 2 SURN GARNIER
 1 SEX M
+1 BIRT
+2 DATE 5 NOV 1861
+2 PLAC Mauvages (Meuse)
+2 SOUR @SPMTV16@
+2 SOUR @SPMTV13@
+1 OCCU Manœuvre
+2 DATE 1892
+2 PLAC Vacon (Meuse)
+2 SOUR @SPMTV13@
+2 SOUR @SPMTV11@
+2 SOUR @SPMTV12@
 1 OCCU Éclusier
 2 DATE 23 MAY 1896
 2 PLAC Mauvages (Meuse)
 2 SOUR @SPMT35@
 1 FAMC @F974410@
-2 STAT challenged
-1 NOTE Frère d’Amélie Eugénie et témoin à son mariage à Vacon. Il a 34 ans et habite Mauvages. Sa naissance doit encore confirmer qu’il a les deux mêmes parents. La table donne le mariage de Louis Isidore Garnier le 23 janvier 189
-2 CONC 2 à Vacon. Lire l’acte avant de lui attribuer ce second prénom.
+1 FAMS @F974561@
+1 NOTE Naissance à 23 h 45 le 5, déclaration le 6 à midi. Le mariage de janvier 1892 donne la même date et les mêmes parents. En septembre, l’acte de reconnaissance de sa nièce le nomme en toutes lettres et le dit frère d’Amélie. En
+2 CONC core manœuvre à Vacon en 1892, il est éclusier à Mauvages au mariage de sa sœur en 1896.
+1 SOUR @SPMTV16@
+1 SOUR @SPMTV13@
+1 SOUR @SPMTV14@
+1 SOUR @SPMTV11@
+1 SOUR @SPMTV12@
+1 SOUR @SPMTV15@
+1 SOUR @SPMTV5@
 1 SOUR @SPMT35@
 1 SOUR @SPMT34@
-1 SOUR @SPMTV5@
 0 @I974604@ INDI
 1 NAME Jean André /HECTOR/
 2 GIVN Jean André
@@ -89766,12 +89912,19 @@
 2 DATE 21 NOV 1866
 2 PLAC Vacon (Meuse)
 2 SOUR @SPMTV3@
+2 SOUR @SPMTV15@
+1 OCCU Couturière
+2 DATE 28 MAY 1892
+2 PLAC Vacon (Meuse)
+2 SOUR @SPMTV15@
 1 FAMC @F974410@
-1 NOTE Née à deux heures du matin et présentée à midi. À distinguer de sa sœur Amélie Eugénie. Un mariage avec Joseph Nicolas Joly figure à la table de Vacon le 28 mai 1892. Le beau-frère cité en 1896 renforce cette piste. Vérifie
-2 CONC r la filiation de la mariée.
+1 FAMS @F974562@
+1 NOTE Née à deux heures du matin et présentée à midi. Le mariage du 28 mai 1892 donne sa date de naissance et ses deux parents. Sa sœur Amélie Eugénie se marie quatre ans plus tard en présence de Joseph Nicolas Joly, le mari de Mari
+2 CONC e Eugénie.
 1 SOUR @SPMTV3@
 1 SOUR @SPMTV4@
 1 SOUR @SPMTV5@
+1 SOUR @SPMTV15@
 1 SOUR @SPMT35@
 0 @I974607@ INDI
 1 NAME Joseph Charles /MOUROT/
@@ -90300,6 +90453,96 @@
 1 SOUR @SMLD107@
 1 SOUR @SMLD108@
 1 SOUR @SMLD109@
+0 @I974760@ INDI
+1 NAME Marie Marguerite /GARNIER/
+2 GIVN Marie Marguerite
+2 SURN GARNIER
+1 SEX F
+1 BIRT
+2 DATE 20 JUL 1892
+2 PLAC Vacon (Meuse)
+2 SOUR @SPMTV11@
+2 SOUR @SPMTV12@
+1 DEAT
+2 DATE 24 JUL 1955
+2 PLAC Yerres (Seine-et-Oise, aujourd’hui Essonne)
+2 SOUR @SPMTV11@
+1 EVEN
+2 DATE 17 SEP 1892
+2 PLAC Vacon (Meuse)
+2 SOUR @SPMTV12@
+2 TYPE Reconnaissance de Marie Marguerite Garnier par sa mère Amélie Eugénie
+1 FAMC @F974560@
+1 NOTE Née à 11 h 30. Son grand-père Victor Céleste déclare la naissance à 16 h. Sa mère la reconnaît le 17 septembre en présence de Victor et de Louis Isidore. Aucun père nommé. Le mariage de sa mère en 1896 ne mentionne pas de lé
+2 CONC gitimation. Décès d’après la mention marginale.
+1 SOUR @SPMTV11@
+1 SOUR @SPMTV12@
+1 SOUR @SPMT34@
+1 SOUR @SPMT35@
+0 @I974761@ INDI
+1 NAME Marie Joséphine Lucienne /THIÉBAUT/
+2 GIVN Marie Joséphine Lucienne
+2 SURN THIÉBAUT
+1 SEX F
+1 BIRT
+2 DATE 28 MAR 1870
+2 PLAC Clermont-en-Argonne (Meuse)
+2 SOUR @SPMTV13@
+1 FAMS @F974561@
+1 NOTE Fille de Pierre Nicolas Thiébaut, propriétaire, et de Marie Thiébaut. Tous deux assistent au mariage à Vacon. Jules Evrard, marchand de fromages, est témoin et ami de l’épouse.
+1 SOUR @SPMTV13@
+1 SOUR @SPMTV14@
+1 SOUR @SPMTV5@
+0 @I974762@ INDI
+1 NAME Joseph Nicolas /JOLY/
+2 GIVN Joseph Nicolas
+2 SURN JOLY
+1 SEX M
+1 BIRT
+2 DATE 7 FEB 1861
+2 PLAC Uriménil (Vosges)
+2 SOUR @SPMTV15@
+1 OCCU Charron
+2 DATE 28 MAY 1892
+2 PLAC Uriménil (Vosges)
+2 SOUR @SPMTV15@
+1 OCCU Manœuvre
+2 DATE 23 MAY 1896
+2 PLAC Void (Meuse)
+2 SOUR @SPMT35@
+1 FAMS @F974562@
+1 NOTE Fils de Joseph Joly et de Justine Bedel. Il habite Uriménil au mariage en 1892. Quatre ans plus tard, il est témoin au mariage de sa belle-sœur Amélie et habite Void.
+1 SOUR @SPMTV15@
+1 SOUR @SPMTV5@
+1 SOUR @SPMT35@
+0 @I974763@ INDI
+1 NAME Marie Augustine /GARNIER/
+2 GIVN Marie Augustine
+2 SURN GARNIER
+1 SEX F
+1 BIRT
+2 DATE 7 JUN 1856
+2 PLAC Mauvages (Meuse)
+2 SOUR @SPMTV17@
+2 SOUR @SPMTV19@
+1 FAMC @F974410@
+1 NOTE Née à neuf heures du matin, déclarée à midi. Le nom de la petite fille termine la page de gauche dans la table décennale.
+1 SOUR @SPMTV17@
+1 SOUR @SPMTV19@
+0 @I974764@ INDI
+1 NAME Paul Victor /GARNIER/
+2 GIVN Paul Victor
+2 SURN GARNIER
+1 SEX M
+1 BIRT
+2 DATE 11 MAY 1859
+2 PLAC Mauvages (Meuse)
+2 SOUR @SPMTV18@
+2 SOUR @SPMTV19@
+1 FAMC @F974410@
+1 NOTE Né à deux heures de l’après-midi, rue sous l’Église, déclaré trois heures après. Un menuisier et un bourrelier, tous deux amis du père, sont témoins.
+1 SOUR @SPMTV18@
+1 SOUR @SPMTV19@
 0 @I940026@ INDI
 1 NAME Thomas /ANDRES/
 2 GIVN Thomas
@@ -102446,8 +102689,17 @@
 1 CHIL @I974597@
 1 CHIL @I974603@
 1 CHIL @I974691@
+1 CHIL @I974763@
+1 CHIL @I974764@
 1 SOUR @SPMT34@
 1 SOUR @SPMT36@
+1 SOUR @SPMTV17@
+1 SOUR @SPMTV18@
+1 SOUR @SPMTV16@
+1 SOUR @SPMTV1@
+1 SOUR @SPMTV3@
+1 SOUR @SPMTV13@
+1 SOUR @SPMTV15@
 0 @F974411@ FAM
 1 HUSB @I974600@
 1 WIFE @I974601@
@@ -102555,6 +102807,33 @@
 1 SOUR @SMLD98@
 1 SOUR @SMLD101@
 1 SOUR @SMLD92@
+0 @F974560@ FAM
+1 WIFE @I974597@
+1 CHIL @I974760@
+1 SOUR @SPMTV11@
+1 SOUR @SPMTV12@
+0 @F974561@ FAM
+1 HUSB @I974603@
+1 WIFE @I974761@
+1 MARR
+2 DATE 23 JAN 1892
+2 PLAC Vacon (Meuse)
+2 SOUR @SPMTV13@
+2 SOUR @SPMTV14@
+2 SOUR @SPMTV5@
+1 SOUR @SPMTV13@
+1 SOUR @SPMTV14@
+1 SOUR @SPMTV5@
+0 @F974562@ FAM
+1 HUSB @I974762@
+1 WIFE @I974691@
+1 MARR
+2 DATE 28 MAY 1892
+2 PLAC Vacon (Meuse)
+2 SOUR @SPMTV15@
+2 SOUR @SPMTV5@
+1 SOUR @SPMTV15@
+1 SOUR @SPMTV5@
 0 @F940036@ FAM
 1 HUSB @I940036@
 1 WIFE @I197@
@@ -104508,6 +104787,7 @@
 1 SOUR @SMZ12@
 1 SOUR @SMZ16@
 1 SOUR @SMZ2@
+1 SOUR @SSAVM1@
 0 @F68@ FAM
 1 HUSB @I136@
 1 WIFE @I137@
@@ -105438,14 +105718,22 @@
 2 PLAC Saint-Avold
 2 SOUR @SMZ11@
 2 SOUR @SPRHF3@
+2 SOUR @SMZF1@
+2 SOUR @SMZF2@
 1 SOUR @SPRHF1@
 1 SOUR @SPRHF2@
 1 SOUR @SPRHF3@
 1 SOUR @SP2@
 1 SOUR @SP5@
+1 SOUR @SMZF2@
+1 SOUR @SMZF3@
+1 SOUR @SMZF4@
+1 SOUR @SSAVM1@
 1 SOUR @SMZ2@
 1 SOUR @SMZ11@
 1 SOUR @SMZ16@
+1 SOUR @SMZF1@
+1 SOUR @SPLS1@
 0 @F138@ FAM
 1 HUSB @I276@
 1 WIFE @I277@
@@ -106638,6 +106926,11 @@
 2 SOUR @SMZ2@
 2 SOUR @SMZ11@
 2 SOUR @SMZ16@
+2 SOUR @SMZF1@
+2 SOUR @SMZF2@
+2 SOUR @SMZF4@
+2 SOUR @SPLS1@
+2 SOUR @SSAVM1@
 1 SOUR @SP2@
 1 SOUR @SP5@
 1 SOUR @SMZ2@
@@ -138201,4 +138494,86 @@
 0 @SPCH7@ SOUR
 1 TITL Archives historiques de la RATP • L’Écho de la STCRP n° 1, octobre 1929, PER6, p. 12, deux photographies de receveurs et temps de perception
 1 NOTE https://ratp.histolab.fr/uploads/r/null/4/f/c/4fc427da08eb4923c0640f6a8c46b29dae67b32325b719df1b5d5110a8469d0c/FRAHRATP_PER6_192910.pdf#page=12
+0 @SGOB1@ SOUR
+1 TITL Gros & Delettrez • Hôtel Drouot, Paris, 1er juin 2012, lot 38, photographie, description des deux gobelets gravés Goussiez et Hentz et résultat de la vente
+1 NOTE https://www.gros-delettrez.com/l/2432570-deux-gobelets-a-facettes-en-verre-taille-et-grave-dun
+0 @SGOB1778@ SOUR
+1 TITL Roussel • État militaire de France pour l’année 1778, p. 205, infanterie, XLII, La Reine, M. Durand au poste de quartier-maître trésorier
+1 NOTE https://archive.org/details/tatmilitairedefr00rous/page/n222/mode/1up
+0 @SGOB1780@ SOUR
+1 TITL Roussel • État militaire de France pour l’année 1780, p. 204, infanterie, XLII, La Reine, M. Goussiez, sans ville de garnison indiquée
+1 NOTE https://archive.org/details/tatmilitairedef01rousgoog/page/n212/mode/1up
+0 @SGOB1783@ SOUR
+1 TITL Roussel • État militaire de France pour l’année 1783, p. 204, infanterie, XLII, La Reine, M. Goussiez, Metz rayé et lieu ajouté à la main
+1 NOTE https://archive.org/details/tatmilitairedef00rousgoog/page/n199/mode/1up
+0 @SGOB1785@ SOUR
+1 TITL Roussel • État militaire de France pour l’année 1785, p. 210, infanterie, XLII, La Reine, M. Goussiez à Valogne, exemplaire de la John Carter Brown Library
+1 NOTE https://archive.org/details/etatmilitairedef00rous_0/page/n223/mode/1up
+0 @SGOB1786@ SOUR
+1 TITL Roussel • État militaire de France pour l’année 1786, p. 210, infanterie, XLII, La Reine, M. Goussiez à Valogne, exemplaire de l’université du Michigan
+1 NOTE https://archive.org/details/tatmilitairedef02rousgoog/page/n200/mode/1up
+0 @SMZF1@ SOUR
+1 TITL Filae • Relevés associatifs, Marie Metzinger, 1691, mariage en Moselle sous les filtres Saint-Avold 1716, Valentin Feipel, François et Marie Goutt
+1 NOTE https://www.filae.com/search?ln=Metzinger&pln=Feipel&pfn=Valentin&mln=Goutt&ffn=Francois&mfn=Marie&sy=1716&ey=1716&lon=6.70402&lat=49.10465&gid=2981492&fc=PPL&di=2991627&ri=11071622&pn=Saint-Avold%2C+Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SMZF2@ SOUR
+1 TITL Filae • Relevés associatifs, Valentin Feipel, deux conjointes indiquées, mariage sous les filtres Saint-Avold 1716, Marie Metzinger, Jean et Marguerite Dourbecker
+1 NOTE https://www.filae.com/search?ln=Feipel&pln=Metzinger&pfn=Marie&fn=Valentin&ffn=Jean&mln=Dourbecker&mfn=Marguerite&sy=1716&ey=1716&lon=6.70402&lat=49.10465&gid=2981492&fc=PPL&di=2991627&ri=11071622&pn=Saint-Avold%2C+Moselle%2C+Grand+Est%
+2 CONC 2C+France&pf=1
+0 @SMZF3@ SOUR
+1 TITL Filae • Relevés associatifs, Valentin Feipel, piste d’un premier mariage à Saint-Avold, filtres 1705, Jean et Marguerite Dourbecker
+1 NOTE https://www.filae.com/search?ln=Feipel&fn=Valentin&ffn=Jean&mln=Dourbecker&mfn=Marguerite&sy=1705&ey=1705&lon=6.70402&lat=49.10465&gid=2981492&fc=PPL&di=2991627&ri=11071622&pn=Saint-Avold%2C+Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SMZF4@ SOUR
+1 TITL Geneanet • barbaras, Jean Nicolas Metzinger, tourneur, mariage avec Anne Marie Salomé à Sarrelouis le 10 février 1721, témoins, baptême et sépulture
+1 NOTE https://gw.geneanet.org/barbaras?lang=en&n=metzinger&p=jean+nicolas
+0 @SPMTV11@ SOUR
+1 TITL Archives départementales de la Meuse • Vacon, 2 E 537 (8), vue 79, naissance n° 2 du 20 juillet 1892, Marie Marguerite Garnier, marge de décès à Yerres en 1955
+1 NOTE https://archives.meuse.fr/ark:/52669/k2d1wmx98r5z/46f8b9b8-1aae-4c0f-9b64-2373982dddfd
+0 @SPMTV12@ SOUR
+1 TITL Archives départementales de la Meuse • Vacon, 2 E 537 (8), vue 80, reconnaissance n° 4 du 17 septembre 1892 par Amélie Eugénie Garnier, son père et son frère témoins
+1 NOTE https://archives.meuse.fr/ark:/52669/k2d1wmx98r5z/b4fdedf2-5459-4ed6-9fc8-7894c72e68ea
+0 @SPMTV13@ SOUR
+1 TITL Archives départementales de la Meuse • Vacon, 2 E 537 (8), vue 82, mariage n° 2 du 23 janvier 1892, Louis Isidore Garnier et Marie Joséphine Lucienne Thiébaut
+1 NOTE https://archives.meuse.fr/ark:/52669/k2d1wmx98r5z/4093b551-a8a3-464d-abe0-d5bd1e348453
+0 @SPMTV14@ SOUR
+1 TITL Archives départementales de la Meuse • Vacon, 2 E 537 (8), vue 83, fin du mariage n° 2, Isidore Salme, oncle maternel et garde-pont
+1 NOTE https://archives.meuse.fr/ark:/52669/k2d1wmx98r5z/b39b6750-ae15-49b2-95ac-cc686cd72ba7
+0 @SPMTV15@ SOUR
+1 TITL Archives départementales de la Meuse • Vacon, 2 E 537 (8), vue 84, mariage n° 4 du 28 mai 1892, Marie Eugénie Garnier, couturière, et Joseph Nicolas Joly, charron
+1 NOTE https://archives.meuse.fr/ark:/52669/k2d1wmx98r5z/3282812e-3c48-40fb-a993-54c1d27d4cee
+0 @SPMTV16@ SOUR
+1 TITL Archives départementales de la Meuse • Mauvages, 2 E 335 (12), vue 49, n° 12, naissance de Louis Isidore Garnier le 5 novembre 1861, déclaration le 6
+1 NOTE https://archives.meuse.fr/ark:/52669/nh91m6sz0r5c/104e5d2b-64f3-4b91-96a6-b70afbf62776
+0 @SMBH21@ SOUR
+1 TITL Bibliothèques-Médiathèques de Metz • Metzer freies Journal, 7 octobre 1937, n° 233, p. 6, 4e colonne, Merlebach einst und heute, suite, P REV 16
+1 NOTE https://rgw.atolcd.com/swift/v1/sillon_container_prod/entrepot/B574636101_P_REV_16_19371007_0006.jpg
+0 @SMBH22@ SOUR
+1 TITL Wikipédia • Merlebach, tableau démographique de l’ancienne commune, série attribuée à Cassini, années 1921 à 1936
+1 NOTE https://fr.wikipedia.org/wiki/Merlebach#D%C3%A9mographie
+0 @SPMTV17@ SOUR
+1 TITL Archives départementales de la Meuse • Mauvages, 2 E 335 (12), vue 22, n° 6, Marie Augustine Garnier, 7 juin 1856
+1 NOTE https://archives.meuse.fr/ark:/52669/nh91m6sz0r5c/e35aba32-7f02-49ae-b203-c49678b86903
+0 @SPMTV18@ SOUR
+1 TITL Archives départementales de la Meuse • Mauvages, 2 E 335 (12), vue 39, n° 5, Paul Victor Garnier, 11 mai 1859
+1 NOTE https://archives.meuse.fr/ark:/52669/nh91m6sz0r5c/efa60f70-94b8-4bc4-9a85-00238306adf5
+0 @SPMTV19@ SOUR
+1 TITL Archives départementales de la Meuse • Mauvages, 1 E 331, vue 46, table des naissances de 1853 à 1862, six lignes Garnier sur deux pages
+1 NOTE https://archives.meuse.fr/ark:/52669/xvnzlb8jrmtk/223d9707-d5a3-4b51-8ae0-75df4ef51692
+0 @SPMTV20@ SOUR
+1 TITL Archives départementales de la Meuse • Mauvages, 2 E 335 (12), vue 38, n° 1, Marie Louise Julie, fille de Joseph Louis Garnier, 2 janvier 1859
+1 NOTE https://archives.meuse.fr/ark:/52669/nh91m6sz0r5c/38c4dba3-8614-4668-a8b1-0975c7ab5c10
+0 @SPMTV21@ SOUR
+1 TITL Archives départementales de la Meuse • Mauvages, 2 E 335 (12), vue 48, n° 7 et 8, jumeaux de Joseph Louis Garnier, juillet 1861
+1 NOTE https://archives.meuse.fr/ark:/52669/nh91m6sz0r5c/c6747fd7-4de5-438c-aab7-910ffe8065e2
+0 @SGOB1789@ SOUR
+1 TITL The Napoleon Series • État militaire de France pour l’année 1789, transcription, infanterie, n° 42, La Reine à Cherbourg, M. Goussiez
+1 NOTE https://www.napoleon-series.org/military-info/organization/etat/PartII/ChapterII/c_etatpart2chapter2e.html
+0 @SGOB1934@ SOUR
+1 TITL Le Passepoil • E. Nussbaum, Infanterie 1786, 14e année, n° 4, 1934, p. 81, Valognes en 1789
+1 NOTE https://napoleon-online.de/Dokumente/Le%20Passepoil%20Jahrgang%2014%20-%201934.pdf#page=107
+0 @SGOBPL@ SOUR
+1 TITL Le Passepoil • Planche 13, infanterie de 1786, caporal de chasseurs et fusilier de la Reine, de part et d’autre du grenadier de Royal-Suédois, vue 145
+1 NOTE https://napoleon-online.de/Dokumente/Le%20Passepoil%20Jahrgang%2014%20-%201934.pdf#page=145
+0 @SGOBM@ SOUR
+1 TITL Wikipédia • Régiment de La Reine, mouvements de l’infanterie de Metz vers Valognes en octobre 1783 et de l’état-major vers Cherbourg en mai 1790, chronologie à vérifier chez Susane, tome V
+1 NOTE https://fr.wikipedia.org/wiki/R%C3%A9giment_de_La_Reine
 0 TRLR

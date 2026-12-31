@@ -200,12 +200,12 @@ function comingBlock(){
 }
 // For readers who come back, newest first: a day, a title, one line, then the story, the person or the page it opens. Add each publication at the top and keep six.
 const news=[
+ ['31 décembre 2026','Deux verres gravés, un mariage entre les deux','1781 sur le sien, 1784 sur celui de Marie Anne. À Paris, les deux gobelets réapparaissent ensemble en 2012. Une piste du côté de Gertrude Pieper.','gobelets'],
+ ['31 décembre 2026','Amélie et ses deux témoins','À Vacon en 1892, les deux mêmes hommes se présentent à la mairie à 59 jours d’intervalle. La seconde fois, c’est la mère qui prend la parole.','marievacon'],
  ['31 décembre 2026','Le garçon de Sheldon est-il mort à la guerre de Sécession ?','Côté Liliane, une piste mène à un cultivateur blessé à Cold Harbor. Sur deux pages du registre, le nom de sa mère reste la difficulté.','coldharbor'],
  ['31 décembre 2026','Le 30, avenue de la République','Deux sœurs de Juvelize se marient à cinq minutes d’intervalle. Deux fiches militaires racontent la suite à Montrouge. Leur parenté avec Joseph reste à établir.','relaisparis'],
  ['31 décembre 2026','Bill et son chien parachutiste','Sur une piste de Lucien, encore à confirmer, deux photos nous ramènent à un marin de Malden et au premier berger allemand des SEALs.','billprince'],
  ['31 décembre 2026','Douze plongeurs avant les astronautes','Le rapport américain de 1959 donne leur nombre. Le capitaine Olson donne leurs noms. Bill est le quatrième.','plongeurs'],
- ['31 décembre 2026','À la noce de Cécile','Sous les noms des mariés, son grand-père horloger signe Fritz. Un mot dans le même acte nous ramène à sa mère, sur une branche probable d’Yvette.','cecilelesueur'],
- ['31 décembre 2026','Le bourrelier de Saint-Rémy','Sur la même piste, un apprenti de 1906 réapparaît dans un hôpital de Provins. Deux hommes déclarent cinq décès à la suite.','provins'],
 ];
 const newsPages={search:'data-act="search"',questions:'data-archive="3"',dossiers:'data-kin="1"',lucien:'data-act="story"'};
 const newsAction=to=>newsPages[to]?newsPages[to]:typeof to==='number'?`data-id="${to}"`:(([file,i])=>`data-dossier="${file}" data-section="${i}"`)(passagesDirects[to]);

@@ -4,6 +4,9 @@ Arbre généalogique de la famille de Gérard et Chantal Pieper.
 
 ## À lire
 
+- [Les deux verres de Marie Anne et du quartier-maître](https://racines.pieper.fr/recits/willy#heritage-gobelets). Du [lot 38 de Drouot](https://www.gros-delettrez.com/l/2432570-deux-gobelets-a-facettes-en-verre-taille-et-grave-dun) aux [garnisons du régiment de la Reine](https://racines.pieper.fr/recits/sarrelouis#garnisongoussiez), une piste autour de Gertrude Pieper. Il reste à établir la filiation de Charlotte et celle de Gertrude.
+- [Une mère et ses deux témoins à Vacon](https://racines.pieper.fr/recits/muller#marievacon). La reconnaissance de 1892 identifie le frère d’Amélie. À Mauvages, [les six naissances Garnier](https://racines.pieper.fr/recits/muller#sixgarnier) appartiennent à deux familles.
+
 **31 décembre 2026 · [Le garçon de Williamsville est-il le soldat de Cold Harbor ?](https://racines.pieper.fr/recits/willy#heritage-coldharbor)** Dans la branche de Liliane, une piste mène d’un baptême attribué à un futur saint au registre militaire de Sheldon. Le nom de la mère résiste. À lire aussi, [l’adresse des deux beaux-frères](https://racines.pieper.fr/recits/crouvoisier#relaisparis) et [les treize lignes du père Béringer](archives/Oblats-3671.md).
 
 **31 décembre 2026 · [Bill et son chien parachutiste](https://racines.pieper.fr/recits/willy#heritage-prince)** Un marin de Malden, un berger allemand qui se calme au son de sa voix et douze plongeurs avant les premiers astronautes américains. Le lien avec Lucien reste à confirmer.
@@ -234,8 +237,8 @@ Le fichier `data.js` réunit les ascendants, sources, positions géographiques e
 
 ## Exports et sauvegarde
 
-- [Index des 8280 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
-- [GEDCOM de travail](exports/Racines-Pieper.ged) avec 4512 fiches, dont 1429 dans l’ascendance et 3083 parmi les proches, réparties sur 1678 familles
+- [Index des 8307 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
+- [GEDCOM de travail](exports/Racines-Pieper.ged) avec 4517 fiches, dont 1429 dans l’ascendance et 3088 parmi les proches, réparties sur 1681 familles
 - [Documents de famille](archives/fonds/Famille/README.md), [23 tirages photographiques](archives/fonds/Famille/Photographies.md) et [extraits des deux actes](archives/fonds/Famille/Filiation.pdf)
 - [Fonds de recherche en clair](archives/fonds/README.md) et [inventaire des 886 fichiers](archives/fonds/Inventaire.csv)
 - [Notes de recherche et illustrations originales](archives/README.md)
