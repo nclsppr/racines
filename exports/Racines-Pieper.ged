@@ -65460,24 +65460,47 @@
 2 DATE 18 OCT 1812
 2 PLAC Seingbouse
 2 SOUR @SWRN1@
+2 SOUR @SWGN1@
+2 SOUR @SWGN22@
+2 SOUR @SWGN23@
 1 DEAT
 2 DATE 6 NOV 1869
 2 PLAC Hombourg-Haut
 2 SOUR @SWRN1@
+2 SOUR @SWGN1@
+2 SOUR @SWGN22@
+2 SOUR @SWGN23@
 1 FAMC @F91@
 2 STAT challenged
 1 FAMS @F968506@
-1 NOTE Engelbert Steinbach lui donne les mêmes parents qu’à Suzanne, le meunier Balthasar Wirig et Suzanne Bonhomme. Elle perd son père avant l’âge de deux ans.
+1 NOTE Engelbert Steinbach lui donne les mêmes parents qu’à Suzanne, le meunier Balthasar Wirig et Suzanne Bonhomme. Elle perd son père avant l’âge de deux ans. Un relevé du mariage retrouve l’année 1812 et le nom Bonhomme pour sa m
+2 CONC ère. La filiation avec Balthasar reste à confirmer.
 1 SOUR @SWRN1@
+1 SOUR @SWGN1@
+1 SOUR @SWGN22@
+1 SOUR @SWGN23@
 0 @I968409@ INDI
-1 RESN privacy
 1 NAME Pierre /NIESER/
 2 GIVN Pierre
 2 SURN NIESER
 1 SEX M
+1 BIRT
+2 DATE 9 APR 1804
+2 PLAC Hombourg-Haut
+2 SOUR @SWGN1@
+2 SOUR @SWGN21@
+2 SOUR @SWGN22@
+1 DEAT
+2 DATE 18 DEC 1876
+2 PLAC Hombourg-Haut
+2 SOUR @SWGN1@
 1 FAMS @F968506@
-1 NOTE Époux de Marguerite Wirig selon Engelbert Steinbach.
+1 FAMS @F974598@
+1 NOTE Époux de Marguerite Wirig selon Engelbert Steinbach. Né de Georges Nieser et Anne Marie Kieffer selon Steinbach. Les relevés des deux mariages concordent sur les parents et l’année de naissance. Les actes sont à vérifier.
 1 SOUR @SWRN1@
+1 SOUR @SWGN1@
+1 SOUR @SWGN21@
+1 SOUR @SWGN22@
 0 @I968410@ INDI
 1 NAME Pierre /NIESER/
 2 GIVN Pierre
@@ -65485,10 +65508,14 @@
 1 SEX M
 1 BIRT
 2 DATE 20 DEC 1843
-2 SOUR @SWRN1@
+2 PLAC Hombourg-Haut
+2 SOUR @SWGN5@
 1 FAMC @F968506@
 2 STAT challenged
+1 NOTE Steinbach donne le 20 décembre 1843. Les relevés du mariage avec Marie Kessler en 1870 affichent 1844, possiblement calculé d’après l’âge. Contrôler la naissance.
 1 SOUR @SWRN1@
+1 SOUR @SWGN5@
+1 SOUR @SWGN26@
 0 @I968411@ INDI
 1 NAME Marguerite /NIESER/
 2 GIVN Marguerite
@@ -65496,10 +65523,16 @@
 1 SEX F
 1 BIRT
 2 DATE 15 FEB 1846
-2 SOUR @SWRN1@
+2 PLAC Hombourg-Haut
+2 SOUR @SWGN6@
 1 FAMC @F968506@
 2 STAT challenged
+1 FAMS @F974601@
+1 NOTE Elle aurait épousé Joseph Keff, ouvrier métallurgiste, à Hombourg-Haut en 1872. Les relevés confortent l’année du mariage.
 1 SOUR @SWRN1@
+1 SOUR @SWGN6@
+1 SOUR @SWGN7@
+1 SOUR @SWGN27@
 0 @I968412@ INDI
 1 NAME Catherine /NIESER/
 2 GIVN Catherine
@@ -65507,10 +65540,19 @@
 1 SEX F
 1 BIRT
 2 DATE 12 SEP 1848
-2 SOUR @SWRN1@
+2 PLAC Hombourg-Haut
+2 SOUR @SWGN8@
+1 DEAT
+2 DATE 27 JUN 1849
+2 PLAC Hombourg-Haut
+2 SOUR @SWGN8@
+2 SOUR @SWGN28@
 1 FAMC @F968506@
 2 STAT challenged
+1 NOTE Le relevé du décès donne une enfant née en 1848 de Pierre Nieser et d’une mère Wirig. Jours à confirmer.
 1 SOUR @SWRN1@
+1 SOUR @SWGN8@
+1 SOUR @SWGN28@
 0 @I968413@ INDI
 1 NAME Anne /NIESER/
 2 GIVN Anne
@@ -65518,10 +65560,22 @@
 1 SEX F
 1 BIRT
 2 DATE 14 AUG 1850
-2 SOUR @SWRN1@
+2 PLAC Hombourg-Haut
+2 SOUR @SWGN9@
+1 DEAT
+2 DATE 5 JUL 1923
+2 PLAC Stiring-Wendel
+2 SOUR @SWGN9@
+2 SOUR @SWGN31@
 1 FAMC @F968506@
 2 STAT challenged
+1 FAMS @F974599@
+1 NOTE Le relevé de mariage retrouve ses parents et Pierre Gorges en 1874. Celui du décès cite le même conjoint en 1923. Jours et lieux à vérifier sur les actes.
 1 SOUR @SWRN1@
+1 SOUR @SWGN9@
+1 SOUR @SWGN10@
+1 SOUR @SWGN29@
+1 SOUR @SWGN31@
 0 @I968414@ INDI
 1 NAME François /NIESER/
 2 GIVN François
@@ -65529,10 +65583,15 @@
 1 SEX M
 1 BIRT
 2 DATE 19 FEB 1852
-2 SOUR @SWRN1@
+2 PLAC Hombourg-Haut
+2 SOUR @SWGN4@
+2 SOUR @SWGN25@
 1 FAMC @F968506@
 2 STAT challenged
+1 NOTE Sa mère est une Wirig dans le relevé de 1852. Un autre François, fils de Pierre Nieser et d’Anne Marie Faber, était né en 1839.
 1 SOUR @SWRN1@
+1 SOUR @SWGN4@
+1 SOUR @SWGN25@
 0 @I968415@ INDI
 1 RESN privacy
 1 NAME Frédéric /BOUR/
@@ -80813,18 +80872,27 @@
 2 DATE 28 SEP 1758
 2 PLAC Geislautern, Sarre, Allemagne
 2 SOUR @SVRG25@
-2 SOUR @SVRG26@
+2 SOUR @SKGE1@
+2 SOUR @SKGE3@
+1 BAPM
+2 DATE 1 OCT 1758
+2 PLAC Völklingen, Sarre, Allemagne
+2 SOUR @SKGE3@
 1 DEAT
-2 DATE 17 DEC 1813
-2 PLAC Geislautern, Sarre, Allemagne
-2 SOUR @SVRG25@
-2 SOUR @SVRG26@
+2 DATE DEC 1813
+2 SOUR @SKGE1@
+2 SOUR @SKGE3@
 1 FAMC @F971719@
 2 STAT challenged
 1 FAMS @F971720@
-1 NOTE Le 10 novembre 1778 elle épouse Johann Nickel Jäckel.
+1 NOTE Le 10 novembre 1778 elle épouse Johann Nickel Jäckel. Le livre de Völklingen n° 662 donne Susanna Catharina Gles, baptisée le 1ᵉʳ octobre 1758. Les parents, l’époux et la noce concordent. Klein indique le 17 décembre à Geisl
+2 CONC autern, la transcription le 18 à Völklingen. À trancher par l’acte.
 1 SOUR @SVRG25@
 1 SOUR @SVRG26@
+1 SOUR @SKGE1@
+1 SOUR @SKGE3@
+1 SOUR @SKGE4@
+1 SOUR @SKGE5@
 0 @I971559@ INDI
 1 NAME Johann Georg /KLÄS/
 2 GIVN Johann Georg
@@ -80855,17 +80923,27 @@
 2 PLAC Geislautern, Sarre, Allemagne
 2 SOUR @SVRG25@
 2 SOUR @SVRG26@
+2 SOUR @SKGE1@
+2 SOUR @SKGE2@
+2 SOUR @SKGE12@
 1 DEAT
 2 DATE 25 JAN 1814
 2 PLAC Geislautern, Sarre, Allemagne
 2 SOUR @SVRG25@
 2 SOUR @SVRG26@
+2 SOUR @SKGE1@
+2 SOUR @SKGE2@
+2 SOUR @SKGE12@
 1 FAMC @F971719@
 2 STAT challenged
 1 FAMS @F971721@
-1 NOTE Le relevé ajoute « in der Stille » au mariage avec Johann Conrad Friedrich Röder, célébré discrètement.
+1 NOTE Le relevé ajoute « in der Stille » au mariage avec Johann Conrad Friedrich Röder, célébré discrètement. La notice 411 cite deux filles, Marie Louise et Maria Catharina. Une autre généalogie appelle la mère Anna Luisa Cleß. L
+2 CONC e baptême de l’aînée reste à vérifier.
 1 SOUR @SVRG25@
 1 SOUR @SVRG26@
+1 SOUR @SKGE1@
+1 SOUR @SKGE2@
+1 SOUR @SKGE12@
 0 @I971561@ INDI
 1 NAME Anna Magdalena /KLÄS/
 2 GIVN Anna Magdalena
@@ -80876,11 +80954,15 @@
 2 PLAC Völklingen, Sarre, Allemagne
 2 SOUR @SVRG25@
 2 SOUR @SVRG26@
+2 SOUR @SKGE1@
+2 SOUR @SKGE3@
 1 DEAT
 2 DATE 13 DEC 1813
 2 PLAC Geislautern, Sarre, Allemagne
 2 SOUR @SVRG25@
 2 SOUR @SVRG26@
+2 SOUR @SKGE1@
+2 SOUR @SKGE3@
 1 BAPM
 2 DATE 2 NOV 1766
 2 PLAC Völklingen, Sarre, Allemagne
@@ -80891,9 +80973,12 @@
 2 SOUR @SVRG25@
 1 FAMC @F971719@
 2 STAT challenged
-1 NOTE Le relevé cite une confirmation en 1781. Sa sœur Susanne Catharina meurt quatre jours après elle.
+1 NOTE Confirmée en 1781 selon Klein. Sa sœur Susanne Catharina la suit dans la mort quatre ou cinq jours après. Une fille attribuée à Anna, Susanna Magdalena, porte les mêmes prénoms et la même date de naissance qu’une possible cousi
+2 CONC ne.
 1 SOUR @SVRG25@
 1 SOUR @SVRG26@
+1 SOUR @SKGE1@
+1 SOUR @SKGE3@
 0 @I971562@ INDI
 1 NAME Jean Sebastian /KLÄS/
 2 GIVN Jean Sebastian
@@ -80904,17 +80989,22 @@
 2 PLAC Geislautern, Sarre, Allemagne
 2 SOUR @SVRG25@
 2 SOUR @SVRG26@
+2 SOUR @SKGE1@
 1 DEAT
 2 DATE 31 MAY 1836
 2 PLAC Geislautern, Sarre, Allemagne
 2 SOUR @SVRG25@
 2 SOUR @SVRG26@
+2 SOUR @SKGE1@
+1 OCCU Forgeron
+2 SOUR @SKGE1@
 1 FAMC @F971719@
 2 STAT challenged
 1 FAMS @F971722@
-1 NOTE Le fils du couple Kläs et Reutler se marie en 1802.
+1 NOTE Le fils du couple Kläs et Reutler se marie en 1802. Klein précise son métier à la notice 413. Aucun atelier identifié.
 1 SOUR @SVRG25@
 1 SOUR @SVRG26@
+1 SOUR @SKGE1@
 0 @I971563@ INDI
 1 NAME Johann Balthasar /KLÄS/
 2 GIVN Johann Balthasar
@@ -80940,26 +81030,49 @@
 2 GIVN Johann Nickel
 2 SURN JÄCKEL
 1 SEX M
+1 BIRT
+2 DATE 17 JUL 1748
+2 PLAC Trippstadt (Palatinat)
+2 SOUR @SKGE3@
+1 DEAT
+2 DATE 23 OCT 1827
+2 SOUR @SKGE1@
+2 SOUR @SKGE3@
+1 OCCU Forgeron
+2 SOUR @SKGE3@
 1 FAMS @F971720@
-1 NOTE Époux de Susanne Catharina Kläs, famille 410 chez Klein.
+1 NOTE Époux de Susanne Catharina Kläs, famille 410 chez Klein. Forgeron et censeur de la paroisse selon une transcription du livre de Völklingen. Fils de Johann Nickel Jäckel et de Maria Eva Ritter. Klein situe son décès à Geislautern
+2 CONC , la transcription à Völklingen.
 1 SOUR @SVRG25@
+1 SOUR @SKGE1@
+1 SOUR @SKGE3@
 0 @I971565@ INDI
 1 NAME Johann Conrad Friedrich /RÖDER/
 2 GIVN Johann Conrad Friedrich
 2 SURN RÖDER
 1 SEX M
 1 FAMS @F971721@
-1 NOTE Le mariage avec Louisa Margaretha Kläs est relevé au 5 février 1788 à Völklingen.
+1 NOTE Le mariage avec Louisa Margaretha Kläs est relevé au 5 février 1788 à Völklingen. Klein le situe en 1814 à Wiebelskirchen. La même notice donne à Johann Peter une naissance en 1885 et une légitimation en 1788. Année écartée.
 1 SOUR @SVRG25@
+1 SOUR @SKGE1@
+1 SOUR @SKGE2@
 0 @I971566@ INDI
 1 NAME Anna /TABELLION/
 2 GIVN Anna
 2 SURN TABELLION
 1 SEX F
+1 BIRT
+2 DATE 23 MAR 1778
+2 SOUR @SKGE1@
+1 DEAT
+2 DATE 29 MAY 1857
+2 PLAC Geislautern, Sarre, Allemagne
+2 SOUR @SKGE1@
 1 FAMS @F971722@
-1 NOTE Le renvoi à la famille 413 relie ce mariage au couple Kläs et Reutler.
+1 NOTE Le renvoi à la famille 413 relie ce mariage au couple Kläs et Reutler. Fille de Nicolaus Tabellion et de Dorothea Reutler d’après Klein. Lieu de naissance transcrit « Kostenbach », à localiser.
 1 SOUR @SVRG26@
 1 SOUR @SVRG25@
+1 SOUR @SKGE1@
 0 @I971567@ INDI
 1 NAME Anna Margaretha /REUTLER/
 2 GIVN Anna Margaretha
@@ -93390,6 +93503,441 @@
 1 SOUR @SHLG1@
 1 SOUR @SHLG20@
 1 SOUR @SHLG6@
+0 @I974848@ INDI
+1 NAME Maria Catharina /RÖDER/
+2 GIVN Maria Catharina
+2 SURN RÖDER
+1 SEX F
+1 BIRT
+2 DATE 15 APR 1795
+2 PLAC Geislautern, Sarre, Allemagne
+2 SOUR @SKGE1@
+1 DEAT
+2 DATE 16 MAR 1814
+2 PLAC Geislautern, Sarre, Allemagne
+2 SOUR @SKGE1@
+1 FAMC @F971721@
+2 STAT challenged
+1 NOTE Selon la notice 411 de Klein, elle meurt à dix-huit ans, cinquante jours après sa mère. Les actes restent à lire. Cause inconnue.
+1 SOUR @SKGE1@
+1 SOUR @SKGE5@
+0 @I974849@ INDI
+1 NAME Marie Louise /RÖDER/
+2 GIVN Marie Louise
+2 SURN RÖDER
+1 SEX F
+1 BIRT
+2 DATE 21 SEP 1788
+2 PLAC Geislautern, Sarre, Allemagne
+2 SOUR @SKGE1@
+2 SOUR @SKGE2@
+1 DEAT
+2 DATE 4 JAN 1858
+2 PLAC Ludweiler, Sarre, Allemagne
+2 SOUR @SKGE1@
+2 SOUR @SKGE2@
+1 FAMC @F971721@
+2 STAT challenged
+1 FAMS @F974597@
+1 NOTE La notice 905 la relie à Peter Fuchs. Le mariage proposé le 5 février 1811 tomberait le même mardi 5 février que la noce de ses parents en 1788. Contrôler la variante Anna Luisa Cleß pour la mère.
+1 SOUR @SKGE1@
+1 SOUR @SKGE2@
+1 SOUR @SKGE10@
+1 SOUR @SKGE11@
+1 SOUR @SKGE12@
+0 @I974850@ INDI
+1 NAME Peter /FUCHS/
+2 GIVN Peter
+2 SURN FUCHS
+1 SEX M
+1 BIRT
+2 DATE 10 AUG 1790
+2 PLAC Berschweiler
+2 SOUR @SKGE2@
+1 FAMS @F974597@
+1 NOTE Fils de Maria Magdalena Fuchs selon Klein. Un arbre le dit mineur et journalier. Les métiers et la date du mariage restent à confirmer.
+1 SOUR @SKGE2@
+1 SOUR @SKGE10@
+1 SOUR @SKGE11@
+0 @I974851@ INDI
+1 NAME Sophie Louise Madelaine /FUCHS/
+2 GIVN Sophie Louise Madelaine
+2 SURN FUCHS
+1 SEX F
+1 BIRT
+2 DATE 5 DEC 1811
+2 PLAC Geislautern, Sarre, Allemagne
+2 SOUR @SKGE2@
+1 DEAT
+2 DATE 11 FEB 1877
+2 SOUR @SKGE2@
+1 FAMC @F974597@
+2 STAT challenged
+1 NOTE Klein lui donne Johann Georg Simon pour époux le 18 novembre 1830.
+1 SOUR @SKGE2@
+0 @I974852@ INDI
+1 NAME Sebastian Friedrich /FUCHS/
+2 GIVN Sebastian Friedrich
+2 SURN FUCHS
+1 SEX M
+1 BIRT
+2 DATE 31 MAR 1813
+2 PLAC Geislautern, Sarre, Allemagne
+2 SOUR @SKGE2@
+1 FAMC @F974597@
+2 STAT challenged
+1 NOTE Klein le fait épouser Susanna Margaretha Gräser le 7 novembre 1833.
+1 SOUR @SKGE2@
+0 @I974853@ INDI
+1 NAME Peter /FUCHS/
+2 GIVN Peter
+2 SURN FUCHS
+1 SEX M
+1 BIRT
+2 DATE 1 DEC 1814
+2 PLAC Fürstenhausen, Sarre, Allemagne
+2 SOUR @SKGE2@
+1 DEAT
+2 DATE 19 SEP 1863
+2 PLAC Ludweiler, Sarre, Allemagne
+2 SOUR @SKGE2@
+1 FAMC @F974597@
+2 STAT challenged
+1 NOTE Selon Klein, il porte le prénom de son père. Le nom de sa grand-mère maternelle diffère selon les généalogies.
+1 SOUR @SKGE2@
+1 SOUR @SKGE12@
+0 @I974854@ INDI
+1 NAME Sophie Karoline /FUCHS/
+2 GIVN Sophie Karoline
+2 SURN FUCHS
+1 SEX F
+1 BIRT
+2 DATE 7 OCT 1816
+2 PLAC Geislautern, Sarre, Allemagne
+2 SOUR @SKGE2@
+1 FAMC @F974597@
+2 STAT challenged
+1 NOTE La notice 905 signale son mariage avec Daniel Krebs le 14 avril 1841 à Ludweiler.
+1 SOUR @SKGE2@
+0 @I974855@ INDI
+1 NAME Anne Marie /FABER/
+2 GIVN Anne Marie
+2 SURN FABER
+1 SEX F
+1 FAMS @F974598@
+1 NOTE Le relevé du mariage de 1826 concorde avec le patronyme de la première épouse de Pierre Nieser. Les cinq enfants figurent dans le même arbre.
+1 SOUR @SWGN2@
+1 SOUR @SWGN1@
+1 SOUR @SWGN21@
+1 SOUR @SWGN24@
+0 @I974856@ INDI
+1 NAME Ève /NIESER/
+2 GIVN Ève
+2 SURN NIESER
+1 SEX F
+1 BIRT
+2 DATE 9 FEB 1827
+2 SOUR @SWGN2@
+2 SOUR @SWGN1@
+1 FAMC @F974598@
+2 STAT challenged
+1 NOTE Première naissance rapportée pour Anne Marie Faber.
+1 SOUR @SWGN2@
+1 SOUR @SWGN1@
+0 @I974857@ INDI
+1 NAME Anne Marie /NIESER/
+2 GIVN Anne Marie
+2 SURN NIESER
+1 SEX F
+1 BIRT
+2 DATE 22 SEP 1829
+2 SOUR @SWGN2@
+2 SOUR @SWGN1@
+1 FAMC @F974598@
+2 STAT challenged
+1 NOTE L’arbre lui donne les deux prénoms de sa mère.
+1 SOUR @SWGN2@
+1 SOUR @SWGN1@
+0 @I974858@ INDI
+1 NAME Guillaume /NIESER/
+2 GIVN Guillaume
+2 SURN NIESER
+1 SEX M
+1 BIRT
+2 DATE 20 JUL 1833
+2 SOUR @SWGN2@
+2 SOUR @SWGN1@
+1 FAMC @F974598@
+2 STAT challenged
+1 NOTE Naissance proposée par Engelbert Steinbach.
+1 SOUR @SWGN2@
+1 SOUR @SWGN1@
+0 @I974859@ INDI
+1 NAME Mathias /NIESER/
+2 GIVN Mathias
+2 SURN NIESER
+1 SEX M
+1 BIRT
+2 DATE 1 SEP 1836
+2 SOUR @SWGN2@
+2 SOUR @SWGN1@
+1 FAMC @F974598@
+2 STAT challenged
+1 NOTE Naissance proposée par Engelbert Steinbach.
+1 SOUR @SWGN2@
+1 SOUR @SWGN1@
+0 @I974860@ INDI
+1 NAME François /NIESER/
+2 GIVN François
+2 SURN NIESER
+1 SEX M
+1 BIRT
+2 DATE 6 NOV 1839
+2 PLAC Hombourg-Haut
+2 SOUR @SWGN3@
+2 SOUR @SWGN24@
+1 DEAT
+2 DATE 7 JUN 1848
+2 PLAC Hombourg-Haut
+2 SOUR @SWGN3@
+2 SOUR @SWGN24@
+1 FAMC @F974598@
+2 STAT challenged
+1 NOTE Un fils de Pierre Nieser et d’une mère Faber apparaît dans les relevés. Selon Steinbach, il meurt à huit ans. Ne pas le confondre avec le fils de Marguerite Wirig né en 1852.
+1 SOUR @SWGN3@
+1 SOUR @SWGN24@
+1 SOUR @SWGN2@
+0 @I974861@ INDI
+1 NAME Pierre /GORGES/
+2 GIVN Pierre
+2 SURN GORGES
+1 SEX M
+1 BIRT
+2 DATE 6 JAN 1852
+2 PLAC Bouzonville
+2 SOUR @SWGN10@
+2 SOUR @SWGN30@
+1 DEAT
+2 DATE 6 JUL 1927
+2 PLAC Stiring-Wendel
+2 SOUR @SWGN10@
+2 SOUR @SWGN32@
+1 OCCU Berger
+2 SOUR @SWGN10@
+1 OCCU Journalier
+2 SOUR @SWGN10@
+1 FAMS @F974599@
+1 NOTE Fils de Jacques Gorges et Marie Anne Boulogne selon Steinbach. Les relevés du mariage et du décès indiquent 1852. Une mention de 56 ans en 1927 est incompatible avec cette naissance. Vérifier les actes avant de retenir un âge.
+1 SOUR @SWGN10@
+1 SOUR @SWGN30@
+1 SOUR @SWGN32@
+1 SOUR @SWGN9@
+0 @I974862@ INDI
+1 NAME Auguste /GORGES/
+2 GIVN Auguste
+2 SURN GORGES
+1 SEX M
+1 BIRT
+2 DATE 20 JUN 1875
+2 PLAC Condé-Northen
+2 SOUR @SWGN11@
+2 SOUR @SWGN10@
+1 DEAT
+2 DATE 5 APR 1957
+2 SOUR @SWGN11@
+2 SOUR @SWGN10@
+1 OCCU Mineur
+2 SOUR @SWGN11@
+1 FAMC @F974599@
+2 STAT challenged
+1 NOTE Premier des sept enfants cités par Steinbach.
+1 SOUR @SWGN11@
+1 SOUR @SWGN10@
+0 @I974863@ INDI
+1 NAME Marie /GORGES/
+2 GIVN Marie
+2 SURN GORGES
+1 SEX F
+1 BIRT
+2 DATE 18 JAN 1877
+2 PLAC Hombourg-Haut
+2 SOUR @SWGN12@
+2 SOUR @SWGN10@
+1 FAMC @F974599@
+2 STAT challenged
+1 NOTE Steinbach la fait naître dans la commune où sa mère se serait mariée en 1874.
+1 SOUR @SWGN12@
+1 SOUR @SWGN10@
+0 @I974864@ INDI
+1 NAME Georges Jean /GORGES/
+2 GIVN Georges Jean
+2 SURN GORGES
+1 SEX M
+1 BIRT
+2 DATE 31 OCT 1878
+2 PLAC Bionville-sur-Nied
+2 SOUR @SWGN13@
+2 SOUR @SWGN10@
+1 DEAT
+2 DATE 15 MAR 1954
+2 PLAC Petite-Rosselle
+2 SOUR @SWGN13@
+2 SOUR @SWGN10@
+1 OCCU Mineur
+2 SOUR @SWGN13@
+1 FAMC @F974599@
+2 STAT challenged
+1 NOTE L’arbre donne le même métier à Auguste, Georges Jean et Nicolas.
+1 SOUR @SWGN13@
+1 SOUR @SWGN10@
+0 @I974865@ INDI
+1 NAME Nicolas /GORGES/
+2 GIVN Nicolas
+2 SURN GORGES
+1 SEX M
+1 BIRT
+2 DATE 13 APR 1882
+2 PLAC Fouligny
+2 SOUR @SWGN14@
+1 DEAT
+2 DATE 18 NOV 1951
+2 PLAC Stiring-Wendel
+2 SOUR @SWGN14@
+2 SOUR @SWGN34@
+1 OCCU Mineur
+2 SOUR @SWGN14@
+1 FAMC @F974599@
+2 STAT challenged
+1 FAMS @F974600@
+1 NOTE Le relevé du décès concorde sur l’année de naissance et les parents. Il aurait épousé Catherine Klein à Forbach en 1907.
+1 SOUR @SWGN14@
+1 SOUR @SWGN10@
+1 SOUR @SWGN34@
+0 @I974866@ INDI
+1 NAME Victor /GORGES/
+2 GIVN Victor
+2 SURN GORGES
+1 SEX M
+1 BIRT
+2 DATE 27 MAR 1886
+2 PLAC Fouligny
+2 SOUR @SWGN15@
+2 SOUR @SWGN10@
+1 DEAT
+2 DATE 17 NOV 1953
+2 SOUR @SWGN15@
+2 SOUR @SWGN10@
+1 FAMC @F974599@
+2 STAT challenged
+1 NOTE Deuxième naissance à Fouligny dans la liste des enfants du couple.
+1 SOUR @SWGN15@
+1 SOUR @SWGN10@
+0 @I974867@ INDI
+1 NAME Eugénie /GORGES/
+2 GIVN Eugénie
+2 SURN GORGES
+1 SEX F
+1 BIRT
+2 DATE 2 NOV 1887
+2 PLAC Fouligny
+2 SOUR @SWGN16@
+1 FAMC @F974599@
+2 STAT challenged
+1 NOTE Un relevé du mariage avec Brechbuhl en 1917 donne 1887 et les parents attendus. La date précise reste fragile, un rapprochement automatique figure dans la généalogie.
+1 SOUR @SWGN16@
+1 SOUR @SWGN33@
+1 SOUR @SWGN10@
+0 @I974868@ INDI
+1 NAME Adélaïde /GORGES/
+2 GIVN Adélaïde
+2 SURN GORGES
+1 SEX F
+1 BIRT
+2 DATE 2 NOV 1887
+2 PLAC Fouligny
+2 SOUR @SWGN17@
+1 DEAT
+2 DATE 17 SEP 1964
+2 PLAC Freyming-Merlebach
+2 SOUR @SWGN17@
+1 FAMC @F974599@
+2 STAT challenged
+1 NOTE Même naissance proposée que pour Eugénie. Un seul auteur pour les deux fiches. Vérifier si deux déclarations concernent bien deux filles. Lieu du décès sous le nom actuel de la commune.
+1 SOUR @SWGN17@
+1 SOUR @SWGN10@
+0 @I974869@ INDI
+1 NAME Catherine /KLEIN/
+2 GIVN Catherine
+2 SURN KLEIN
+1 SEX F
+1 BIRT
+2 DATE 24 MAY 1886
+2 PLAC Karlsbrunn, Sarre, Allemagne
+2 SOUR @SWGN35@
+1 FAMS @F974600@
+1 NOTE Steinbach cite le livre de Karlsbrunn, n° 292.1, pour sa naissance. Il la donne pour fille de Michel Klein et Magdalena Blaser et épouse de Nicolas Gorges. Le décès proposé le 15 octobre 1971 à Stiring-Wendel n’a pas été retrou
+2 CONC vé dans le fichier annuel de l’Insee. Contrôler l’acte. Ne pas la confondre avec l’épouse de Joseph Théodore Kopp à Riedseltz.
+1 SOUR @SWGN14@
+1 SOUR @SWGN18@
+1 SOUR @SWGN20@
+1 SOUR @SWGN35@
+1 SOUR @SWGN36@
+0 @I974870@ INDI
+1 NAME Catherine /GORGES/
+2 GIVN Catherine
+2 SURN GORGES
+1 SEX F
+1 BIRT
+2 DATE 25 NOV 1912
+2 PLAC Stiring-Wendel
+2 SOUR @SWGN18@
+1 DEAT
+2 DATE 1 APR 1917
+2 PLAC Stiring-Wendel
+2 SOUR @SWGN18@
+1 FAMC @F974600@
+2 STAT challenged
+1 NOTE Le même arbre mentionne aussi une entrée Nicolas au 25 novembre 1912. Vérifier le nombre de naissances avant de compter un second enfant.
+1 SOUR @SWGN18@
+1 SOUR @SWGN14@
+1 SOUR @SWGN19@
+0 @I974871@ INDI
+1 NAME Nicolas /GORGES/
+2 GIVN Nicolas
+2 SURN GORGES
+1 SEX M
+1 BIRT
+2 DATE 14 OCT 1916
+2 PLAC Stiring-Wendel
+2 SOUR @SBREI1994@
+2 SOUR @SWGN20@
+1 DEAT
+2 DATE 19 NOV 1994
+2 PLAC Forbach
+2 SOUR @SBREI1994@
+2 SOUR @SWGN20@
+1 FAMC @F974600@
+2 STAT challenged
+1 NOTE Le fichier Insee de 1994 indique les deux dates et les deux communes, acte de décès n° 437. Les parents sont proposés par Steinbach. Le fichier ne tranche rien sur la naissance signalée en 1912.
+1 SOUR @SBREI1994@
+1 SOUR @SWGN20@
+1 SOUR @SWGN14@
+0 @I974872@ INDI
+1 NAME Joseph /KEFF/
+2 GIVN Joseph
+2 SURN KEFF
+1 SEX M
+1 BIRT
+2 DATE 7 JUN 1844
+2 PLAC Hombourg-Haut
+2 SOUR @SWGN7@
+1 OCCU Ouvrier métallurgiste
+2 SOUR @SWGN7@
+1 FAMS @F974601@
+1 NOTE Fils de Joseph Keff et Ève Hoerner selon Steinbach. Le relevé du mariage conforte le rapprochement avec Marguerite Nieser en 1872.
+1 SOUR @SWGN7@
+1 SOUR @SWGN6@
+1 SOUR @SWGN27@
 0 @I940026@ INDI
 1 NAME Thomas /ANDRES/
 2 GIVN Thomas
@@ -101329,7 +101877,13 @@
 2 DATE 12 MAY 1843
 2 PLAC Hombourg-Haut
 2 SOUR @SWRN1@
+2 SOUR @SWGN1@
+2 SOUR @SWGN22@
+2 SOUR @SWGN23@
 1 SOUR @SWRN1@
+1 SOUR @SWGN1@
+1 SOUR @SWGN22@
+1 SOUR @SWGN23@
 0 @F968507@ FAM
 1 HUSB @I968418@
 1 WIFE @I968417@
@@ -104044,17 +104598,25 @@
 2 DATE 10 NOV 1778
 2 PLAC Völklingen, Sarre, Allemagne
 2 SOUR @SVRG25@
+2 SOUR @SKGE1@
+2 SOUR @SKGE3@
 2 NOTE Mariage à confirmer sur le registre. Date donnée par les relevés de Sarre.
 1 SOUR @SVRG25@
+1 SOUR @SKGE1@
+1 SOUR @SKGE3@
 0 @F971721@ FAM
 1 HUSB @I971565@
 1 WIFE @I971560@
+1 CHIL @I974848@
+1 CHIL @I974849@
 1 MARR
 2 DATE 5 FEB 1788
 2 PLAC Völklingen, Sarre, Allemagne
 2 SOUR @SVRG25@
+2 SOUR @SKGE1@
 2 NOTE Mariage à confirmer sur le registre. Date donnée par les relevés de Sarre.
 1 SOUR @SVRG25@
+1 SOUR @SKGE1@
 0 @F971722@ FAM
 1 HUSB @I971562@
 1 WIFE @I971566@
@@ -104063,9 +104625,11 @@
 2 PLAC Völklingen, Sarre, Allemagne
 2 SOUR @SVRG26@
 2 SOUR @SVRG25@
+2 SOUR @SKGE1@
 2 NOTE Mariage à confirmer sur le registre. Date donnée par les relevés de Sarre.
 1 SOUR @SVRG26@
 1 SOUR @SVRG25@
+1 SOUR @SKGE1@
 0 @F971723@ FAM
 1 HUSB @I971556@
 1 WIFE @I971524@
@@ -106161,6 +106725,84 @@
 1 SOUR @SHLG10@
 1 SOUR @SHLG8@
 1 SOUR @SPMTV24@
+0 @F974597@ FAM
+1 HUSB @I974850@
+1 WIFE @I974849@
+1 CHIL @I974851@
+1 CHIL @I974852@
+1 CHIL @I974853@
+1 CHIL @I974854@
+1 NOTE Union proposée. Deux arbres indiquent le 5 février 1811 à Völklingen. À vérifier dans DezTab 63 puis sur l’acte.
+1 SOUR @SKGE2@
+1 SOUR @SKGE10@
+1 SOUR @SKGE11@
+1 SOUR @SKGE12@
+1 SOUR @SKGE5@
+0 @F974598@ FAM
+1 HUSB @I968409@
+1 WIFE @I974855@
+1 CHIL @I974856@
+1 CHIL @I974857@
+1 CHIL @I974858@
+1 CHIL @I974859@
+1 CHIL @I974860@
+1 MARR
+2 DATE 1826
+2 SOUR @SWGN21@
+2 SOUR @SWGN1@
+2 SOUR @SWGN2@
+2 NOTE Mariage proposé à partir de relevés et de généalogies. Vérifier le registre.
+1 SOUR @SWGN21@
+1 SOUR @SWGN1@
+1 SOUR @SWGN2@
+0 @F974599@ FAM
+1 HUSB @I974861@
+1 WIFE @I968413@
+1 CHIL @I974862@
+1 CHIL @I974863@
+1 CHIL @I974864@
+1 CHIL @I974865@
+1 CHIL @I974866@
+1 CHIL @I974867@
+1 CHIL @I974868@
+1 MARR
+2 DATE 9 SEP 1874
+2 PLAC Hombourg-Haut
+2 SOUR @SWGN9@
+2 SOUR @SWGN10@
+2 SOUR @SWGN29@
+2 SOUR @SWGN30@
+2 NOTE Mariage proposé à partir de relevés et de généalogies. Vérifier le registre.
+1 SOUR @SWGN9@
+1 SOUR @SWGN10@
+1 SOUR @SWGN29@
+1 SOUR @SWGN30@
+0 @F974600@ FAM
+1 HUSB @I974865@
+1 WIFE @I974869@
+1 CHIL @I974870@
+1 CHIL @I974871@
+1 MARR
+2 DATE 23 JUL 1907
+2 PLAC Forbach
+2 SOUR @SWGN14@
+2 SOUR @SWGN35@
+2 NOTE Mariage proposé à partir de relevés et de généalogies. Vérifier le registre.
+1 SOUR @SWGN14@
+1 SOUR @SWGN35@
+0 @F974601@ FAM
+1 HUSB @I974872@
+1 WIFE @I968411@
+1 MARR
+2 DATE 27 JUN 1872
+2 PLAC Hombourg-Haut
+2 SOUR @SWGN6@
+2 SOUR @SWGN7@
+2 SOUR @SWGN27@
+2 NOTE Mariage proposé à partir de relevés et de généalogies. Vérifier le registre.
+1 SOUR @SWGN6@
+1 SOUR @SWGN7@
+1 SOUR @SWGN27@
 0 @F940036@ FAM
 1 HUSB @I940036@
 1 WIFE @I197@
@@ -123004,7 +123646,7 @@
 1 TITL Limédia • Metzer freies Journal, 19 septembre 1935, p. 6 · bans de Jacques Schneider, mineur de Merlebach, et Catherine Breyer, de Freyming
 1 NOTE https://kiosque.limedia.fr/ark:/79345/dj9m66c5qwx4224n/p6
 0 @SBREI1994@ SOUR
-1 TITL Insee • Fichier des personnes décédées en 1994, Philippe Breyer, né en 1915, Boulay-Moselle n° 83 • Fernand Firmin Coiffier, Dieuze, n° 66, ligne 503 204
+1 TITL Insee • Fichier des personnes décédées en 1994, Philippe Breyer, né en 1915, Boulay-Moselle n° 83 • Fernand Firmin Coiffier, Dieuze, n° 66, ligne 503 204 • Nicolas Gorges, Forbach, n° 437, ligne 541 098
 1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-185711/deces-1994.txt
 0 @SBREI2000@ SOUR
 1 TITL Insee • Fichier des personnes décédées en 2000, Catherine Breyer, née en 1909, Freyming-Merlebach n° 164
@@ -136730,8 +137372,8 @@
 1 TITL Archion • Église évangélique de Rhénanie, Völklingen, volume 268717, mariages et confirmations, notice du registre
 1 NOTE https://www.archion.de/de/alle-archive/nordrhein-westfalen/archiv-der-evangelischen-kirche-im-rheinland/voelklingen/268717?cHash=36a9548f47743dd5a4aa21c6969b94e0
 0 @SVRG12@ SOUR
-1 TITL Archion • Église évangélique de Rhénanie, Völklingen, volume 268718, sépultures de 1726 à 1784, notice du registre
-1 NOTE https://www.archion.de/de/alle-archive/nordrhein-westfalen/archiv-der-evangelischen-kirche-im-rheinland/voelklingen/268718?cHash=84022dfe5ffde54fa5ddbf5fc5064ff4
+1 TITL Archion • Église évangélique de Rhénanie, Völklingen 312/2, baptêmes de 1741 à 1788, mariages de 1729 à 1798, sépultures de 1726 à 1784, notice
+1 NOTE https://www.archion.de/de/alle-archive/nordrhein-westfalen/archiv-der-evangelischen-kirche-im-rheinland/voelklingen/268718
 0 @SVRG13@ SOUR
 1 TITL Diocèse d’Innsbruck • Längenfeld, mariages, MF 0797-4, vue 4, année 1631
 1 NOTE https://matriken.tirol.gv.at/view/371552
@@ -143041,4 +143683,153 @@
 0 @SHLG22@ SOUR
 1 TITL AD Meuse • Dainville, 1 E 146, vue 31 à gauche. Table des mariages de 1823 à 1832, Joseph Garnier et Magdelaine Courtois le 29 mars 1826
 1 NOTE https://archives.meuse.fr/ark:/52669/hfntz5vlgdxw/48b696f0-e029-4966-aa32-ee3db04b9e19
+0 @SKGE1@ SOUR
+1 TITL Rudolf Klein • Nachkommen von Bendicht Reutler, p. 49, n° 410 à 414, Kläs, Jäckel, Röder et Tabellion (texte indexé)
+1 NOTE https://ahnen-im-saarland.de/Familienbuecher/FB%20Reutler%20Bendicht%20_CH_.pdf#page=49
+0 @SKGE2@ SOUR
+1 TITL Rudolf Klein • Nachkommen von Bendicht Reutler, p. 116, n° 905, Marie Louise Röder, Peter Fuchs et leurs enfants (texte indexé)
+1 NOTE https://ahnen-im-saarland.de/Familienbuecher/FB%20Reutler%20Bendicht%20_CH_.pdf#page=116
+0 @SKGE3@ SOUR
+1 TITL Die Einwohner von Völklingen • Famille 662, transcription du 10 janvier 2019, réponse 2, Gles et Jäckel
+1 NOTE https://forum.ahnenforschung.net/forum/thread/143593-jeckel-jacob-heinrich-1818-1870-und-eckmann-rosine-heirat-zwischen-12-1851-und-1/?postID=1552246#post1552246
+0 @SKGE4@ SOUR
+1 TITL Luxroots • Ortsverzeichnis, Geislautern, n° 10041519, p. 287 (vue 269), mairie et bureau d’état civil
+1 NOTE https://www.luxroots.org/docs/Ortsverzeichnis.pdf#page=269
+0 @SKGE5@ SOUR
+1 TITL Saarländisches Landesarchiv • B18-015, p. 55, § 57, Völklingen, inventaire des tables décennales DezTab 63 et 64
+1 NOTE https://www.saarland.de/SharedDocs/Downloads/DE/landesarchiv/SaarLA_Bestaende_PDF/B18-015.pdf?__blob=publicationFile&v=2#page=55
+0 @SKGE6@ SOUR
+1 TITL Archion • Église évangélique de Rhénanie, Völklingen 312/3, baptêmes de 1789 à 1798, notice du registre
+1 NOTE https://www.archion.de/de/alle-archive/nordrhein-westfalen/archiv-der-evangelischen-kirche-im-rheinland/voelklingen/268719
+0 @SKGE7@ SOUR
+1 TITL Annales des mines • De Bonnard, notice nécrologique de Beaunier, 1835, 3ᵉ série, t. VIII, p. 526, l’hiver à Geislautern
+1 NOTE https://annales.mines-paristech.fr/numeros/ANN_1835_S03_08/ANN_1835_S03_08.pdf#page=267
+0 @SKGE8@ SOUR
+1 TITL Journal des mines • Septembre 1814, t. XXXVI, n° 213, division minéralogique de la France, p. 226–227, Geisslautern
+1 NOTE https://annales.mines-paristech.fr/numeros/Journ_36_1814.pdf#page=114
+0 @SKGE9@ SOUR
+1 TITL Delf Slotta • Das Steinkohlerevier an der Saar, p. 8, détail de la carte de 1810, Geislautern
+1 NOTE https://delfslotta.de/download/themen/bergbau/2012-Geschichte_des_Saarbergbaus.pdf#page=8
+0 @SKGE10@ SOUR
+1 TITL Geneanet • Kurt Grathwohl, index public de Peter Fuchs, mariage proposé en 1811, Völklingen II n° 1105 et Geislautern n° 386
+1 NOTE https://gw.geneanet.org/kurtgrathwohl?lang=en&n=fuchs&oc=2&p=peter
+0 @SKGE11@ SOUR
+1 TITL Geneanet • Arbre kraeuter2, index de Peter Fuchs et Marie Louise Röder, mariage proposé à Völklingen
+1 NOTE https://gw.geneanet.org/kraeuter2?lang=en&n=fuchs&oc=2&p=peter
+0 @SKGE12@ SOUR
+1 TITL Geneanet • Arbre kraeuter2, index de Peter Fuchs fils, variante Anna Luisa Cleß pour sa grand-mère
+1 NOTE https://gw.geneanet.org/kraeuter2?lang=en&n=fuchs&oc=4&p=peter
+0 @SWGN1@ SOUR
+1 TITL GEDBAS • Engelbert Steinbach, Pierre Nieser, ses deux épouses et les dix enfants proposés
+1 NOTE https://gedbas.genealogy.net/person/show/1403791906
+0 @SWGN2@ SOUR
+1 TITL GEDBAS • Engelbert Steinbach, Anne Marie Faber et les cinq aînés
+1 NOTE https://gedbas.genealogy.net/person/show/1435132906
+0 @SWGN3@ SOUR
+1 TITL GEDBAS • Engelbert Steinbach, François Nieser, 1839–1848
+1 NOTE https://gedbas.genealogy.net/person/show/1403791916
+0 @SWGN4@ SOUR
+1 TITL GEDBAS • Engelbert Steinbach, François Nieser, né en 1852
+1 NOTE https://gedbas.genealogy.net/person/show/1403791911
+0 @SWGN5@ SOUR
+1 TITL GEDBAS • Engelbert Steinbach, Pierre Nieser fils, né en 1843
+1 NOTE https://gedbas.genealogy.net/person/show/1403791908
+0 @SWGN6@ SOUR
+1 TITL GEDBAS • Engelbert Steinbach, Marguerite Nieser, épouse de Joseph Keff
+1 NOTE https://gedbas.genealogy.net/person/show/1403791909
+0 @SWGN7@ SOUR
+1 TITL GEDBAS • Engelbert Steinbach, Joseph Keff, ouvrier métallurgiste
+1 NOTE https://gedbas.genealogy.net/person/show/1435132907
+0 @SWGN8@ SOUR
+1 TITL GEDBAS • Engelbert Steinbach, Catherine Nieser, 1848–1849
+1 NOTE https://gedbas.genealogy.net/person/show/1403791910
+0 @SWGN9@ SOUR
+1 TITL GEDBAS • Engelbert Steinbach, Anne Nieser, 1850–1923
+1 NOTE https://gedbas.genealogy.net/person/show/1403791896
+0 @SWGN10@ SOUR
+1 TITL GEDBAS • Engelbert Steinbach, Pierre Gorges, berger et journalier, sa famille à Fouligny
+1 NOTE https://gedbas.genealogy.net/person/show/1403791895
+0 @SWGN11@ SOUR
+1 TITL GEDBAS • Engelbert Steinbach, Auguste Gorges, mineur
+1 NOTE https://gedbas.genealogy.net/person/show/1403791899
+0 @SWGN12@ SOUR
+1 TITL GEDBAS • Engelbert Steinbach, Marie Gorges, née à Hombourg-Haut
+1 NOTE https://gedbas.genealogy.net/person/show/1403791900
+0 @SWGN13@ SOUR
+1 TITL GEDBAS • Engelbert Steinbach, Georges Jean Gorges, mineur
+1 NOTE https://gedbas.genealogy.net/person/show/1403791901
+0 @SWGN14@ SOUR
+1 TITL GEDBAS • Engelbert Steinbach, Nicolas Gorges, mineur, et Catherine Klein
+1 NOTE https://gedbas.genealogy.net/person/show/1403791902
+0 @SWGN15@ SOUR
+1 TITL GEDBAS • Engelbert Steinbach, Victor Gorges, né à Fouligny
+1 NOTE https://gedbas.genealogy.net/person/show/1403791903
+0 @SWGN16@ SOUR
+1 TITL GEDBAS • Engelbert Steinbach, Eugénie Gorges et Pierre Paul Brechbuhl, rapprochement automatique à contrôler
+1 NOTE https://gedbas.genealogy.net/person/show/1403791892
+0 @SWGN17@ SOUR
+1 TITL GEDBAS • Engelbert Steinbach, Adélaïde Gorges, naissance proposée le 2 novembre 1887
+1 NOTE https://gedbas.genealogy.net/person/show/1403791904
+0 @SWGN18@ SOUR
+1 TITL GEDBAS • Engelbert Steinbach, Catherine Gorges, 1912–1917
+1 NOTE https://gedbas.genealogy.net/person/show/1261159606
+0 @SWGN19@ SOUR
+1 TITL GEDBAS • Engelbert Steinbach, Nicolas Gorges, naissance proposée en 1912
+1 NOTE https://gedbas.genealogy.net/person/show/1360861650
+0 @SWGN20@ SOUR
+1 TITL GEDBAS • Engelbert Steinbach, Nicolas Gorges, 1916–1994
+1 NOTE https://gedbas.genealogy.net/person/show/1261159601
+0 @SWGN21@ SOUR
+1 TITL Filae • Relevés associatifs, extrait public sur critères, Mariage Nieser et Faber, 1826, parents Nieser et Kieffer
+1 NOTE https://www.filae.com/search?ln=Nieser&fn=Pierre&ffn=Georges&mln=Kieffer&pln=Faber&sy=1826&ey=1826
+0 @SWGN22@ SOUR
+1 TITL Filae • Relevés associatifs, extrait public sur critères, Mariage Nieser et Wirig, Hombourg-Haut, 1843, parents Nieser et Kieffer
+1 NOTE https://www.filae.com/search?ln=Nieser&fn=Pierre&ffn=Georges&mln=Kieffer&mfn=Anne&pln=Wirig&pfn=Marguerite&sy=1843&ey=1843&lon=6.77066&lat=49.12819&gid=3013196&fc=PPL&di=2991627&ri=11071622&pn=Hombourg-Haut%2C+Moselle%2C+Grand+Est%2C+Fr
+2 CONC ance&pf=1
+0 @SWGN23@ SOUR
+1 TITL Filae • Relevés associatifs, extrait public sur critères, Mariage Wirig et Nieser, Hombourg-Haut, 1843, mère Bonhomme
+1 NOTE https://www.filae.com/search?ln=Wirig&fn=Marguerite&mln=Bonhomme&pln=Nieser&sy=1843&ey=1843&lon=6.77066&lat=49.12819&gid=3013196&fc=PPL&di=2991627&ri=11071622&pn=Hombourg-Haut%2C+Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SWGN24@ SOUR
+1 TITL Filae • Relevés associatifs, extrait public sur critères, François Nieser, père Pierre, mère Faber, naissance et décès
+1 NOTE https://www.filae.com/search?ln=Nieser&fn=François&ffn=Pierre&mln=Faber&sy=1839&ey=1848&lon=6.77066&lat=49.12819&gid=3013196&fc=PPL&di=2991627&ri=11071622&pn=Hombourg-Haut%2C+Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SWGN25@ SOUR
+1 TITL Filae • Relevés associatifs, extrait public sur critères, Naissance de François Nieser, père Pierre, mère Wirig, 1852
+1 NOTE https://www.filae.com/search?ln=Nieser&fn=François&ffn=Pierre&mln=Wirig&sy=1852&ey=1852&lon=6.77066&lat=49.12819&gid=3013196&fc=PPL&di=2991627&ri=11071622&pn=Hombourg-Haut%2C+Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SWGN26@ SOUR
+1 TITL Filae • Relevés associatifs, extrait public sur critères, Mariage Nieser et Kessler, 1870, année de naissance affichée 1844
+1 NOTE https://www.filae.com/search?ln=Nieser&fn=Pierre&ffn=Pierre&mln=Wirig&pln=Kessler&pfn=Marie&sy=1870&ey=1870
+0 @SWGN27@ SOUR
+1 TITL Filae • Relevés associatifs, extrait public sur critères, Mariage Nieser et Keff, Hombourg-Haut, 1872
+1 NOTE https://www.filae.com/search?ln=Nieser&fn=Marguerite&ffn=Pierre&mln=Wirig&pln=Keff&pfn=Joseph&sy=1872&ey=1872&lon=6.77066&lat=49.12819&gid=3013196&fc=PPL&di=2991627&ri=11071622&pn=Hombourg-Haut%2C+Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SWGN28@ SOUR
+1 TITL Filae • Relevés associatifs, extrait public sur critères, Décès de Catherine Nieser en 1849, mère Wirig
+1 NOTE https://www.filae.com/search?ln=Nieser&fn=Catherine&ffn=Pierre&mln=Wirig&sy=1849&ey=1849&lon=6.77066&lat=49.12819&gid=3013196&fc=PPL&di=2991627&ri=11071622&pn=Hombourg-Haut%2C+Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SWGN29@ SOUR
+1 TITL Filae • Relevés associatifs, extrait public sur critères, Mariage Nieser et Gorges, Hombourg-Haut, 1874, parents Nieser et Wirig
+1 NOTE https://www.filae.com/search?ln=Nieser&fn=Anne&ffn=Pierre&mln=Wirig&mfn=Marguerite&pln=Gorges&pfn=Pierre&sy=1874&ey=1874&lon=6.77066&lat=49.12819&gid=3013196&fc=PPL&di=2991627&ri=11071622&pn=Hombourg-Haut%2C+Moselle%2C+Grand+Est%2C+Fran
+2 CONC ce&pf=1
+0 @SWGN30@ SOUR
+1 TITL Filae • Relevés associatifs, extrait public sur critères, Mariage Gorges et Nieser, 1874, recherche par l’époux
+1 NOTE https://www.filae.com/search?ln=Gorges&fn=Pierre&pln=Nieser&pfn=Anne&sy=1874&ey=1874&lon=6.77066&lat=49.12819&gid=3013196&fc=PPL&di=2991627&ri=11071622&pn=Hombourg-Haut%2C+Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SWGN31@ SOUR
+1 TITL Filae • Relevés associatifs, extrait public sur critères, Décès d’Anne Nieser en 1923, conjoint Pierre Gorges
+1 NOTE https://www.filae.com/search?ln=Nieser&fn=Anne&pln=Gorges&pfn=Pierre&sy=1923&ey=1923
+0 @SWGN32@ SOUR
+1 TITL Filae • Relevés associatifs, extrait public sur critères, Décès de Pierre Gorges en 1927, épouse Anne Nieser, parents Gorges et Boulogne
+1 NOTE https://www.filae.com/search?ln=Gorges&fn=Pierre&pln=Nieser&pfn=Anne&ffn=Jacques&mln=Boulogne&sy=1927&ey=1927
+0 @SWGN33@ SOUR
+1 TITL Filae • Relevés associatifs, extrait public sur critères, Mariage Gorges et Brechbuhl, 1917, parents Gorges et Nieser
+1 NOTE https://www.filae.com/search?ln=Gorges&fn=Eugénie&ffn=Pierre&mln=Nieser&mfn=Anne&pln=Brechbuhl&sy=1917&ey=1917
+0 @SWGN34@ SOUR
+1 TITL Filae • Relevés associatifs, extrait public sur critères, Décès de Nicolas Gorges en 1951, parents Gorges et Nieser
+1 NOTE https://www.filae.com/search?ln=Gorges&fn=Nicolas&ffn=Pierre&mln=Nieser&sy=1951&ey=1951
+0 @SKGE13@ SOUR
+1 TITL Annales des mines • Transcription de la notice de 1835, paragraphe sur l’hiver 1813–1814
+1 NOTE https://www.annales.org/site/archives/beaunier.html#:~:text=Dans%20l%27hiver%20de%201813,Geislautern%20de%20la%20contagion
+0 @SWGN35@ SOUR
+1 TITL GEDBAS • Engelbert Steinbach, Catherine Klein, renvoi à Karlsbrunn n° 292.1 pour la naissance
+1 NOTE https://gedbas.genealogy.net/person/show/1261159602
+0 @SWGN36@ SOUR
+1 TITL GénéaNied • Bibliothèque, ouvrages en allemand, Karlsbrunn de 1717 à 1900, Treinen et Weiter, notice du livre
+1 NOTE https://www.geneanied.fr/Biblioth%C3%A8que_en_Allemand.php
 0 TRLR

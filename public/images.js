@@ -127,3 +127,4 @@ images.wochenblatt1813="assets/wochenblatt-1901-220.jpg";
 images.roseAlice="assets/garnier-aubray-1916.jpg";
 images.roseGeorges="assets/garnier-aubray-1920.jpg";
 images.pragherPlace="assets/sarrelouis-pragher-1958.jpg";
+images.geislautern1810="assets/geislautern-1810.jpg";

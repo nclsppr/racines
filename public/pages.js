@@ -200,12 +200,12 @@ function comingBlock(){
 }
 // For readers who come back, newest first: a day, a title, one line, then the story, the person or the page it opens. Add each publication at the top and keep six.
 const news=[
+ ['31 décembre 2026','Quatre femmes en 93 jours','Chez de possibles parentes d’Yvette, Marie Louise aurait perdu deux tantes, sa mère puis sa sœur de dix-huit ans. Une page de 1835 nous invite à la prudence.','fillesklas'],
+ ['31 décembre 2026','Des jumelles, puis des jumeaux ?','Deux filles à Fouligny en 1887. Un garçon et une fille à Stiring-Wendel en 1912. Il faut encore compter les actes.','deuxfoisjumeaux'],
  ['31 décembre 2026','Les deux signatures de Rose','En 1916, Rose signe sous sa fille Alice. En 1920, elle signe sous son fils Georges. Deux numéros dans le second acte expliquent qui se tient probablement à côté de lui.','garnier1920'],
  ['31 décembre 2026','Quatre bateaux à Sarrelouis','Suzanne Michel aurait perdu ses parents et son grand-père en dix jours. Deux récits décrivent la ville cet hiver-là.','decembre1813'],
  ['31 décembre 2026','Les deux 16 mars','Le sabotier de Luméville déclare sa fille Marie Emélie. Cinquante et un ans jour pour jour après sa naissance, il déclare la mort de sa femme à Vacon.','garnier1850'],
- ['31 décembre 2026','Un décès cité à deux mariages','Le garde forestier se remarie. Dix-huit ans plus tard, sa fille signe à côté de lui. Une date identique dans les deux actes explique qui est le « gendre par alliance ».','felicitegarnier'],
- ['31 décembre 2026','Quinze francs pour une lettre','L’angle du magasin Pieper tient sur une enveloppe. L’empreinte rouge nous donne une autre date que celle du collectionneur.','quinzefrancs'],
- ['31 décembre 2026','La lettre M sur la tombe de Martin','Sur une piste de Liliane, le nom change et la date aussi. À Annapolis, la compagnie gravée dans la pierre nous ramène au soldat de Sheldon.','annapolis']
+ ['31 décembre 2026','Un décès cité à deux mariages','Le garde forestier se remarie. Dix-huit ans plus tard, sa fille signe à côté de lui. Une date identique dans les deux actes explique qui est le « gendre par alliance ».','felicitegarnier']
 ];
 const newsPages={search:'data-act="search"',questions:'data-archive="3"',dossiers:'data-kin="1"',lucien:'data-act="story"'};
 const newsAction=to=>newsPages[to]?newsPages[to]:typeof to==='number'?`data-id="${to}"`:(([file,i])=>`data-dossier="${file}" data-section="${i}"`)(passagesDirects[to]);

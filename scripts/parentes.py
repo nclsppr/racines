@@ -2162,13 +2162,13 @@ people.extend([
     (968405, None, False, 'Margarethe', 'ZANG', 'F', None, None, '', 'KLB2', 'Épouse de Bartholomeus Haen selon Rudolf Klein.'),
     (968406, 85, True, 'Helena', 'BÜRTIN', 'F', ('23 MAR 1803', 'Wadgassen (Sarre)'), ('14 APR 1835', 'Wadgassen (Sarre)'), '', 'KLB1 KLB2', 'Elle meurt à 32 ans, neuf ans après son mariage. Rudolf Klein lui donne un fils, prénommé Peter comme son père.'),
     (968407, None, False, 'Peter', 'ABEL', 'M', None, None, '', 'KLB1', 'Un Peter Abel, né à Werbeln en 1795, s’est marié en 1816. Rien ne dit s’il s’agit du même homme.'),
-    (968408, 91, True, 'Marguerite', 'WIRIG', 'F', ('18 OCT 1812', 'Seingbouse'), ('6 NOV 1869', 'Hombourg-Haut'), '', 'WRN1', 'Engelbert Steinbach lui donne les mêmes parents qu’à Suzanne, le meunier Balthasar Wirig et Suzanne Bonhomme. Elle perd son père avant l’âge de deux ans.'),
-    (968409, None, False, 'Pierre', 'NIESER', 'M', None, None, '', 'WRN1', 'Époux de Marguerite Wirig selon Engelbert Steinbach.'),
-    (968410, 968506, True, 'Pierre', 'NIESER', 'M', ('20 DEC 1843', ''), None, '', 'WRN1', ''),
-    (968411, 968506, True, 'Marguerite', 'NIESER', 'F', ('15 FEB 1846', ''), None, '', 'WRN1', ''),
-    (968412, 968506, True, 'Catherine', 'NIESER', 'F', ('12 SEP 1848', ''), None, '', 'WRN1', ''),
-    (968413, 968506, True, 'Anne', 'NIESER', 'F', ('14 AUG 1850', ''), None, '', 'WRN1', ''),
-    (968414, 968506, True, 'François', 'NIESER', 'M', ('19 FEB 1852', ''), None, '', 'WRN1', ''),
+    (968408, 91, True, 'Marguerite', 'WIRIG', 'F', ('18 OCT 1812', 'Seingbouse'), ('6 NOV 1869', 'Hombourg-Haut'), '', 'WRN1 WGN1 WGN22 WGN23', 'Engelbert Steinbach lui donne les mêmes parents qu’à Suzanne, le meunier Balthasar Wirig et Suzanne Bonhomme. Elle perd son père avant l’âge de deux ans. Un relevé du mariage retrouve l’année 1812 et le nom Bonhomme pour sa mère. La filiation avec Balthasar reste à confirmer.'),
+    (968409, None, False, 'Pierre', 'NIESER', 'M', ('9 APR 1804', 'Hombourg-Haut'), ('18 DEC 1876', 'Hombourg-Haut'), '', 'WRN1 WGN1 WGN21 WGN22', 'Époux de Marguerite Wirig selon Engelbert Steinbach. Né de Georges Nieser et Anne Marie Kieffer selon Steinbach. Les relevés des deux mariages concordent sur les parents et l’année de naissance. Les actes sont à vérifier.'),
+    (968410, 968506, True, 'Pierre', 'NIESER', 'M', ('20 DEC 1843', 'Hombourg-Haut'), None, '', 'WRN1 WGN5 WGN26', 'Steinbach donne le 20 décembre 1843. Les relevés du mariage avec Marie Kessler en 1870 affichent 1844, possiblement calculé d’après l’âge. Contrôler la naissance.'),
+    (968411, 968506, True, 'Marguerite', 'NIESER', 'F', ('15 FEB 1846', 'Hombourg-Haut'), None, '', 'WRN1 WGN6 WGN7 WGN27', 'Elle aurait épousé Joseph Keff, ouvrier métallurgiste, à Hombourg-Haut en 1872. Les relevés confortent l’année du mariage.'),
+    (968412, 968506, True, 'Catherine', 'NIESER', 'F', ('12 SEP 1848', 'Hombourg-Haut'), ('27 JUN 1849', 'Hombourg-Haut'), '', 'WRN1 WGN8 WGN28', 'Le relevé du décès donne une enfant née en 1848 de Pierre Nieser et d’une mère Wirig. Jours à confirmer.'),
+    (968413, 968506, True, 'Anne', 'NIESER', 'F', ('14 AUG 1850', 'Hombourg-Haut'), ('5 JUL 1923', 'Stiring-Wendel'), '', 'WRN1 WGN9 WGN10 WGN29 WGN31', 'Le relevé de mariage retrouve ses parents et Pierre Gorges en 1874. Celui du décès cite le même conjoint en 1923. Jours et lieux à vérifier sur les actes.'),
+    (968414, 968506, True, 'François', 'NIESER', 'M', ('19 FEB 1852', 'Hombourg-Haut'), None, '', 'WRN1 WGN4 WGN25', 'Sa mère est une Wirig dans le relevé de 1852. Un autre François, fils de Pierre Nieser et d’Anne Marie Faber, était né en 1839.'),
     (968415, None, False, 'Frédéric', 'BOUR', 'M', None, None, '', 'OR3 WRN2', 'Friedrich Bour ou Bur chez Albert Buchheit.'),
     (968416, 968505, True, 'Christine', 'BOUR', 'F', ('30 APR 1824', ''), None, '', 'WRN2', ''),
     (968417, 967501, True, 'Madelaine', 'HÜBSCH', 'F', ('22 APR 1803', 'Riedseltz (Bas-Rhin)'), ('19 AUG 1867', ''), '', 'SMR1 SHB1 SHB2 SHB3 SHB4 SHB12 ANN16 ANN17 ANN8', 'Son mariage la dit fille de Michel Hübsch et d’Ève Kolb. Si ce sont bien l’oncle et la tante du tisserand Michel, elle est sa cousine germaine. À distinguer de Madeleine, née en 1805, qui épouse Jacques Kolb. À Sheldon, le foyer 49 donne Magdalena Hibsch et la date du 23 avril 1803. La sépulture de Magdalena, épouse de Nicolas Brauner, la dit morte le 19 août à 64 ans. La pierre donne l’année 1867. Inhumée le 21 à Sainte-Cécile de Sheldon. Le lieu du décès reste inconnu. La Magdalene du foyer 469 à Sheldon pourrait être la même femme, avec une graphie du nom proche de Brown. Les âges des parents concordent mal. Foyer probable du 27 juillet 1860 à Sheldon, habitation 632. Une Magdalen de 57 ans figure à la ligne 30.'),
@@ -2188,7 +2188,7 @@ unions.extend([
     (968503, 968404, 968405, None, None, 'KLB2'),
     (968504, 968407, 968406, '20 NOV 1825', 'Wadgassen (Sarre)', 'KLB1'),
     (968505, 968415, 940016, '16 AUG 1814', 'Ormersviller', 'OR3 WRN2'),
-    (968506, 968409, 968408, '12 MAY 1843', 'Hombourg-Haut', 'WRN1'),
+    (968506, 968409, 968408, '12 MAY 1843', 'Hombourg-Haut', 'WRN1 WGN1 WGN22 WGN23'),
     (968507, 968418, 968417, '10 JUL 1828', 'Riedseltz (Bas-Rhin)', 'SMR1 SHB1 SHB7'),
 ])
 
@@ -3654,4 +3654,40 @@ unions.extend([
 
 people.extend([
  (974847,974573,False,'Magdelaine Ursule','GARNIER','F',('11 MAY 1827','Horville (Meuse)'),None,'','HLG17 HLG18 HLG19 HLG1 HLG20 HLG6', 'Sa naissance est déclarée le 12 mai. Le père, garde forestier, précise que sa fille est née la veille à neuf heures du soir. Les tables donnent le jour de l’acte. Sa mère s’appelle Magdelaine, sa grand-mère maternelle Ursule.')
+])
+
+# Deux branches proposées d’Yvette. Les notices d’un même auteur ne sont pas indépendantes.
+people.extend([
+ (974848,971721,True,'Maria Catharina','RÖDER','F',('15 APR 1795','Geislautern (Sarre)'),('16 MAR 1814','Geislautern (Sarre)'),'','KGE1 KGE5','Selon la notice 411 de Klein, elle meurt à dix-huit ans, cinquante jours après sa mère. Les actes restent à lire. Cause inconnue.'),
+ (974849,971721,True,'Marie Louise','RÖDER','F',('21 SEP 1788','Geislautern (Sarre)'),('4 JAN 1858','Ludweiler (Sarre)'),'','KGE1 KGE2 KGE10 KGE11 KGE12','La notice 905 la relie à Peter Fuchs. Le mariage proposé le 5 février 1811 tomberait le même mardi 5 février que la noce de ses parents en 1788. Contrôler la variante Anna Luisa Cleß pour la mère.'),
+ (974850,None,False,'Peter','FUCHS','M',('10 AUG 1790','Berschweiler'),None,'','KGE2 KGE10 KGE11','Fils de Maria Magdalena Fuchs selon Klein. Un arbre le dit mineur et journalier. Les métiers et la date du mariage restent à confirmer.'),
+ (974851,974597,True,'Sophie Louise Madelaine','FUCHS','F',('5 DEC 1811','Geislautern (Sarre)'),('11 FEB 1877',''),'','KGE2','Klein lui donne Johann Georg Simon pour époux le 18 novembre 1830.'),
+ (974852,974597,True,'Sebastian Friedrich','FUCHS','M',('31 MAR 1813','Geislautern (Sarre)'),None,'','KGE2','Klein le fait épouser Susanna Margaretha Gräser le 7 novembre 1833.'),
+ (974853,974597,True,'Peter','FUCHS','M',('1 DEC 1814','Fürstenhausen (Sarre)'),('19 SEP 1863','Ludweiler (Sarre)'),'','KGE2 KGE12','Selon Klein, il porte le prénom de son père. Le nom de sa grand-mère maternelle diffère selon les généalogies.'),
+ (974854,974597,True,'Sophie Karoline','FUCHS','F',('7 OCT 1816','Geislautern (Sarre)'),None,'','KGE2','La notice 905 signale son mariage avec Daniel Krebs le 14 avril 1841 à Ludweiler.'),
+ (974855,None,False,'Anne Marie','FABER','F',None,None,'','WGN2 WGN1 WGN21 WGN24','Le relevé du mariage de 1826 concorde avec le patronyme de la première épouse de Pierre Nieser. Les cinq enfants figurent dans le même arbre.'),
+ (974856,974598,True,'Ève','NIESER','F',('9 FEB 1827',''),None,'','WGN2 WGN1','Première naissance rapportée pour Anne Marie Faber.'),
+ (974857,974598,True,'Anne Marie','NIESER','F',('22 SEP 1829',''),None,'','WGN2 WGN1','L’arbre lui donne les deux prénoms de sa mère.'),
+ (974858,974598,True,'Guillaume','NIESER','M',('20 JUL 1833',''),None,'','WGN2 WGN1','Naissance proposée par Engelbert Steinbach.'),
+ (974859,974598,True,'Mathias','NIESER','M',('1 SEP 1836',''),None,'','WGN2 WGN1','Naissance proposée par Engelbert Steinbach.'),
+ (974860,974598,True,'François','NIESER','M',('6 NOV 1839','Hombourg-Haut'),('7 JUN 1848','Hombourg-Haut'),'','WGN3 WGN24 WGN2','Un fils de Pierre Nieser et d’une mère Faber apparaît dans les relevés. Selon Steinbach, il meurt à huit ans. Ne pas le confondre avec le fils de Marguerite Wirig né en 1852.'),
+ (974861,None,False,'Pierre','GORGES','M',('6 JAN 1852','Bouzonville'),('6 JUL 1927','Stiring-Wendel'),'Berger, journalier','WGN10 WGN30 WGN32 WGN9','Fils de Jacques Gorges et Marie Anne Boulogne selon Steinbach. Les relevés du mariage et du décès indiquent 1852. Une mention de 56 ans en 1927 est incompatible avec cette naissance. Vérifier les actes avant de retenir un âge.'),
+ (974862,974599,True,'Auguste','GORGES','M',('20 JUN 1875','Condé-Northen'),('5 APR 1957',''),'Mineur','WGN11 WGN10','Premier des sept enfants cités par Steinbach.'),
+ (974863,974599,True,'Marie','GORGES','F',('18 JAN 1877','Hombourg-Haut'),None,'','WGN12 WGN10','Steinbach la fait naître dans la commune où sa mère se serait mariée en 1874.'),
+ (974864,974599,True,'Georges Jean','GORGES','M',('31 OCT 1878','Bionville-sur-Nied'),('15 MAR 1954','Petite-Rosselle'),'Mineur','WGN13 WGN10','L’arbre donne le même métier à Auguste, Georges Jean et Nicolas.'),
+ (974865,974599,True,'Nicolas','GORGES','M',('13 APR 1882','Fouligny'),('18 NOV 1951','Stiring-Wendel'),'Mineur','WGN14 WGN10 WGN34','Le relevé du décès concorde sur l’année de naissance et les parents. Il aurait épousé Catherine Klein à Forbach en 1907.'),
+ (974866,974599,True,'Victor','GORGES','M',('27 MAR 1886','Fouligny'),('17 NOV 1953',''),'','WGN15 WGN10','Deuxième naissance à Fouligny dans la liste des enfants du couple.'),
+ (974867,974599,True,'Eugénie','GORGES','F',('2 NOV 1887','Fouligny'),None,'','WGN16 WGN33 WGN10','Un relevé du mariage avec Brechbuhl en 1917 donne 1887 et les parents attendus. La date précise reste fragile, un rapprochement automatique figure dans la généalogie.'),
+ (974868,974599,True,'Adélaïde','GORGES','F',('2 NOV 1887','Fouligny'),('17 SEP 1964','Freyming-Merlebach'),'','WGN17 WGN10','Même naissance proposée que pour Eugénie. Un seul auteur pour les deux fiches. Vérifier si deux déclarations concernent bien deux filles. Lieu du décès sous le nom actuel de la commune.'),
+ (974869,None,False,'Catherine','KLEIN','F',('24 MAY 1886','Karlsbrunn (Sarre)'),None,'','WGN14 WGN18 WGN20 WGN35 WGN36', 'Steinbach cite le livre de Karlsbrunn, n° 292.1, pour sa naissance. Il la donne pour fille de Michel Klein et Magdalena Blaser et épouse de Nicolas Gorges. Le décès proposé le 15 octobre 1971 à Stiring-Wendel n’a pas été retrouvé dans le fichier annuel de l’Insee. Contrôler l’acte. Ne pas la confondre avec l’épouse de Joseph Théodore Kopp à Riedseltz.'),
+ (974870,974600,True,'Catherine','GORGES','F',('25 NOV 1912','Stiring-Wendel'),('1 APR 1917','Stiring-Wendel'),'','WGN18 WGN14 WGN19','Le même arbre mentionne aussi une entrée Nicolas au 25 novembre 1912. Vérifier le nombre de naissances avant de compter un second enfant.'),
+ (974871,974600,True,'Nicolas','GORGES','M',('14 OCT 1916','Stiring-Wendel'),('19 NOV 1994','Forbach'),'','BREI1994 WGN20 WGN14','Le fichier Insee de 1994 indique les deux dates et les deux communes, acte de décès n° 437. Les parents sont proposés par Steinbach. Le fichier ne tranche rien sur la naissance signalée en 1912.'),
+ (974872,None,False,'Joseph','KEFF','M',('7 JUN 1844','Hombourg-Haut'),None,'Ouvrier métallurgiste','WGN7 WGN6 WGN27','Fils de Joseph Keff et Ève Hoerner selon Steinbach. Le relevé du mariage conforte le rapprochement avec Marguerite Nieser en 1872.')
+])
+unions.extend([
+ (974597,974850,974849,None,None,'KGE2 KGE10 KGE11 KGE12 KGE5'),
+ (974598,968409,974855,'1826',None,'WGN21 WGN1 WGN2'),
+ (974599,974861,968413,'9 SEP 1874','Hombourg-Haut','WGN9 WGN10 WGN29 WGN30'),
+ (974600,974865,974869,'23 JUL 1907','Forbach','WGN14 WGN35'),
+ (974601,974872,968411,'27 JUN 1872','Hombourg-Haut','WGN6 WGN7 WGN27')
 ])

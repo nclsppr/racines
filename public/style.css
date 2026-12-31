@@ -2159,6 +2159,8 @@ figure.h-francis{clear:both;margin:1.55em auto;max-width:620px}
 .h-martin>div p{font:1.3em/1.5 Georgia,serif;text-align:center;letter-spacing:.07em;margin:.55em 0;text-transform:uppercase}
 .h-martin>div strong{box-shadow:inset 0 -.36em #dba64666}
 
+.heritage .h-geis{margin:1.55em auto;max-width:387px;clear:both}
+.heritage .h-geis img{display:block;width:100%;height:auto}
 .heritage .h-hiver,.heritage .h-neige,.heritage .h-roses,.heritage .h-pragher{margin:1.55em 0;clear:both;max-width:100%}
 .heritage .h-neige img,.heritage .h-pragher img,.heritage .h-roses img{display:block;width:100%;height:auto}
 .heritage .h-hiver{border-block:1px solid var(--line);padding:.8em 0;font:500 16px/1.45 Barlow,Arial,sans-serif}
