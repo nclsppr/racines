@@ -30,7 +30,7 @@ for s, cc in [('C1',(28,29,56,57,112,113,114,225,226,451,452,453,907,1809,1813,3
               ('C2',(900,1800,3601,3603,7206,7207)),('C3',(58,59,116,117,911))]:
     marriage_refs.update({ch:[s] for ch in cc})
 birth_refs = {1:['LV2','A'], 2:['LV1','A','G'], 3:['LV1','A'], 4:['PP1','H','B'], 5:['CIV28Y','BR2','BR8','B'],
-              6:['LY3','L9','LMP1','LMP2'], 9:['MD3'], 19:['MD12'], 39:['APCH1'], 78:['MD15'], 14:['CJ1'], 15:['CH1'], 28:['CJ2'], 29:['CJ2'],
+              6:['LY3','L9','LMP1','LMP2','LMF75D'], 9:['MD3'], 19:['MD12'], 39:['APCH1'], 78:['MD15'], 14:['CJ1'], 15:['CH1'], 28:['CJ2'], 29:['CJ2'],
               30:['CH9'], 31:['CH11'], 60:['CH19'], 61:['CH19'], 62:['CH12'], 63:['CH13','CH12'], 126:['CH14'], 127:['CH15']}
 death_refs = {2:['LV2','G','F'], 4:['H'], 5:['CIV28Y','BR8','I','BR26','YFF1','YFF2'], 6:['L9','L2'], 14:['L6'], 15:['L6'],
               9:['MD3','PP6','PP7','WRF1'], 36:['MD11'], 38:['MD8'], 39:['MD7'], 59:['CJ11'], 78:['MD9'], 79:['MD14'], 28:['CJ7','C1'], 124:['CH12'], 125:['CH12'], 123:['CH20'], 247:['CH21'], 126:['CH14'], 127:['CH15']}
@@ -1067,7 +1067,7 @@ text_line(1,'NOTE','Frère possible de Lucien. L’index français fait ressorti
 cite(['LY49','MH10','MH14','LY15','LY16'])
 
 person(930004,'Anne Rose','LEYDINGER','F',private=False)
-event('BIRT','15 APR 1933','Merlebach',['CIV28A','LY3','LY60','LMP4'])
+event('BIRT','15 APR 1933','Merlebach',['CIV28A','LY3','LY60','LMP4','LMF75B'])
 event('DEAT','16 FEB 2025','Forbach',['CIV28A','LY9','LY60'])
 raw('1 FAMS @F930002@')
 raw('1 FAMC @F6@')
@@ -1693,6 +1693,19 @@ relative_death_refs[975029]=['VKS11']
 relative_death_refs[975036]=['VKS22']
 relative_death_refs[975043]=['VKS22']
 relative_birth_refs[975045]=['GAT16']
+relative_birth_refs[970102]=['RVP15']
+relative_birth_refs[970007]=['BE37', 'RVP17']
+relative_birth_refs[970022]=['RVP5', 'RVP9', 'RVP23']
+relative_birth_refs[975046]=['PPI16']
+relative_birth_refs[975047]=['RVP21']
+relative_death_refs[970102]=['RVP19']
+relative_death_refs[975046]=['PPI16']
+relative_death_refs[975047]=['RVP21']
+relative_death_refs[970013]=['BEX1', 'CRE02']
+relative_birth_refs[975048]=['RVP31']
+relative_birth_refs[975049]=['RVP32']
+relative_birth_refs[975050]=['RVP33']
+relative_death_refs[975050]=['RVP34']
 relative_birth_refs[974882]=['VNT10','MLD21']
 relative_death_refs[974882]=['MLD21','VNT10']
 relative_birth_refs[974828]=['SHB18']
@@ -1785,6 +1798,9 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
         text_line(2,'PLAC','Malden, Massachusetts, États-Unis')
         text_line(2,'NOTE','L’album de la promotion 1931-A donne les noms de six joueuses. Leur équipe a remporté tous ses matchs interclasses au moment de la publication.')
         cite(['MLD56','MLD57'],2)
+    if i in (974564,974566,974568):event('RESI','10 APR 1940','Revere, Massachusetts, États-Unis',['MTU3'])
+    if i in (974264,974561,974563,974577):event('RESI','11 APR 1940',parentes.MALDEN_MA,['MTU1'])
+    if i==974562:event('RESI','22 APR 1940',parentes.MALDEN_MA,['MTU2'])
     if i in (974563,974564,974565,974566,974568):
         event('RESI','1950','Revere, Massachusetts, États-Unis',['MLD43'])
     if i==974565:
@@ -2304,14 +2320,19 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     elif i==974592:occupation(job,['AVS33'],'30 SEP 1925','Sarreguemines (Moselle)')
     elif i==974264:
         occupation('Ouvrier du bois',['NYB2','NYB3'],'29 SEP 1915',parentes.MALDEN_MA)
+        occupation('Travail du bois dans un arsenal de la marine',['MTU1'],'1940')
         occupation(job,['MLD19','MLD20'])
     elif i==974582:occupation(job,['MLD77'],'1911')
     elif i==974579:occupation(job,['MLD72'],'1901')
     elif i==974578:occupation(job,['MLD65','MLD67'],'1950')
-    elif i==974562:occupation(job,['MLD47'],'1950')
+    elif i==974577:occupation('Secrétaire dans les assurances',['MTU1','MTU4','MTU5'],'1940')
+    elif i==974564:occupation(job,['MTU3'])
+    elif i==974562:
+        occupation('Peintre dans un arsenal de la marine',['MTU2'],'1940')
+        occupation(job,['MLD47'],'1950')
     elif i==974563:occupation(job,['MLD43'],'1950')
     elif i==974565:occupation(job,['MLD44','MLD45','MLD46'])
-    elif i==974566:occupation(job,['MLD43','MLD44'])
+    elif i==974566:occupation(job,['MTU3','MLD43','MLD44'])
     elif i in (974537,974540,974541):
         occupation('Dentellière selon le relevé',[{974537:'VDC3',974540:'VDC1',974541:'VDC2'}[i]],'1886','Vandeléville (Meurthe-et-Moselle)')
         if i==974540:occupation('Dentellière selon le relevé',['VDC6'],'1891','Vandeléville (Meurthe-et-Moselle)')
@@ -2795,6 +2816,8 @@ for f,dad,mum,children,wed,ref in vallee.families:
     if wed is not None:event('MARR',*wed,ref.split())
     cite(ref.split())
 beauraing_order={
+    970039:[975048,975049,970007,975050],
+    975016:[975047,975046],
     970015:[970122,970123,970124,970027,970032],
     970060:[970154,970155,970113,970156],
 }
@@ -2877,7 +2900,8 @@ for f,dad,mum,when,where,ref in parentes.unions:
         event('MARR',refs=['SHB17','FNY1','FNY6'])
         text_line(2,'NOTE','Mariage à confirmer. Rapprochement très probable du foyer Fountain avec le couple Fontaine et Brauner.')
     if f==974606:text_line(1,'NOTE','Les sept enfants sont reliés à leur mère selon le recensement de 1880. Aucun père déduit de la seule présence de John dix ans plus tôt.')
-    if f==974394:text_line(1,'NOTE','Père probable de Delphine, à vérifier dans son acte de naissance.')
+    if f==975016:text_line(1,'NOTE','Couple probable. La transcription de 1926 et l’index du décès de René Ernest confortent la piste. Date et lieu du mariage inconnus.')
+    if f==974394:text_line(1,'NOTE','Joseph H. Patenaude se déclare le père de Delphine et de Robert en 1940. La feuille ne précise pas la filiation maternelle.')
     if f==974389:text_line(1,'NOTE','Rapprochement probable avec le couple de 1832, vérifier les prénoms de la mère.')
     if f==974369:text_line(1,'NOTE','Enfants attribués au premier mariage de Jean Jules, mère à rechercher.')
     if f==974333:event('MARR',refs=['MLD14','MLD15'])
@@ -3269,6 +3293,12 @@ assert '2 DATE 1 JUN 2012' in records['@I974565@'] and records['@I974565@'].coun
 for k in (974517,974581):
     assert '1 EDUC' in records[f'@I{k}@'] and '1 FAMC @F974401@' in records[f'@I{k}@']
 assert '2 DATE 26 MAR 1975' in records['@I974517@'] and '1 WIFE @I974517@' in records['@F974395@']
+assert {'1 OCCU Secrétaire dans les assurances','2 SOUR @SMTU4@','2 DATE 11 APR 1940'}<=set(records['@I974577@'])
+assert {'1 OCCU Employée au comptoir d’un kiosque de plage','2 SOUR @SMTU3@','2 DATE 10 APR 1940'}<=set(records['@I974564@'])
+assert {'2 DATE ABT 1885','2 SOUR @SRVP19@'}<=set(records['@I970102@'])
+assert '2 DATE 25 MAR 1881' not in records['@I970102@']
+assert '1 MARR' not in records['@F975016@']
+assert all('2 STAT challenged' in records[f'@I{i}@'] for i in range(975046,975051))
 assert '1 MARR' not in records['@F974394@']
 assert '1 MARR Y' in records['@F974398@'] and '1 CHIL @I974574@' in records['@F974398@']
 assert '2 DATE 5 APR 1884' in records['@I974608@'] and '1 CHIL @I974608@' in records['@F974390@']
@@ -3362,7 +3392,7 @@ for sister,days,source in [(974556,23,'MLE18'),(974557,12,'ROS57')]:
     assert f'2 SOUR @S{source}@' in record[record.index('1 DEAT')+1:]
 assert '2 DATE 6 MAY 1924' not in records['@I974574@']
 assert '1 OCCU Brodeuse' in records['@I974573@']
-assert '2 STAT challenged' in records['@I974564@'] and '2 STAT challenged' not in records['@I974568@']
+assert '2 STAT challenged' not in records['@I974564@'] and '2 STAT challenged' not in records['@I974568@']
 assert '1 MARR' not in records['@F13@']
 for n in (205,411,412,415,823,824,1648,678,685,694,1389,1390,2710):
     assert '2 STAT challenged' in records[f'@I{n}@']
@@ -3654,6 +3684,9 @@ assert sum('2 TYPE École dans l’année du recensement' in records[f'@I{i}@'] 
 assert {'2 DATE 5 MAY 1906','2 DATE 16 AUG 1993','2 SOUR @SROS57@'}<=set(records['@I974900@'])
 assert {'2 DATE 29 JUN 1934','2 SOUR @SJCR19@'}<=set(records['@I14@'])
 assert '2 DATE 5 APR 1897' not in records['@I974882@']
+assert [x for x in records['@F969435@'] if x.startswith('1 CHIL ')]==[f'1 CHIL @I{i}@' for i in parentes.kinzig.order[969435]]
+assert {'2 DATE 23 APR 1836','2 DATE 25 APR 1836','2 SOUR @SSUG5@'}<=set(records['@I969780@'])
+assert {'2 DATE 1 MAY 1839','2 DATE 3 MAY 1839','2 SOUR @SSUG7@'}<=set(records['@I969781@'])
 assert {'2 DATE 7 AUG 1838','2 DATE 8 AUG 1838','2 SOUR @SSVL9@','1 FAMC @F969435@'}<=set(records['@I969781@'])
 assert '2 DATE MAY 1896' in records['@I974268@'] and '2 DATE SEP 1899' in records['@I974269@']
 assert '1 OCCU Chauffeur' in records['@I975003@'] and '1 DEAT' not in records['@I975003@']

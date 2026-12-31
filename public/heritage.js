@@ -509,7 +509,8 @@ function heritagePage(){
  <h1 id="h-title">La médaille de papier de Willy Pieper</h1>
  <p>En 1931, un apprenti ferblantier de Merlebach remporte le bronze. Quatre jours après le palmarès, le journal prévient qu’aucune médaille ne sera distribuée.</p>
  <div class="h-tools"><button class="btn" data-tour>Lire l’histoire ${ic('down')}</button><button data-heritage-copy>Partager</button><button data-act="print">Imprimer</button><span role="status" id="h-status"></span></div>
- <div role="navigation" class="h-picks h-digital" aria-label="Soixante-neuf histoires à découvrir">
+ <div role="navigation" class="h-picks h-digital" aria-label="Soixante-dix histoires à découvrir">
+ <a href="#heritage-meres"><span>1936</span>Où est Rose ? · 86 naissances à Merlebach ${ic('arrow')}</a>
  <a href="#heritage-sagefemme"><span>1753</span>La sage-femme dont le nom manque · piste côté Yvette ${ic('arrow')}</a>
  <a href="#heritage-aboutbour"><span>1974</span>Les deux noms de René · piste côté Willy ${ic('arrow')}</a>
  <a href="#heritage-eugenie"><span>1767</span>Le parrain, la marraine et les mariés · piste côté Willy ${ic('arrow')}</a>
@@ -1055,7 +1056,28 @@ function heritagePage(){
  <p class="h-digital">Deux ans plus tôt, à Merlebach, on pouvait voir cette cigogne ${heritagePassage('sagesfemmes','grandeur nature à l’Hôtel Moderne')}. Un petit garçon dans le bec, elle accueillait les invités venus fêter trois sages-femmes. L’une d’elles, Cécile Haag, habitait justement ${heritagePassage('colsonbour','rue de Forbach')}.</p>
  <p>Pour le garçon annoncé chez les Leydinger, il suffit d’attendre le ${heritageLink('LMP2','numéro du 6 septembre')}. Dans les dix-huit naissances du mois d’août, cherchez le troisième nom en partant de la fin, juste avant les deux petites filles. Vous y êtes.</p>
  <div class="h-name">Lucien Armand Leydinger</div>
- <p>Sa mère Rose, elle aussi, a son bronze. En août 1938, le <i>Journal officiel</i> lui compte six enfants. Pour retrouver la fête, il faut bien lire les deux colonnes voisines du 11 mai suivant. À Merlebach, la fête des mères est reportée. À Freyming, l’harmonie demande à ses musiciens de venir en uniforme à 9&nbsp;h&nbsp;30 pour répéter à l’école des garçons.</p>
+ <h3 class="h-digital" id="heritage-meres" tabindex="-1">Où est Rose ?</h3>
+ <p class="h-digital">Le doigt sur le nom de Lucien, remontez la colonne. Dix-huit bébés en août à Merlebach. Pour retrouver sa mère, il faut refermer le journal du 6 septembre et reprendre ${heritageLink('LMP1','celui du 2')}. Le garçon y est encore sans prénom, mais la cigogne a donné les deux noms de la maison. <strong>Leydinger-Walter.</strong></p>
+ <figure class="h-digital h-86noms">
+  <figcaption><strong>86 enfants, aucune mère nommée</strong>Dans ces cinq listes, le journal donne le père de 32 enfants. Chaque point représente un bébé, dans l’ordre de la page.</figcaption>
+  <div class="h-86leg"><span><i></i>Aucun parent nommé</span><span><i class="h-pere"></i>Père indiqué</span><span><i class="h-ley"></i>Nom Leydinger</span></div>
+  ${[
+   // Dans l’ordre du journal, un caractère par enfant. P = père nommé, - = aucun parent.
+   // En octobre 1937, M = mineur, m = second jumeau du même mineur, A = autre métier ou situation.
+   ['LMF75A','5 au 31 déc. 1931','Émile René',10,'P'.repeat(15)+'-'+'P'.repeat(3)],
+   ['LMF75B','1ᵉʳ avr. au 1ᵉʳ mai 1933','Anne Rose',12,'-'.repeat(20)],
+   ['LMF75C','Mars 1935','Hélène',14,'-'.repeat(15)],
+   ['LMF75D','Août 1936','Lucien Armand',16,'-'.repeat(18)],
+   ['LMF75E','Oct. 1937','Hildegard Emilie',12,'MMmAAMMAMAMMMA']
+  ].map(([source,mois,prenom,rang,liste])=>`<div class="h-86mois">
+   <div>${heritageLink(source,mois)}<span>${prenom} · ${rang}/${liste.length}</span></div>
+   <span class="h-86ligne" aria-hidden="true">${[...liste].map((c,i)=>`<i data-parent="${c}" class="${c==='-'?'':'h-pere'}${i+1===rang?' h-ley':''}"></i>`).join('')}</span>
+   <span class="h-86lecture">Père indiqué pour ${liste.replaceAll('-','').length} enfants sur ${liste.length}.</span>
+  </div>`).join('')}
+  <figcaption>Ces cinq listes ont été choisies parce qu’on y lit « Leydinger ». Émile René et Anne Rose sont frère et sœur de Lucien. Hildegarde est probablement sa sœur. Pour Hélène, ${heritagePassage('meresmerlebach','la parenté reste à établir')}.</figcaption>
+ </figure>
+ <p class="h-digital">En octobre 1937, le journal va jusqu’à donner le métier ou la situation de treize pères. Huit sont mineurs. Et si vous comptez les enfants de mineurs, vous en trouverez neuf. Cherchez le mot <i lang="de">Zwillinge</i> à la ${heritageLink('LMF75E','deuxième place')}. Jean Baptiste et Pierre Laurent Clam sont jumeaux.</p>
+ <p>En août 1938, à la ${heritageLink('JO3','page 9512 du Journal officiel')}, on retrouve Rose Walter sous son nom de naissance, avec son prénom et le nombre de ses enfants. Ils sont six. Elle reçoit la médaille de bronze de la Famille française. Pour retrouver la fête, il faut bien lire les deux colonnes voisines du 11 mai suivant. À Merlebach, la fête des mères est reportée. À Freyming, l’harmonie demande à ses musiciens de venir en uniforme à 9&nbsp;h&nbsp;30 pour répéter à l’école des garçons.</p>
  <p>Le dimanche 14 mai 1939, rendez-vous à onze heures, salle Gabrys. Au programme, les chants des écolières. Le ${heritageLink('LMP10','compte rendu')} nomme quatorze mères. Une reçoit l’argent. Parmi les treize noms du bronze, le huitième est celui de Mme Leydinger-Walter.</p>
  <figure class="h-medals">
   <div aria-hidden="true"><span>1</span>${Array.from({length:13},(_,i)=>`<span>${i+1}</span>`).join('')}</div>
@@ -1067,7 +1089,7 @@ function heritagePage(){
  <p class="h-digital">Six ans après la fête, le journal imprime quatre fois le nom de Merlebach dans une liste de Lorrains en Norvège. Au bas de la ${heritageLink('LYG1','colonne du Messin')}, un nom qui pourrait être celui d’un frère de Rose. ${heritagePassage('alfred','Qui est cet Alfred Walter qui attend sa libération à Lyngdal ?')}</p>
  ${valleeLyngdal()}
  <p class="h-digital">À Rom, dans le secteur de Lyngdal, le même bâtiment abritait le réfectoire et le cinéma du camp. En 2019, la commune décrit ${heritageLink('LYG9','une maison des jeunes avec une salle de skate')}. Dans plusieurs pièces subsistent des ${heritageLink('LYG10','peintures murales')}. Lequel des cinq camps du secteur a accueilli Alfred&nbsp;? Le journal ne le précise pas.</p>
- ${heritageProof('Les concours, les dix-huit naissances et la fête de Rose','BMP1 BMP3 CIV28Y YKM6 YKM21 BR4 BR5 LMP1 LMP2 RFB7 RFB8 LY3 L9 JO3 LMP8 ASF2 ASF3 LMP20 LMP21 LMP9 LMP10 RFM1 RFM2 RFM3 RFM4 RFM5 RFM7')}
+ ${heritageProof('Les concours, les cinq listes de naissances et la fête de Rose','LMF75A LMF75B LMF75C LMF75D LMF75E BMP1 BMP3 CIV28Y YKM6 YKM21 BR4 BR5 LMP1 LMP2 RFB7 RFB8 LY3 L9 JO3 LMP8 ASF2 ASF3 LMP20 LMP21 LMP9 LMP10 RFM1 RFM2 RFM3 RFM4 RFM5 RFM7')}
  <h3 class="h-digital" id="heritage-breyer1947" tabindex="-1">La médaille du garde de Merlebach</h3>
  <p class="h-digital">C’est peut-être le père d’Yvette. Ouvrez le <i>Journal officiel</i> du 15 octobre 1947 à la ${heritageLink('BJO1','page 227 M. O.')}. Troisième colonne, juste après Pierre Bretzner. On y lit deux lignes.</p>
  <blockquote class="h-digital">«&nbsp;M. Breyer (Guillaume), garde aux Houillères du bassin de Lorraine, à Merlebach.&nbsp;»</blockquote>
@@ -1207,19 +1229,30 @@ function heritagePage(){
  <h3 class="h-digital" id="heritage-janet" tabindex="-1">Les six invaincues de Malden</h3>
  <p class="h-digital">Sur la piste américaine de Lucien, encore à confirmer, voici Jan. Pour faire connaissance, ouvrez ${heritageLink('MLD56','l’album du lycée de Malden de 1931')}. C’est elle, en bas à gauche. Sous le nom de Janet Anne Bruhmuller, ses camarades ont trouvé le moyen de la décrire en une ligne. «&nbsp;Janet et le basket sont inséparables.&nbsp;»</p>
  <p class="h-digital">Le lycée vient de lancer des matchs entre les classes. Chez les filles de dernière année, ${heritageLink('MLD57','le compte rendu sportif')} tient en quelques lignes. Six noms, dont celui de Janet, et une équipe qui a gagné tous ses matchs jusque-là. Pas un score. Six pages plus loin, on retrouve Janet au cercle En Ka. Avec les autres filles, elle a économisé pour donner ${heritageLink('MLD58','un bal le lendemain de Noël')}.</p>
- <p class="h-digital">Dix-neuf ans plus tard, on croit retrouver Jan sous le nom de Janet Hoffman. Cette fois, le recenseur veut savoir comment chacun a passé la semaine. Regardez la dernière case à droite, juste sous le 84.</p>
+ <p class="h-digital">Neuf ans après l’album de classe, une transcription envoie Janet travailler dans une ${heritageLink('MTU6','confiserie')}. Saurez-vous repérer les deux chiffres qui changent son histoire&nbsp;?</p>
+ <figure class="h-digital h-ligne1940">
+  <a href="${e(S.MTU1.url)}" target="_blank" rel="noopener noreferrer"><img src="${e(images.janetLigne)}" width="1440" height="120" loading="lazy" alt="Ligne de Janet, 42 heures, Secretary, Casualty Ins. puis 236 et 80 au crayon."></a>
+  <figcaption>Malden, 1940 · ligne 24. NARA, T627/1609, vue 482, extrait.</figcaption>
+ </figure>
+ <p class="h-digital">À droite de 236, le code des secrétaires, on lit <strong>80</strong>. Dans la ${heritageLink('MTU4','colonne des codes de 1940')}, 080 désigne les assurances. Voilà qui aide à lire les deux mots de la colonne voisine, <i lang="en">Casualty Ins.</i> Janet travaille ${heritagePassage('janetassurances','dans les assurances')}. Cette semaine-là, elle a fait quarante-deux heures.</p>
+ <p class="h-digital">En 1950, on croit retrouver Jan sous le nom de Janet Hoffman. Cette fois, le recenseur veut savoir comment chacun a passé la semaine. Regardez la dernière case à droite, juste sous le 84.</p>
  ${semaineHoffman()}
  <p class="h-digital">Comment passer de Bruhmuller à Hoffman&nbsp;? En 1959, ${heritageLink('MLD20','l’avis de décès d’August')} nomme sa fille Janet et donne l’adresse où vit le couple en 1950. Un détail résiste. Le ${heritageLink('NYB3','27 mai 1913 donné par son père')} confirme la date de ${heritageLink('MLD70','l’arbre familial')}. Elle aurait donc eu 36 ans au recensement, où l’on en lit 37. ${heritagePassage('semainehoffman','Il reste à vérifier le mariage')} pour être sûrs d’avoir retrouvé notre joueuse.</p>
  <p class="h-digital">Et son frère Joe&nbsp;? En 1935, les élèves l’ont ${heritageLink('MLD62','imaginé rescapé d’un naufrage')} au large de Revere, en compagnie d’une championne de golf. Tout le récit est ${heritageLink('MLD61','une fiction de la promotion')}. À côté de ${heritageLink('MLD59','son portrait de 1935')}, on lit son projet, construire des bateaux. Un an plus tard, ${heritagePassage('deuxjoe','il revient sans photo')}. Ses camarades disent qu’il déborde d’électricité dès qu’on lui parle de basket.</p>
- ${heritageProof('Les portraits, les rencontres du lycée et la famille de Janet','MLD56 MLD57 MLD58 MLD20 MLD70 MLD65 MLD66 MLD69 MLD67 MLD34 MLD59 MLD60 MLD61 MLD62 MLD63 MLD64 MLD68')}
+ ${heritageProof('Les portraits, les rencontres du lycée et la famille de Janet','MLD56 MLD57 MLD58 MLD20 MLD70 MLD65 MLD66 MLD69 MLD67 MLD34 MLD59 MLD60 MLD61 MLD62 MLD63 MLD64 MLD68 MTU1 MTU4 MTU5 MTU6 MLD112')}
  <h3 class="h-digital" id="heritage-tramway" tabindex="-1">Le grand-père de l’étage au-dessus</h3>
  <p class="h-digital">À cinq ans, Kenneth Bruhmuller a pour grand-père August, l’homme qui a inventé l’outil qui taille les bouchons. La mère d’August, Catherine, pourrait être ${heritagePassage('malden','Anne Catherine Leidinger de Falck')}, du côté de Lucien. Pour trouver l’autre grand-père de Kenneth, il suffit de monter l’escalier.</p>
+ <p class="h-digital">Dix ans avant la visite du recenseur chez Ken, son grand-père maternel a déjà répondu pour les huit personnes de son foyer. Dans le registre de 1940, une ligne nous emmène au bord de la mer. Delphine, la future mère de Ken, a travaillé au ${heritagePassage('delphineplage','comptoir d’un kiosque sur la plage')}.</p>
+ <figure class="h-digital h-ligne1940">
+  <a href="${e(S.MTU3.url)}" target="_blank" rel="noopener noreferrer"><img src="${e(images.delphineLigne)}" width="2414" height="262" loading="lazy" alt="En haut, le métier de conducteur de tramway du père. Deux lignes plus bas, Counter Girl et Beach Stand."></a>
+  <figcaption>Revere, 1940 · lignes 20 à 22. NARA, T627/1643, vue 583, extrait. Au bout de la ligne de Delphine, seize semaines travaillées en 1939 et 90 dollars de salaire.</figcaption>
+ </figure>
  <p class="h-digital">En avril 1950, à Revere, près de Boston, le recenseur commence par le bas de la maison. Il écrit le nom de Joseph Bruhmuller, puis les prénoms de sa femme, Delphine, et de leur fils Kenneth. Quatre lignes après le premier Joseph en arrive un deuxième, Joseph Patenaude. À droite, sous la rubrique du métier, un mot anglais, «&nbsp;Operator&nbsp;».</p>
- <p class="h-digital">Il faut attendre soixante-deux ans pour lire la suite dans le ${heritageLink('MLD44','Revere Journal')}. Le voisin du dessus conduisait un tramway. C’est lui qui a transmis à Ken sa passion des tramways.</p>
+ <p class="h-digital">Soixante-deux ans plus tard, on lit la suite dans le ${heritageLink('MLD44','Revere Journal')}. Le voisin du dessus conduisait un tramway. C’est lui qui a transmis à Ken sa passion des tramways.</p>
  ${maisonRevere()}
  <p class="h-digital">Ken, lui, conduisait un autocar. Il faisait tous les jours la liaison entre Portland et Boston. À la fin des années 1990, il a même transporté les joueurs de baseball des Portland Sea Dogs. Sa fierté, raconte le journal.</p>
  <p class="h-digital">Et les tramways&nbsp;? Pendant des années, au musée de Kennebunkport, dans le Maine, Ken a été instructeur. Le petit garçon du rez-de-chaussée transmettait à son tour ce qu’il tenait de ${heritagePassage('tramwayken','son grand-père du dessus')}.</p>
- ${heritageProof('Deux étages à Revere et deux années au musée','MLD43 MLD44 MLD45 MLD46 MLD55 MLD20 MLD19 MLD18 MLD30')}
+ ${heritageProof('Deux étages à Revere et deux années au musée','MLD43 MLD44 MLD45 MLD46 MLD55 MLD20 MLD19 MLD18 MLD30 MTU3 MLD112')}
  <h3 class="h-digital" id="heritage-catherine" tabindex="-1">Les quatre sœurs de Malden</h3>
  <p class="h-digital">C’est encore une piste pour la famille de Lucien. Dans le ${heritageLink('MLD18','journal du 8 avril 1941')}, à Malden, près de Boston, quatre sœurs viennent de perdre leur frère William. On aimerait savoir comment elles s’appellent. Le journal répond Daniel, Roger, Charles et Frank.</p>
  <p class="h-digital">Ce sont les prénoms de leurs maris. Mais ${heritageLink('MLD17','trois ans plus tôt')}, à la mort de leur frère Julius, le même journal avait fait autrement. Il avait donné leurs quatre prénoms. Et, chaque fois, une adresse.</p>

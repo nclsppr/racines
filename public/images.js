@@ -188,3 +188,7 @@ images.nocesParis="assets/paris-hubsch-1923-signatures.jpg";
 images.badon1767="assets/badonvilliers-1767.jpg";
 
 images.badon1772="assets/badonvilliers-1772.jpg";
+
+images.janetLigne="assets/janet-metier.webp";
+
+images.delphineLigne="assets/delphine-metier.webp";

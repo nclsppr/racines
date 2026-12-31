@@ -394,6 +394,7 @@
 2 SOUR @SL9@
 2 SOUR @SLMP1@
 2 SOUR @SLMP2@
+2 SOUR @SLMF75D@
 1 DEAT
 2 DATE 2 FEB 2022
 2 PLAC Sarreguemines
@@ -427,7 +428,7 @@
 2 CONC . Le journal décrit Lucien comme un mineur de Freyming, marié et père de trois enfants. Trois actes nomment ses aînés, Irène (1926), Émile René (1931) et Anne Rose (1933). Ses deux sœurs sont mortes à Forbach un 16 février
 2 CONC , à dix ans d’intervalle. Son frère était ouvrier de cokerie. On ignore encore le prénom du frère photographié lors du sauvetage. Le 2 septembre 1936, la presse raconte le passage de la cigogne chez les Leydinger-Walter. Le 6, el
 2 CONC le donne les prénoms de Lucien. Son fils Patrick, frère de Chantal, est mort en 2019 à Fos-sur-Mer. Nicolas nomme les cinq enfants de Lucien et Liliane, Chantal, Patrick, Emmanuel, Christiane et Murielle Leydinger. Le bulletin de Coch
-2 CONC eren de décembre 2022 reprend la date de son décès à Sarreguemines.
+2 CONC eren de décembre 2022 reprend la date de son décès à Sarreguemines. Le 6 septembre 1936, dans la cinquième colonne de la page six, il est le seizième des dix-huit enfants du mois d’août.
 1 SOUR @SCIV28I@
 1 SOUR @SCIV28A@
 1 SOUR @SCIV28E@
@@ -512,6 +513,7 @@
 1 SOUR @SR10@
 1 SOUR @SR11@
 1 SOUR @SR14@
+1 SOUR @SLMF75D@
 0 @I7@ INDI
 1 RESN privacy
 1 NAME Liliane Marguerite /CROUVOISIER/
@@ -31115,6 +31117,7 @@
 2 SOUR @SLY3@
 2 SOUR @SLY60@
 2 SOUR @SLMP4@
+2 SOUR @SLMF75B@
 1 DEAT
 2 DATE 16 FEB 2025
 2 PLAC Forbach
@@ -33562,6 +33565,7 @@
 2 SOUR @SLY63@
 2 SOUR @SMH10@
 2 SOUR @SR1@
+2 SOUR @SLMF75A@
 1 DEAT
 2 DATE 9 AUG 1982
 2 PLAC L’Hôpital
@@ -33572,6 +33576,7 @@
 2 SOUR @SLY63@
 2 SOUR @SMH10@
 2 SOUR @SR1@
+2 SOUR @SLMF75A@
 1 OCCU Ouvrier de cokerie retraité
 2 SOUR @SCIV28E@
 2 SOUR @SLY7@
@@ -33580,8 +33585,10 @@
 2 SOUR @SLY63@
 2 SOUR @SMH10@
 2 SOUR @SR1@
+2 SOUR @SLMF75A@
 1 FAMC @F6@
-1 NOTE Le décès n° 35 le dit célibataire et nomme Émile Leydinger et Rose Walter, déjà décédés. La presse de janvier 1932 nommait le père. Rien ne permet d’identifier le frère photographié en 1962.
+1 NOTE Le décès n° 35 le dit célibataire et nomme Émile Leydinger et Rose Walter, déjà décédés. La presse de janvier 1932 nommait le père. Rien ne permet d’identifier le frère photographié en 1962. Dans le journal, il est dixièm
+2 CONC e sur dix-neuf enfants. Le bilan annuel sur la même page annonce 232 naissances à Merlebach. Le n° 242 de la table est un numéro d’acte.
 1 SOUR @SCIV28E@
 1 SOUR @SLY7@
 1 SOUR @SLMP3@
@@ -33589,6 +33596,7 @@
 1 SOUR @SLY63@
 1 SOUR @SMH10@
 1 SOUR @SR1@
+1 SOUR @SLMF75A@
 0 @I960039@ INDI
 1 NAME Marguerite /KLING/
 2 GIVN Marguerite
@@ -55108,6 +55116,9 @@
 2 SOUR @SBEX11@
 2 SOUR @SBE1@
 2 SOUR @SBE2@
+2 SOUR @SRVP1@
+2 SOUR @SRVP2@
+2 SOUR @SRVP3@
 1 DEAT
 2 DATE 18 MAY 1953
 2 PLAC Beauraing, Belgique
@@ -55116,15 +55127,22 @@
 2 SOUR @SBEX11@
 2 SOUR @SBE1@
 2 SOUR @SBE2@
+2 SOUR @SRVP1@
+2 SOUR @SRVP2@
+2 SOUR @SRVP3@
 1 FAMC @F970001@
 2 STAT challenged
 1 FAMS @F970002@
-1 NOTE Le relevé du couple formé avec Laure Blin à Beauraing réunit dix enfants. Il meurt huit jours avant son 79ᵉ anniversaire.
+1 NOTE Le relevé du couple formé avec Laure Blin à Beauraing réunit dix enfants. Il meurt huit jours avant son 79ᵉ anniversaire. Ménage probable à Revin dès 1901. Le premier métier transcrit « fordeur » est à relire sur la feuille
+2 CONC . Ne pas le corriger sur le seul métier du fils.
 1 SOUR @SBEX9@
 1 SOUR @SBEX10@
 1 SOUR @SBEX11@
 1 SOUR @SBE1@
 1 SOUR @SBE2@
+1 SOUR @SRVP1@
+1 SOUR @SRVP2@
+1 SOUR @SRVP3@
 0 @I970004@ INDI
 1 NAME Victor Joseph /DEFESCHE/
 2 GIVN Victor Joseph
@@ -55195,11 +55213,8 @@
 1 BIRT
 2 DATE 27 AUG 1880
 2 PLAC Revin (Ardennes, France)
-2 SOUR @SBEX9@
-2 SOUR @SBEX10@
-2 SOUR @SBEX11@
-2 SOUR @SBE2@
 2 SOUR @SBE37@
+2 SOUR @SRVP17@
 1 DEAT
 2 DATE 22 SEP 1956
 2 PLAC Lomprez, Belgique
@@ -55208,14 +55223,30 @@
 2 SOUR @SBEX11@
 2 SOUR @SBE2@
 2 SOUR @SBE37@
+2 SOUR @SRVP1@
+2 SOUR @SRVP2@
+2 SOUR @SRVP3@
+2 SOUR @SRVP17@
+2 SOUR @SRVP18@
+2 SOUR @SRVP10@
+2 SOUR @SRVP11@
 1 FAMC @F970039@
 2 STAT challenged
 1 FAMS @F970002@
+1 NOTE L’index des naissances de 1880 confirme les prénoms de Laure. Le 27 août reste à vérifier. En 1901, Justine Blin, vingt ans, est recensée à Revin avec Ernest et leur enfant Joseph. La graphie Latoux pour la mère est à compare
+2 CONC r avec Latour au mariage et Laloux dans la généalogie.
 1 SOUR @SBEX9@
 1 SOUR @SBEX10@
 1 SOUR @SBEX11@
 1 SOUR @SBE2@
 1 SOUR @SBE37@
+1 SOUR @SRVP1@
+1 SOUR @SRVP2@
+1 SOUR @SRVP3@
+1 SOUR @SRVP17@
+1 SOUR @SRVP18@
+1 SOUR @SRVP10@
+1 SOUR @SRVP11@
 0 @I970008@ INDI
 1 NAME Joseph /DEFESCHE/
 2 GIVN Joseph
@@ -55226,19 +55257,42 @@
 2 PLAC Beauraing, Belgique
 2 SOUR @SBE2@
 2 SOUR @SBE4@
+2 SOUR @SRVP3@
+2 SOUR @SRVP4@
+2 SOUR @SRVP5@
+2 SOUR @SRVP6@
+2 SOUR @SRVP7@
+2 SOUR @SRVP21@
+2 SOUR @SRVP22@
+2 SOUR @SRVP24@
 1 DEAT
 2 DATE 24 MAY 1928
 2 PLAC Vallée de Misère (Rocroi, Ardennes, France)
 2 SOUR @SBE2@
 2 SOUR @SBE4@
+2 SOUR @SRVP3@
+2 SOUR @SRVP4@
+2 SOUR @SRVP5@
+2 SOUR @SRVP6@
+2 SOUR @SRVP7@
+2 SOUR @SRVP21@
+2 SOUR @SRVP22@
+2 SOUR @SRVP24@
 1 FAMC @F970002@
 2 STAT challenged
-1 ASSO @I970022@
-2 RELA Union rapportée
-2 SOUR @SBE4@
-1 NOTE Son décès est situé en France, à la Vallée de Misère, près de Rocroi dans les Ardennes.
+1 FAMS @F975016@
+1 NOTE Le Joseph recensé en 1901 à Revin a deux ans. En 1926 à Rocroi, un Joseph né en 1899, fondeur, vit avec Renée et deux fils. Le lieu de naissance transcrit « Beaumong » reste à lire. La date de décès vient de la généalogie. Un
+2 CONC e entrée des successions en recherchant le couple en 1928 conforte la piste sans établir le jour. Vérifier la filiation au décès.
 1 SOUR @SBE2@
 1 SOUR @SBE4@
+1 SOUR @SRVP3@
+1 SOUR @SRVP4@
+1 SOUR @SRVP5@
+1 SOUR @SRVP6@
+1 SOUR @SRVP7@
+1 SOUR @SRVP21@
+1 SOUR @SRVP22@
+1 SOUR @SRVP24@
 0 @I970009@ INDI
 1 NAME Ernest /DEFESCHE/
 2 GIVN Ernest
@@ -55337,20 +55391,17 @@
 2 SOUR @SBJD3@
 2 SOUR @SBJD4@
 2 SOUR @SBJD5@
+2 SOUR @SCRE02@
 1 DEAT
 2 DATE 17 AUG 2002
 2 PLAC Vouziers (Ardennes, France)
-2 SOUR @SBE2@
 2 SOUR @SBEX1@
-2 SOUR @SBJD1@
-2 SOUR @SBJD2@
-2 SOUR @SBJD3@
-2 SOUR @SBJD4@
-2 SOUR @SBJD5@
+2 SOUR @SCRE02@
 1 FAMC @F970002@
 2 STAT challenged
 1 NOTE Le décès n° 107 de Vouziers donne le 9 avril 1914 et le 17 août 2002. Les deux dates concordent avec la fiche familiale de Beauraing. Un Jules Defesche est cité chez les Degeimbre à Beauraing le soir du 29 novembre 1932. Le fils d
-2 CONC ’Ernest et de Laure a alors 18 ans. Le prénom et le lieu concordent, mais le récit ne précise ni l’âge ni les parents du visiteur. Identification ouverte.
+2 CONC ’Ernest et de Laure a alors 18 ans. Le prénom et le lieu concordent, mais le récit ne précise ni l’âge ni les parents du visiteur. Identification ouverte. La ligne 403 700 du fichier de l’Insee de 2002 confirme le n° 107 de Vo
+2 CONC uziers. Le fichier et sa reprise en ligne ne comptent que pour une seule source.
 1 SOUR @SBE2@
 1 SOUR @SBEX1@
 1 SOUR @SBJD1@
@@ -55358,6 +55409,7 @@
 1 SOUR @SBJD3@
 1 SOUR @SBJD4@
 1 SOUR @SBJD5@
+1 SOUR @SCRE02@
 0 @I970014@ INDI
 1 NAME Marius /DEFESCHE/
 2 GIVN Marius
@@ -55547,15 +55599,29 @@
 1 SOUR @SBE3@
 1 SOUR @SBE13@
 0 @I970022@ INDI
-1 RESN privacy
-1 NAME Renée Marie /MATZ/
+1 NAME Renée Marie /METZ/
 2 GIVN Renée Marie
-2 SURN MATZ
+2 SURN METZ
 1 SEX F
-1 ASSO @I970008@
-2 RELA Union rapportée
-2 SOUR @SBE4@
+1 BIRT
+2 DATE ABT 1899
+2 PLAC Rocroi (Ardennes)
+2 SOUR @SRVP5@
+2 SOUR @SRVP9@
+2 SOUR @SRVP23@
+1 FAMS @F975016@
+1 NOTE Matz dans le relevé belge. Le décès indexé de René Ernest associe Renée Marie Metz à Joseph Defesche. Une Renée Metz née à Rocroi en 1899 apparaît à Revin en 1936 avec Albert Defesche. Probablement la Renée Marie née à Roc
+2 CONC roi le 23 décembre 1899 et décédée à Puteaux le 18 février 1985, n° 56. Les deux dates précises restent à rattacher au couple par un acte. Le lieu « Morin » transcrit en 1926 pose problème.
 1 SOUR @SBE4@
+1 SOUR @SRVP5@
+1 SOUR @SRVP8@
+1 SOUR @SRVP9@
+1 SOUR @SRVP21@
+1 SOUR @SRVP22@
+1 SOUR @SRVP23@
+1 SOUR @SRVP24@
+1 SOUR @SRMB1@
+1 SOUR @SRVP29@
 0 @I970023@ INDI
 1 NAME Albert Louis Gilles /DENEFFE/
 2 GIVN Albert Louis Gilles
@@ -56531,20 +56597,41 @@
 2 GIVN Nicolas Irenée
 2 SURN BLIN
 1 SEX M
+1 BIRT
+2 DATE ABT 1845
+2 PLAC Ardennes (France)
+2 SOUR @SRVP15@
 1 DEAT
-2 DATE 25 MAR 1881
-2 PLAC Revin (Ardennes, France)
-2 SOUR @SBE37@
+2 DATE ABT 1885
+2 PLAC Ardennes (France)
+2 SOUR @SRVP19@
 1 FAMS @F970039@
+1 NOTE Le fichier Demoulin et Mormont indique un décès à Revin le 25 mars 1881. Or un Nicolas Blin de 36 ans, maréchal, est recensé avec Marie Latoux en décembre. Le relevé du mariage de 1874 donne 1845 pour sa naissance. L’index des d
+2 CONC écès avec Maria Anna Latour comme épouse désigne 1885, sous réserve de lecture des originaux. Jour et mois écartés.
 1 SOUR @SBE37@
+1 SOUR @SRVP10@
+1 SOUR @SRVP11@
+1 SOUR @SRVP15@
+1 SOUR @SRVP19@
+1 SOUR @SRVP20@
+1 SOUR @SRVP28@
 0 @I970103@ INDI
 1 RESN privacy
-1 NAME Maria Anna /LALOUX/
+1 NAME Maria Anna /LATOUR/
 2 GIVN Maria Anna
-2 SURN LALOUX
+2 SURN LATOUR
 1 SEX F
 1 FAMS @F970039@
+1 NOTE Maria Anna Laloux dans la généalogie belge. Le mariage et le décès du mari font ressortir Latour. À la naissance de Laure, la transcription donne Marie Anna Latoux, née vers 1842. Le mariage indique 1851. Marie Latoux, 32 ans en 18
+2 CONC 81, ne correspond exactement à aucun de ces deux âges. Rapprochement à contrôler sur les actes.
 1 SOUR @SBE37@
+1 SOUR @SRVP11@
+1 SOUR @SRVP15@
+1 SOUR @SRVP16@
+1 SOUR @SRVP17@
+1 SOUR @SRVP18@
+1 SOUR @SRVP19@
+1 SOUR @SRVP20@
 0 @I970104@ INDI
 1 NAME Léon Eugène Isidore /DELISÉE/
 2 GIVN Léon Eugène Isidore
@@ -57281,11 +57368,14 @@
 2 PLAC Merlebach
 2 SOUR @SLY3@
 2 SOUR @SLMP5@
+2 SOUR @SLMF75E@
 1 FAMC @F6@
 2 STAT challenged
-1 NOTE Le journal écrit Hildegard Emilie et la dit fille du mineur Émile Leydinger. La mère reste à vérifier. Son nom d’épouse est inconnu.
+1 NOTE Le journal écrit Hildegard Emilie et la dit fille du mineur Émile Leydinger. La mère reste à vérifier. Son nom d’épouse est inconnu. Elle est douzième sur quatorze enfants dans la liste d’octobre 1937. Son père est le septiè
+2 CONC me des huit mineurs cités.
 1 SOUR @SLY3@
 1 SOUR @SLMP5@
+1 SOUR @SLMF75E@
 0 @I960256@ INDI
 1 NAME Jean /KUPPER/
 2 GIVN Jean
@@ -75338,7 +75428,8 @@
 1 FAMS @F969432@
 1 NOTE La table des mariages de 1829 abrège son premier prénom en M. Le mariage de sa fille Karoline donne les deux prénoms de sa mère. La suite du mariage, en haut de la page 2, nomme son père Joseph Braig, déjà décédé. Le relevé do
 2 CONC nne A. Maria Himppele pour sa mère. Il reste à comparer ce nom au baptême de la mariée. En 1840 puis en 1842, M. Eva Braig, épouse de Valentin Suhm à Oberdorf, est marraine des deux fils de Benedict Suhm et de Theresia Geiger. Trè
-2 CONC s probablement leur tante par alliance.
+2 CONC s probablement leur tante par alliance. Cinq baptêmes de 1831 à 1842 la désignent comme femme de Valentin. La marraine d’Helena en 1828 est encore célibataire. Le nom de son père défunt et le lieu concordent avec les noces de 182
+2 CONC 9.
 1 SOUR @SKLS10@
 1 SOUR @SKLS11@
 1 SOUR @SKLS12@
@@ -75350,6 +75441,10 @@
 1 SOUR @SSHT7@
 1 SOUR @SSFA13@
 1 SOUR @SSFA15@
+1 SOUR @SSUG1@
+1 SOUR @SSUG4@
+1 SOUR @SSVL9@
+1 SOUR @SSVL3@
 0 @I969758@ INDI
 1 NAME Martin /SUHM/
 2 GIVN Martin
@@ -75460,7 +75555,7 @@
 1 FAMS @F969435@
 1 NOTE Frère de Joseph Alois et de Valentin. Le témoin et le parrain homonymes pourraient être cet oncle. À Oberdorf, son fils Benedict porte son prénom. Le petit Ciprian meurt à neuf jours en mai 1842. Sa fille M. Anna naît en 1826. Le
 2 CONC s noms des deux parents reparaissent à son mariage en 1853. En novembre 1828, à la naissance de sa fille Helena, il est journalier à Oberdorf. Le même métier figure au baptême de Johanna en mars 1836. Le baptême de Barbara en aoû
-2 CONC t 1838 cite à nouveau le couple à Oberdorf.
+2 CONC t 1838 cite à nouveau le couple à Oberdorf. Les huit baptêmes identifiés à Oberdorf de 1826 à 1842 comprennent aussi Carl et Theresia. Quatre de ces enfants sont morts avant leurs deux ans.
 1 SOUR @SSHT9@
 1 SOUR @SSHT8@
 1 SOUR @SKLS10@
@@ -75473,6 +75568,11 @@
 1 SOUR @SSVL3@
 1 SOUR @SSVL7@
 1 SOUR @SSVL9@
+1 SOUR @SSUG1@
+1 SOUR @SSUG2@
+1 SOUR @SSUG4@
+1 SOUR @SSUG5@
+1 SOUR @SSUG7@
 0 @I969765@ INDI
 1 NAME Joseph Alois /SUHM/
 2 GIVN Joseph Alois
@@ -75507,7 +75607,7 @@
 1 FAMS @F969435@
 1 NOTE À son mariage, la famille Geiger est d’Ohlsbach. Le relevé aide à lire le nom de sa mère. Appelée Theresia dans les actes des deux garçons, elle est à Oberdorf en 1840 et en 1842. Le curé la nomme déjà au baptême de sa fill
 2 CONC e M. Anna en mars 1826. Le 3 novembre 1828, elle met au monde une autre fille, Helena, à cinq heures du matin. Le 23 mars 1836, elle a une fille prénommée Johanna. La marraine porte le nom de Geiger. Le baptême de Barbara en août 18
-2 CONC 38 cite à nouveau le couple à Oberdorf.
+2 CONC 38 cite à nouveau le couple à Oberdorf. Les huit baptêmes identifiés à Oberdorf de 1826 à 1842 comprennent aussi Carl et Theresia. Quatre de ces enfants sont morts avant leurs deux ans.
 1 SOUR @SSHT9@
 1 SOUR @SSHT10@
 1 SOUR @SSFA13@
@@ -75518,6 +75618,11 @@
 1 SOUR @SSVL3@
 1 SOUR @SSVL7@
 1 SOUR @SSVL9@
+1 SOUR @SSUG1@
+1 SOUR @SSUG2@
+1 SOUR @SSUG4@
+1 SOUR @SSUG5@
+1 SOUR @SSUG7@
 0 @I969767@ INDI
 1 NAME M. Franziska /FAIST/
 2 GIVN M. Franziska
@@ -75737,11 +75842,14 @@
 2 PLAC Gengenbach, Bade, Allemagne
 2 SOUR @SSVL3@
 1 FAMC @F969435@
-1 NOTE Née à cinq heures du matin, baptisée à quatre heures de l’après-midi. L’acte n° 162 nomme Benedict Suhm, journalier à Oberdorf, et Theresia Geiger. Ce sont aussi les parents de M. Anna, née en 1826.
+1 NOTE Née à cinq heures du matin, baptisée à quatre heures de l’après-midi. L’acte n° 162 nomme Benedict Suhm, journalier à Oberdorf, et Theresia Geiger. Ce sont aussi les parents de M. Anna, née en 1826. Le nom de la marraine enco
+2 CONC re célibataire et celui de son défunt père suggèrent la femme qui épousera Valentin Suhm 73 jours plus tard.
 1 SOUR @SSVL3@
 1 SOUR @SSVL4@
 1 SOUR @SSHT9@
 1 SOUR @SSVL1@
+1 SOUR @SKLS10@
+1 SOUR @SKLS11@
 0 @I969780@ INDI
 1 NAME Johanna /SUHM/
 2 GIVN Johanna
@@ -75751,17 +75859,29 @@
 2 DATE 23 MAR 1836
 2 PLAC Oberdorf, Gengenbach, Bade, Allemagne
 2 SOUR @SSVL7@
+1 DEAT
+2 DATE 23 APR 1836
+2 PLAC Oberdorf, Gengenbach, Bade, Allemagne
+2 SOUR @SSUG5@
+2 SOUR @SSUG6@
 1 BAPM
 2 DATE 23 MAR 1836
 2 PLAC Gengenbach, Bade, Allemagne
 2 SOUR @SSVL7@
+1 BURI
+2 DATE 25 APR 1836
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SSUG5@
 1 FAMC @F969435@
-1 NOTE Acte n° 63. Naissance vers dix heures du matin, baptême le jour même à cinq heures du soir. Les parents sont Benedict Suhm, journalier à Oberdorf, et Theresia Geiger. Le prénom de la marraine Geiger reste à déchiffrer.
+1 NOTE Acte n° 63. Naissance vers dix heures du matin, baptême le jour même à cinq heures du soir. Les parents sont Benedict Suhm, journalier à Oberdorf, et Theresia Geiger. Le prénom de la marraine Geiger reste à déchiffrer. Elle meur
+2 CONC t à une heure et demie du matin le 23 avril. L’acte indique quatre semaines. Il s’est écoulé trente et un jours. Inhumée le 25.
 1 SOUR @SSVL7@
 1 SOUR @SSVL8@
 1 SOUR @SSHT9@
 1 SOUR @SSVL3@
 1 SOUR @SSVL1@
+1 SOUR @SSUG5@
+1 SOUR @SSUG6@
 0 @I969781@ INDI
 1 NAME Barbara /SUHM/
 2 GIVN Barbara
@@ -75771,18 +75891,79 @@
 2 DATE 7 AUG 1838
 2 PLAC Oberdorf, Gengenbach, Bade, Allemagne
 2 SOUR @SSVL9@
+1 DEAT
+2 DATE 1 MAY 1839
+2 PLAC Oberdorf, Gengenbach, Bade, Allemagne
+2 SOUR @SSUG7@
+2 SOUR @SSUG8@
 1 BAPM
 2 DATE 8 AUG 1838
 2 PLAC Gengenbach, Bade, Allemagne
 2 SOUR @SSVL9@
+1 BURI
+2 DATE 3 MAY 1839
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SSUG7@
 1 FAMC @F969435@
-1 NOTE Baptisée le 8 août. L’acte n° 136 nomme Benedict Suhm, journalier à Oberdorf, et Theresia Geiger. Sur la même page, le père de Conrad Suhm porte un autre prénom.
+1 NOTE Baptisée le 8 août. L’acte n° 136 nomme Benedict Suhm, journalier à Oberdorf, et Theresia Geiger. Sur la même page, le père de Conrad Suhm porte un autre prénom. Sa marraine est la femme de Valentin Suhm. Barbara meurt à deux h
+2 CONC eures de l’après-midi le 1ᵉʳ mai 1839, à trois quarts d’an selon le curé. Inhumée le 3 mai.
 1 SOUR @SSVL9@
 1 SOUR @SWAI19@
 1 SOUR @SSHT9@
 1 SOUR @SSVL1@
 1 SOUR @SSVL3@
 1 SOUR @SSVL7@
+1 SOUR @SSUG7@
+1 SOUR @SSUG8@
+1 SOUR @SKLS11@
+0 @I969782@ INDI
+1 NAME Carl /SUHM/
+2 GIVN Carl
+2 SURN SUHM
+1 SEX M
+1 BIRT
+2 DATE 27 JUL 1831
+2 PLAC Oberdorf, Gengenbach, Bade, Allemagne
+2 SOUR @SSUG1@
+1 DEAT
+2 DATE 15 AUG 1832
+2 PLAC Oberdorf, Gengenbach, Bade, Allemagne
+2 SOUR @SSUG2@
+2 SOUR @SSUG3@
+1 BAPM
+2 DATE 27 JUL 1831
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SSUG1@
+1 BURI
+2 DATE 18 AUG 1832
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SSUG2@
+1 FAMC @F969435@
+1 NOTE Le curé le baptise le jour de sa naissance. M. Eva, femme de Valentin Suhm, est sa marraine. Carl meurt à onze heures et demie du soir, 385 jours après sa naissance. Il est inhumé le 18 août.
+1 SOUR @SSUG1@
+1 SOUR @SSUG2@
+1 SOUR @SSUG3@
+1 SOUR @SSHT9@
+1 SOUR @SKLS11@
+0 @I969783@ INDI
+1 NAME Theresia /SUHM/
+2 GIVN Theresia
+2 SURN SUHM
+1 SEX F
+1 BIRT
+2 DATE 1 JUL 1833
+2 PLAC Oberdorf, Gengenbach, Bade, Allemagne
+2 SOUR @SSUG4@
+1 BAPM
+2 DATE 1 JUL 1833
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SSUG4@
+1 FAMC @F969435@
+1 NOTE Même prénom que sa mère. Née à trois heures du matin, baptisée à trois heures de l’après-midi. La marraine est la femme de Valentin Suhm.
+1 SOUR @SSUG4@
+1 SOUR @SHGA2@
+1 SOUR @SSHT9@
+1 SOUR @SKLS11@
 0 @I965812@ INDI
 1 NAME Pierre /MANCK/
 2 GIVN Pierre
@@ -89544,6 +89725,10 @@
 2 GIVN Anna
 2 SURN CHISHOLM
 1 SEX F
+1 RESI
+2 DATE 11 APR 1940
+2 PLAC Malden, Massachusetts, États-Unis
+2 SOUR @SMTU1@
 1 BIRT
 2 DATE ABT 1886
 2 PLAC Pictou, Nouvelle-Écosse (Canada)
@@ -89555,16 +89740,23 @@
 2 SOUR @SNYB3@
 1 FAMS @F974392@
 1 NOTE En 1910, Anna a 24 ans. Daniel Chisholm est donné comme beau-frère du chef de famille. La notice de son mari en 1959 précise son nom de naissance. L’épouse est appelée Anna B. dans la requête de son mari en 1915. Elle est né
-2 CONC e à Pictou, en Nouvelle-Écosse, selon cette pièce.
+2 CONC e à Pictou, en Nouvelle-Écosse, selon cette pièce. Au 17 Cottage en 1940, c’est l’épouse qui répond, d’après la croix entourée. Son âge, 51 ans, est inférieur de trois ans à celui attendu d’après 1910. Le lieu de naiss
+2 CONC ance est le Canada anglophone.
 1 SOUR @SMLD16@
 1 SOUR @SMLD20@
 1 SOUR @SNYB3@
 1 SOUR @SNYB5@
+1 SOUR @SMTU1@
+1 SOUR @SMLD112@
 0 @I974562@ INDI
 1 NAME Harold B. /BRUHMULLER/
 2 GIVN Harold B.
 2 SURN BRUHMULLER
 1 SEX M
+1 RESI
+2 DATE 22 APR 1940
+2 PLAC Malden, Massachusetts, États-Unis
+2 SOUR @SMTU2@
 1 BIRT
 2 DATE 19 AUG 1909
 2 PLAC Malden, Massachusetts, États-Unis
@@ -89579,18 +89771,25 @@
 2 DATE BEF 10 MAY 1983
 2 PLAC Derry, New Hampshire, États-Unis
 2 SOUR @SMLD48@
+1 OCCU Peintre dans un arsenal de la marine
+2 DATE 1940
+2 SOUR @SMTU2@
 1 OCCU Responsable des travaux de peinture dans un arsenal de la marine
 2 DATE 1950
 2 SOUR @SMLD47@
 1 FAMC @F974392@
 1 NOTE Nourrisson en 1910, quarante ans en 1950. L’adresse de Malden concorde avec celle du fils d’August cité en 1959 et celle de l’index de la bibliothèque. Son décès est annoncé le 9 mai 1983. Son père donne le 19 août 1909 à M
-2 CONC alden dans la requête du 29 septembre 1915.
+2 CONC alden dans la requête du 29 septembre 1915. Peintre dans un arsenal de la marine dès 1940. La feuille de Malden donne 31 ans, contre 30 d’après la date de naissance fournie par son père. Même n° 11 de Byron Street et même épous
+2 CONC e en 1950.
 1 SOUR @SMLD16@
 1 SOUR @SMLD20@
 1 SOUR @SMLD47@
 1 SOUR @SMLD48@
 1 SOUR @SMLD54@
 1 SOUR @SNYB3@
+1 SOUR @SMTU2@
+1 SOUR @SMTU4@
+1 SOUR @SMLD112@
 0 @I974577@ INDI
 1 NAME Janet Anne /BRUHMULLER/
 2 GIVN Janet Anne
@@ -89607,6 +89806,10 @@
 2 NOTE L’album de la promotion 1931-A donne les noms de six joueuses. Leur équipe a remporté tous ses matchs interclasses au moment de la publication.
 2 SOUR @SMLD56@
 2 SOUR @SMLD57@
+1 RESI
+2 DATE 11 APR 1940
+2 PLAC Malden, Massachusetts, États-Unis
+2 SOUR @SMTU1@
 1 BIRT
 2 DATE 27 MAY 1913
 2 PLAC Malden, Massachusetts, États-Unis
@@ -89616,13 +89819,19 @@
 2 DATE 29 SEP 1915
 2 PLAC Malden, Massachusetts, États-Unis
 2 SOUR @SNYB3@
+1 OCCU Secrétaire dans les assurances
+2 DATE 1940
+2 SOUR @SMTU1@
+2 SOUR @SMTU4@
+2 SOUR @SMTU5@
 1 FAMC @F974392@
 2 STAT challenged
 1 FAMS @F974400@
 1 NOTE En 1959, le journal donne à August une fille, Janet Hoffman, au 202 Broadway. En 1950, on y lit Janet, 37 ans, épouse de Henry A. Hoffman. La joueuse de basket de Malden, surnommée Jan dans la promotion 1931-A, porte son prénom et so
 2 CONC n nom de naissance. Le rapprochement est très probable. Le mariage et la naissance permettraient de vérifier le second prénom et la filiation maternelle avec Anna Chisholm. Le relevé de l’arbre Tazer-Myers donne le 27 mai 1913 et l
 2 CONC e 7 février 2000. Elle aurait donc eu 36 ans en avril 1950, un de moins que sur la feuille. La requête signée par August en 1915 confirme le jour et le lieu de naissance de sa fille Janet. Cette pièce ne donne pas son deuxième prén
-2 CONC om. La date de décès proposée reste à vérifier.
+2 CONC om. La date de décès proposée reste à vérifier. En 1940, au 17 Cottage à Malden, la fille de 26 ans d’August est secrétaire dans les assurances, 42 heures la semaine du 24 au 30 mars. L’index lit Janet G. Bruckmiller et une co
+2 CONC nfiserie. L’initiale reste incertaine. Les codes 236 et 80 permettent de contrôler le métier et le secteur.
 1 SOUR @SMLD20@
 1 SOUR @SMLD65@
 1 SOUR @SMLD66@
@@ -89633,6 +89842,11 @@
 1 SOUR @SMLD16@
 1 SOUR @SMLD70@
 1 SOUR @SNYB3@
+1 SOUR @SMTU1@
+1 SOUR @SMTU4@
+1 SOUR @SMTU5@
+1 SOUR @SMTU6@
+1 SOUR @SMLD112@
 0 @I974578@ INDI
 1 NAME Henry A. /HOFFMAN/
 2 GIVN Henry A.
@@ -89664,6 +89878,10 @@
 2 SURN BRUHMULLER
 1 SEX M
 1 RESI
+2 DATE 11 APR 1940
+2 PLAC Malden, Massachusetts, États-Unis
+2 SOUR @SMTU1@
+1 RESI
 2 DATE 1950
 2 PLAC Revere, Massachusetts, États-Unis
 2 SOUR @SMLD43@
@@ -89681,7 +89899,8 @@
 1 FAMS @F974393@
 1 NOTE Joseph a 33 ans à Revere en 1950. L’adresse concorde avec celle du fils d’August en 1959. La notice de Kenneth, qui le donne déjà décédé, nomme aussi Delphine. En 1935, son initiale D. et le domicile de son père au 17 Cottag
 2 CONC e Street permettent de reconnaître le Joe du lycée de Malden. En 1936, un second portrait écrit, sans photo, donne encore Joe, Browne et la même adresse. Une seule fiche conservée. Le naufrage au large de Revere et le livre prêt
-2 CONC é à Joe en 1935 sont une fiction des élèves.
+2 CONC é à Joe en 1935 sont une fiction des élèves. En 1940 il est déjà au 17 Cottage avec ses parents et sa sœur Janet. La mention de l’isolation des maisons et le code V9 renvoient à la construction. Le recenseur a noté quarante he
+2 CONC ures.
 1 SOUR @SMLD20@
 1 SOUR @SMLD43@
 1 SOUR @SMLD44@
@@ -89691,11 +89910,18 @@
 1 SOUR @SMLD62@
 1 SOUR @SMLD63@
 1 SOUR @SMLD64@
+1 SOUR @SMTU1@
+1 SOUR @SMTU4@
+1 SOUR @SMLD112@
 0 @I974564@ INDI
 1 NAME Delphine /PATENAUDE/
 2 GIVN Delphine
 2 SURN PATENAUDE
 1 SEX F
+1 RESI
+2 DATE 10 APR 1940
+2 PLAC Revere, Massachusetts, États-Unis
+2 SOUR @SMTU3@
 1 RESI
 2 DATE 1950
 2 PLAC Revere, Massachusetts, États-Unis
@@ -89707,19 +89933,27 @@
 1 DEAT
 2 DATE BEF 30 NOV 2010
 2 SOUR @SMLD55@
+1 OCCU Employée au comptoir d’un kiosque de plage
+2 SOUR @SMTU3@
 1 FAMC @F974394@
-2 STAT challenged
 1 FAMS @F974393@
-1 NOTE En 1950, Delphine a 35 ans. Le nom de naissance de la mère de Kenneth et le nom de son grand-père viennent de la notice de 2012. Il faudrait l’acte de naissance de Delphine pour prouver sa filiation. En 2010, l’avis de décès de R
-2 CONC obert, fils de Joseph à la ligne 9 du recensement, cite sa sœur Delphine Bruhmuller parmi les personnes déjà décédées.
+1 NOTE Le 10 avril 1940, Delphine L., 25 ans, est déclarée fille de Joseph H. Patenaude, qui répond lui-même. Le recensement indique son emploi au comptoir d’un kiosque de plage. Le bilan de 1939 donne seize semaines travaillées et 90 do
+2 CONC llars, tous employeurs confondus. En avril, elle cherche du travail. Le recensement ne précise pas le lien avec Clara C., épouse de Joseph. En 1950, Delphine habite la même maison que son père. L’avis de Robert en 2010 et celui d
+2 CONC e Kenneth en 2012 confirment les liens.
 1 SOUR @SMLD43@
 1 SOUR @SMLD44@
 1 SOUR @SMLD55@
+1 SOUR @SMTU3@
+1 SOUR @SMLD112@
 0 @I974568@ INDI
 1 NAME Robert J. /PATENAUDE/
 2 GIVN Robert J.
 2 SURN PATENAUDE
 1 SEX M
+1 RESI
+2 DATE 10 APR 1940
+2 PLAC Revere, Massachusetts, États-Unis
+2 SOUR @SMTU3@
 1 RESI
 2 DATE 1950
 2 PLAC Revere, Massachusetts, États-Unis
@@ -89734,9 +89968,11 @@
 1 OCCU Ancien agent de patrouille de la MDC
 2 SOUR @SMLD55@
 1 FAMC @F974394@
-1 NOTE Le fils de Joseph a quinze ans en 1950. La notice de Robert J. Patenaude père, 75 ans, ancien habitant de Revere, cite Delphine Bruhmuller parmi ses sœurs.
+1 NOTE Le fils de Joseph a quinze ans en 1950. La notice de Robert J. Patenaude père, 75 ans, ancien habitant de Revere, cite Delphine Bruhmuller parmi ses sœurs. En 1940, il a cinq ans. Il est inscrit comme fils du chef du ménage à la lign
+2 CONC e 27, cinq lignes sous sa sœur Delphine.
 1 SOUR @SMLD43@
 1 SOUR @SMLD55@
+1 SOUR @SMTU3@
 0 @I974565@ INDI
 1 NAME Kenneth Joseph /BRUHMULLER/
 2 GIVN Kenneth Joseph
@@ -89783,6 +90019,10 @@
 2 SURN PATENAUDE
 1 SEX M
 1 RESI
+2 DATE 10 APR 1940
+2 PLAC Revere, Massachusetts, États-Unis
+2 SOUR @SMTU3@
+1 RESI
 2 DATE 1950
 2 PLAC Revere, Massachusetts, États-Unis
 2 SOUR @SMLD43@
@@ -89791,14 +90031,18 @@
 2 PLAC Canada
 2 SOUR @SMLD43@
 1 OCCU Conducteur de tramway à Revere
+2 SOUR @SMTU3@
 2 SOUR @SMLD43@
 2 SOUR @SMLD44@
 1 FAMS @F974394@
-1 NOTE L’agent du recensement lui donne 60 ans et le place au-dessus des Bruhmuller. Le journal nomme le grand-père de Kenneth et précise son métier. Sa paternité envers Delphine est déduite.
+1 NOTE L’agent du recensement lui donne 60 ans et le place au-dessus des Bruhmuller. Le journal nomme le grand-père de Kenneth et précise son métier. La feuille de 1940 indique le lien de père à fille. En 1940, Joseph H., cinquante ans
+2 CONC , répond au recenseur. Le foyer compte huit personnes, dont six enfants. Le métier de conducteur de tramway figure sur sa ligne, avec 48 heures de travail pour la semaine du 24 au 30 mars.
 1 SOUR @SMLD43@
 1 SOUR @SMLD44@
 1 SOUR @SMLD52@
 1 SOUR @SMLD53@
+1 SOUR @SMTU3@
+1 SOUR @SMLD112@
 0 @I974567@ INDI
 1 NAME Charles Gerald Harvey /WHITCOMB/
 2 GIVN Charles Gerald Harvey
@@ -91395,6 +91639,10 @@
 2 GIVN August Joseph
 2 SURN BRUHMULLER
 1 SEX M
+1 RESI
+2 DATE 11 APR 1940
+2 PLAC Malden, Massachusetts, États-Unis
+2 SOUR @SMTU1@
 1 BIRT
 2 DATE 2 FEB 1884
 2 PLAC Lorraine, alors allemande
@@ -91425,6 +91673,9 @@
 2 PLAC Malden, Massachusetts, États-Unis
 2 SOUR @SNYB2@
 2 SOUR @SNYB3@
+1 OCCU Travail du bois dans un arsenal de la marine
+2 DATE 1940
+2 SOUR @SMTU1@
 1 OCCU Contremaître à l’arsenal de Charlestown
 2 SOUR @SMLD19@
 2 SOUR @SMLD20@
@@ -91434,7 +91685,7 @@
 2 CONC , soit le 22 par déduction. Parmi ses enfants, Harold et Joseph sont identifiables en 1950 par le nom et les deux domiciles indiqués en 1959. L’avis nomme également une fille, Janet Hoffman, au 202 Broadway. Cette adresse concorde a
 2 CONC vec le recensement de 1950, où elle a 37 ans. Né le 2 février 1884 selon ses déclarations de 1913 et 1915. Le lieu transcrit Lotheringer renvoie vraisemblablement à la Lorraine. Sa dernière résidence avant la traversée semble s
 2 CONC e lire Moyeuvre Grand. Un relevé de Falck donne un Auguste en 1884. La commune de naissance reste à prouver. Naturalisé à Boston le 21 février 1916. Le navire et le jour déclarés ne concordent pas parfaitement avec le manifeste d
-2 CONC u Westernland.
+2 CONC u Westernland. Le 11 avril 1940 à Malden, on retrouve au 17 Cottage un August J. de 56 ans, né en Lorraine, qui travaille le bois dans un arsenal de la marine. Il a fait quarante heures la semaine du 24 au 30 mars.
 1 SOUR @SMLD14@
 1 SOUR @SMLD16@
 1 SOUR @SMLD17@
@@ -91453,6 +91704,9 @@
 1 SOUR @SMLD25@
 1 SOUR @SMLD26@
 1 SOUR @SMLD27@
+1 SOUR @SMTU1@
+1 SOUR @SMTU4@
+1 SOUR @SMLD112@
 0 @I974265@ INDI
 1 NAME John /BRUHMULLER/
 2 GIVN John
@@ -98570,6 +98824,102 @@
 1 SOUR @STFD19@
 1 SOUR @STFD17@
 1 SOUR @STFD20@
+0 @I975046@ INDI
+1 NAME Albert André /DEFESCHE/
+2 GIVN Albert André
+2 SURN DEFESCHE
+1 SEX M
+1 BIRT
+2 DATE 27 JAN 1924
+2 PLAC Revin (Ardennes)
+2 SOUR @SPPI16@
+1 DEAT
+2 DATE 25 DEC 2015
+2 PLAC Belgique
+2 SOUR @SPPI16@
+1 FAMC @F975016@
+2 STAT challenged
+1 NOTE En 1936 à Revin, Albert Defesche, né à Revin en 1924, est recensé avec Renée Metz. Le fichier des décès confirme cette année et cette commune. À Rocroi en 1926, la transcription indique 1923 et Reims. Comparer les deux feuille
+2 CONC s et la naissance avant de conclure sur ses parents.
+1 SOUR @SPPI16@
+1 SOUR @SRVP30@
+1 SOUR @SRVP8@
+1 SOUR @SRVP9@
+1 SOUR @SRVP6@
+1 SOUR @SRVP4@
+1 SOUR @SRVP5@
+0 @I975047@ INDI
+1 NAME René Ernest /DEFESCHE/
+2 GIVN René Ernest
+2 SURN DEFESCHE
+1 SEX M
+1 BIRT
+2 DATE 1923
+2 PLAC Ardennes (France)
+2 SOUR @SRVP21@
+1 DEAT
+2 DATE 1923
+2 PLAC Ardennes (France)
+2 SOUR @SRVP21@
+1 FAMC @F975016@
+2 STAT challenged
+1 NOTE Index de décès des Ardennes filtré en 1923 avec Joseph Defesche et Renée Marie Metz pour parents. Le nom de l’enfant et son année de naissance apparaissent. La consultation de l’acte doit encore préciser les dates et la commune
+2 CONC .
+1 SOUR @SRVP21@
+1 SOUR @SRVP22@
+0 @I975048@ INDI
+1 NAME Auguste Jules /BLIN/
+2 GIVN Auguste Jules
+2 SURN BLIN
+1 SEX M
+1 BIRT
+2 DATE 1876
+2 PLAC Ardennes (France)
+2 SOUR @SRVP31@
+1 FAMC @F970039@
+2 STAT challenged
+1 NOTE L’index des naissances de 1876 recoupe celui du mariage des parents. En 1881 à Revin, un Auguste de six ans figure sous Nicolas et Marie. L’âge reste à contrôler.
+1 SOUR @SRVP31@
+1 SOUR @SRVP20@
+1 SOUR @SRVP12@
+1 SOUR @SRVP10@
+1 SOUR @SRVP11@
+0 @I975049@ INDI
+1 NAME Émile Gustave /BLIN/
+2 GIVN Émile Gustave
+2 SURN BLIN
+1 SEX M
+1 BIRT
+2 DATE 1879
+2 PLAC Ardennes (France)
+2 SOUR @SRVP32@
+1 FAMC @F970039@
+2 STAT challenged
+1 NOTE Gustave de trois ans, à la ligne 13 du dénombrement de Revin, pourrait être cet enfant de 1879.
+1 SOUR @SRVP32@
+1 SOUR @SRVP20@
+1 SOUR @SRVP13@
+1 SOUR @SRVP10@
+1 SOUR @SRVP11@
+0 @I975050@ INDI
+1 NAME Angèle Anna /BLIN/
+2 GIVN Angèle Anna
+2 SURN BLIN
+1 SEX F
+1 BIRT
+2 DATE 1885
+2 PLAC Ardennes (France)
+2 SOUR @SRVP33@
+1 DEAT
+2 DATE BET 1886 AND 1890
+2 PLAC Ardennes (France)
+2 SOUR @SRVP34@
+1 FAMC @F970039@
+2 STAT challenged
+1 NOTE Les index de naissance et de décès avec les mêmes noms de parents donnent 1885 et environ 1885 pour la naissance. Le décès est repéré par intervalle. Contrôler les actes et le décès du père avant de préciser leur chronologie.
+1 SOUR @SRVP33@
+1 SOUR @SRVP34@
+1 SOUR @SRVP19@
 0 @I940026@ INDI
 1 NAME Thomas /ANDRES/
 2 GIVN Thomas
@@ -104987,8 +105337,23 @@
 0 @F970039@ FAM
 1 HUSB @I970102@
 1 WIFE @I970103@
+1 CHIL @I975048@
+1 CHIL @I975049@
 1 CHIL @I970007@
+1 CHIL @I975050@
+1 MARR
+2 DATE ABT 1874
+2 PLAC Ardennes (France)
+2 SOUR @SBE37@
+2 SOUR @SRVP15@
+2 SOUR @SRVP16@
+2 SOUR @SRVP10@
+2 SOUR @SRVP11@
 1 SOUR @SBE37@
+1 SOUR @SRVP15@
+1 SOUR @SRVP16@
+1 SOUR @SRVP10@
+1 SOUR @SRVP11@
 0 @F970040@ FAM
 1 HUSB @I970104@
 1 WIFE @I970105@
@@ -108272,11 +108637,13 @@
 1 HUSB @I969764@
 1 WIFE @I969766@
 1 CHIL @I969347@
-1 CHIL @I969777@
-1 CHIL @I969778@
 1 CHIL @I969779@
+1 CHIL @I969782@
+1 CHIL @I969783@
 1 CHIL @I969780@
 1 CHIL @I969781@
+1 CHIL @I969777@
+1 CHIL @I969778@
 1 MARR
 2 DATE 25 NOV 1824
 2 PLAC Gengenbach, Bade, Allemagne
@@ -110752,12 +111119,13 @@
 1 SOUR @SMLD44@
 0 @F974394@ FAM
 1 HUSB @I974566@
-1 NOTE Père probable de Delphine, à vérifier dans son acte de naissance.
+1 NOTE Joseph H. Patenaude se déclare le père de Delphine et de Robert en 1940. La feuille ne précise pas la filiation maternelle.
 1 CHIL @I974564@
 1 CHIL @I974568@
 1 SOUR @SMLD43@
 1 SOUR @SMLD44@
 1 SOUR @SMLD55@
+1 SOUR @SMTU3@
 0 @F974395@ FAM
 1 HUSB @I974567@
 1 WIFE @I974517@
@@ -112214,6 +112582,18 @@
 1 CHIL @I975042@
 1 SOUR @SVKS23@
 1 SOUR @SVKS22@
+0 @F975016@ FAM
+1 HUSB @I970008@
+1 WIFE @I970022@
+1 NOTE Couple probable. La transcription de 1926 et l’index du décès de René Ernest confortent la piste. Date et lieu du mariage inconnus.
+1 CHIL @I975047@
+1 CHIL @I975046@
+1 SOUR @SBE4@
+1 SOUR @SRVP4@
+1 SOUR @SRVP5@
+1 SOUR @SRVP21@
+1 SOUR @SRVP22@
+1 SOUR @SRVP24@
 0 @F940036@ FAM
 1 HUSB @I940036@
 1 WIFE @I197@
@@ -130009,7 +130389,8 @@
 1 TITL Planet Schule • Die Schwarzwaldbauern, la transmission de la ferme et le logement des parents en Forêt-Noire
 1 NOTE https://www.planet-schule.de/schwerpunkt/der-schwarzwald/die-schwarzwaldbauern-hintergrund-100.html
 0 @SRMB1@ SOUR
-1 TITL Insee • Fichier des décès de 1985, Pierre Leidinger, né à Rombas (57591), décès à Metz (57463), acte n° 442 • Homonyme écarté, Charles Jacob Bund, Zinswiller, décès à Strasbourg, ligne 328 001
+1 TITL Insee • Fichier des décès de 1985, Pierre Leidinger, né à Rombas (57591), décès à Metz (57463), acte n° 442 • Homonyme écarté, Charles Jacob Bund, Zinswiller, décès à Strasbourg, ligne 328 001 • ligne 26 616, Renée Ma
+2 CONC rie Metz, Puteaux, n° 56
 1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-184643/deces-1985.txt
 0 @SRMB2@ SOUR
 1 TITL GénéaFrance • Pierre Leidinger, Rombas 1909 et Metz 1985, d’après les décès de l’Insee
@@ -140109,7 +140490,7 @@
 1 TITL Staatsarchiv Freiburg • L 10 n° 1625, Gengenbach, naissances de 1833, p. 28, n° 88 · Laurentius Späth, de Haigerach, en bas à gauche
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482257-103
 0 @SHGA2@ SOUR
-1 TITL Staatsarchiv Freiburg • L 10 n° 1625, Gengenbach, table de 1833, à droite · Späth Lorenz, renvoi à la page 28 • Suhm Valentin, p. 5
+1 TITL Staatsarchiv Freiburg • L 10 n° 1625, Gengenbach, table de 1833, à droite · Späth Lorenz, renvoi à la page 28 • Suhm Valentin, p. 5 • Suhm Theresia, p. 24
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482257-121
 0 @SHGA3@ SOUR
 1 TITL Staatsarchiv Freiburg • L 10 n° 1625, Gengenbach, naissances de 1835, p. 25, n° 75 · Jakobina Späth, de Haigerach, en bas à droite
@@ -144080,7 +144461,7 @@
 1 TITL Insee • Fichier des décès de 2006, ligne 79 640, Paula Jeanne Pieper, n° 61
 1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-191027/deces-2006.txt
 0 @SPPI16@ SOUR
-1 TITL Insee • Fichier des décès de 2016, ligne 376 288, Gérard Léon Pieper, n° 375
+1 TITL Insee • Fichier des décès de 2016, ligne 376 288, Gérard Léon Pieper, n° 375 • ligne 101 803, Albert André Defesche, né en 1924 à Revin, mort en Belgique le 25 décembre 2015, n° 490
 1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-192203/deces-2016.txt
 0 @SPPI21A@ SOUR
 1 TITL Insee • Fichier des décès de 2021, ligne 270 435, Albert Michel Auguste Pieper, n° 249
@@ -144180,7 +144561,7 @@
 1 NOTE https://digital.sulb.uni-saarland.de/viewer/!image/1843356074_1911/37/-/
 0 @SCRE02@ SOUR
 1 TITL Insee • Fichier des décès de 2002, ligne 258 633, Jean Marie Crouvoisier, Freyming-Merlebach, n° 146 • Jean Jacques Alexandre Meneghetti, ligne 157 549, Freyming-Merlebach n° 88 et Liliane Brigitte Jeanne Meneghetti, ligne 444 51
-2 CONC 3, Cocheren n° 44 • Justine Marie Marguerite Bientz, née à Donnelay, décès à Sarrebourg n° 92, ligne 147 590
+2 CONC 3, Cocheren n° 44 • Justine Marie Marguerite Bientz, née à Donnelay, décès à Sarrebourg n° 92, ligne 147 590 • ligne 403 700, Jules Defesche, Beauraing et Vouziers, n° 107
 1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-190702/deces-2002.txt
 0 @SCIV29P@ SOUR
 1 TITL Vandœuvre-lès-Nancy • Décès de Paul Victor Crouvoisier, 10 mars 1977, n° 308, épouse et parents
@@ -150920,4 +151301,157 @@
 0 @STFD21@ SOUR
 1 TITL FranceArchives, SocFace • AD Côtes-d’Armor, Saint-Brandan, recensement de 1906, 6 M 613, p. 30-1, l. 24, famille Théfenne, Marie Françoise, 9 ans · transcription automatique
 1 NOTE https://francearchives.gouv.fr/fr/basedenoms/d70f58174ac5defd9e7e486e25f016e8214b784b
+0 @SRVP1@ SOUR
+1 TITL FranceArchives, SocFace • AD Ardennes, recensement de 1901 à Revin, p. 8, l. 6, Ernest Défesche, 26 ans · transcription automatique
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/c3b4b180aa3d5873ea1fc55c7b2a2f7ef3d7b718
+0 @SRVP2@ SOUR
+1 TITL FranceArchives, SocFace • AD Ardennes, recensement de 1901 à Revin, p. 8, l. 7, Justine Blin, 20 ans · transcription automatique
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/4060dfae9b29c038f57840d85969f57f33c29c37
+0 @SRVP3@ SOUR
+1 TITL FranceArchives, SocFace • AD Ardennes, recensement de 1901 à Revin, p. 8, l. 8, Joseph Défesche, 2 ans · transcription automatique
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/d4b5c15395ccb0bd5a501b0717b3a5a06411ca7f
+0 @SRVP4@ SOUR
+1 TITL FranceArchives, SocFace • AD Ardennes, recensement de 1926 à Rocroi, p. 41, l. 20, Joseph Defesche, fondeur · transcription automatique
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/f78a88decb4130ddbd34b39cec727b11c6b9697c
+0 @SRVP5@ SOUR
+1 TITL FranceArchives, SocFace • AD Ardennes, recensement de 1926 à Rocroi, p. 41, l. 21, Renée, née en 1899 · transcription automatique
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/dcedd2dee8604f0b40bcad96656876cf7df530c0
+0 @SRVP6@ SOUR
+1 TITL FranceArchives, SocFace • AD Ardennes, recensement de 1926 à Rocroi, p. 41, l. 22, Albert, 1923 et Reims dans l’index · transcription automatique
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/304973a2f6107c40b934ed14e6d9f6e904131d4d
+0 @SRVP7@ SOUR
+1 TITL FranceArchives, SocFace • AD Ardennes, recensement de 1926 à Rocroi, p. 41, l. 23, le second fils, 1925 dans l’index · transcription automatique
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/f9fb0495ca9ff3eadda6d4f18d11e6545b9fec1f
+0 @SRVP8@ SOUR
+1 TITL FranceArchives, SocFace • AD Ardennes, recensement de 1936 à Revin, p. 26, l. 14, Albert Defesche, 1924 et Revin · transcription automatique
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/975304faa4d4af174688bbaa947fa4d11a1cac84
+0 @SRVP9@ SOUR
+1 TITL FranceArchives, SocFace • AD Ardennes, recensement de 1936 à Revin, p. 26, Renée Metz, née en 1899 à Rocroi · transcription automatique
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/b588536030dbdd192fbed719681e0ef652f33c54
+0 @SRVP10@ SOUR
+1 TITL FranceArchives, SocFace • AD Ardennes, recensement de 1881 à Revin, p. 110, l. 10, Nicolas Blin, 36 ans, maréchal · transcription automatique
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/6a7cb23594ba211086c81c3b17985386ecf332e5
+0 @SRVP11@ SOUR
+1 TITL FranceArchives, SocFace • AD Ardennes, recensement de 1881 à Revin, p. 110, l. 11, Marie Latoux, 32 ans · transcription automatique
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/35af9ec0615fda441c5aee3724f52cea0057ebad
+0 @SRVP12@ SOUR
+1 TITL FranceArchives, SocFace • AD Ardennes, recensement de 1881 à Revin, p. 110, l. 12, Auguste Blin, 6 ans · transcription automatique
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/2d5905b83315dc8710af5015c34938611e65d16c
+0 @SRVP13@ SOUR
+1 TITL FranceArchives, SocFace • AD Ardennes, recensement de 1881 à Revin, p. 110, l. 13, Gustave Blin, 3 ans · transcription automatique
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/6e517ac7831e32b6ed99b84782ded92655c9bf0e
+0 @SRVP14@ SOUR
+1 TITL FranceArchives, SocFace • AD Ardennes, recensement de 1881 à Revin, p. 110, l. 14, Augustine Blin, 2 ans · transcription automatique
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/bc45a695018cfb4ba4926e65927869bc46820a4f
+0 @SRVP15@ SOUR
+1 TITL Filae, index de l’état civil des Ardennes • mariage, Nicolas Irénée Blin né en 1845, recherche avec Maria Anna Latour en 1874 · champs partiellement masqués, original à vérifier
+1 NOTE https://www.filae.com/search?ln=Blin&fn=Nicolas+Irenee&pln=Latour&pfn=Maria+Anna&sy=1874&ey=1874&yf=5
+0 @SRVP16@ SOUR
+1 TITL Filae, index de l’état civil des Ardennes • mariage, Maria Anna Latour née en 1851, recherche avec Blin en 1874 · champs partiellement masqués, original à vérifier
+1 NOTE https://www.filae.com/search?ln=Latour&pln=Blin&fn=Maria+Anna&sy=1874&ey=1874&yf=5
+0 @SRVP17@ SOUR
+1 TITL Filae, index de l’état civil des Ardennes • naissance de Laure Justine Blin en 1880 avec les parents et la graphie Latoux · champs partiellement masqués, original à vérifier
+1 NOTE https://www.filae.com/search?ln=Blin&fn=Laure+Justine&ffn=Nicolas+Irenee&mln=Latoux&mfn=Marie+Anna&sy=1880&ey=1880&yf=5
+0 @SRVP18@ SOUR
+1 TITL Filae, index de l’état civil des Ardennes • Marie Anna Latoux, mère dans une naissance en 1880, avec père Blin · champs partiellement masqués, original à vérifier
+1 NOTE https://www.filae.com/search?ln=La*&fn=Marie+Anne&pln=Blin&pfn=Nicolas&sy=1880&ey=1880&yf=5
+0 @SRVP19@ SOUR
+1 TITL Filae, index de l’état civil des Ardennes • décès de Nicolas Irénée Blin né vers 1846, recherche avec Maria Anna Latour en 1885 · champs partiellement masqués, original à vérifier
+1 NOTE https://www.filae.com/search?ln=Blin&fn=Nicolas+Irenee&pln=Latour&pfn=Maria+Anna&sy=1885&ey=1885&yf=5
+0 @SRVP20@ SOUR
+1 TITL Filae, index de l’état civil des Ardennes • naissances et décès en recherchant les parents Nicolas Irénée Blin et Latour · champs partiellement masqués, original à vérifier
+1 NOTE https://www.filae.com/search?ln=Blin&ffn=Nicolas+Irenee&mln=Latour&sy=1874&ey=1889&yf=5
+0 @SRVP21@ SOUR
+1 TITL Filae, index de l’état civil des Ardennes • décès de René Ernest Defesche, né en 1923. Recherche avec les deux parents en 1923 · champs partiellement masqués, original à vérifier
+1 NOTE https://www.filae.com/search?ln=Defesche&fn=Rene+Ernest&ffn=Joseph&mln=Metz&mfn=Renee+Marie&sy=1923&ey=1923&yf=5
+0 @SRVP22@ SOUR
+1 TITL Filae, index de l’état civil des Ardennes • Renée Marie Metz, mère, et Joseph Defesche, recherche dans les décès de 1923 · champs partiellement masqués, original à vérifier
+1 NOTE https://www.filae.com/search?ln=Metz&fn=Renee+Marie&pln=Defesche&pfn=Joseph&sy=1923&ey=1923&yf=5
+0 @SRVP23@ SOUR
+1 TITL Filae, index de l’état civil des Ardennes • naissance de Renée Marie Metz en 1899 · champs partiellement masqués, original à vérifier
+1 NOTE https://www.filae.com/search?ln=Metz&fn=Renee+Marie&sy=1899&ey=1899&yf=5
+0 @SRVP24@ SOUR
+1 TITL Filae, index des tables de successions et absences des Ardennes • René Marie Metz, conjoint, recherche avec Joseph Defesche en 1928, registre à vérifier
+1 NOTE https://www.filae.com/search?ln=Metz&fn=Renee+Marie&pln=Defesche&pfn=Joseph&sy=1928&ey=1928&yf=5
+0 @SRVP28@ SOUR
+1 TITL FranceArchives • Instruction du ministère de l’Intérieur du 15 novembre 1881, dénombrement du 18 décembre
+1 NOTE https://francearchives.gouv.fr/facomponent/19b486282cb20dfc07dc221373b926f1024ed3e0
+0 @SRVP29@ SOUR
+1 TITL Insee via MatchID • Renée Marie Metz, Rocroi, 23 décembre 1899, Puteaux, 18 février 1985
+1 NOTE https://deces.matchid.io/id/Ezihevmrpfkn
+0 @SRVP30@ SOUR
+1 TITL Insee via MatchID • Albert André Defesche, Revin, 27 janvier 1924, Belgique, 25 décembre 2015
+1 NOTE https://deces.matchid.io/id/KVblQaOxzFUU
+0 @SRVP31@ SOUR
+1 TITL Filae, état civil des Ardennes • Auguste Jules Blin, naissance de 1876. Recherche Blin et Latour, actes à vérifier
+1 NOTE https://www.filae.com/search?ln=Blin&fn=Auguste+Jules&ffn=Nicolas&mln=Latour&mfn=Maria+Anna&sy=1876&ey=1876&yf=5
+0 @SRVP32@ SOUR
+1 TITL Filae, état civil des Ardennes • Émile Gustave Blin, naissance de 1879. Recherche Blin et Latour, actes à vérifier
+1 NOTE https://www.filae.com/search?ln=Blin&fn=Emile+Gustave&ffn=Nicolas&mln=Latour&mfn=Maria+Anna&sy=1879&ey=1879&yf=5
+0 @SRVP33@ SOUR
+1 TITL Filae, état civil des Ardennes • Angèle Anna Blin, naissance de 1885. Recherche Blin et Latour, actes à vérifier
+1 NOTE https://www.filae.com/search?ln=Blin&fn=Angele+Anna&ffn=Nicolas+Irenee&mln=Latour&sy=1885&ey=1885&yf=5
+0 @SRVP34@ SOUR
+1 TITL Filae, état civil des Ardennes • Angèle Anna Blin, décès indexé entre 1886 et 1890. Recherche Blin et Latour, actes à vérifier
+1 NOTE https://www.filae.com/search?ln=Blin&fn=Angele+Anna&ffn=Nicolas+Irenee&mln=Latour&sy=1886&ey=1890&yf=5
+0 @SSUG1@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1625, p. 29, n° 113. Naissance et baptême de Carl Suhm le 27 juillet 1831
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482257-54
+0 @SSUG2@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1628, p. 26, n° 99. Carl Suhm, décès le 15 août, sépulture le 18 août 1832
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482260-79
+0 @SSUG3@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1628, table des décès de 1832, Carl Suhm, renvoi à la page 26
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482260-90
+0 @SSUG4@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1625, p. 24, n° 72. Theresia Suhm, naissance et baptême le 1ᵉʳ juillet 1833
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482257-101
+0 @SSUG5@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1628, p. 22, n° 71. Johanna Suhm, décès le 23 avril, sépulture le 25 avril 1836
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482260-195
+0 @SSUG6@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1628, table des décès de 1836, Johanna Suhm, p. 22
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482260-216
+0 @SSUG7@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1628, p. 447, n° 67. Barbara Suhm, décès le 1ᵉʳ mai, sépulture le 3 mai 1839
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482260-282
+0 @SSUG8@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1628, table des décès de 1839, Barbara Suhm, p. 447
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482260-300
+0 @SMTU1@ SOUR
+1 TITL NARA • Massachusetts, Malden, recensement de 1940, T627/1609, vue 482, ED 9-257, feuille 7A, ménage 155, lignes 21 à 24, le foyer d’August
+1 NOTE https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ma/middlesex-county/ed/9-257/m-t0627-01609-00482.jpg
+0 @SMTU2@ SOUR
+1 TITL NARA • Massachusetts, Malden, recensement de 1940, T627/1609, vue 546, ED 9-259, feuille 13A, ménage 295, lignes 3 à 7, le foyer de Harold
+1 NOTE https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ma/middlesex-county/ed/9-259/m-t0627-01609-00546.jpg
+0 @SMTU3@ SOUR
+1 TITL NARA • Massachusetts, Revere, recensement de 1940, T627/1643, vue 583, ED 13-73, feuille manuscrite 13A, ménage 222, lignes 20 à 27, les Patenaude
+1 NOTE https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ma/suffolk-county/ed/13-73/m-t0627-01643-00583.jpg
+0 @SMTU4@ SOUR
+1 TITL IPUMS USA • Activités en 1940, colonne du code original IND1940. 080 assurances, 0X2 confiserie, 04V construction et réparation navales
+1 NOTE https://usa.ipums.org/usa/volii/ind1940.shtml
+0 @SMTU5@ SOUR
+1 TITL IPUMS USA • Professions en 1940, OCC1940, 236, sténographes, dactylographes et secrétaires
+1 NOTE https://usa.ipums.org/usa/volii/occ1940.shtml
+0 @SMTU6@ SOUR
+1 TITL OpenCensus • Index pour Janet G. Bruckmiller, Malden, l. 24. Lecture « Candy company » contredite par le code de la feuille
+1 NOTE https://opencensus.us/id/10021761103
+0 @SLMF75A@ SOUR
+1 TITL Bibliothèques de Metz • P REV 16, Metzer freies Journal, naissances à Merlebach, 15 janvier 1932, p. 7, col. 1 · 19 enfants dont Émile René et bilan de 1931 · page de LMP3
+1 NOTE https://rgw.atolcd.com/swift/v1/sillon_container_prod/entrepot/B574636101_P_REV_16_19320115_0007.jpg
+0 @SLMF75B@ SOUR
+1 TITL Bibliothèques de Metz • P REV 16, Metzer freies Journal, naissances à Merlebach, 11 mai 1933, vue 6, col. 3 · 20 enfants dont Anne Rose · page de LMP4
+1 NOTE https://rgw.atolcd.com/swift/v1/sillon_container_prod/entrepot/B574636101_P_REV_16_19330511_0006.jpg
+0 @SLMF75C@ SOUR
+1 TITL Bibliothèques de Metz • P REV 16, Metzer freies Journal, naissances à Merlebach, 7 avril 1935, vue 6, col. 4 en haut · 15 enfants dont Hélène · page de LMP6
+1 NOTE https://rgw.atolcd.com/swift/v1/sillon_container_prod/entrepot/B574636101_P_REV_16_19350407_0006.jpg
+0 @SLMF75D@ SOUR
+1 TITL Bibliothèques de Metz • P REV 16, Metzer freies Journal, naissances à Merlebach, 6 septembre 1936, vue 6, col. 5 · 18 enfants dont Lucien Armand · page de LMP2
+1 NOTE https://rgw.atolcd.com/swift/v1/sillon_container_prod/entrepot/B574636101_P_REV_16_19360906_0006.jpg
+0 @SLMF75E@ SOUR
+1 TITL Bibliothèques de Metz • P REV 16, Metzer freies Journal, naissances à Merlebach, 4 novembre 1937, vue 6, du bas de la col. 4 au haut de la 5 · 14 enfants dont Hildegard Emilie · page de LMP5
+1 NOTE https://rgw.atolcd.com/swift/v1/sillon_container_prod/entrepot/B574636101_P_REV_16_19371104_0006.jpg
+0 @SLMF75F@ SOUR
+1 TITL Bibliothèques de Metz • P REV 16, Metzer freies Journal, 5 octobre 1938, vue 6, col. 1 à 4 en bas · Die Arbeiter-Kolonie Cuvelette, photographies du Belle-Vue, de l’école et de la mine Reumaux
+1 NOTE https://rgw.atolcd.com/swift/v1/sillon_container_prod/entrepot/B574636101_P_REV_16_19381005_0006.jpg
 0 TRLR
