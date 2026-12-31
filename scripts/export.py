@@ -311,7 +311,7 @@ pieper = [
     (901005,'Joséphine Élisabeth','PIEPER','F','12 DEC 1907','Merlebach','1954','','C D PPM17','Dite Élise. Un relevé de décès en 1954 sous les critères Auguste et Muller renvoie à Joséphine Elisabeth née vers 1907. L’avis du 28 janvier donne 46 ans. Le jour reste à vérifier.'),
     (901006,'Paula Jeanne','PIEPER','F','22 SEP 1917','Merlebach','16 FEB 2006','Freyming-Merlebach','C D PP8 PPI06',
      'Dite Jeanne ou Jeannelé. W06 nomme son mari Jean Jules Meneghetti, W12 l’appelle Hans. Les relevés du mariage recoupent les prénoms. Les deux enfants du premier mariage de son époux ont un foyer séparé. Pour le marchand du 11, rue de Forbach, il reste à établir le métier de Jean Jules.'),
-    (901007,'Madeleine Catherine','BABILON','F','5 JUN 1904','Merlebach','21 FEB 1983','Freyming-Merlebach','BR9 PP2 PP3 PP9 PPM16 PPI83 PPM37 PPM38 YKM7','En 1933, Auguste est dit gendre d’un cheminot Babilon. Michel Babilon, facteur enregistrant à Merlebach, figure au palmarès de 1932. Le père de Madeleine reste à identifier par sa naissance ou son mariage, n° 19 en 1927. Le décès du mari de Marie Catherine Bernecker en 1937 ne suffit pas à établir la filiation.'),
+    (901007,'Madeleine Catherine','BABILON','F','5 JUN 1904','Merlebach','21 FEB 1983','Freyming-Merlebach','BR9 PP2 PP3 PP9 PPM16 PPI83 PPM37 PPM38 YKM7 PPM39','En 1933, Auguste est dit gendre d’un cheminot Babilon. Michel Babilon, facteur enregistrant à Merlebach, figure au palmarès de 1932. Le père de Madeleine reste à identifier par sa naissance ou son mariage, n° 19 en 1927. Le décès du mari de Marie Catherine Bernecker en 1937 ne suffit pas à établir la filiation. Le 11 août 1937, la nécrologie donne 58 ans au cheminot retraité, un an de moins que le relevé. Elle mentionne trois enfants adultes sans les nommer.'),
     (901008,'Micheline Catherine Madeleine Augustine','PIEPER','F','18 MAR 1928','Merlebach','6 MAY 2026','Freyming-Merlebach','PP4 PP8 PP12 BR9 D2 ECO1 ECO2 PPI26 PPV26',
      'Camarade de classe puis nièce par alliance d’Yvette Breyer. Naissance n° 66 et décès n° 87.'),
     (901009,'Albert Michel Auguste','PIEPER','M','18 MAR 1933','Merlebach','3 MAY 2021','Sarreguemines','BR9 PP8 PP9 PPM16 BUC3 PPI21A',
@@ -1301,13 +1301,22 @@ relative_death_refs.update({965909:['TYS18'],965920:['TYS30']})
 relative_birth_refs.update({960055:['CRE46','CF3','CRE02'],968032:['ROS32','PPI99']})
 relative_birth_refs[974280]=['PLU53']
 relative_death_refs[974280]=['PLU52','PLU53']
-# Les dates des déclarations parisiennes suivent les décès d’un jour.
+# Chez les deux Bernard, la déclaration suit le décès d’un jour. Marguerite est déclarée le jour même.
 relative_birth_refs[902107]=['PMH17','PMH18','M11']
 relative_birth_refs[902136]=['PMH64','PMH17','PMH50']
 relative_birth_refs[902113]=['PMH19','PMH20']
 relative_death_refs[902107]=['PMT2']
 relative_death_refs[902136]=['PMT1']
-relative_death_refs[902113]=['PMH20']
+relative_death_refs[902113]=['PMT4']
+relative_birth_refs.update({
+    902135:['PMT9'],902137:['PMT8'],902139:['PMH67','PMH17','PMH18'],
+    974583:['PMT9'],974584:['PMT9'],974585:['PMT10'],974586:['PMT15'],
+    974587:['PMT11'],974588:['PMT12'],974589:['PMT13'],974590:['PMT16']
+})
+relative_death_refs[974586]=['PMT19']
+relative_death_refs[974587]=['PMT11']
+relative_death_refs[974588]=['PMT17']
+relative_death_refs[974589]=['PMT18']
 relative_birth_refs[902122]=['PMH47']
 relative_birth_refs[960138]=['PFD23','PFD22']
 relative_death_refs[960138]=['PFD23','PFD4']
@@ -1402,6 +1411,11 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     refs=sources.split()
     person(i,g,s,sex,private=(960025<=i<=960038 or i>=960075 and i!=960160 and not 960443<=i<=960456 and not 960460<=i<=960477 and not 960480<=i<=960526 and not 965081<=i<=965595 and not 965609<=i<=965678 and not 965710<=i<=965761 and not 969300<=i<=969689 and not 969700<=i<=969751 and not 965812<=i<=965948 and not 971500<=i<=971683
             and i not in (960319,967051,967052,974015,974016,974281,974407,974450,974451,974452,974464,974466,974471,974473,974475,974517,974519,974529,974530,974542,974543,974544,974545,974546,974575) and not 970118<=i<=970162 and not birth) and not death)
+    if i in (902137,902107,902113):event('RESI','14 FEB 1885','6 rue des Amandiers, Paris 20ᵉ',['PMT8'])
+    if i in (902107,902113):event('RESI','31 JAN 1891','41 rue des Amandiers, Paris 20ᵉ',['PMT4'])
+    if i in (902135,974583):
+        event('RESI','20 APR 1889','21 rue Duris, Paris 20ᵉ',['PMT9'])
+        event('RESI','19 JUN 1890','26 rue Duris, Paris 20ᵉ',['PMT12'])
     if i in (974517,974579,974580,974581,974582):
         event('RESI','1911','Hatley, Québec, Canada',['MLD77'])
         event('RESI','1901','Hatley, Québec, Canada',['MLD72','MLD73'])
@@ -1607,8 +1621,16 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
         occupation('Imprimeur',['AVM1'],'12 MAY 1897','Mayenne (Mayenne)')
     elif i==902107:
         occupation('Cloutier',['PMH17','PMH18'])
-        occupation('Journalier',['PMT1','PMT2'],'','Paris 20ᵉ')
+        occupation('Journalier',['PMT17','PMT1','PMT2'],'','Paris 20ᵉ')
     elif i==902136:occupation(job,['PMT1'],'1891','Paris 20ᵉ')
+    elif i==902113:occupation(job,['PMT4'],'31 JAN 1891','Paris 20ᵉ')
+    elif i in (902137,974590):occupation(job,['PMT8'],'14 FEB 1885','Paris 20ᵉ')
+    elif i==902135:
+        occupation('Journalière',['PMT10','PMT15','PMT9','PMT13'],'','Paris 20ᵉ')
+        occupation('Vernisseuse',['PMT11','PMT12'],'','Paris 20ᵉ')
+    elif i==974583:
+        occupation('Découpeur',['PMT15','PMT11','PMT12','PMT13'],'','Paris 20ᵉ')
+        occupation('Journalier',['PMT9'],'20 APR 1889','Paris 20ᵉ')
     elif i==974264:occupation(job,['MLD19','MLD20'])
     elif i==974582:occupation(job,['MLD77'],'1911')
     elif i==974579:occupation(job,['MLD72'],'1901')
@@ -2766,6 +2788,9 @@ assert {'2 DATE 11 APR 1962','2 SOUR @SR7@','2 SOUR @SR8@'}<=set(records['@I6@']
 assert '1 CHIL @I974021@' in records['@F974109@'] and '1 CHIL @I974021@' not in records['@F974110@']
 assert {'2 DATE SEP 1916','2 DATE JUN 1917','2 SOUR @SICR5@','2 SOUR @SICR6@'}<=set(records['@I968031@'])
 assert '1 SOUR @SPPM37@' in records['@I901007@']
+for child,born,died,source in [(974586,'30 MAY 1887','2 JUL 1887','PMT19'),(974588,'19 JUN 1890','7 SEP 1890','PMT17'),(974589,'26 JUN 1891','17 JUL 1891','PMT18')]:
+    record=records[f'@I{child}@']
+    assert {'1 FAMC @F974402@','2 DATE '+born,'2 DATE '+died,'2 SOUR @S'+source+'@'}<=set(record)
 assert {'2 DATE 14 FEB 1669','1 HUSB @I960448@','1 WIFE @I960456@','2 SOUR @SFK144@'}<=set(records['@F960103@'])
 assert '1 CHIL @I960013@' in records['@F960003@']
 assert '1 CHIL @I960013@' not in records['@F6@']

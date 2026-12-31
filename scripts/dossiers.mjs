@@ -153,6 +153,16 @@ const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,eva
       assert(pieperVoyages(section).includes(e(S[ref].url)));
     }
     assert(pieperVoyages(54).includes(images.bremen1929));
+    assert(article.includes(images.marguerite1889)&&article.includes(e(S.PMT9.url)));
+    for(const [name,i,k] of [['margueriteprince',32,'PMT4'],['nocehector',33,'PMT9'],['enfantshector',34,'PMT14']]){
+      assert.deepEqual(passagesDirects[name],['muller',i]);
+      assert(dossiers.muller.sections[i][2].includes(k));
+    }
+    for(const [i,k] of [[54,'PLU128'],[55,'PLU130']]){
+      assert(pieperVoyages(i).includes(e(S[k].url))&&article.includes(e(S[k].url)));
+      assert(dossiers.sarrelouis.sections[i][2].includes(k));
+    }
+    assert(anciensMerlebach().includes(e(S.PPM39.url)));
     assert.deepEqual(pieper1953.map(row=>row[0]),['Jakob','Ludwig','Luise','Susanne','Wilhelm']);
     assert.equal(new Set(pieper1953.filter(row=>row[3]).map(row=>row[2])).size,2);
     assert(adressesPieper().includes('3 lignes sur 5')&&adressesPieper().includes(e(S.PLU68.url)));

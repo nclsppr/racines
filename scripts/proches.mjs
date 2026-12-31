@@ -174,6 +174,14 @@ for(const id of [72,120,126,204]){
  const child=P[id].child;
  assert(P[child].wedding_comment && $('#profile').innerHTML.includes(e(P[child].wedding_comment)),id);
 }
+assert.equal(relatives[902113].died,'31 janvier 1891');
+assert(relatives[902113].sources.includes('PMT4'));
+for(const i of [902135,902137])assert.deepEqual(parentsOf(i),[902107,902113]);
+for(const i of [974584,974585,974586,974587,974588,974589])assert.deepEqual(parentsOf(i),[974583,902135]);
+assert.equal(relatives[974586].died,'2 juillet 1887');
+assert.equal(relatives[974587].died,'24 juillet 1970');
+assert.equal(relatives[974588].died,'7 septembre 1890');
+assert.equal(relatives[974589].died,'17 juillet 1891');
 assert.equal(relatives[902136].died,'23 décembre 1891');
 assert.equal(relatives[902136].occupation,'Vernisseur');
 assert.equal(relatives[902107].died,'24 août 1898');

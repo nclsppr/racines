@@ -17,6 +17,15 @@ Deux avis relatifs au registre A 396 mentionnent Ludwig, puis Ludwig « le jeune
 
 Trois lignes de négociants Pieper dans [l’index sous Saarlautern](https://www.public-juling.de/passagierlisten/passagen.php?heimatort=Saarlautern&lang=de), sans compter l’index comme preuve indépendante. Ce sont des transcriptions. Le [guide des archives de Brême, p. 4](https://www.staatsarchiv.bremen.de/sixcms/media.php/13/Leitfaden%20Auswanderungsquellen%202026-02-27.pdf#page=4) situe les originaux à la chambre de commerce. Pour identifier le passager de 1936 avec l’associé du registre, il faudrait recouper le mariage de Ludwig et Meta et les pièces de la société.
 
+### Les épouses sur les manifestes d’arrivée
+
+Les deux listes américaines du fonds RG 85 (National Archives, images de la Statue of Liberty–Ellis Island Foundation) permettent de relire la rubrique du proche resté au pays. Chaque index renvoie à une ligne du manifeste de la même traversée. Les quatre références décrivent deux arrivées.
+
+- [Bremen, 15 juillet 1936](https://www.statueofliberty.org/arrival-details/?id=24KM-RGC), T715-5831, vues 396 et 397, liste 2, ligne 10. Ludwig indique sa femme **Meta Pieper** au 8 Kaiser-Friedrich-Ring. La colonne 23 renvoie à l’hôtel New Weston, deux lignes plus haut. Trois semaines prévues. [Index T612-723, vue 611](https://www.statueofliberty.org/arrival-details/?id=QG23-H6N9).
+- [Europa, 20 juin 1938](https://www.statueofliberty.org/arrival-details/?id=2424-LK4), T715-6169, vues 688 et 692, liste 62, ligne 5. La colonne 17 donne **Erna Pieper**, épouse de Jakob, à Saarlautern sur le même boulevard abrégé. Aucun numéro de maison lisible. [Index T612-768, vue 805](https://www.statueofliberty.org/arrival-details/?id=QG2Q-9G6V).
+
+Il reste à identifier le couple Jakob et Erna dans l’état civil avant de le rattacher à la société ou à Willy.
+
 [Photographie reprise sans modification dans le récit](https://commons.wikimedia.org/wiki/File%3ABundesarchiv_Bild_102-01055%2C_Dampfer_%22Bremen%22_im_Hafen.jpg) · le *Bremen* au port en **1929**. Photographe inconnu. Bundesarchiv, Bild 102-01055 / [CC-BY-SA 3.0 DE](https://creativecommons.org/licenses/by-sa/3.0/de/).
 
 ## Deux rues qui changent de nom

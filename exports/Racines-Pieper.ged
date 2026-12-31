@@ -61864,6 +61864,14 @@
 2 GIVN Bernard
 2 SURN MULLER
 1 SEX M
+1 RESI
+2 DATE 14 FEB 1885
+2 PLAC 6 rue des Amandiers, Paris 20ᵉ
+2 SOUR @SPMT8@
+1 RESI
+2 DATE 31 JAN 1891
+2 PLAC 41 rue des Amandiers, Paris 20ᵉ
+2 SOUR @SPMT4@
 1 BIRT
 2 DATE 29 OCT 1820
 2 PLAC Saint-Avold
@@ -61879,19 +61887,26 @@
 2 SOUR @SPMH18@
 1 OCCU Journalier
 2 PLAC Paris 20ᵉ
+2 SOUR @SPMT17@
 2 SOUR @SPMT1@
 2 SOUR @SPMT2@
 1 FAMC @F36@
 2 STAT challenged
 1 FAMS @F902104@
 1 NOTE À Paris, il est journalier en 1891 et en 1898. Son acte de décès le dit né à Saint-Avold, fils de Pierre Muller et de Catherine Mathieu, veuf de Marguerite. Le nom de celle-ci semble écrit Pratz. Mort le 24 août à une heure du so
-2 CONC ir, déclaré le 25. La date de naissance exacte vient des arbres.
+2 CONC ir, déclaré le 25. La date de naissance exacte vient des arbres. Homme de peine en 1885 et 1889. Au décès de son épouse en janvier 1891, il est dit sans profession. Le 8 septembre 1890, le grand-père d’Albert Émile, 70 ans, sign
+2 CONC e au 26 rue Duris.
 1 SOUR @SPMT2@
 1 SOUR @SPMT1@
 1 SOUR @SPMT3@
 1 SOUR @SPMH17@
 1 SOUR @SPMH18@
 1 SOUR @SM11@
+1 SOUR @SPMT4@
+1 SOUR @SPMT8@
+1 SOUR @SPMT9@
+1 SOUR @SPMT12@
+1 SOUR @SPMT17@
 0 @I902108@ INDI
 1 NAME Marguerite /MULLER/
 2 GIVN Marguerite
@@ -62003,6 +62018,14 @@
 2 GIVN Marguerite
 2 SURN PRINTZ
 1 SEX F
+1 RESI
+2 DATE 14 FEB 1885
+2 PLAC 6 rue des Amandiers, Paris 20ᵉ
+2 SOUR @SPMT8@
+1 RESI
+2 DATE 31 JAN 1891
+2 PLAC 41 rue des Amandiers, Paris 20ᵉ
+2 SOUR @SPMT4@
 1 BIRT
 2 DATE 17 NOV 1834
 2 PLAC Saint-Avold
@@ -62010,15 +62033,25 @@
 2 SOUR @SPMH20@
 1 DEAT
 2 DATE 31 JAN 1891
-2 PLAC Paris
-2 SOUR @SPMH20@
+2 PLAC Paris 20ᵉ
+2 SOUR @SPMT4@
+1 OCCU Journalière
+2 DATE 31 JAN 1891
+2 PLAC Paris 20ᵉ
+2 SOUR @SPMT4@
 1 FAMS @F902104@
-1 NOTE Les deux arbres indiquent le 17 novembre 1834 et un mariage à Saint-Avold en 1857. L’acte du fils donne sa mère Marguerite pour décédée dès décembre 1891. Dans l’acte du père, le nom de son épouse défunte semble écrit Prat
-2 CONC z. Le décès attribué à Marguerite le 31 janvier reste à vérifier.
-1 SOUR @SPMH19@
-1 SOUR @SPMH20@
+1 NOTE Nommée Prince en 1885, Printz en 1889. Les deux mariages donnent le même époux et la même adresse. L’acte 435 confirme le décès de Marguerite Prince à 56 ans, au 4 rue de la Chine. Elle habite 41 rue des Amandiers avec Bernard
+2 CONC . Son père se prénomme Jacques et sa mère Marguerite. Le nom de cette dernière reste à contrôler. La date de naissance exacte vient des arbres.
+1 SOUR @SPMT4@
+1 SOUR @SPMT5@
+1 SOUR @SPMT6@
+1 SOUR @SPMT8@
+1 SOUR @SPMT9@
 1 SOUR @SPMT1@
 1 SOUR @SPMT2@
+1 SOUR @SPMT3@
+1 SOUR @SPMH19@
+1 SOUR @SPMH20@
 0 @I902114@ INDI
 1 NAME Jean /BESIER/
 2 GIVN Jean
@@ -62583,18 +62616,45 @@
 2 GIVN Marguerite
 2 SURN MULLER
 1 SEX F
+1 RESI
+2 DATE 20 APR 1889
+2 PLAC 21 rue Duris, Paris 20ᵉ
+2 SOUR @SPMT9@
+1 RESI
+2 DATE 19 JUN 1890
+2 PLAC 26 rue Duris, Paris 20ᵉ
+2 SOUR @SPMT12@
 1 BIRT
 2 DATE 3 APR 1857
 2 PLAC Saint-Avold
-2 SOUR @SPMH63@
-2 SOUR @SPMH17@
-2 SOUR @SPMH18@
+2 SOUR @SPMT9@
+1 OCCU Journalière
+2 PLAC Paris 20ᵉ
+2 SOUR @SPMT10@
+2 SOUR @SPMT15@
+2 SOUR @SPMT9@
+2 SOUR @SPMT13@
+1 OCCU Vernisseuse
+2 PLAC Paris 20ᵉ
+2 SOUR @SPMT11@
+2 SOUR @SPMT12@
 1 FAMC @F902104@
-2 STAT challenged
-1 NOTE L’aînée des deux Marguerite. La seconde naît en 1874.
+1 FAMS @F974402@
+1 NOTE La date de naissance au mariage l’identifie à l’aînée des deux Marguerite. Elle signe en 1889, en présence de ses parents. Journalière en 1885, 1887, 1889 et 1891, vernisseuse en 1888 et 1890. Le mariage nomme Jean, Herminie e
+2 CONC t Émilie Marie Marguerite. En 1890 son père Bernard déclare la mort d’Albert Émile. Au décès du premier Albert, la famille habite 10 impasse du Montferrat.
+1 SOUR @SPMT9@
+1 SOUR @SPMT10@
+1 SOUR @SPMT15@
+1 SOUR @SPMT11@
+1 SOUR @SPMT12@
+1 SOUR @SPMT13@
+1 SOUR @SPMT14@
 1 SOUR @SPMH63@
 1 SOUR @SPMH17@
 1 SOUR @SPMH18@
+1 SOUR @SPMT17@
+1 SOUR @SPMT18@
+1 SOUR @SPMT19@
 0 @I902136@ INDI
 1 NAME Bernard /MULLER/
 2 GIVN Bernard
@@ -62617,27 +62677,39 @@
 1 FAMC @F902104@
 2 STAT challenged
 1 NOTE Vernisseur de 33 ans, né à Saint-Avold. Il habite rue des Amandiers, comme son père Bernard, journalier. Sa mère Marguerite est déjà morte. Son décès au 4 rue de la Chine le 23 décembre à sept heures du soir est déclaré le 24
-2 CONC . Sa date de naissance précise vient des généalogies.
+2 CONC . Sa date de naissance précise vient des généalogies. L’acte de décès de sa mère donne aussi le 41 rue des Amandiers.
 1 SOUR @SPMT1@
 1 SOUR @SPMT2@
 1 SOUR @SPMT3@
 1 SOUR @SPMH64@
 1 SOUR @SPMH17@
 1 SOUR @SPMH50@
+1 SOUR @SPMT4@
+1 SOUR @SPMT7@
 0 @I902137@ INDI
 1 NAME Pierre /MULLER/
 2 GIVN Pierre
 2 SURN MULLER
 1 SEX M
+1 RESI
+2 DATE 14 FEB 1885
+2 PLAC 6 rue des Amandiers, Paris 20ᵉ
+2 SOUR @SPMT8@
 1 BIRT
 2 DATE 11 APR 1861
 2 PLAC Saint-Avold
-2 SOUR @SPMH65@
-2 SOUR @SPMH17@
-2 SOUR @SPMH18@
+2 SOUR @SPMT8@
+1 OCCU Vernisseur
+2 DATE 14 FEB 1885
+2 PLAC Paris 20ᵉ
+2 SOUR @SPMT8@
 1 FAMC @F902104@
-2 STAT challenged
-1 NOTE Enfant attribué à Bernard Muller et Marguerite Printz par les arbres consultés.
+1 FAMS @F974403@
+1 NOTE En 1885, il habite avec ses parents au 6 rue des Amandiers. Le mariage nomme sa mère Marguerite Prince et, parmi les témoins, Pierre Printz, fossoyeur. Le mot qui suit « oncle de » paraît désigner l’épouse. Le patronyme du témo
+2 CONC in ne suffit pas à le rattacher à la mère du marié. Le divorce figure en marge.
+1 SOUR @SPMT8@
+1 SOUR @SPMT16@
+1 SOUR @SPMT9@
 1 SOUR @SPMH65@
 1 SOUR @SPMH17@
 1 SOUR @SPMH18@
@@ -62671,10 +62743,13 @@
 2 SOUR @SPMH18@
 1 FAMC @F902104@
 2 STAT challenged
-1 NOTE Enfant attribué à Bernard Muller et Marguerite Printz par les arbres consultés.
+1 NOTE Enfant attribué à Bernard Muller et Marguerite Printz par les arbres consultés. Le frère de la mariée en 1889, Jean, découpeur au 6 rue des Amandiers, est dit âgé de 24 ans. Le témoin de 1888 est dit âgé de 23 ans. Chaque fois
+2 CONC , un an de plus que selon la naissance proposée. Rapprochement à contrôler.
 1 SOUR @SPMH67@
 1 SOUR @SPMH17@
 1 SOUR @SPMH18@
+1 SOUR @SPMT9@
+1 SOUR @SPMT11@
 0 @I902140@ INDI
 1 NAME Marie Anne /MULLER/
 2 GIVN Marie Anne
@@ -87308,6 +87383,163 @@
 1 SOUR @SAVE13@
 1 SOUR @SAVF30@
 1 SOUR @SAVF32@
+0 @I974583@ INDI
+1 NAME Jean Baptiste /HECTOR/
+2 GIVN Jean Baptiste
+2 SURN HECTOR
+1 SEX M
+1 RESI
+2 DATE 20 APR 1889
+2 PLAC 21 rue Duris, Paris 20ᵉ
+2 SOUR @SPMT9@
+1 RESI
+2 DATE 19 JUN 1890
+2 PLAC 26 rue Duris, Paris 20ᵉ
+2 SOUR @SPMT12@
+1 BIRT
+2 DATE 10 SEP 1859
+2 PLAC Farschviller (Moselle)
+2 SOUR @SPMT9@
+1 OCCU Découpeur
+2 PLAC Paris 20ᵉ
+2 SOUR @SPMT15@
+2 SOUR @SPMT11@
+2 SOUR @SPMT12@
+2 SOUR @SPMT13@
+1 OCCU Journalier
+2 DATE 20 APR 1889
+2 PLAC Paris 20ᵉ
+2 SOUR @SPMT9@
+1 FAMS @F974402@
+1 NOTE Le mariage le dit journalier. Les naissances de 1887, 1888, 1890 et 1891 le disent découpeur. Le consentement de son père Mathias, cultivateur, est reçu par un notaire à Puttelange. En juillet 1891, il signe avec Nicolas Hector, oncl
+2 CONC e du petit Armand. Les parents sont alors dits journaliers. Il déclare le décès d’Albert Ernest Alexandre le 3 juillet 1887 dans le 19ᵉ arrondissement.
+1 SOUR @SPMT9@
+1 SOUR @SPMT15@
+1 SOUR @SPMT11@
+1 SOUR @SPMT12@
+1 SOUR @SPMT13@
+1 SOUR @SPMT17@
+1 SOUR @SPMT18@
+1 SOUR @SPMT19@
+0 @I974584@ INDI
+1 NAME Jean /HECTOR/
+2 GIVN Jean
+2 SURN HECTOR
+1 SEX M
+1 BIRT
+2 DATE 30 DEC 1879
+2 PLAC Saint-Avold
+2 SOUR @SPMT9@
+1 FAMC @F974402@
+1 NOTE Le mariage le donne inscrit à Saint-Avold comme fils de Marguerite Muller. Premier des trois enfants reconnus et légitimés le 20 avril 1889. Sa naissance reste à lire.
+1 SOUR @SPMT9@
+0 @I974585@ INDI
+1 NAME Herminie /HECTOR/
+2 GIVN Herminie
+2 SURN HECTOR
+1 SEX F
+1 BIRT
+2 DATE 26 FEB 1885
+2 PLAC Paris 20ᵉ
+2 SOUR @SPMT10@
+1 FAMC @F974402@
+1 NOTE Née Herminie Muller à une heure du matin au 6 rue des Amandiers. La sage-femme du numéro 8 déclare la naissance le lendemain. Mention de légitimation en marge le 21 avril 1889.
+1 SOUR @SPMT10@
+1 SOUR @SPMT9@
+1 SOUR @SPMT14@
+0 @I974586@ INDI
+1 NAME Albert Ernest Alexandre /HECTOR/
+2 GIVN Albert Ernest Alexandre
+2 SURN HECTOR
+1 SEX M
+1 BIRT
+2 DATE 30 MAY 1887
+2 PLAC Paris 20ᵉ
+2 SOUR @SPMT15@
+1 DEAT
+2 DATE 2 JUL 1887
+2 PLAC Paris 19ᵉ
+2 SOUR @SPMT19@
+1 FAMC @F974402@
+1 NOTE Né à onze heures du soir au 21 rue Duris. Reconnu le 1er juin par son père. Le mariage ne le cite pas parmi les trois enfants. À distinguer d’Albert Émile Jean Baptiste né en 1890. Son père signe l’acte qui donne les trois pr
+2 CONC énoms et la date du décès au 10 impasse du Montferrat, 33 jours après sa naissance.
+1 SOUR @SPMT15@
+1 SOUR @SPMT14@
+1 SOUR @SPMT9@
+1 SOUR @SPMT19@
+1 SOUR @SPMT20@
+1 SOUR @SPMT21@
+0 @I974587@ INDI
+1 NAME Émilie Marie Marguerite /HECTOR/
+2 GIVN Émilie Marie Marguerite
+2 SURN HECTOR
+1 SEX F
+1 BIRT
+2 DATE 27 MAY 1888
+2 PLAC Paris 20ᵉ
+2 SOUR @SPMT11@
+1 DEAT
+2 DATE 24 JUL 1970
+2 PLAC Vaucouleurs (Meuse)
+2 SOUR @SPMT11@
+1 FAMC @F974402@
+1 NOTE Née au 21 rue Duris à onze heures du soir, reconnue par son père le lendemain. Le mariage des parents et le décès figurent en marge. Le témoin Jean Muller est découpeur au 6 rue des Amandiers.
+1 SOUR @SPMT11@
+1 SOUR @SPMT9@
+1 SOUR @SPMT14@
+0 @I974588@ INDI
+1 NAME Albert Émile Jean Baptiste /HECTOR/
+2 GIVN Albert Émile Jean Baptiste
+2 SURN HECTOR
+1 SEX M
+1 BIRT
+2 DATE 19 JUN 1890
+2 PLAC Paris 20ᵉ
+2 SOUR @SPMT12@
+1 DEAT
+2 DATE 7 SEP 1890
+2 PLAC Paris 20ᵉ
+2 SOUR @SPMT17@
+1 FAMC @F974402@
+1 NOTE Né à une heure du matin au 26 rue Duris. Son père le déclare le 21 juin. Son grand-père Bernard Muller, journalier de 70 ans à cette adresse, déclare le 8 septembre la mort de la veille.
+1 SOUR @SPMT12@
+1 SOUR @SPMT14@
+1 SOUR @SPMT17@
+0 @I974589@ INDI
+1 NAME Armand Ernest Christophe /HECTOR/
+2 GIVN Armand Ernest Christophe
+2 SURN HECTOR
+1 SEX M
+1 BIRT
+2 DATE 26 JUN 1891
+2 PLAC Paris 20ᵉ
+2 SOUR @SPMT13@
+1 DEAT
+2 DATE 17 JUL 1891
+2 PLAC Paris 20ᵉ
+2 SOUR @SPMT18@
+1 FAMC @F974402@
+1 NOTE Au 26 rue Duris. La table indique le 27 juin. L’acte commence le 28 et précise que la naissance remonte au 26. Mort à trois semaines, la veille de la déclaration de son père et de son oncle Nicolas Hector.
+1 SOUR @SPMT13@
+1 SOUR @SPMT14@
+1 SOUR @SPMT18@
+0 @I974590@ INDI
+1 NAME Adèle Angéline /LECLERE/
+2 GIVN Adèle Angéline
+2 SURN LECLERE
+1 SEX F
+1 BIRT
+2 DATE 18 FEB 1868
+2 PLAC Paris 10ᵉ
+2 SOUR @SPMT16@
+1 OCCU Blanchisseuse
+2 DATE 14 FEB 1885
+2 PLAC Paris 20ᵉ
+2 SOUR @SPMT8@
+1 FAMS @F974403@
+1 NOTE Comme sa mère Rosalie, elle est blanchisseuse. Fille de Jean, ouvrier en paillassons. Mariée quatre jours avant ses dix-sept ans. Divorce mentionné en marge du mariage. Sa naissance porte en marge un autre mariage en 1913.
+1 SOUR @SPMT16@
+1 SOUR @SPMT8@
 0 @I974220@ INDI
 1 NAME Elisabeth /MOHR/
 2 GIVN Elisabeth
@@ -89277,7 +89509,8 @@
 2 SOUR @SPPI83@
 1 FAMS @F901020@
 1 NOTE En 1933, Auguste est dit gendre d’un cheminot Babilon. Michel Babilon, facteur enregistrant à Merlebach, figure au palmarès de 1932. Le père de Madeleine reste à identifier par sa naissance ou son mariage, n° 19 en 1927. Le décè
-2 CONC s du mari de Marie Catherine Bernecker en 1937 ne suffit pas à établir la filiation.
+2 CONC s du mari de Marie Catherine Bernecker en 1937 ne suffit pas à établir la filiation. Le 11 août 1937, la nécrologie donne 58 ans au cheminot retraité, un an de moins que le relevé. Elle mentionne trois enfants adultes sans les nomm
+2 CONC er.
 1 SOUR @SBR9@
 1 SOUR @SPP2@
 1 SOUR @SPP3@
@@ -89287,6 +89520,7 @@
 1 SOUR @SPPM37@
 1 SOUR @SPPM38@
 1 SOUR @SYKM7@
+1 SOUR @SPPM39@
 0 @I901008@ INDI
 1 NAME Micheline Catherine Madeleine Augustine /PIEPER/
 2 GIVN Micheline Catherine Madeleine Augustine
@@ -99943,6 +100177,32 @@
 1 WIFE @I974576@
 1 CHIL @I974573@
 1 SOUR @SAVE13@
+0 @F974402@ FAM
+1 HUSB @I974583@
+1 WIFE @I902135@
+1 CHIL @I974584@
+1 CHIL @I974585@
+1 CHIL @I974586@
+1 CHIL @I974587@
+1 CHIL @I974588@
+1 CHIL @I974589@
+1 MARR
+2 DATE 20 APR 1889
+2 PLAC Paris 20ᵉ
+2 SOUR @SPMT9@
+2 SOUR @SPMT10@
+2 SOUR @SPMT11@
+1 SOUR @SPMT9@
+1 SOUR @SPMT10@
+1 SOUR @SPMT11@
+0 @F974403@ FAM
+1 HUSB @I902137@
+1 WIFE @I974590@
+1 MARR
+2 DATE 14 FEB 1885
+2 PLAC Paris 20ᵉ
+2 SOUR @SPMT8@
+1 SOUR @SPMT8@
 0 @F974320@ FAM
 1 HUSB @I974221@
 1 WIFE @I974222@
@@ -131937,10 +132197,10 @@
 1 TITL Saar-Zeitung • 12 décembre 1936, n° 290, vue 3102, annonce de Jos. Hecker en face du grand magasin Pieper, détail
 1 NOTE https://digital.sulb.uni-saarland.de/viewer/api/v1/records/1776444434_1936/files/images/saarzeitung_1776444434_1936.4_0680.tif/79,1470,1819,1715/996,/0/default.jpg
 0 @SPPM37@ SOUR
-1 TITL Metzer freies Journal • 28 janvier 1932, p. 3, médaille d’honneur des chemins de fer, Michel Babilon à Merlebach, texte indexé
+1 TITL Metzer freies Journal • 28 janvier 1932, p. 3, médaille d’honneur des chemins de fer, Michel Babilon à Merlebach, colonne 2
 1 NOTE https://kiosque.limedia.fr/ark:/79345/dfjqc10x5skc1vq6/p3
 0 @SPPM38@ SOUR
-1 TITL Metzer freies Journal • 5 septembre 1937, p. 6, décès du mois d’août à Merlebach, Michel Babilon, époux de Marie Catherine Bernecker, texte indexé
+1 TITL Metzer freies Journal • 5 septembre 1937, p. 6, décès du mois d’août à Merlebach, Michel Babilon, époux de Marie Catherine Bernecker, colonne 5
 1 NOTE https://kiosque.limedia.fr/ark:/79345/dhlx7zlh4gzjcms3/p6
 0 @SVLW23@ SOUR
 1 TITL Verein für Computergenealogie • Liste de pertes prussienne n° 206, 23 avril 1915, p. 6047, 251ᵉ régiment de réserve, combats des 17 et 28 mars
@@ -134389,4 +134649,73 @@
 0 @SBCM23@ SOUR
 1 TITL FranceArchives • Transcription automatique du recensement de Bar-le-Duc de 1901, vue 294, côté droit, ligne 23, nom indexé Taillotelle
 1 NOTE https://francearchives.gouv.fr/fr/basedenoms/8bf3d6a8ec6109f8f115db6dcb62430c23ee19e0
+0 @SPMT4@ SOUR
+1 TITL Archives de Paris • Paris 20ᵉ, V4E 8010, décès n° 435 du 31 janvier 1891, Marguerite Prince, épouse Muller, troisième acte à droite, vue 26
+1 NOTE https://archives.paris.fr/_recherche-images/show/397724/image/274845/25/full/3640,/0/default.jpg
+0 @SPMT5@ SOUR
+1 TITL Archives de Paris • Paris 20ᵉ, V4E 8010, table des décès du 1er janvier au 16 mars 1891, Prince, femme Muller, renvoi au n° 435, vue 6
+1 NOTE https://archives.paris.fr/_recherche-images/show/397728/image/274849/5/full/3340,/0/default.jpg
+0 @SPMT6@ SOUR
+1 TITL Archives de Paris • Paris 20ᵉ, D1M9 902, décès de 1883 à 1892, Poty à Renaud, Marguerite Prince au 31 janvier 1891, vue 6
+1 NOTE https://archives.paris.fr/_recherche-images/show/10615/image/10545/5/full/3020,/0/default.jpg
+0 @SPMT7@ SOUR
+1 TITL Archives de Paris • Paris 20ᵉ, V4E 8014, décès de décembre 1891, les employés du 4 rue de la Chine dans les actes qui suivent celui de Bernard, vue 11
+1 NOTE https://archives.paris.fr/_recherche-images/show/397748/image/274869/10/full/3020,/0/default.jpg
+0 @SPMT8@ SOUR
+1 TITL Archives de Paris • Paris 20ᵉ, V4E 7920, mariage n° 101 du 14 février 1885, Pierre Müller et Adèle Leclere, page de droite, vue 23
+1 NOTE https://archives.paris.fr/_recherche-images/show/397263/image/274384/22/full/3690,/0/default.jpg
+0 @SPMT9@ SOUR
+1 TITL Archives de Paris • Paris 20ᵉ, V4E 7941, mariage n° 305 du 20 avril 1889, Jean Baptiste Hector et Marguerite Muller, page de droite, vue 13
+1 NOTE https://archives.paris.fr/_recherche-images/show/397371/image/274492/12/full/3670,/0/default.jpg
+0 @SPMT10@ SOUR
+1 TITL Archives de Paris • Paris 20ᵉ, V4E 7858, naissance n° 809 du 27 février 1885, Herminie Muller et mention du mariage des parents, vue 2
+1 NOTE https://archives.paris.fr/_recherche-images/show/396927/image/274048/1/full/3560,/0/default.jpg
+0 @SPMT11@ SOUR
+1 TITL Archives de Paris • Paris 20ᵉ, V4E 7880, naissance n° 1977 du 28 mai 1888, Émilie Marie Marguerite Hector et mentions en marge, vue 4
+1 NOTE https://archives.paris.fr/_recherche-images/show/397052/image/274173/3/full/3640,/0/default.jpg
+0 @SPMT12@ SOUR
+1 TITL Archives de Paris • Paris 20ᵉ, V4E 7893, naissance n° 2334 du 21 juin 1890, Albert Émile Jean Baptiste Hector, vue 7
+1 NOTE https://archives.paris.fr/_recherche-images/show/397116/image/274237/6/full/3350,/0/default.jpg
+0 @SPMT13@ SOUR
+1 TITL Archives de Paris • Paris 20ᵉ, V4E 7900, naissance n° 2518 du 28 juin 1891, Armand Ernest Christophe Hector, vue 20
+1 NOTE https://archives.paris.fr/_recherche-images/show/397153/image/274274/19/full/3230,/0/default.jpg
+0 @SPMT14@ SOUR
+1 TITL Archives de Paris • Paris 20ᵉ, D1M9 168, naissances de 1883 à 1892, Guillot à Hubert, cinq lignes Hector à droite, vue 9
+1 NOTE https://archives.paris.fr/_recherche-images/show/7723/image/7653/8/full/3650,/0/default.jpg
+0 @SPMT15@ SOUR
+1 TITL Archives de Paris • Paris 20ᵉ, V4E 7873, naissance n° 2072 du 1er juin 1887, Albert Ernest Alexandre Hector, en bas à gauche, vue 21
+1 NOTE https://archives.paris.fr/_recherche-images/show/397013/image/274134/20/full/3650,/0/default.jpg
+0 @SPMT16@ SOUR
+1 TITL Archives de Paris • Paris 10ᵉ, V4E 1219, naissance n° 758 du 18 février 1868, Adèle Angéline Leclere, en bas à droite, vue 7
+1 NOTE https://archives.paris.fr/_recherche-images/show/361131/image/238254/6/full/3440,/0/default.jpg
+0 @SPMT17@ SOUR
+1 TITL Archives de Paris • Paris 20ᵉ, V4E 8007, décès n° 3363 du 8 septembre 1890, Albert Émile Jean Baptiste Hector, déclaration de Bernard Muller, vue 3
+1 NOTE https://archives.paris.fr/_recherche-images/show/397713/image/274834/2/full/3270,/0/default.jpg
+0 @SPMT18@ SOUR
+1 TITL Archives de Paris • Paris 20ᵉ, V4E 8012, décès n° 2657 du 18 juillet 1891, Armand Ernest Christophe Hector, signatures du père et de l’oncle, vue 14
+1 NOTE https://archives.paris.fr/_recherche-images/show/397737/image/274858/13/full/3360,/0/default.jpg
+0 @SPMT19@ SOUR
+1 TITL Archives de Paris • Paris 19ᵉ, V4E 7827, décès n° 1565 du 3 juillet 1887, Albert Ernest Alexandre Hector, deuxième à droite, vue 8
+1 NOTE https://archives.paris.fr/_recherche-images/show/396755/image/273876/7/full/3660,/0/default.jpg
+0 @SPMT20@ SOUR
+1 TITL Archives de Paris • Paris 19ᵉ, V4E 7827, table des décès du 30 avril au 4 septembre 1887, Albert Ernest Hector, n° 1565, vue 3
+1 NOTE https://archives.paris.fr/_recherche-images/show/396758/image/273879/2/full/3690,/0/default.jpg
+0 @SPMT21@ SOUR
+1 TITL Archives de Paris • Paris 19ᵉ, D1M9 897, décès de 1883 à 1892, Ernest Alexandre Hector, date discordante du 3 juin 1887, vue 16
+1 NOTE https://archives.paris.fr/_recherche-images/show/10575/image/10505/15/full/3290,/0/default.jpg
+0 @SPPM39@ SOUR
+1 TITL Metzer freies Journal • 11 août 1937, n° 184, p. 6, colonne 5, « Nekrolog », Michel Babilon, cheminot retraité à Merlebach
+1 NOTE https://rgw.atolcd.com/swift/v1/sillon_container_prod/entrepot/B574636101_P_REV_16_19370811_0006.jpg
+0 @SPLU128@ SOUR
+1 TITL National Archives, RG 85 • Arrivées à New York, T715, bobine 5831, vues 396 et 397, Bremen, 15 juillet 1936, liste 2, ligne 10, Ludwig Pieper et le nom de Meta · Statue of Liberty–Ellis Island Foundation
+1 NOTE https://www.statueofliberty.org/arrival-details/?id=24KM-RGC
+0 @SPLU129@ SOUR
+1 TITL National Archives, RG 85 • Arrivées à New York, T612, bobine 723, vue 611, index du Bremen, Ludwig Pieper, renvoi à 2/10 · Statue of Liberty–Ellis Island Foundation
+1 NOTE https://www.statueofliberty.org/arrival-details/?id=QG23-H6N9
+0 @SPLU130@ SOUR
+1 TITL National Archives, RG 85 • Arrivées à New York, T715, bobine 6169, vol. 13280, vues 688 et 692, Europa, 20 juin 1938, liste 62, ligne 5, Jakob Pieper et le nom d’Erna · Statue of Liberty–Ellis Island Foundation
+1 NOTE https://www.statueofliberty.org/arrival-details/?id=2424-LK4
+0 @SPLU131@ SOUR
+1 TITL National Archives, RG 85 • Arrivées à New York, T612, bobine 768, vue 805, index de troisième classe de l’Europa, Jakob Pieper, renvoi à 62-5 · Statue of Liberty–Ellis Island Foundation
+1 NOTE https://www.statueofliberty.org/arrival-details/?id=QG2Q-9G6V
 0 TRLR
