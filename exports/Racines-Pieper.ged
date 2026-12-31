@@ -65294,6 +65294,10 @@
 2 SOUR @SVWS3@
 2 SOUR @SWSM1@
 2 SOUR @SWSM2@
+2 SOUR @SVWS4@
+2 SOUR @SVWS5@
+2 SOUR @SVWS6@
+2 SOUR @SVWS7@
 1 RESI
 2 DATE MAR 1954
 2 PLAC Gengenbach, Bade, Allemagne
@@ -65308,7 +65312,8 @@
 1 FAMS @F969333@
 1 NOTE Serafine dans le journal qui annonce ses 80 ans, Seraphina dans le relevé de baptême. En 1954, elle habite Brückenhäuser 28 à Gengenbach. Le 13 mars, elle fait publier ses remerciements pour les vœux et les cadeaux reçus. Le journ
 2 CONC al annonce ses 81 ans le 10 mars 1955. Mariée à Valentin Lehmann, elle a un fils marié dans la ville. La filiation repose sur les filtres des deux index. Elle entre à treize ans à la fabrique de cigares de Gengenbach. Son portrait d
-2 CONC ’anniversaire précise qu’elle y a travaillé pendant des décennies.
+2 CONC ’anniversaire précise qu’elle y a travaillé pendant des décennies. À distinguer de Serafine Walter née Walter. Cette dernière apparaît dans les décès de mars 1954 de Berghaupten à 75 ans et demi, puis dans les offices du mo
+2 CONC is suivant.
 1 SOUR @SVWL8@
 1 SOUR @SVWL9@
 1 SOUR @SVWL2@
@@ -65321,6 +65326,10 @@
 1 SOUR @SVWS3@
 1 SOUR @SWSM1@
 1 SOUR @SWSM2@
+1 SOUR @SVWS4@
+1 SOUR @SVWS5@
+1 SOUR @SVWS6@
+1 SOUR @SVWS7@
 0 @I969305@ INDI
 1 NAME Louise /WALTER/
 2 GIVN Louise
@@ -85796,29 +85805,189 @@
 2 SOUR @SMLD1@
 2 SOUR @SMLD32@
 1 FAMS @F974377@
-1 NOTE Gendre de Catherine au recensement de janvier 1920. Vingt ans, puis 51 en 1950. Il se prénomme Charles J. sur cette dernière feuille.
+1 NOTE Gendre de Catherine au recensement de janvier 1920. Vingt ans, puis 51 en 1950. Il se prénomme Charles J. sur cette dernière feuille. L’index du journal signale un cinquantième anniversaire de mariage en novembre 1969. Le rapprochem
+2 CONC ent suggère de chercher le mariage en 1919 sans en fixer le jour.
 1 SOUR @SMLD1@
 1 SOUR @SMLD18@
 1 SOUR @SMLD32@
 1 SOUR @SMLD41@
+1 SOUR @SMLD71@
+0 @I974582@ INDI
+1 NAME Leon Herbert /PARKER/
+2 GIVN Leon Herbert
+2 SURN PARKER
+1 SEX M
+1 RESI
+2 DATE 1911
+2 PLAC Hatley, Québec, Canada
+2 SOUR @SMLD77@
+1 RESI
+2 DATE 1901
+2 PLAC Hatley, Québec, Canada
+2 SOUR @SMLD72@
+2 SOUR @SMLD73@
+1 BIRT
+2 DATE DEC 1883
+2 PLAC Québec, Canada
+2 SOUR @SMLD72@
+2 SOUR @SMLD77@
+1 DEAT
+2 DATE 1958
+2 SOUR @SMLD76@
+1 OCCU Cultivateur
+2 DATE 1911
+2 SOUR @SMLD77@
+1 FAMC @F974401@
+2 STAT challenged
+1 NOTE Le fils de dix-sept ans en 1901 et le chef de la famille suivante en 1911 sont nés en décembre 1883. Le second se prénomme Leon H. Le relevé du cimetière donne Leon Herbert. En 1911, son épouse Pearl est née en 1887 selon la feuil
+2 CONC le. Le relevé indique 1877 pour Nora Pearl MacKenzie. Le mariage est nécessaire pour trancher.
+1 SOUR @SMLD72@
+1 SOUR @SMLD77@
+1 SOUR @SMLD76@
+0 @I974579@ INDI
+1 NAME Orville H. /PARKER/
+2 GIVN Orville H.
+2 SURN PARKER
+1 SEX M
+1 RESI
+2 DATE 1911
+2 PLAC Hatley, Québec, Canada
+2 SOUR @SMLD77@
+1 RESI
+2 DATE 1901
+2 PLAC Hatley, Québec, Canada
+2 SOUR @SMLD72@
+2 SOUR @SMLD73@
+1 BIRT
+2 DATE 1848
+2 PLAC Québec, Canada
+2 SOUR @SMLD72@
+2 SOUR @SMLD76@
+1 DEAT
+2 DATE 1927
+2 SOUR @SMLD76@
+1 OCCU Cultivateur
+2 DATE 1901
+2 SOUR @SMLD72@
+1 FAMS @F974401@
+1 NOTE Le recensement de Hatley donne le 1ᵉʳ juin 1848 et 52 ans. La seconde initiale se lit mal. Le relevé du cimetière donne Orville H., époux de Betsey Bowen. En 1901 Ethel est inscrite comme sa fille. En 1911, O. H. Parker est né e
+2 CONC n juin 1848 et a pour épouse Betsey A.
+1 SOUR @SMLD72@
+1 SOUR @SMLD73@
+1 SOUR @SMLD74@
+1 SOUR @SMLD75@
+1 SOUR @SMLD76@
+1 SOUR @SMLD77@
+0 @I974580@ INDI
+1 NAME Betsey A. /BOWEN/
+2 GIVN Betsey A.
+2 SURN BOWEN
+1 SEX F
+1 RESI
+2 DATE 1911
+2 PLAC Hatley, Québec, Canada
+2 SOUR @SMLD77@
+1 RESI
+2 DATE 1901
+2 PLAC Hatley, Québec, Canada
+2 SOUR @SMLD72@
+2 SOUR @SMLD73@
+1 BIRT
+2 DATE 1850
+2 PLAC Québec, Canada
+2 SOUR @SMLD72@
+2 SOUR @SMLD75@
+1 DEAT
+2 DATE 1937
+2 SOUR @SMLD75@
+1 FAMS @F974401@
+1 NOTE L’épouse d’Orville a 50 ans en 1901. Les années et le nom de naissance sont ceux du relevé de United Church Cemetery à Hatley. Il reste à vérifier par les baptêmes sa maternité envers Ethel et Mabel. Le recensement de 1911 do
+2 CONC nne septembre 1850.
+1 SOUR @SMLD72@
+1 SOUR @SMLD75@
+1 SOUR @SMLD76@
+1 SOUR @SMLD77@
+0 @I974581@ INDI
+1 NAME Mabelle Doris /PARKER/
+2 GIVN Mabelle Doris
+2 SURN PARKER
+1 SEX F
+1 RESI
+2 DATE 1911
+2 PLAC Hatley, Québec, Canada
+2 SOUR @SMLD77@
+1 RESI
+2 DATE 1901
+2 PLAC Hatley, Québec, Canada
+2 SOUR @SMLD72@
+2 SOUR @SMLD73@
+1 EDUC
+2 DATE 1901
+2 PLAC Hatley, Québec, Canada
+2 SOUR @SMLD72@
+2 SOUR @SMLD74@
+2 NOTE Dix mois d’école dans l’année, colonne 28 du tableau 1.
+1 BIRT
+2 DATE 15 APR 1892
+2 PLAC Québec, Canada
+2 SOUR @SMLD72@
+2 SOUR @SMLD76@
+1 DEAT
+2 DATE 9 FEB 1975
+2 SOUR @SMLD76@
+1 FAMC @F974401@
+2 STAT challenged
+1 NOTE Mabel au recensement de 1901, huit ans au 31 mars et dix mois d’école. Le relevé de Hatley donne la même date de naissance à Mabelle Doris, épouse de Harold McClary. La filiation du recensement est donnée par rapport au chef du m
+2 CONC énage. Mabel D., née en avril 1892, figure encore sous sa sœur Ethel F. en 1911.
+1 SOUR @SMLD72@
+1 SOUR @SMLD74@
+1 SOUR @SMLD76@
+1 SOUR @SMLD77@
 0 @I974517@ INDI
 1 NAME Ethel Florence /PARKER/
 2 GIVN Ethel Florence
 2 SURN PARKER
 1 SEX F
+1 RESI
+2 DATE 1911
+2 PLAC Hatley, Québec, Canada
+2 SOUR @SMLD77@
+1 RESI
+2 DATE 1901
+2 PLAC Hatley, Québec, Canada
+2 SOUR @SMLD72@
+2 SOUR @SMLD73@
+1 EDUC
+2 DATE 1901
+2 PLAC Hatley, Québec, Canada
+2 SOUR @SMLD72@
+2 SOUR @SMLD74@
+2 NOTE Dix mois d’école dans l’année, colonne 28 du tableau 1.
 1 BIRT
 2 DATE 5 JAN 1889
+2 PLAC Québec, Canada
 2 SOUR @SMLD49@
+2 SOUR @SMLD72@
 1 DEAT
 2 DATE 26 MAR 1975
 2 SOUR @SMLD49@
+1 FAMC @F974401@
+2 STAT challenged
 1 FAMS @F974378@
 1 FAMS @F974395@
-1 NOTE De Hatley selon la notice de John. Les deux dates viennent du relevé de Saint James, où Ethel figure avec ses deux époux. À distinguer de sa fille Ethel. Ni le lieu ni la date des mariages ne sont établis.
+1 NOTE De Hatley selon la notice de John. Les deux dates viennent du relevé de Saint James, où Ethel figure avec ses deux époux. À distinguer de sa fille Ethel. Ni le lieu ni la date des mariages ne sont établis. À Hatley, le ménage 35 d
+2 CONC u recensement de 1901 donne le même jour de naissance et la dit fille d’Orville. La maternité de Betsey est probable. Il faudrait lire le baptême. En 1911, Ethel F. a 22 ans et vit encore avec ses parents présumés et sa sœur Mabe
+2 CONC l D.
 1 SOUR @SMLD11@
 1 SOUR @SMLD39@
 1 SOUR @SMLD49@
 1 SOUR @SMLD50@
+1 SOUR @SMLD72@
+1 SOUR @SMLD73@
+1 SOUR @SMLD74@
+1 SOUR @SMLD75@
+1 SOUR @SMLD76@
+1 SOUR @SMLD77@
 0 @I974518@ INDI
 1 NAME Marie Virginie /GUÉPRATTE/
 2 GIVN Marie Virginie
@@ -86725,6 +86894,66 @@
 1 SOUR @SMLD47@
 1 SOUR @SMLD48@
 1 SOUR @SMLD54@
+0 @I974577@ INDI
+1 NAME Janet Anne /BRUHMULLER/
+2 GIVN Janet Anne
+2 SURN BRUHMULLER
+1 SEX F
+1 RESI
+2 DATE 1950
+2 PLAC Malden, Massachusetts, États-Unis
+2 SOUR @SMLD65@
+1 EVEN
+2 TYPE Équipe féminine de basket du lycée, identification probable
+2 DATE 1931
+2 PLAC Malden, Massachusetts, États-Unis
+2 NOTE L’album de la promotion 1931-A donne les noms de six joueuses. Leur équipe a remporté tous ses matchs interclasses au moment de la publication.
+2 SOUR @SMLD56@
+2 SOUR @SMLD57@
+1 BIRT
+2 DATE ABT 1913
+2 PLAC Massachusetts, États-Unis
+2 SOUR @SMLD65@
+1 FAMC @F974392@
+2 STAT challenged
+1 FAMS @F974400@
+1 NOTE En 1959, le journal donne à August une fille, Janet Hoffman, au 202 Broadway. En 1950, on y lit Janet, 37 ans, épouse de Henry A. Hoffman. La joueuse de basket de Malden, surnommée Jan dans la promotion 1931-A, porte son prénom et so
+2 CONC n nom de naissance. Le rapprochement est très probable. Le mariage et la naissance permettraient de vérifier le second prénom et la filiation maternelle avec Anna Chisholm. Le relevé de l’arbre Tazer-Myers donne le 27 mai 1913 et l
+2 CONC e 7 février 2000. Elle aurait donc eu 36 ans en avril 1950, un de moins que sur la feuille. Les dates précises restent à vérifier.
+1 SOUR @SMLD20@
+1 SOUR @SMLD65@
+1 SOUR @SMLD66@
+1 SOUR @SMLD69@
+1 SOUR @SMLD56@
+1 SOUR @SMLD57@
+1 SOUR @SMLD58@
+1 SOUR @SMLD16@
+1 SOUR @SMLD70@
+0 @I974578@ INDI
+1 NAME Henry A. /HOFFMAN/
+2 GIVN Henry A.
+2 SURN HOFFMAN
+1 SEX M
+1 RESI
+2 DATE 1950
+2 PLAC Malden, Massachusetts, États-Unis
+2 SOUR @SMLD65@
+1 BIRT
+2 DATE ABT 1907
+2 PLAC Massachusetts, États-Unis
+2 SOUR @SMLD65@
+1 OCCU Commerçant dans un bazar
+2 DATE 1950
+2 SOUR @SMLD65@
+2 SOUR @SMLD67@
+1 FAMS @F974400@
+1 NOTE En 1950, à Malden, le mari de Janet a 43 ans. Le recenseur a noté 84 heures pour la semaine précédente, puis merchant et variety store. L’adresse de Janet concorde avec celle de la fille d’August en 1959.
+1 SOUR @SMLD65@
+1 SOUR @SMLD66@
+1 SOUR @SMLD67@
+1 SOUR @SMLD69@
+1 SOUR @SMLD34@
+1 SOUR @SMLD20@
 0 @I974563@ INDI
 1 NAME Joseph D. /BRUHMULLER/
 2 GIVN Joseph D.
@@ -86746,10 +86975,18 @@
 2 SOUR @SMLD43@
 1 FAMC @F974392@
 1 FAMS @F974393@
-1 NOTE Joseph a 33 ans à Revere en 1950. L’adresse concorde avec celle du fils d’August en 1959. La notice de Kenneth, qui le donne déjà décédé, nomme aussi Delphine.
+1 NOTE Joseph a 33 ans à Revere en 1950. L’adresse concorde avec celle du fils d’August en 1959. La notice de Kenneth, qui le donne déjà décédé, nomme aussi Delphine. En 1935, son initiale D. et le domicile de son père au 17 Cottag
+2 CONC e Street permettent de reconnaître le Joe du lycée de Malden. En 1936, un second portrait écrit, sans photo, donne encore Joe, Browne et la même adresse. Une seule fiche conservée. Le naufrage au large de Revere et le livre prêt
+2 CONC é à Joe en 1935 sont une fiction des élèves.
 1 SOUR @SMLD20@
 1 SOUR @SMLD43@
 1 SOUR @SMLD44@
+1 SOUR @SMLD59@
+1 SOUR @SMLD60@
+1 SOUR @SMLD61@
+1 SOUR @SMLD62@
+1 SOUR @SMLD63@
+1 SOUR @SMLD64@
 0 @I974564@ INDI
 1 NAME Delphine /PATENAUDE/
 2 GIVN Delphine
@@ -87670,7 +87907,8 @@
 1 FAMC @F974333@
 1 FAMS @F974392@
 1 NOTE Augustus dans le journal de 1944. Son guide pour la découpe des bouchons de bois est décrit par le Malden Evening News. Février 1884 selon le recensement de 1900. Le journal du lundi 23 mars 1959 situe la mort au dimanche précédent
-2 CONC , soit le 22 par déduction. Parmi ses enfants, Harold et Joseph sont identifiables en 1950 par le nom et les deux domiciles indiqués en 1959.
+2 CONC , soit le 22 par déduction. Parmi ses enfants, Harold et Joseph sont identifiables en 1950 par le nom et les deux domiciles indiqués en 1959. L’avis nomme également une fille, Janet Hoffman, au 202 Broadway. Cette adresse concorde a
+2 CONC vec le recensement de 1950, où elle a 37 ans.
 1 SOUR @SMLD14@
 1 SOUR @SMLD16@
 1 SOUR @SMLD17@
@@ -87678,6 +87916,8 @@
 1 SOUR @SMLD20@
 1 SOUR @SMLD43@
 1 SOUR @SMLD47@
+1 SOUR @SMLD60@
+1 SOUR @SMLD65@
 0 @I974265@ INDI
 1 NAME John /BRUHMULLER/
 2 GIVN John
@@ -87777,7 +88017,8 @@
 1 FAMC @F974333@
 1 FAMS @F974377@
 1 NOTE Âgée de cinq ans en 1910 et de quinze en janvier 1920. Le journal de 1938 la nomme Catherine Cure. À distinguer de sa mère. Catherine et Charles Cure sont inscrits comme fille et gendre chez sa mère en 1920. En 1950, à Malden, le
-2 CONC s âges et les lieux de naissance concordent pour le couple. Ligne 15, douzième année achevée selon les colonnes 26 et 27.
+2 CONC s âges et les lieux de naissance concordent pour le couple. Ligne 15, douzième année achevée selon les colonnes 26 et 27. La fiche C_14023 annonce les noces d’or de M. et Mme Charles J. Cure en novembre 1969. Le texte de l’articl
+2 CONC e manque et la fiche ne nomme pas l’épouse.
 1 SOUR @SMLD15@
 1 SOUR @SMLD1@
 1 SOUR @SMLD17@
@@ -87788,6 +88029,7 @@
 1 SOUR @SMLD40@
 1 SOUR @SMLD41@
 1 SOUR @SMLD42@
+1 SOUR @SMLD71@
 0 @I940026@ INDI
 1 NAME Thomas /ANDRES/
 2 GIVN Thomas
@@ -99414,6 +99656,16 @@
 1 SOUR @SMLD17@
 1 SOUR @SMLD18@
 1 SOUR @SMLD32@
+0 @F974401@ FAM
+1 HUSB @I974579@
+1 WIFE @I974580@
+1 CHIL @I974582@
+1 CHIL @I974581@
+1 CHIL @I974517@
+1 SOUR @SMLD72@
+1 SOUR @SMLD75@
+1 SOUR @SMLD76@
+1 SOUR @SMLD77@
 0 @F974378@ FAM
 1 HUSB @I974265@
 1 WIFE @I974517@
@@ -99591,8 +99843,14 @@
 2 SOUR @SMLD20@
 2 NOTE Date et lieu du mariage à retrouver.
 1 CHIL @I974562@
+1 CHIL @I974577@
 1 CHIL @I974563@
 1 SOUR @SMLD16@
+1 SOUR @SMLD20@
+0 @F974400@ FAM
+1 HUSB @I974578@
+1 WIFE @I974577@
+1 SOUR @SMLD65@
 1 SOUR @SMLD20@
 0 @F974393@ FAM
 1 HUSB @I974563@
@@ -133991,4 +134249,85 @@
 0 @SJTR61@ SOUR
 1 TITL SULB • Annuaire de 1964, Friedrichweiler, p. 371, vue 379, col. 3, Margareta Trunzler au 3 et Nikolaus Trunzler au 1
 1 NOTE https://digital.sulb.uni-saarland.de/viewer/api/v1/records/1843358085_1964/files/images/00000379.tif/1642,1771,733,71/733,/0/default.jpg
+0 @SMLD56@ SOUR
+1 TITL Malden Public Library • Malden High School, The Maldonian 1931, vue n13, classe 1931-A, portrait de Janet Anne Bruhmuller, dite Jan, troisième élève
+1 NOTE https://archive.org/details/maldonianyearboo1931mald/page/n13/mode/1up
+0 @SMLD57@ SOUR
+1 TITL Malden Public Library • Malden High School, The Maldonian 1931, vue n97, classe 1931-A, Girls’ Basketball, matchs interclasses et six joueuses de la dernière année
+1 NOTE https://archive.org/details/maldonianyearboo1931mald/page/n97/mode/1up
+0 @SMLD58@ SOUR
+1 TITL Malden Public Library • Malden High School, The Maldonian 1931, vue n103, classe 1931-A, En Ka, bal du lendemain de Noël et cinq élèves de la promotion
+1 NOTE https://archive.org/details/maldonianyearboo1931mald/page/n103/mode/1up
+0 @SMLD59@ SOUR
+1 TITL Malden Public Library • Malden High School, The Maldonian 1935, vue n16, portrait de Joseph Bruhmuller, dit Joe, construction de bateaux, en bas à droite
+1 NOTE https://archive.org/details/maldonianyearboo1935mald/page/n16/mode/1up
+0 @SMLD60@ SOUR
+1 TITL Malden Public Library • Malden High School, The Maldonian 1935, vue n70, Seniors’ Addresses, Joseph D. Bruhmuller, 17 Cottage Street
+1 NOTE https://archive.org/details/maldonianyearboo1935mald/page/n70/mode/1up
+0 @SMLD61@ SOUR
+1 TITL Malden Public Library • Malden High School, The Maldonian 1935, vue n93, début de la fiction Class Prophecy, signée Melvin Fine
+1 NOTE https://archive.org/details/maldonianyearboo1935mald/page/n93/mode/1up
+0 @SMLD62@ SOUR
+1 TITL Malden Public Library • Malden High School, The Maldonian 1935, vue n101, Class Prophecy, sauvetage imaginaire de Joseph Bruhmuller au large de Revere Beach
+1 NOTE https://archive.org/details/maldonianyearboo1935mald/page/n101/mode/1up
+0 @SMLD63@ SOUR
+1 TITL Malden Public Library • Malden High School, The Maldonian 1936, vue n45, Our Camera Shy Classmates, début des notices sans portrait
+1 NOTE https://archive.org/details/maldonianyearboo1936mald/page/n45/mode/1up
+0 @SMLD64@ SOUR
+1 TITL Malden Public Library • Malden High School, The Maldonian 1936, vue n46, Joseph Bruhmuller, 17 Cottage Street, électricité, sports et mot sur le basket
+1 NOTE https://archive.org/details/maldonianyearboo1936mald/page/n46/mode/1up
+0 @SMLD65@ SOUR
+1 TITL NARA • Recensement de 1950, Massachusetts, Malden, Middlesex, district 23-69, feuille 15 commencée le 19 avril, lignes 3 et 4, Henry A. et Janet Hoffman, image 2302489
+1 NOTE https://1950census.archives.gov/iiif/2/1950census%2F43290879-Massachusetts%2F43290879-Massachusetts-165882%2F43290879-Massachusetts-165882-0016.jpg/full/2780,/0/default.jpg
+0 @SMLD69@ SOUR
+1 TITL NARA • Malden, district 23-69, feuille 15 de 1950, détail, lignes 3 et 4, colonnes 15 à 19, la semaine des Hoffman
+1 NOTE https://1950census.archives.gov/iiif/2/1950census%2F43290879-Massachusetts%2F43290879-Massachusetts-165882%2F43290879-Massachusetts-165882-0016.jpg/2320,1390,532,125/full/0/default.jpg
+0 @SMLD66@ SOUR
+1 TITL NARA • Malden, district 23-69, feuille 15 de 1950, détail, lignes 3 et 4, les prénoms et les âges des Hoffman
+1 NOTE https://1950census.archives.gov/iiif/2/1950census%2F43290879-Massachusetts%2F43290879-Massachusetts-165882%2F43290879-Massachusetts-165882-0016.jpg/829,1390,1067,131/full/0/default.jpg
+0 @SMLD67@ SOUR
+1 TITL NARA • Malden, district 23-69, feuille 15 de 1950, détail, ligne 3, colonnes 19 à 20, les heures et la boutique de Henry
+1 NOTE https://1950census.archives.gov/iiif/2/1950census%2F43290879-Massachusetts%2F43290879-Massachusetts-165882%2F43290879-Massachusetts-165882-0016.jpg/2726,1391,1070,72/full/0/default.jpg
+0 @SMLD68@ SOUR
+1 TITL Malden Public Library • Présentation des albums de Malden High School numérisés, 16 novembre 2020
+1 NOTE https://maldenpubliclibrary.org/blog/our-maldonian-yearbooks-have-been-digitized/
+0 @SVWS4@ SOUR
+1 TITL Der Kinzig-Bote • 6 avril 1954, n° 41, p. 3, Berghaupten, état civil de mars, Serafine Walter née Walter, 75 ans et demi
+1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pageview/9198838
+0 @SVWS5@ SOUR
+1 TITL Der Kinzig-Bote • 3 avril 1954, n° 40, p. 3, Berghaupten, office du lundi 5 avril à 7 h pour Serafine Walter née Walter
+1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pageview/9198826
+0 @SVWS6@ SOUR
+1 TITL Der Kinzig-Bote • 10 avril 1954, n° 43, p. 3, Berghaupten, messe du mercredi 14 avril pour Serafine Walter née Walter
+1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pageview/9198850
+0 @SVWS7@ SOUR
+1 TITL Badische Landesbibliothek • Berghaupten, état civil de mars 1954, détail de la quatrième colonne du 6 avril
+1 NOTE https://digital.blb-karlsruhe.de/i3f/v20/9198838/2820,705,895,575/full/0/default.jpg
+0 @SMLD70@ SOUR
+1 TITL Geneanet • Index de l’arbre d’Edward Tazer-Myers, tedtazer, Janet Anne Bruhmuller et Henry A. Hoffman, dates proposées pour Janet
+1 NOTE https://pt.geneanet.org/fonds/individus/?go=1&nom=BRUHMULLER
+0 @SMLD71@ SOUR
+1 TITL Malden Public Library • Fiche C_14023, noces d’or de M. et Mme Charles J. Cure, Malden Evening News du 4 novembre 1969, p. 8, col. 2
+1 NOTE https://drive.google.com/file/d/1Rzo7UMFy72acFD9okXkznDxgAl5SBDmw/view
+0 @SMLD72@ SOUR
+1 TITL Bibliothèque et Archives Canada • Recensement de 1901, Québec, district 195, Stanstead, F, Hatley, division 1, tableau 1, p. 3, ménage 35, lignes 22 à 29, z000172579
+1 NOTE https://data2.collectionscanada.ca/1901/z/z004/jpg/z000172579.jpg
+0 @SMLD73@ SOUR
+1 TITL Bibliothèque et Archives Canada • Stanstead, Hatley, division 1, 1901, tableau 2, p. 1, ligne 31, renvoi à la page 3, ligne 22, z000172573
+1 NOTE https://data2.collectionscanada.ca/1901/z/z004/jpg/z000172573.jpg
+0 @SMLD74@ SOUR
+1 TITL Bibliothèque et Archives Canada • Recensement de 1901, tableau 1, colonnes 28 à 31, tableau 2, colonnes 1 à 3, 9, 10, 14 et 16
+1 NOTE https://www.canada.ca/fr/bibliotheque-archives/collection/aide-recherche/genealogie-histoire-famille/recensements/dominion-canada/1901.html
+0 @SMLD75@ SOUR
+1 TITL Leslie et Susan Nutbrown • Interment.net, Hatley, United Church Cemetery, relevé de 2004, p. 1, Betsey A. Bowen, épouse d’Orville Parker
+1 NOTE https://www.interment.net/canada/quebec/stanstead-county/hatley/united-church-cemetery/transcription/1800.php?page=1
+0 @SMLD76@ SOUR
+1 TITL Leslie et Susan Nutbrown • Interment.net, Hatley, United Church Cemetery, relevé de 2004, p. 3, Orville H. Parker, époux de Betsey Bowen, et Mabelle Doris Parker, épouse de Harold McClary
+1 NOTE https://www.interment.net/canada/quebec/stanstead-county/hatley/united-church-cemetery/transcription/1800.php?page=3
+0 @SMLD77@ SOUR
+1 TITL Bibliothèque et Archives Canada • Recensement de 1911, Québec, district 200, Stanstead, Hatley Township, division 1, tableau 1, p. 5, lignes 23 à 28, ménages 64 et 65, e002088451
+1 NOTE https://data2.collectionscanada.ca/1911/jpg/e002088451.jpg
+0 @SMLD78@ SOUR
+1 TITL Université de Montréal • Instructions aux recenseurs du Canada de 1901, § 65, 83, 84 et 87, scolarité, matériaux et nombre de pièces
+1 NOTE https://www.prdh.umontreal.ca/imag/Census1901.html
 0 TRLR

@@ -314,6 +314,16 @@ const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,eva
     for(const [,name,,k] of rueMohr)assert(dossiers.originesleydinger.sections[218][2].includes(k)&&voisinsMohr().includes(e(name)));
     for(const k of ['RHG138','RWM2','RWM3'])assert(dossiers.parentsrose.sections[60][2].includes(k));
     const maldenBook=dossiers.originesleydinger.sections;
+    assert.deepEqual(classeHatley.map(r=>r[2]),[null,5,10,10]);
+    assert.equal(moisHatley().split('class="lu"').length-1,25);
+    assert(moisHatley().includes('3 réponses sur 4')&&moisHatley().includes(e(S.MLD72.url)));
+    assert(article.includes('href="#heritage-janet"')&&article.includes('id="heritage-janet"'));
+    for(const k of ['MLD56','MLD57','MLD58','MLD61','MLD62','MLD65','MLD69'])assert(article.includes(e(S[k].url)));
+    assert.deepEqual(passagesDirects.semainehoffman,['originesleydinger',220]);
+    for(const k of [images.janetFoyer,images.heuresHoffman,images.henryBoutique])assert(article.includes(k)&&semaineHoffman().includes(k));
+    assert.deepEqual(passagesDirects.deuxserafine,['parentsrose',429]);
+    assert(dossiers.parentsrose.sections[429][1].includes('75 ans et demi'));
+    assert(maldenBook[219][1].includes('Le nombre de matchs')&&maldenBook[220][1].includes('37 ans'));
     const pompiers=pompiersSchwarzenholz();
     assert.equal(pompiers.split('<li ').length-1,29);
     assert.equal(pompiers.split('title="Mineur"').length-1,24);
@@ -395,6 +405,9 @@ for(const [alias,keys] of Object.entries({
   jeannefriche:['JRF13'],deuxfoyersjeanne:['JRF14','JRF15'],embermenil:['MNC13'],augustinejustine:['MNC16'],
   enfantsbarbier:['MNC19','MNC20'],troisprenomsbarbier:['VS80'],deuxdecrets:['BCN3','BCN4'],moncourt1871:['BCN1','BCN2'],vandeleville:['BCN14'],troismariecamus:['BCN18'],
   pereswussler:['MWU1','MWU2'],deuxannamaria:['MWU3'],dixseptans:['HSF10','WHK68'],onclejakob:['MWU1','BLB37'],
+  ecolehatley:['MLD72','MLD73','MLD74','MLD78'],soeursparker:['MLD49','MLD76','MLD72','MLD77'],
+  janetbasket:['MLD56','MLD57','MLD58','MLD20'],semainehoffman:['MLD65','MLD66','MLD67','MLD69','MLD20'],deuxjoe:['MLD59','MLD60','MLD61','MLD62','MLD63','MLD64'],
+  deuxserafine:['VWS2','VWS3','VWS4','VWS5','VWS6','VWS7','VWL8'],
   tramwayken:['MLD43','MLD44','MLD45','MLD46','MLD55'],deuxateliers:['MLD19','MLD20','MLD43','MLD47'],ruedejakob:['RUG26','MO1','RUE286','RUE287'],
   lignequinze:['MLD32','MLD41','MLD42'],frontierescure:['MLD32','MLD1','MLD15'],ethelparker:['MLD11','MLD36'],deuxusines:['MLD23','MLD35'],
   portelance:['SHZMAN','SWG30035'],nocesrollar:['KBT155','KBT405'],dixjoursweis:['SWG8848','SWG19491'],palmareswendel:['EMV39','EMV3'],

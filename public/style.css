@@ -1771,6 +1771,17 @@ main :focus:not(:focus-visible){outline:none}
 }
 
 /* Revere, étage par étage, et le relevé de Güchenbach. */
+.hatley dl{display:grid;gap:14px;margin:18px 0}
+.hatley dl>div{display:grid;grid-template-columns:1fr auto;align-items:baseline;gap:5px 8px;text-align:left}
+.hatley dd{font-weight:600;margin:0;color:#6b4615}
+.hatley-mois{grid-column:1/-1;display:grid;grid-template-columns:repeat(12,1fr);gap:3px}
+.hatley-mois i{height:12px;background:#e4ddcb;border-radius:2px}
+.hatley-mois .lu{background:#215366}
+.hatley-mois.vide{height:6px;border-bottom:1px dashed #9c8058}
+.hoffman-heures{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:18px;margin:12px 0 18px;font:400 17px/1.48 Barlow,Arial,sans-serif;color:#233e48}
+.hoffman-heures b{font-weight:650;color:#734817}
+.hoffman-heures a.malden-strip{margin:0}
+@media(max-width:680px){.hoffman-heures{grid-template-columns:1fr;gap:12px;font-size:16px}}
 .revere-etage{margin-top:16px;border-inline-start:3px solid #215366;padding-inline-start:12px}
 .revere-etage+.revere-etage{border-color:#a96e29}
 .revere-etage b{display:block;color:#734817;line-height:1.55}

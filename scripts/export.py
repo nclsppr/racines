@@ -1386,9 +1386,14 @@ relative_birth_refs.update({974549: ['AVS18', 'AVS21'], 974550: ['AVS10', 'AVS13
 relative_death_refs.update({974547: ['AVS1', 'AVS15'], 974548: ['AVS1', 'AVS15'], 974549: ['AVS18', 'AVS19', 'AVS20'], 974550: ['AVS13', 'AVS14'], 974555: ['AVS23', 'VS73'], 974556: ['AVS24'], 974557: ['AVS25'], 974558: ['AVS26', 'PPI88']})
 relative_birth_refs.update({974571:['BCM16','BCM17'],974520:['BCM1','BCN2','BCN4','MNC19'],974537:['BCM1','BCN3','BCN14']})
 relative_death_refs.update({974538:['BCM1'],974571:['BCM16','BCM17']})
-relative_birth_refs.update({974264:['MLD14'],974517:['MLD49'],974561:['MLD16'],974562:['MLD16','MLD47'],974563:['MLD43'],974564:['MLD43'],974565:['MLD43'],974566:['MLD43'],974567:['MLD50'],974568:['MLD43']})
+relative_birth_refs.update({974264:['MLD14'],974517:['MLD49','MLD72'],974561:['MLD16'],974562:['MLD16','MLD47'],974563:['MLD43'],974564:['MLD43'],974565:['MLD43'],974566:['MLD43'],974567:['MLD50'],974568:['MLD43']})
 relative_death_refs.update({974264:['MLD20'],974517:['MLD49'],974562:['MLD48'],974563:['MLD44'],974564:['MLD55'],974565:['MLD44'],974568:['MLD55'],974567:['MLD50']})
 relative_birth_refs[965758]=['JTR4']
+relative_birth_refs.update({974579:['MLD72','MLD76'],974580:['MLD72','MLD75'],974581:['MLD72','MLD76']})
+relative_death_refs.update({974579:['MLD76'],974580:['MLD75'],974581:['MLD76']})
+relative_birth_refs[974582]=['MLD72','MLD77']
+relative_death_refs[974582]=['MLD76']
+relative_birth_refs[974577]=relative_birth_refs[974578]=['MLD65']
 relative_birth_refs[974573]=['AVE13','AVM1','AVF30']
 relative_birth_refs[974574]=relative_death_refs[974574]=['AVM1']
 relative_death_refs[974576]=['AVE13']
@@ -1397,6 +1402,21 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     refs=sources.split()
     person(i,g,s,sex,private=(960025<=i<=960038 or i>=960075 and i!=960160 and not 960443<=i<=960456 and not 960460<=i<=960477 and not 960480<=i<=960526 and not 965081<=i<=965595 and not 965609<=i<=965678 and not 965710<=i<=965761 and not 969300<=i<=969689 and not 969700<=i<=969751 and not 965812<=i<=965948 and not 971500<=i<=971683
             and i not in (960319,967051,967052,974015,974016,974281,974407,974450,974451,974452,974464,974466,974471,974473,974475,974517,974519,974529,974530,974542,974543,974544,974545,974546,974575) and not 970118<=i<=970162 and not birth) and not death)
+    if i in (974517,974579,974580,974581,974582):
+        event('RESI','1911','Hatley, Québec, Canada',['MLD77'])
+        event('RESI','1901','Hatley, Québec, Canada',['MLD72','MLD73'])
+    if i in (974517,974581):
+        event('EDUC','1901','Hatley, Québec, Canada',['MLD72','MLD74'])
+        text_line(2,'NOTE','Dix mois d’école dans l’année, colonne 28 du tableau 1.')
+    if i in (974577,974578):
+        event('RESI','1950','Malden, Massachusetts, États-Unis',['MLD65'])
+    if i==974577:
+        raw('1 EVEN')
+        raw('2 TYPE Équipe féminine de basket du lycée, identification probable')
+        raw('2 DATE 1931')
+        text_line(2,'PLAC','Malden, Massachusetts, États-Unis')
+        text_line(2,'NOTE','L’album de la promotion 1931-A donne les noms de six joueuses. Leur équipe a remporté tous ses matchs interclasses au moment de la publication.')
+        cite(['MLD56','MLD57'],2)
     if i in (974563,974564,974565,974566,974568):
         event('RESI','1950','Revere, Massachusetts, États-Unis',['MLD43'])
     if i==974565:
@@ -1590,6 +1610,9 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
         occupation('Journalier',['PMT1','PMT2'],'','Paris 20ᵉ')
     elif i==902136:occupation(job,['PMT1'],'1891','Paris 20ᵉ')
     elif i==974264:occupation(job,['MLD19','MLD20'])
+    elif i==974582:occupation(job,['MLD77'],'1911')
+    elif i==974579:occupation(job,['MLD72'],'1901')
+    elif i==974578:occupation(job,['MLD65','MLD67'],'1950')
     elif i==974562:occupation(job,['MLD47'],'1950')
     elif i==974563:occupation(job,['MLD43'],'1950')
     elif i==974565:occupation(job,['MLD44','MLD45','MLD46'])
@@ -2409,7 +2432,11 @@ assert '2 DATE 29 JUL 1893' in records['@F974388@'] and '1 WIFE @I974511@' in re
 assert '1 WIFE @I974549@' in records['@F974387@'] and '1 WIFE @I974511@' in records['@F974375@']
 assert '1 NATU' not in records['@I974494@'] and '1 RESI' in records['@I974494@']
 assert '2 DATE 7 DEC 1868' in records['@I974509@'] and '2 DATE 2 FEB 1865' in records['@I974508@']
+assert '2 DATE 1931' in records['@I974577@'] and '2 DATE 1950' in records['@I974577@']
+assert '2 DATE 1950' in records['@I974578@']
 assert '2 DATE 1 JUN 2012' in records['@I974565@'] and records['@I974565@'].count('2 TYPE Bénévolat au Seashore Trolley Museum')==2
+for k in (974517,974581):
+    assert '1 EDUC' in records[f'@I{k}@'] and '1 FAMC @F974401@' in records[f'@I{k}@']
 assert '2 DATE 26 MAR 1975' in records['@I974517@'] and '1 WIFE @I974517@' in records['@F974395@']
 assert '1 MARR' not in records['@F974394@']
 assert '1 MARR Y' in records['@F974398@'] and '1 CHIL @I974574@' in records['@F974398@']
