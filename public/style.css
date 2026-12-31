@@ -2065,3 +2065,23 @@ main :focus:not(:focus-visible){outline:none}
 .h-habitants dd{margin:0;text-align:right}
 .h-habitants i{display:block;height:14px;background:#446762}
 .h-habitants dl div+div i{background:#904736}
+
+/* Popular Science, mars 1926. La page reste consultable en entier. */
+.h-aero{margin:1.55em 0;clear:both}
+.h-aero>a{display:block;position:relative;overflow:hidden;aspect-ratio:2390/1360;cursor:zoom-in;background:#fff}
+.h-aero>a>img{display:block;position:absolute;max-width:none;width:134.56067%;height:auto;left:-26.35983%;top:-34.55882%;clip-path:polygon(0 14.6%,63% 14.6%,63% 9%,100% 9%,100% 34.55%,61.9% 34.55%,61.9% 100%,0 100%)}
+.h-aero figcaption a,.h-maria-pays figcaption a{color:inherit;text-decoration:underline;text-underline-offset:.16em}
+.h-aero-cover{float:right;width:36%;margin:.3em 0 1.3em 1.7em}
+.h-aero-cover img{display:block;width:100%;height:auto}
+.h-aero-clear{clear:both}
+.h-maria-pays{margin:1.55em 0}
+.h-maria-pays>div{display:grid;align-items:end;grid-template-columns:auto 1fr auto;gap:.45em 1.3em;padding:1.15em 1em;color:#202e3a;background:#ede4cf;font:1em/1.26 Georgia,serif}
+.h-maria-pays span:nth-child(3n+1){font: .76em/1.5 system-ui;color:#625b4b}
+.h-maria-pays span:nth-child(5){padding-left:3em;font-style:italic}
+.h-maria-pays span:last-child{display:flex;flex-direction:column-reverse}
+.h-maria-pays ins{font-style:italic;color:#924222;text-decoration:none}
+@media(max-width:600px){
+ .h-aero-cover{float:none;width:min(78%,16rem);margin:1.5em auto}
+ .h-maria-pays>div{font-size:clamp(13px,3.8vw,18px);padding:1em .55em;column-gap:.6em}
+ .h-maria-pays span:nth-child(5){padding-left:1em}
+}

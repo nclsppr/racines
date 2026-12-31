@@ -623,7 +623,12 @@ assert(disputed.has(974711)&&!disputed.has(974710));
 assert.deepEqual(parentsOf(974712),[974713,974714]);
 assert.equal(kinship.get(974609).get(974712).role,'Union');
 assert.equal(kinship.get(974560).get(974715).role,'Union');
-assert.equal(relatives[974609].occupation,'Brocheuse');
+assert.equal(relatives[974609].occupation,'Brocheuse · Couturière à son compte');
+for(const i of [974770,974771])assert.deepEqual(parentsOf(i),[974712,974609]);
+assert.deepEqual(parentsOf(974730),[974772,974773]);
+assert.equal(relatives[974730].born,'4 mars 1878');
+assert.equal(relatives[974770].died,'11 avril 1997');
+assert.equal(relatives[974771].born,'15 février 1919');
 assert.equal(relatives[974560].died,'15 août 1905');
 assert.equal(relatives[974710].died,'17 septembre 1918');
 assert.equal(relatives[974710].born,'5 juin 1891');
@@ -647,6 +652,8 @@ for(const [a,b] of [[974591,974554],[974592,974557],[974574,974593],[974594,9745
  assert(kinship.get(a).has(b)&&kinship.get(b).has(a));
 }
 assert.deepEqual(parentsOf(974591),[974740,974741]);
+assert.equal(relatives[974591].occupation,'Technicien · Ingénieur');
+assert.equal(relatives[974554].born,'25 janvier 1894');
 assert.equal(kinship.get(974740).get(974741).role,'Union');
 assert.equal(relatives[974740].occupation,'Commerçant');
 assert.deepEqual(parentsOf(974574),[974510,974573]);

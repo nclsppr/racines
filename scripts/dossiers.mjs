@@ -186,7 +186,11 @@ const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,eva
     for(const id of ['heritage-coldharbor','heritage-relais'])assert(article.includes('id="'+id+'"')&&article.includes('href="#'+id+'"'));
     for(const photo of ['browner','coldHarbor','coldCamp'])assert(images[photo]&&article.includes(images[photo]));
     assert(article.includes(e(S.PCH7.url))&&article.includes('≈ 7 s')&&article.includes('25 s'));
-    assert.equal((article.match(/<a href="#heritage-/g)||[]).length,43);
+    assert.equal((article.match(/<a href="#heritage-/g)||[]).length,44);
+    assert(article.includes('id="heritage-maykemper"')&&article.includes('href="#heritage-maykemper"'));
+    for(const k of ['MYA2','MYA3','MYA4','MYA6','MYU5','MYU6','MYU7','MYB2','MYB3','MYB4','MYB5','MYB6','MYB7'])assert(article.includes(e(S[k].url)));
+    for(const photo of ['avionPhoto','avionCouverture'])assert(images[photo]&&article.includes(images[photo]));
+    assert(article.includes('<del>Germany</del> <ins>France</ins>'));
     assert(article.includes('id="heritage-gobelets"')&&article.includes('href="#heritage-gobelets"'));
     assert(article.includes(images.goussiez)&&article.includes(e(S.GOB1.url)));
     assert(article.includes(e(S.GOB1783.url))&&article.includes(e(S.GOB1785.url)));
@@ -535,6 +539,11 @@ for(const [alias,keys] of Object.entries({
   brocheuse:['AVP2', 'AVP3', 'AVP13', 'AVP7', 'AVE8', 'AVP6', 'AVP8', 'AVP14'],
   noceslesueur:['AVC20','AVC21','AVC22','AVC4','AVC5'],accordcecile:['AVC1','AVC2','AVC3','AVC7'],
   georgetteherve:['AVC7','AVP12','AVC8','AVC9'],georgesherve:['AVC11','AVC15','AVC9','AVC17'],
+  maykemper:['AVS31', 'AVS32', 'MYA1', 'MYA2', 'MYA3', 'MYA4', 'MYA5', 'MYA6', 'MYA7', 'MYT2', 'MYT3', 'MYT5', 'MYT7', 'MYT8', 'MYT9'],
+  detroit:['AVS22', 'AVS31', 'AVS32', 'AVK8', 'AVK12', 'MYT1', 'MYT2', 'MYT3', 'MYT4', 'MYT5', 'MYT6', 'MYT7', 'MYT8', 'MYT9', 'MYU1'],
+  eauclaire:['AVS22', 'MYT6', 'MYT7', 'MYT8', 'MYT9', 'MYU2', 'MYU3', 'MYU4', 'MYU8', 'MYU5', 'MYU6', 'MYU7', 'MYB1', 'MYB2', 'MYB3', 'MYB4', 'MYB5', 'MYB6', 'MYB7'],
+  muzy:['AVC1', 'AVC23', 'AVC24', 'AVC25', 'AVC26', 'AVC27', 'AVC28', 'AVC29', 'AVC30', 'AVC31'],
+  onzeaout:['CHMZ1', 'CHMZ2', 'CHMZ3', 'CHMZ4', 'CHMZ5', 'CHMZ6', 'CHMZ7', 'CHMZ8', 'CHMZ9', 'CHMZ10', 'CHMZ11', 'CHMZ12', 'AVM7', 'AVM4', 'AVT1', 'AVT2'],
   provins:['AVC10','AVC11','AVC12','AVC13','AVC14','AVC15','AVC16'],
   mauriceherve:['AVP9', 'AVP10', 'AVE7', 'AVP11', 'AVP12', 'AVF22'],
   chefdinan:['AVM6', 'AVM1', 'AVM4'],
@@ -796,7 +805,7 @@ assert.match(sources.BR31.title,/mariages de .*Paul/);
 assert.equal(people[164].father,328);
 assert.equal(people[165].mother,331);
 assert(people[329].saar && people[329].breyer);
-for(const [key,ref] of Object.entries({hackenspiel:'YIL8',cartegoettelborn:'YIL32',soeurslimbach:'LIMB308',nocesdecembre:'YIL10',noceseva:'YIL2',boisgresaubach:'LIMB399',bergerzenner:'HVS21',ecolesholzsulzbach:'YIL30'})){
+for(const [key,ref] of Object.entries({maykemper:'MYT9',detroit:'MYU1',eauclaire:'MYB7',muzy:'AVC31',onzeaout:'AVT2',hackenspiel:'YIL8',cartegoettelborn:'YIL32',soeurslimbach:'LIMB308',nocesdecembre:'YIL10',noceseva:'YIL2',boisgresaubach:'LIMB399',bergerzenner:'HVS21',ecolesholzsulzbach:'YIL30'})){
  const [book,index]=passagesDirects[key];
  assert.equal(book,'sarre');
  assert(dossiers[book].sections[index][2].includes(ref));

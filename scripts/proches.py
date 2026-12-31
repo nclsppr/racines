@@ -53,7 +53,8 @@ def publish_relatives(records,ancestors,sources,path):
         if '1 RESN privacy' in lines and not died and n not in (900011,900001,900021):
             born=born.split()[-1] if born else ''
         note=' '.join(s[7:] for s in merged if s.startswith('1 NOTE '))
-        occupation=' · '.join(s[7:] for s in merged if s.startswith('1 OCCU '))
+        # Un intitulé par métier sur la fiche. Le GEDCOM conserve chaque attestation datée.
+        occupation=' · '.join(dict.fromkeys(s[7:] for s in merged if s.startswith('1 OCCU ')))
         p=dict(id=n,given=field(merged,'2 GIVN'),surname=field(merged,'2 SURN'),
                sex=field(merged,'1 SEX'),born=born,bp=bp,died=died,dp=dp,occupation=occupation,note=note,sources=references(lines))
         for pos,line in enumerate(merged):
