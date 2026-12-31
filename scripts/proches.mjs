@@ -1176,7 +1176,13 @@ assert.equal(relatives[940005].dp,'Boulay-Moselle');
 assert.equal(relatives[940003].dp,'Freyming-Merlebach');
 for(const [a,b] of [[960241,960280],[940004,960281],[940005,960282],[940005,960283]])assert.equal(kinship.get(a).get(b).role,'Union');
 for(const child of [960284,960285])assert(kinship.get(child).get(940003).possible);
-assert(kinship.get(940003).get(960286).possible);
+assert(!kinship.get(940003).get(960286).possible);
+for(const i of [974994,974995,974996]){
+  assert.deepEqual(parentsOf(i),[960286,940003]);
+  assert(kinship.get(i).get(940003).possible);
+}
+for(const i of [974967,974999])assert.deepEqual(parentsOf(i),[974997,974998]);
+assert(kinship.get(974999).get(975000).possible);
 assert.equal(relatives[960242].died,'20 mars 1929');
 assert(relativeMatches(['marianne','wucher']).some(([p])=>p.id===960287));
 assert.equal(kinship.get(960291).get(960289).role,'Union');

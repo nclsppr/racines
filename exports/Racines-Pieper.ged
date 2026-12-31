@@ -720,9 +720,6 @@
 2 SOUR @SJBV2@
 2 SOUR @SGNF@
 2 SOUR @SBR11@
-1 DEAT
-2 DATE 1940
-2 SOUR @SMH8@
 1 BAPM
 2 DATE 9 SEP 1897
 2 PLAC Hamborn, Allemagne
@@ -758,11 +755,12 @@
 2 CONC arents habitent Fahrn. En juin 1918, une liste de pertes de l’armée allemande cite Wilhelm Breyer, né un 22 août à Hamborn, légèrement blessé. Les Archives nationales donnent la même date et le même lieu de naissance à Guilla
 2 CONC ume, mineur à Merlebach, naturalisé le 5 janvier 1927. Son dossier 15270 X 26 est aussi celui de Marie Kupper. Sur la feuille 23, entre Vogt et David, le décret nomme aussi sa fille Juliette, née à Merlebach le 9 novembre 1924. Sou
 2 CONC s son nom, la remise des dix-sept vingtièmes porte sur les droits du sceau. Les actes de décès d’Yvette à Forbach (n° 379/1997) et de Juliette à Creutzwald (n° 90/2008) nomment tous deux Guillaume Breyer et Marie Kupper comme pa
-2 CONC rents. Le décès de Guillaume en 1940 est une indication de MyHeritage à vérifier. En 1936, la presse attribue deux prix de colombophilie à un Guillaume Breyer de Merlebach. L’année suivante, un Guillaume Breyer habite au 39 rue L
-2 CONC ongue et siège au comité de l’Œuvre des vieux militaires. Les chroniques ne donnent pas sa date de naissance. En 1930, une moto est à vendre chez un Guillaume Breyer de la rue Longue. Au palmarès de 1936, Guillaume Breyer reçoi
-2 CONC t 28 francs pour le vol de Moulins dans la catégorie des pigeons adultes. En 1938, L’Avenir récompense un colombophile de ce nom pour trois prix en 1937. Le décret invoque le § 3 de l’annexe sur l’Alsace-Lorraine du traité d
-2 CONC e Versailles. La condition de domicile antérieur au 3 août 1914 situe Guillaume en Alsace-Lorraine avant ses 17 ans, sans en préciser la commune. Un relevé de naissance en 1921 fait apparaître un Guillaume né vers 1897 comme pèr
-2 CONC e de Marie Breyer, avec Marie Kupper pour mère. L’acte n° 51 de Merlebach permettrait de vérifier ce rapprochement.
+2 CONC rents. En 1936, la presse attribue deux prix de colombophilie à un Guillaume Breyer de Merlebach. L’année suivante, un Guillaume Breyer habite au 39 rue Longue et siège au comité de l’Œuvre des vieux militaires. Les chroniques n
+2 CONC e donnent pas sa date de naissance. En 1930, une moto est à vendre chez un Guillaume Breyer de la rue Longue. Au palmarès de 1936, Guillaume Breyer reçoit 28 francs pour le vol de Moulins dans la catégorie des pigeons adultes. En 193
+2 CONC 8, L’Avenir récompense un colombophile de ce nom pour trois prix en 1937. Le décret invoque le § 3 de l’annexe sur l’Alsace-Lorraine du traité de Versailles. La condition de domicile antérieur au 3 août 1914 situe Guillaume e
+2 CONC n Alsace-Lorraine avant ses 17 ans, sans en préciser la commune. Un relevé de naissance en 1921 fait apparaître un Guillaume né vers 1897 comme père de Marie Breyer, avec Marie Kupper pour mère. L’acte n° 51 de Merlebach permett
+2 CONC rait de vérifier ce rapprochement. Un Guillaume Breyer, garde aux Houillères à Merlebach, figure dans la liste des médaillés du travail publiée le 15 octobre 1947. Le rapprochement avec le père d’Yvette est plausible. L’anné
+2 CONC e 1940 suggérée pour son décès sur MyHeritage reste sans acte. Un dossier de personnel portant sa date de naissance permettrait de vérifier la carrière du garde.
 1 SOUR @SCIV28Y@
 1 SOUR @SCIV28J@
 1 SOUR @SJBV2@
@@ -829,6 +827,8 @@
 1 SOUR @SYKB1@
 1 SOUR @SYKB2@
 1 SOUR @SYKB3@
+1 SOUR @SBJO1@
+1 SOUR @SBJO2@
 0 @I11@ INDI
 1 NAME Marie /KUPPER/
 2 GIVN Marie
@@ -31832,24 +31832,31 @@
 2 SOUR @SBRR23@
 2 SOUR @SBREI2000@
 2 SOUR @SBR7@
+2 SOUR @SBJO3@
+2 SOUR @SBJO4@
+2 SOUR @SBJO5@
+2 SOUR @SBJO6@
+2 SOUR @SBRR30@
+2 SOUR @SEVC416@
+2 SOUR @SEVC417@
+1 NATU
+2 DATE 10 SEP 1947
+2 SOUR @SBJO3@
+2 SOUR @SBJO4@
+2 SOUR @SBJO5@
+2 SOUR @SBJO6@
 1 DEAT
 2 DATE 24 MAY 2000
 2 PLAC Freyming-Merlebach
 2 SOUR @SBREI2000@
 2 SOUR @SBR7@
 2 SOUR @SBR37@
-1 ASSO @I960286@
-2 RELA Époux possible
-2 SOUR @SBR31@
-2 SOUR @SBRR4@
-2 SOUR @SBRR19@
-2 SOUR @SBRR22@
-2 SOUR @SBRR23@
-2 SOUR @SBRR24@
 1 FAMS @F960072@
+1 FAMS @F974642@
 1 FAMC @F10@
 2 STAT challenged
-1 NOTE Catharina dans la table des naissances, n° 54. L’année et le nom de sa mère concordent avec les critères du mariage de Catherine à Freyming en décembre 1928. Rattachement à confirmer.
+1 NOTE Catharina dans la table des naissances, n° 54. L’année et le nom de sa mère concordent avec les critères du mariage de Catherine à Freyming en décembre 1928. Rattachement à confirmer. Le décret du 10 septembre 1947 nomme Cather
+2 CONC ine, née le 15 novembre 1909 à Freyming, femme de Jacques Schneider. Leur mariage de 1935 est établi. Le veuvage d’Aloyse reste à contrôler dans cet acte.
 1 SOUR @SBR37@
 1 SOUR @SLB1@
 1 SOUR @SFI24@
@@ -31863,6 +31870,13 @@
 1 SOUR @SBRR23@
 1 SOUR @SBREI2000@
 1 SOUR @SBR7@
+1 SOUR @SBJO3@
+1 SOUR @SBJO4@
+1 SOUR @SBJO5@
+1 SOUR @SBJO6@
+1 SOUR @SBRR30@
+1 SOUR @SEVC416@
+1 SOUR @SEVC417@
 0 @I940004@ INDI
 1 NAME Paul /BREYER/
 2 GIVN Paul
@@ -31882,11 +31896,20 @@
 2 SOUR @SBRP13@
 2 SOUR @SBRP14@
 2 SOUR @SBRP35A@
+2 SOUR @SBJO7@
+1 OCCU Ouvrier mineur
+2 DATE 1937
+2 PLAC Freyming
+2 SOUR @SBJO7@
+1 NATU
+2 DATE 1937
+2 SOUR @SBJO7@
 1 FAMS @F964003@
 1 FAMC @F10@
 2 STAT challenged
 1 NOTE Le mariage avec Zina Cavallini figure à Freyming en décembre 1934. La presse cite Paul parmi les chanteurs de l’Union chorale et raconte la sérénade de ses camarades. En janvier 1935, le journal le donne secrétaire avec Paul Mille
-2 CONC r. En 1937 et 1939, il figure parmi les assesseurs du comité. Le nom de la mère dans le relevé concorde avec le travail de Luca Breyer.
+2 CONC r. En 1937 et 1939, il figure parmi les assesseurs du comité. Le nom de la mère dans le relevé concorde avec le travail de Luca Breyer. Le Journal officiel du 16 mai 1937 donne la date de naissance de Paul, son métier d’ouvrier min
+2 CONC eur et le nom de son épouse Zina Cavallini. Tous deux sont naturalisés français.
 1 SOUR @SBR37@
 1 SOUR @SLB1@
 1 SOUR @SFI24@
@@ -31898,6 +31921,7 @@
 1 SOUR @SBRP13@
 1 SOUR @SBRP14@
 1 SOUR @SBRP35A@
+1 SOUR @SBJO7@
 0 @I940005@ INDI
 1 NAME Philippe /BREYER/
 2 GIVN Philippe
@@ -31917,6 +31941,11 @@
 2 SOUR @SBRR17@
 2 SOUR @SBR7@
 2 SOUR @SBREI1994@
+2 SOUR @SBJO8@
+1 NATU
+2 DATE 11 OCT 1947
+2 SOUR @SBJO8@
+2 SOUR @SBR38@
 1 DEAT
 2 DATE 10 DEC 1994
 2 PLAC Boulay-Moselle
@@ -31927,7 +31956,8 @@
 1 FAMS @F964005@
 1 FAMC @F10@
 2 STAT challenged
-1 NOTE Naissance n° 115 dans la table de Freyming. Les deux mariages avec Elfriede Hildegarde Schmitt puis Alphonsine Françoise Martine ressortent avec le nom Trunzler pour sa mère. La filiation reste à contrôler dans les actes.
+1 NOTE Naissance n° 115 dans la table de Freyming. Les deux mariages avec Elfriede Hildegarde Schmitt puis Alphonsine Françoise Martine ressortent avec le nom Trunzler pour sa mère. La filiation reste à contrôler dans les actes. Le décre
+2 CONC t du 11 octobre 1947 le naturalise français. Freyming et la date complète de sa naissance concordent. Référence 722 X 38–57.
 1 SOUR @SBR38@
 1 SOUR @SLB1@
 1 SOUR @SFI24@
@@ -31939,6 +31969,7 @@
 1 SOUR @SBRR17@
 1 SOUR @SBR7@
 1 SOUR @SBREI1994@
+1 SOUR @SBJO8@
 0 @I940006@ INDI
 1 NAME Sophie /WALTER/
 2 GIVN Sophie
@@ -35377,6 +35408,9 @@
 2 GIVN Zina
 2 SURN CAVALLINI
 1 SEX F
+1 NATU
+2 DATE 1937
+2 SOUR @SBJO7@
 1 BIRT
 2 DATE 4 NOV 1915
 2 PLAC Modène, Italie
@@ -35391,6 +35425,7 @@
 2 SOUR @SCAV2@
 2 SOUR @SCAV3@
 2 SOUR @SCAV16@
+2 SOUR @SBJO7@
 1 DEAT
 2 DATE 29 MAR 2004
 2 PLAC Moyeuvre-Grande
@@ -35405,11 +35440,12 @@
 2 SOUR @SCAV2@
 2 SOUR @SCAV3@
 2 SOUR @SCAV16@
+2 SOUR @SBJO7@
 1 FAMC @F964006@
 2 STAT challenged
 1 FAMS @F964003@
 1 NOTE Le journal la nomme Zina lors de l’annonce de son mariage avec Paul puis Dina lors de la sérénade. La table donne Zina. Le mariage ressort avec les prénoms Egisto et Marie pour les parents. La naissance en Italie en 1915 concorde av
-2 CONC ec le décès n° 66. Les dates précises et la filiation restent à confirmer par l’acte de mariage.
+2 CONC ec le décès n° 66. La filiation reste à confirmer par l’acte de mariage. Le Journal officiel du 16 mai 1937 donne précisément le 4 novembre 1915 à Modène pour Zina, épouse de Paul, et publie leur naturalisation.
 1 SOUR @SBR31@
 1 SOUR @SBRR3@
 1 SOUR @SBRR10@
@@ -35421,6 +35457,7 @@
 1 SOUR @SCAV2@
 1 SOUR @SCAV3@
 1 SOUR @SCAV16@
+1 SOUR @SBJO7@
 0 @I960282@ INDI
 1 NAME Elfriede Hildegarde /SCHMITT/
 2 GIVN Elfriede Hildegarde
@@ -35566,16 +35603,17 @@
 2 GIVN Jacques
 2 SURN SCHNEIDER
 1 SEX M
+1 NATU
+2 DATE 10 SEP 1947
+2 SOUR @SBJO3@
+2 SOUR @SBJO4@
+2 SOUR @SBJO5@
+2 SOUR @SBJO6@
 1 BIRT
-2 DATE 1911
-2 SOUR @SBR31@
-2 SOUR @SBRR4@
-2 SOUR @SBRR19@
-2 SOUR @SBRR22@
-2 SOUR @SBRR23@
-2 SOUR @SBRR24@
+2 DATE 17 NOV 1911
+2 PLAC Merlebach
 2 SOUR @SBRR30@
-2 SOUR @SBRR31@
+2 SOUR @SBJO3@
 1 OCCU Mineur à Merlebach
 2 SOUR @SBR31@
 2 SOUR @SBRR4@
@@ -35585,16 +35623,15 @@
 2 SOUR @SBRR24@
 2 SOUR @SBRR30@
 2 SOUR @SBRR31@
-1 ASSO @I940003@
-2 RELA Épouse possible
-2 SOUR @SBR31@
-2 SOUR @SBRR4@
-2 SOUR @SBRR19@
-2 SOUR @SBRR22@
-2 SOUR @SBRR23@
-2 SOUR @SBRR24@
-1 NOTE Il pourrait s’agir de Jakob Schneider, né le 17 novembre 1911 à Merlebach, n° 174. Il épouse une Catherine Breyer à Freyming le 2 septembre 1935, n° 37. Le relevé du mariage avec le nom d’Aloyse Rauschenberger suggère que l
-2 CONC a mariée est sa veuve.
+2 SOUR @SBJO3@
+2 SOUR @SBJO4@
+2 SOUR @SBJO5@
+2 SOUR @SBJO6@
+2 SOUR @SEVC416@
+2 SOUR @SEVC417@
+1 FAMS @F974642@
+1 NOTE Le 10 septembre 1947, Jacques Schneider, mineur, et Catherine Breyer sont naturalisés français. Le décret confirme les deux dates de naissance, le domicile de Merlebach et le nom de trois enfants de Jacques. Le mariage n° 37 du 2 sep
+2 CONC tembre 1935 à Freyming reste à lire pour identifier formellement la veuve d’Aloyse.
 1 SOUR @SBR31@
 1 SOUR @SBRR4@
 1 SOUR @SBRR19@
@@ -35603,6 +35640,12 @@
 1 SOUR @SBRR24@
 1 SOUR @SBRR30@
 1 SOUR @SBRR31@
+1 SOUR @SBJO3@
+1 SOUR @SBJO4@
+1 SOUR @SBJO5@
+1 SOUR @SBJO6@
+1 SOUR @SEVC416@
+1 SOUR @SEVC417@
 0 @I960287@ INDI
 1 NAME Marie Anne /BREYER/
 2 GIVN Marie Anne
@@ -96643,15 +96686,21 @@
 2 PLAC Pont-à-Mousson, Meurthe-et-Moselle, France
 2 SOUR @SBREI2004@
 2 SOUR @SCAV24@
+1 FAMC @F974643@
+2 STAT challenged
 1 FAMS @F964008@
 1 NOTE Ottelia Benetti figure avec Charles Cavallini dans le relevé de leur mariage de 1933. Son prénom, l’année de naissance et le nom du mari dans l’arbre Perotin – Allbach permettent de proposer un rapprochement avec la défunte d
-2 CONC e Pont-à-Mousson, acte n° 200. Les lieux et dates exactes de naissance et de décès dépendent de cette identification. La naissance d’Iris en 1934 reste à vérifier dans l’acte n° 177.
+2 CONC e Pont-à-Mousson, acte n° 200. Les lieux et dates exactes de naissance et de décès dépendent de cette identification. La naissance d’Iris en 1934 reste à vérifier dans l’acte n° 177. Les critères de recherche des relevés de
+2 CONC s mariages de 1933 et 1937 rapprochent Ottelia et Gustave. Leur mère serait Jeanne Camon.
 1 SOUR @SCAV22@
 1 SOUR @SCAV23@
 1 SOUR @SBRR3@
 1 SOUR @SBREI2004@
 1 SOUR @SCAV24@
 1 SOUR @SCAV25@
+1 SOUR @SVEB1@
+1 SOUR @SVEB2@
+1 SOUR @SVEB3@
 0 @I974968@ INDI
 1 NAME Francis William /BRUHMULLER/
 2 GIVN Francis William
@@ -97176,6 +97225,143 @@
 1 FAMS @F974641@
 1 NOTE Mère de Marie Anne Étienne dans l’acte de mariage du 21 janvier 1772.
 1 SOUR @SHLG37@
+0 @I974994@ INDI
+1 NAME Claire Marguerite /SCHNEIDER/
+2 GIVN Claire Marguerite
+2 SURN SCHNEIDER
+1 SEX F
+1 BIRT
+2 DATE 23 MAY 1936
+2 PLAC Freyming
+2 SOUR @SBJO3@
+2 SOUR @SYKM29@
+1 DEAT
+2 DATE 9 JUN 2021
+2 PLAC Freyming-Merlebach
+2 SOUR @SYKM29@
+1 FAMC @F974642@
+2 STAT challenged
+1 NOTE Première des trois mentions. Le décret de 1947 donne le père, Jacques. Le nom de la mère, probablement Catherine Breyer, reste à contrôler dans un acte de filiation.
+1 SOUR @SBJO3@
+1 SOUR @SYKM29@
+1 SOUR @SBR31@
+0 @I974995@ INDI
+1 NAME Jacques Pierre /SCHNEIDER/
+2 GIVN Jacques Pierre
+2 SURN SCHNEIDER
+1 SEX M
+1 BIRT
+2 DATE 29 JUN 1938
+2 PLAC Freyming
+2 SOUR @SBJO3@
+2 SOUR @SYKM27@
+1 DEAT
+2 DATE 30 JUL 2018
+2 PLAC Schirmeck, Bas-Rhin, France
+2 SOUR @SYKM27@
+1 FAMC @F974642@
+2 STAT challenged
+1 NOTE Jacques Pierre est le deuxième enfant cité auprès du mineur Jacques Schneider. La mère serait Catherine Breyer. Contrôle possible dans le décès n° 65 à Schirmeck.
+1 SOUR @SBJO3@
+1 SOUR @SYKM27@
+1 SOUR @SBR31@
+0 @I974996@ INDI
+1 NAME Élisabeth /SCHNEIDER/
+2 GIVN Élisabeth
+2 SURN SCHNEIDER
+1 SEX F
+1 BIRT
+2 DATE 2 MAY 1940
+2 PLAC Civray (Vienne)
+2 SOUR @SBJO3@
+2 SOUR @SBREI2003@
+1 DEAT
+2 DATE 8 AUG 2003
+2 PLAC Freyming-Merlebach
+2 SOUR @SBREI2003@
+1 FAMC @F974642@
+2 STAT challenged
+1 NOTE Troisième enfant cité auprès de Jacques Schneider, née à Civray pendant la guerre. Catherine Breyer est la mère probable. La naissance ne permet pas de fixer la commune d’hébergement du foyer.
+1 SOUR @SBJO3@
+1 SOUR @SBREI2003@
+1 SOUR @SBR31@
+1 SOUR @SEVC416@
+1 SOUR @SEVC417@
+0 @I974997@ INDI
+1 RESN privacy
+1 NAME Augustin /BENETTI/
+2 GIVN Augustin
+2 SURN BENETTI
+1 SEX M
+1 FAMS @F974643@
+1 NOTE Augustini dans les critères du mariage de 1933, Augustin en 1937. Agostino dans une généalogie qui propose 1876 à Montecchio Maggiore. La notice militaire d’un homonyme inscrit dans cette commune ne donne ni ses parents ni le jou
+2 CONC r de sa naissance.
+1 SOUR @SVEB1@
+1 SOUR @SVEB2@
+1 SOUR @SVEB3@
+1 SOUR @SVEB4@
+1 SOUR @SVEB5@
+1 SOUR @SVEB6@
+0 @I974998@ INDI
+1 RESN privacy
+1 NAME Jeanne /CAMON/
+2 GIVN Jeanne
+2 SURN CAMON
+1 SEX F
+1 FAMS @F974643@
+1 NOTE Nom retrouvé dans les recherches sur les deux mariages de Moselle. Le prénom Giovanna Maria et les noces à Montagnana en 1911 restent à vérifier en Italie.
+1 SOUR @SVEB1@
+1 SOUR @SVEB2@
+1 SOUR @SVEB3@
+0 @I974999@ INDI
+1 NAME Gustave /BENETTI/
+2 GIVN Gustave
+2 SURN BENETTI
+1 SEX M
+1 BIRT
+2 DATE 29 APR 1908
+2 PLAC Montagnana, Italie
+2 SOUR @SEG5@
+1 DEAT
+2 DATE 29 SEP 2001
+2 PLAC Freyming-Merlebach
+2 SOUR @SEG5@
+1 FAMC @F974643@
+2 STAT challenged
+1 ASSO @I975000@
+2 RELA Épouse possible
+2 SOUR @SVEB2@
+2 SOUR @SVEB3@
+2 SOUR @SEG5@
+2 SOUR @SYKM22@
+1 NOTE Frère probable d’Ottelia. L’année du relevé de mariage correspond à la naissance indiquée par l’Insee. Montagnana en 1908 précède les noces proposées pour les parents en 1911.
+1 SOUR @SVEB2@
+1 SOUR @SEG5@
+1 SOUR @SVEB1@
+1 SOUR @SVEB3@
+0 @I975000@ INDI
+1 NAME Berthe Anne /LUTTER/
+2 GIVN Berthe Anne
+2 SURN LUTTER
+1 SEX F
+1 BIRT
+2 DATE 9 JUL 1914
+2 PLAC Rémelfing
+2 SOUR @SYKM22@
+1 DEAT
+2 DATE 2 SEP 2007
+2 PLAC Freyming-Merlebach
+2 SOUR @SYKM22@
+1 ASSO @I974999@
+2 RELA Époux possible
+2 SOUR @SVEB2@
+2 SOUR @SVEB3@
+2 SOUR @SEG5@
+2 SOUR @SYKM22@
+1 NOTE Le relevé du mariage de 1937 donne Berthe Lutter. Rapprochement probable avec le décès de Berthe Anne à Freyming-Merlebach, n° 252. Vérifier la date de naissance sur le mariage.
+1 SOUR @SVEB2@
+1 SOUR @SYKM22@
+1 SOUR @SVEB3@
 0 @I940026@ INDI
 1 NAME Thomas /ANDRES/
 2 GIVN Thomas
@@ -99806,6 +99992,32 @@
 1 SOUR @SBRR5@
 1 SOUR @SBRR13@
 1 SOUR @SBRR17@
+0 @F974642@ FAM
+1 HUSB @I960286@
+1 WIFE @I940003@
+1 NOTE Le décret nomme les trois enfants de Jacques et son épouse Catherine. La maternité reste à vérifier individuellement.
+1 CHIL @I974994@
+1 CHIL @I974995@
+1 CHIL @I974996@
+1 MARR
+2 DATE 2 SEP 1935
+2 PLAC Freyming
+2 SOUR @SBR31@
+2 SOUR @SBRR4@
+2 SOUR @SBRR19@
+2 SOUR @SBRR24@
+2 SOUR @SBRR23@
+2 SOUR @SBJO3@
+2 SOUR @SBR37@
+2 SOUR @SBRR30@
+1 SOUR @SBR31@
+1 SOUR @SBRR4@
+1 SOUR @SBRR19@
+1 SOUR @SBRR24@
+1 SOUR @SBRR23@
+1 SOUR @SBJO3@
+1 SOUR @SBR37@
+1 SOUR @SBRR30@
 0 @F964006@ FAM
 1 HUSB @I960288@
 1 CHIL @I960281@
@@ -110628,6 +110840,14 @@
 1 WIFE @I974993@
 1 CHIL @I974939@
 1 SOUR @SHLG37@
+0 @F974643@ FAM
+1 HUSB @I974997@
+1 WIFE @I974998@
+1 CHIL @I974967@
+1 CHIL @I974999@
+1 SOUR @SVEB1@
+1 SOUR @SVEB2@
+1 SOUR @SVEB3@
 0 @F940036@ FAM
 1 HUSB @I940036@
 1 WIFE @I197@
@@ -124687,7 +124907,7 @@
 1 TITL Insee • Fichier des décès de 1972, Blanche Augustine Preverez, ligne 156 133, Ajaccio n° 309. René Crouvoisier, ligne 166 691, Chaumont n° 345. Eugène dit Pierre Ritchen, 23 avril à Créhange, n° 24
 1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-183014/deces-1972.txt
 0 @SEG5@ SOUR
-1 TITL Insee • Fichier des décès de 2001, Alexandre Kaleta n° 9 et Marie Hélène Jeanette Leydinger n° 276
+1 TITL Insee • Fichier des décès de 2001, Alexandre Kaleta n° 9 et Marie Hélène Jeanette Leydinger n° 276 · Gustave Benetti, né à Montagnana, Freyming-Merlebach n° 284, ligne 462600
 1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-190558/deces-2001.txt
 0 @SEG6@ SOUR
 1 TITL Insee • Code officiel géographique de Saint-Avold, commune 57606
@@ -127531,7 +127751,7 @@
 1 TITL Insee • Fichier des personnes décédées en 2000, Catherine Breyer, née en 1909, Freyming-Merlebach n° 164
 1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-190504/deces-2000.txt
 0 @SBREI2003@ SOUR
-1 TITL Insee • Fichier des personnes décédées en 2003, Paul Rauschenberger, Freyming-Merlebach n° 102
+1 TITL Insee • Fichier des personnes décédées en 2003, Paul Rauschenberger, Freyming-Merlebach n° 102 · Élisabeth Schneider, née à Civray, Freyming-Merlebach n° 230, ligne 403693
 1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-190755/deces-2003.txt
 0 @SBREI2015@ SOUR
 1 TITL Insee • Fichier des personnes décédées en 2015, Mathilde Rauschenberger, Saint-Avold n° 320
@@ -133325,7 +133545,7 @@
 1 TITL Metzer freies Journal, 20 janvier 1937, p. 6, colonnes 4 et 5 • L’Avenir de Merlebach-Freyming, prix de Moulins et coupe Steinhauer
 1 NOTE https://kiosque.limedia.fr/ark:/79345/dgbcdz674v8znkf0/p6
 0 @SYKM22@ SOUR
-1 TITL Insee • Fichier national des décès de 2007, Alain Robert Wucher, acte n° 114 à Nancy
+1 TITL Insee • Fichier national des décès de 2007, Alain Robert Wucher, acte n° 114 à Nancy · Berthe Anne Lutter, née à Rémelfing, Freyming-Merlebach n° 252, ligne 357826
 1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-191117/deces-2007.txt
 0 @SYKM25@ SOUR
 1 TITL Insee • Fichier national des décès de 1974, Philippe Breyer, acte n° 270 à Freyming-Merlebach
@@ -133340,13 +133560,13 @@
 1 TITL Insee • Fichier national des décès de 2017, Franck Breyer, acte n° 492 à Saint-Avold
 1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-192304/deces-2017.txt
 0 @SYKM27@ SOUR
-1 TITL Insee • Fichier national des décès de 2018, Jean-Marc Breyer, acte n° 1111 à Ars-Laquenexy
+1 TITL Insee • Fichier national des décès de 2018, Jean-Marc Breyer, acte n° 1111 à Ars-Laquenexy · Jacques Pierre Schneider, Schirmeck n° 65, ligne 404717
 1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191205-191652/deces-2018.txt
 0 @SYKM28@ SOUR
 1 TITL Le Républicain Lorrain, 9 juin 2021 • Avis de la famille de Patricia Rosener née Mundanjohl, Diebling et Bordeaux
 1 NOTE https://www.libramemoria.com/defunts/rosener-patricia/ef918e2e084b422687a4a88fd77570d0
 0 @SYKM29@ SOUR
-1 TITL Insee • Fichier national des décès de 2021, Patricia Catherine Mundanjohl, acte n° 276 à Sarreguemines
+1 TITL Insee • Fichier national des décès de 2021, Patricia Catherine Mundanjohl, acte n° 276 à Sarreguemines · Claire Marguerite Schneider, Freyming-Merlebach n° 144, ligne 321402
 1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20220112-114131/deces-2021.txt
 0 @SYKM30@ SOUR
 1 TITL Mairie de Diebling • Bulletin municipal 2022, état civil de 2021, vue 22, Patricia Rosener née Mundanjohl
@@ -148868,4 +149088,55 @@
 0 @SHLG43@ SOUR
 1 TITL AD Meurthe-et-Moselle • Guide, série G, p. 14, officialité de Toul. Dispenses canoniques, G 1314–1323, 1672–1790. Dossier individuel à rechercher
 1 NOTE https://archives.meurthe-et-moselle.fr/sites/default/files/Contenu/Guide/G.pdf#page=14
+0 @SBJO1@ SOUR
+1 TITL Journal officiel • 15 octobre 1947, p. 227 M. O., 3ᵉ colonne, entre Bretzner et Brichler. Guillaume Breyer, garde aux Houillères du bassin de Lorraine à Merlebach
+1 NOTE https://www.retronews.fr/journal/journal-officiel-de-la-republique-francaise/15-octobre-1947/59/24c7aceb-b719-4e84-aad3-4e6546a9c549
+0 @SBJO2@ SOUR
+1 TITL Journal officiel • 15 octobre 1947, p. 10190, 2ᵉ colonne, ministère du Travail et de la Sécurité sociale. Médaille d’honneur du travail des employés et ouvriers du commerce et de l’industrie, suite, p. 217 à 248 M. O.
+1 NOTE https://www.retronews.fr/journal/journal-officiel-de-la-republique-francaise/15-octobre-1947/2/24c7aceb-b719-4e84-aad3-4e6546a9c549
+0 @SBJO3@ SOUR
+1 TITL Journal officiel • 14 septembre 1947, p. 9208, 2ᵉ colonne, entre Szymos et Seco, Jacques Schneider, mineur, ses trois enfants mineurs et son épouse Catherine Breyer
+1 NOTE https://www.retronews.fr/journal/journal-officiel-de-la-republique-francaise/14-septembre-1947/28/c28118dd-4fbf-4472-a615-8bb8d8233f69
+0 @SBJO4@ SOUR
+1 TITL Journal officiel • 14 septembre 1947, p. 9193, 1ʳᵉ colonne, décret du 10 septembre 1947 portant naturalisation, réintégration et libération des liens d’allégeance
+1 NOTE https://www.retronews.fr/journal/journal-officiel-de-la-republique-francaise/14-septembre-1947/13/c28118dd-4fbf-4472-a615-8bb8d8233f69
+0 @SBJO5@ SOUR
+1 TITL Journal officiel • 14 septembre 1947, p. 9202, 2ᵉ colonne, article 2 après Ziller. Naturalisations, dont le couple Schneider et Breyer p. 9208
+1 NOTE https://www.retronews.fr/journal/journal-officiel-de-la-republique-francaise/14-septembre-1947/22/c28118dd-4fbf-4472-a615-8bb8d8233f69
+0 @SBJO6@ SOUR
+1 TITL Journal officiel • 14 septembre 1947, p. 9209, 1ʳᵉ colonne. Fin de l’article 2 et début de l’article 3
+1 NOTE https://www.retronews.fr/journal/journal-officiel-de-la-republique-francaise/14-septembre-1947/29/c28118dd-4fbf-4472-a615-8bb8d8233f69
+0 @SBJO7@ SOUR
+1 TITL Journal officiel • 16 mai 1937, p. 5391, 3ᵉ colonne, article premier, après Piscaglia. Naturalisation de Paul Breyer et Zina Cavallini à Freyming
+1 NOTE https://www.retronews.fr/journal/journal-officiel-de-la-republique-francaise/16-mai-1937/47/ea095261-feab-4697-9c7d-54563a2851c5
+0 @SBJO8@ SOUR
+1 TITL Journal officiel • 26 octobre 1947, p. 10694, décret du 11 octobre 1947, article premier. Philippe Breyer, Freyming, 26 août 1915, 722 X 38–57, colonnes 1 et 3
+1 NOTE https://www.retronews.fr/journal/journal-officiel-de-la-republique-francaise/26-octobre-1947/42/b63d172f-1201-4d21-8ece-d6c331da74ef
+0 @SVEB1@ SOUR
+1 TITL Filae • Freyming, mariage Benetti et Cavallini de 1933, recherche avec les noms des deux parents d’Ottelia
+1 NOTE https://www.filae.com/search?ln=Benetti&fn=Ottelia&pln=Cavallini&ey=1933&sy=1933&yf=5&ffn=Augustini&mln=Camon&mfn=Jeanne
+0 @SVEB2@ SOUR
+1 TITL Filae • Relevé du mariage Benetti et Lutter de 1937, recherche avec Augustin et Jeanne Camon pour parents de Gustave
+1 NOTE https://www.filae.com/search?ln=Benetti&fn=Gustave&mln=Camon&pln=Lutter&sy=1937&ey=1937&yf=5&ffn=Augustin&mfn=Jeanne&pfn=Berthe
+0 @SVEB3@ SOUR
+1 TITL Geneanet • Arbres de Stéphane Pérotin et de Robert Lauch. Index Benetti, chercher Agostino puis Gustave. Indications à vérifier sur acte
+1 NOTE https://www.geneanet.org/fonds/individus/?go=1&nom=BENETTI&page=1&size=100
+0 @SVEB4@ SOUR
+1 TITL Archives d’État de Vicence • ARSAS, Leva, Sommario 1876, L0028///41045. Agostino Benetti, Montecchio Maggiore, frère Cesare sous les drapeaux
+1 NOTE https://www.arsas.org/leva/10193-benetti-agostino
+0 @SVEB5@ SOUR
+1 TITL Archives d’État de Vicence • ARSAS, Agostino Benetti né le 6 avril 1879 à Santorso, homonyme
+1 NOTE https://www.arsas.org/leva/36467-benetti-agostino
+0 @SVEB6@ SOUR
+1 TITL Archives d’État de Vicence • ARSAS, Leva, Estrazione 1874, L0045///20332. Celeste Benetti, fils de Giuseppe et d’Elena Marchetto
+1 NOTE https://www.arsas.org/leva/20272-benetti-celeste
+0 @SBJO9@ SOUR
+1 TITL Journal officiel • 18 avril 1948, 63 F. F., 2ᵉ colonne. À Merlebach, Catherine Ditsch née Breyer, six enfants. Identité à distinguer
+1 NOTE https://www.retronews.fr/journal/journal-officiel-de-la-republique-francaise/18-avril-1948/79/bd866ed2-2fb5-45a8-9a50-d89c6c45573d
+0 @SVEB7@ SOUR
+1 TITL ARSAS • Vicence, recrutement militaire. Première des 19 pages examinées pour Benetti, positions 9560 à 9920 par pas de 20. Comptage par identifiant de notice et année de naissance
+1 NOTE https://www.arsas.org/leva?format=html&start=9560
+0 @SVEB8@ SOUR
+1 TITL ARSAS • Vicence, recrutement militaire. Dernière des 19 pages examinées pour Benetti, positions 9560 à 9920 par pas de 20. Comptage par identifiant de notice et année de naissance
+1 NOTE https://www.arsas.org/leva?format=html&start=9920
 0 TRLR

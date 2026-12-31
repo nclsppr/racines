@@ -494,7 +494,8 @@ function heritagePage(){
  <h1 id="h-title">La médaille de papier de Willy Pieper</h1>
  <p>En 1931, un apprenti ferblantier de Merlebach remporte le bronze. Quatre jours après le palmarès, le journal prévient qu’aucune médaille ne sera distribuée.</p>
  <div class="h-tools"><button class="btn" data-tour>Lire l’histoire ${ic('down')}</button><button data-heritage-copy>Partager</button><button data-act="print">Imprimer</button><span role="status" id="h-status"></span></div>
- <div role="navigation" class="h-picks h-digital" aria-label="Soixante-cinq histoires à découvrir">
+ <div role="navigation" class="h-picks h-digital" aria-label="Soixante-six histoires à découvrir">
+ <a href="#heritage-breyer1947"><span>1947</span>La médaille du garde de Merlebach · piste côté Yvette ${ic('arrow')}</a>
  <a href="#heritage-eugenie"><span>1909</span>Ils signent avant de se marier · piste côté Willy ${ic('arrow')}</a>
  <a href="#heritage-elise"><span>1948</span>Les deux Élise de L’Hôpital · piste côté Liliane ${ic('arrow')}</a>
  <a href="#heritage-frances"><span>1914</span>Le petit garçon du 12 Silver Street · piste côté Lucien ${ic('arrow')}</a>
@@ -1012,6 +1013,26 @@ function heritagePage(){
  ${valleeLyngdal()}
  <p class="h-digital">À Rom, dans le secteur de Lyngdal, le même bâtiment abritait le réfectoire et le cinéma du camp. En 2019, la commune décrit ${heritageLink('LYG9','une maison des jeunes avec une salle de skate')}. Dans plusieurs pièces subsistent des ${heritageLink('LYG10','peintures murales')}. Lequel des cinq camps du secteur a accueilli Alfred&nbsp;? Le journal ne le précise pas.</p>
  ${heritageProof('Les concours, les dix-huit naissances et la fête de Rose','BMP1 BMP3 CIV28Y YKM6 YKM21 BR4 BR5 LMP1 LMP2 RFB7 RFB8 LY3 L9 JO3 LMP8 ASF2 ASF3 LMP20 LMP21 LMP9 LMP10 RFM1 RFM2 RFM3 RFM4 RFM5 RFM7')}
+ <h3 class="h-digital" id="heritage-breyer1947" tabindex="-1">La médaille du garde de Merlebach</h3>
+ <p class="h-digital">C’est peut-être le père d’Yvette. Ouvrez le <i>Journal officiel</i> du 15 octobre 1947 à la ${heritageLink('BJO1','page 227 M. O.')}. Troisième colonne, juste après Pierre Bretzner. On y lit deux lignes.</p>
+ <blockquote class="h-digital">«&nbsp;M. Breyer (Guillaume), garde aux Houillères du bassin de Lorraine, à Merlebach.&nbsp;»</blockquote>
+ <p class="h-digital">Pour savoir de quelle distinction il s’agit, il faut revenir au ${heritageLink('BJO2','sommaire du numéro')}. Ces pages sont réservées à la <strong>médaille d’honneur du travail</strong>.</p>
+ <p class="h-digital">Jusqu’ici, notre arbre donnait 1940 pour la mort de Guillaume. Cette année venait d’un répertoire de familles. On cherche en vain son nom dans ${heritagePassage('decesguillaume','les tables de Freyming et de Merlebach')}. Sept ans plus tard, voici un Guillaume Breyer à Merlebach. Le père d’Yvette y était ${heritageLink('JBV2','mineur en 1927')}. Était-il devenu garde&nbsp;? La liste ne donne ni son âge ni la date d’une éventuelle remise. On garde la question ouverte.</p>
+ <p class="h-digital">Pour Paul, Catherine et Philippe, que l’on croit de la même fratrie que Guillaume, le <i>Journal officiel</i> livre un indice bien plus précis. Chacun a droit à sa date de naissance.</p>
+ <figure class="h-digital h-teille">
+  <table>
+   <caption>Les Breyer · Trois décrets de naturalisation</caption>
+   <thead><tr><th scope="col">Journal</th><th scope="col">Qui y figure</th><th scope="col">Où chercher</th></tr></thead>
+   <tbody>
+    <tr><td>1937</td><th scope="row">Paul et Zina</th><td>${heritageLink('BJO7','p. 5391')}</td></tr>
+    <tr><td>1947</td><th scope="row">Catherine et Jacques</th><td>${heritageLink('BJO3','p. 9208')}</td></tr>
+    <tr><td>1947</td><th scope="row">Philippe</th><td>${heritageLink('BJO8','p. 10694')}</td></tr>
+   </tbody>
+  </table>
+  <figcaption>${heritagePassage('decretsbreyer','Trente et un jours')} séparent les deux décrets de 1947, signés le 10 septembre et le 11 octobre.</figcaption>
+ </figure>
+ <p class="h-digital">Ces quelques lignes départagent ${heritagePassage('cavallini','Zina et Dina')}, les deux prénoms qu’un journal avait donnés à la mariée de Paul. Une autre ligne dessine le chemin de l’exil. Suivez les ${heritagePassage('enfantscivray','trois enfants de Jacques')} dans l’ordre des naissances. <strong>Freyming, Freyming, puis Civray.</strong> Le 2 mai 1940, la petite Élisabeth naît dans la Vienne. À quelques kilomètres, sur la liste de ${heritagePassage('savigne','Savigné')}, on retrouve une Catherine et un Jacques Schneider venus de Moselle. Il faut rester prudent. Sur les mêmes pages, un autre duo porte ces deux noms.</p>
+ ${heritageProof('Les Breyer, la médaille et les trois décrets','BJO1 BJO2 JBV2 DU4 MH8 BRE2 BRE3 BRE4 BRE5 BJO7 BJO3 BJO4 BJO5 BJO6 BJO8 BR37 BR38 BRR30 EVC416 EVC417 YKM29 YKM27 BREI2003')}
  <h3 class="h-digital" id="heritage-wussler" tabindex="-1">Les deux pères sont témoins</h3>
  <p class="h-digital">Sur une piste de Rose Walter, dont le lien avec ces familles de la Forêt-Noire reste à prouver, ouvrez ${heritageLink('MWU1','le registre de Gengenbach')}. En haut à gauche, le 30 janvier 1815 à dix heures du matin, Georg Wüßler épouse M. Anna Wüßler. Si vous étiez le curé, comment feriez-vous pour les distinguer&nbsp;?</p>
  <p class="h-digital">Il commence par les parents. Le père de Georg s’appelle Mathias Wüßler. La mère de Georg, Catharina Huber. Le père de la mariée, Heinrich Wüßler. Et sa mère&nbsp;? Agatha Wüßler. Sur les six personnes, une seule échappe au nom de Wüßler. Vient le moment d’inscrire les témoins. Le curé fait court. Les deux pères.</p>

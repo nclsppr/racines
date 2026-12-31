@@ -233,12 +233,12 @@ relations.append((940002,960239,'Époux probable','Épouse probable','BR44 BR45 
 # Mariages de Freyming et descendants de Catherine Breyer.
 people.extend([
  (960280,None,False,'Anne Marie','ADT','F',None,None,'','BR31 BRAD1 BRR14 BRR18','Mariage n° 29 avec Chrétien Breyer le 15 juin 1936 à Freyming. Sa parenté avec Joséphine Marie Adt, épouse de Jean Kupper, reste inconnue.'),
- (960281,964006,True,'Zina','CAVALLINI','F',('4 NOV 1915','Modène, Italie'),('29 MAR 2004','Moyeuvre-Grande'),'','BR31 BRR3 BRR10 BRR11 BRR15 BRR27 BREI2004 CAV1 CAV2 CAV3 CAV16','Le journal la nomme Zina lors de l’annonce de son mariage avec Paul puis Dina lors de la sérénade. La table donne Zina. Le mariage ressort avec les prénoms Egisto et Marie pour les parents. La naissance en Italie en 1915 concorde avec le décès n° 66. Les dates précises et la filiation restent à confirmer par l’acte de mariage.'),
+ (960281,964006,True,'Zina','CAVALLINI','F',('4 NOV 1915','Modène, Italie'),('29 MAR 2004','Moyeuvre-Grande'),'','BR31 BRR3 BRR10 BRR11 BRR15 BRR27 BREI2004 CAV1 CAV2 CAV3 CAV16 BJO7', 'Le journal la nomme Zina lors de l’annonce de son mariage avec Paul puis Dina lors de la sérénade. La table donne Zina. Le mariage ressort avec les prénoms Egisto et Marie pour les parents. La naissance en Italie en 1915 concorde avec le décès n° 66. La filiation reste à confirmer par l’acte de mariage. Le Journal officiel du 16 mai 1937 donne précisément le 4 novembre 1915 à Modène pour Zina, épouse de Paul, et publie leur naturalisation.'),
  (960282,None,False,'Elfriede Hildegarde','SCHMITT','F',None,('26 FEB 1938','Freyming'),'','BR31 BRR4 BRR12 BRR16 BRE5 BRR7','Première épouse de Philippe Breyer. Son décès n° 14 est inscrit sous Schmitt et sous Breyer.'),
  (960283,None,False,'Alphonsine Françoise','MARTINE','F',('8 MAR 1920','Petite-Rosselle'),('16 NOV 2011','Grostenquin'),'','BR31 BRR5 BRR13 BRR17 BREI2011 BRR25 BRR26','De Béning au mariage de 1938 avec Philippe. La famille la nomme Françoise Breyer née Martiné dans son faire-part de 2011. La messe était annoncée pour le 19 novembre à Hombourg-Haut, suivie de l’inhumation au cimetière de la Cité des Chênes.'),
  (960284,960072,True,'Mathilde','RAUSCHENBERGER','F',('27 APR 1929','Freyming'),('29 JUN 2015','Saint-Avold'),'','BRR20 BRR21 BREI2015 BRR28 BRR9 BR41 BR42 BRR32','Naissance n° 87 et décès n° 320. Son faire-part du 30 juin 2015 la nomme Mathilde Schwarz née Rauschenberger. Elle pourrait être l’un des deux enfants que le journal mentionne à la mort d’Aloyse.'),
  (960285,960072,True,'Paul','RAUSCHENBERGER','M',('3 JAN 1931','Freyming'),('4 APR 2003',FM),'','BRR20 BRR21 BREI2003 BRR29 BRR9 BR41 BR42','Naissance n° 3 et décès n° 102. Le même patronyme et la même commune de naissance que Mathilde orientent vers les enfants d’Aloyse et Catherine.'),
- (960286,None,False,'Jacques','SCHNEIDER','M',('1911',''),None,'Mineur à Merlebach','BR31 BRR4 BRR19 BRR22 BRR23 BRR24 BRR30 BRR31','Il pourrait s’agir de Jakob Schneider, né le 17 novembre 1911 à Merlebach, n° 174. Il épouse une Catherine Breyer à Freyming le 2 septembre 1935, n° 37. Le relevé du mariage avec le nom d’Aloyse Rauschenberger suggère que la mariée est sa veuve.'),
+ (960286,None,False,'Jacques','SCHNEIDER','M',('17 NOV 1911','Merlebach'),None,'Mineur à Merlebach','BR31 BRR4 BRR19 BRR22 BRR23 BRR24 BRR30 BRR31 BJO3 BJO4 BJO5 BJO6 EVC416 EVC417', 'Le 10 septembre 1947, Jacques Schneider, mineur, et Catherine Breyer sont naturalisés français. Le décret confirme les deux dates de naissance, le domicile de Merlebach et le nom de trois enfants de Jacques. Le mariage n° 37 du 2 septembre 1935 à Freyming reste à lire pour identifier formellement la veuve d’Aloyse.'),
 ])
 unions.extend([
  (964002,960241,960280,'15 JUN 1936','Freyming','BR31 BRAD1 BRR14 BRR18'),
@@ -246,7 +246,7 @@ unions.extend([
  (964004,940005,960282,'8 FEB 1936','Freyming','BR31 BRR4 BRR12 BRR16'),
  (964005,940005,960283,'23 SEP 1938','Freyming','BR31 BRR5 BRR13 BRR17'),
 ])
-relations.append((940003,960286,'Époux possible','Épouse possible','BR31 BRR4 BRR19 BRR22 BRR23 BRR24'))
+unions.append((974642,960286,940003,'2 SEP 1935','Freyming','BR31 BRR4 BRR19 BRR24 BRR23 BJO3 BR37 BRR30'))
 # La fille probable de Philippe et d’Elfriede et la famille de Zina, épouse de Paul.
 people.extend([
  (960287,964004,True,'Marie Anne','BREYER','F',('28 JAN 1938','Freyming'),('1 MAY 2012','Metz'),'','BRX3 BRX4 BRX5 BRX6 BRX7 BRR4 BRE5 BRR7 YKM13','Marianne Wucher née Breyer dans le faire-part du 3 mai 2012. Le fichier des décès confirme l’âge, la date et la commune du décès n° 961. L’arbre de Philippe Breyer la rattache vraisemblablement à Philippe et Elfriede Hildegarde Schmitt. Le faire-part de 2012 cite Valérie, Marianne et quatre petits-enfants. Les obsèques sont annoncées à la Grange-aux-Bois le 4 mai, avant l’inhumation au cimetière de l’Est à Metz.'),
@@ -3942,7 +3942,7 @@ baptismes_schirmann.update({
 })
 
 people.extend([
- (974967, None, False, 'Ottelia', 'BENETTI', 'F', ('5 APR 1914', 'Pressana, Italie'), ('16 OCT 2004', 'Pont-à-Mousson (Meurthe-et-Moselle)'), '', 'CAV22 CAV23 BRR3 BREI2004 CAV24 CAV25', 'Ottelia Benetti figure avec Charles Cavallini dans le relevé de leur mariage de 1933. Son prénom, l’année de naissance et le nom du mari dans l’arbre Perotin – Allbach permettent de proposer un rapprochement avec la défunte de Pont-à-Mousson, acte n° 200. Les lieux et dates exactes de naissance et de décès dépendent de cette identification. La naissance d’Iris en 1934 reste à vérifier dans l’acte n° 177.'),
+ (974967, 974643, True, 'Ottelia', 'BENETTI', 'F', ('5 APR 1914', 'Pressana, Italie'), ('16 OCT 2004', 'Pont-à-Mousson (Meurthe-et-Moselle)'), '', 'CAV22 CAV23 BRR3 BREI2004 CAV24 CAV25 VEB1 VEB2 VEB3', 'Ottelia Benetti figure avec Charles Cavallini dans le relevé de leur mariage de 1933. Son prénom, l’année de naissance et le nom du mari dans l’arbre Perotin – Allbach permettent de proposer un rapprochement avec la défunte de Pont-à-Mousson, acte n° 200. Les lieux et dates exactes de naissance et de décès dépendent de cette identification. La naissance d’Iris en 1934 reste à vérifier dans l’acte n° 177. Les critères de recherche des relevés des mariages de 1933 et 1937 rapprochent Ottelia et Gustave. Leur mère serait Jeanne Camon.'),
 ])
 
 people.extend([
@@ -3997,4 +3997,22 @@ unions.extend([
  (974639, 974986, 974984, '4 AUG 1934', 'Paris 20ᵉ', 'JGM4 JGM1'),
  (974640, 974990, 974991, None, None, 'HLG37'),
  (974641, 974992, 974993, None, None, 'HLG37'),
+])
+
+people.extend([
+ (974994, 974642, True, 'Claire Marguerite', 'SCHNEIDER', 'F', ('23 MAY 1936', 'Freyming'), ('9 JUN 2021', 'Freyming-Merlebach'), '', 'BJO3 YKM29 BR31', 'Première des trois mentions. Le décret de 1947 donne le père, Jacques. Le nom de la mère, probablement Catherine Breyer, reste à contrôler dans un acte de filiation.'),
+ (974995, 974642, True, 'Jacques Pierre', 'SCHNEIDER', 'M', ('29 JUN 1938', 'Freyming'), ('30 JUL 2018', 'Schirmeck (Bas-Rhin)'), '', 'BJO3 YKM27 BR31', 'Jacques Pierre est le deuxième enfant cité auprès du mineur Jacques Schneider. La mère serait Catherine Breyer. Contrôle possible dans le décès n° 65 à Schirmeck.'),
+ (974996, 974642, True, 'Élisabeth', 'SCHNEIDER', 'F', ('2 MAY 1940', 'Civray (Vienne)'), ('8 AUG 2003', 'Freyming-Merlebach'), '', 'BJO3 BREI2003 BR31 EVC416 EVC417', 'Troisième enfant cité auprès de Jacques Schneider, née à Civray pendant la guerre. Catherine Breyer est la mère probable. La naissance ne permet pas de fixer la commune d’hébergement du foyer.'),
+ (974997, None, False, 'Augustin', 'BENETTI', 'M', None, None, '', 'VEB1 VEB2 VEB3 VEB4 VEB5 VEB6', 'Augustini dans les critères du mariage de 1933, Augustin en 1937. Agostino dans une généalogie qui propose 1876 à Montecchio Maggiore. La notice militaire d’un homonyme inscrit dans cette commune ne donne ni ses parents ni le jour de sa naissance.'),
+ (974998, None, False, 'Jeanne', 'CAMON', 'F', None, None, '', 'VEB1 VEB2 VEB3', 'Nom retrouvé dans les recherches sur les deux mariages de Moselle. Le prénom Giovanna Maria et les noces à Montagnana en 1911 restent à vérifier en Italie.'),
+ (974999, 974643, True, 'Gustave', 'BENETTI', 'M', ('29 APR 1908', 'Montagnana, Italie'), ('29 SEP 2001', 'Freyming-Merlebach'), '', 'VEB2 EG5 VEB1 VEB3', 'Frère probable d’Ottelia. L’année du relevé de mariage correspond à la naissance indiquée par l’Insee. Montagnana en 1908 précède les noces proposées pour les parents en 1911.'),
+ (975000, None, False, 'Berthe Anne', 'LUTTER', 'F', ('9 JUL 1914', 'Rémelfing'), ('2 SEP 2007', 'Freyming-Merlebach'), '', 'VEB2 YKM22 VEB3', 'Le relevé du mariage de 1937 donne Berthe Lutter. Rapprochement probable avec le décès de Berthe Anne à Freyming-Merlebach, n° 252. Vérifier la date de naissance sur le mariage.'),
+])
+
+unions.extend([
+ (974643, 974997, 974998, None, None, 'VEB1 VEB2 VEB3'),
+])
+
+relations.extend([
+ (974999, 975000, 'Épouse possible', 'Époux possible', 'VEB2 VEB3 EG5 YKM22'),
 ])
