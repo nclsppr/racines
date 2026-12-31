@@ -1433,6 +1433,13 @@ relative_death_refs.update({
     974511:['AVS27'],974592:['AVS36'],974593:['AVM4','CIN1982'],974594:['PPI90']
 })
 relative_death_refs[974576]=['AVE13']
+relative_birth_refs[968417]=relative_birth_refs[968418]=['SMR1']
+relative_death_refs[968417]=['SHB3','SHB4']
+relative_death_refs[968418]=['SMR1','SHB7']
+for child in (968420,968421,968422):relative_birth_refs[child]=['SMR1']
+for child in range(968423,968427):relative_birth_refs[child]=['SHB2']
+relative_birth_refs[960067]=['CF54']
+relative_death_refs[960067]=['CF54','CF33','BER25','BER26']
 relative_birth_refs[969358]=['BAW4','BAW17']
 for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     refs=sources.split()
@@ -1733,6 +1740,7 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     elif i==974221:occupation(job,['SM1831'],'16 MAY 1831','Schwarzenholz (Sarre)')
     elif i==974280:occupation(job,['PLU52'],'FROM 1969','Sarrelouis (Saarlouis)')
     elif job:occupation(job,{
+        960063:['CF41','BER2'],960067:['BER6','BER25','BER26'],960070:['CF41','BER9'],
         974425:['SWG27991'],974426:['SWG27990'],974427:['SWG28327'],974428:['SWG28326'],974430:['SWG29637'],974432:['SWG28134'],974433:['SWG29635'],974436:['SWG28501'],974438:['SWG28338'],974439:['SWG28720'],974441:['SWG30106'],974442:['SWG29617'],974444:['SWG27977'],974448:['SWG28547'],
         974404:['JTR52'],974406:['JTR52'],974408:['JTR32'],974416:['JTR52'],965759:['JTR32'],
         960138:['PFD26','PFD22'],960156:['PFD23','PFD26','PFD22','PFD47'],960157:['PFD46','PFD22'],
@@ -1782,6 +1790,8 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     if i in parentes.tyrol_baptisms:
         date,source_id=parentes.tyrol_baptisms[i]
         event('BAPM',date,parentes.UMH,[source_id])
+    if i==968417:event('BURI','21 AUG 1867','Cimetière Sainte-Cécile, Sheldon, État de New York',['SHB3','SHB4'])
+    if i==960067:event('ORDN','1926','',['BER25'])
     if i==965861:event('BURI','11 DEC 1838',parentes.VO,['SF13'])
     if i==965863:event('BURI','19 MAR 1776',parentes.VO,['SRX6'])
     if i==965871:event('BAPM','25 JUN 1772','Malstatt (Sarre)',['SRX8'])
@@ -2595,6 +2605,9 @@ assert {'2 DATE 13 AUG 1859','2 SOUR @SSM18821@'} <= set(records['@I51@'])
 assert '1 CHIL @I966027@' in records['@F966111@'] and '1 CHIL @I966024@' in records['@F51@']
 assert sum(line.startswith('1 CHIL ') for line in records['@F966115@'])==13
 assert '2 DATE 12 JAN 1844' in records['@F966101@']
+assert {'1 ORDN','2 DATE 1926','2 SOUR @SBER25@'} <= set(records['@I960067@'])
+assert {'1 BURI','2 DATE 21 AUG 1867','2 DATE 19 AUG 1867','2 SOUR @SSHB3@'} <= set(records['@I968417@'])
+assert all('1 BAPM' not in records[f'@I{i}@'] for i in range(968423,968427))
 assert '1 BURI' in records['@I2779@'] and '1 DEAT' not in records['@I2779@']
 assert '2 SURN WUSSLER' in records['@I27@']
 assert '2 STAT challenged' in records['@I13@']

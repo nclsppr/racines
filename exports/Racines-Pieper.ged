@@ -34130,12 +34130,9 @@
 2 SOUR @SCF33@
 2 SOUR @SBER13@
 2 SOUR @SCF41@
-1 OCCU Religieuse garde-malade
-2 SOUR @SCF50@
-2 SOUR @SBER2@
-2 SOUR @SCF33@
-2 SOUR @SBER13@
+1 OCCU Religieuse garde-malade selon le relevé familial
 2 SOUR @SCF41@
+2 SOUR @SBER2@
 1 FAMC @F960014@
 1 NOTE La marge de la naissance d’Odilia confirme son décès le 14 mars 1978. Odilia dans l’arbre. Le prénom, la date et le lieu de naissance correspondent à Odile, décédée à Saint-Jean-de-Bassel, acte n° 10.
 1 SOUR @SCF50@
@@ -34236,33 +34233,23 @@
 2 DATE 14 OCT 1899
 2 PLAC Riedseltz, Bas-Rhin, France
 2 SOUR @SCF54@
-2 SOUR @SBER6@
-2 SOUR @SCF41@
-2 SOUR @SCF33@
-2 SOUR @SBER13@
-2 SOUR @SBER15@
-2 SOUR @SBER16@
 1 DEAT
 2 DATE 4 DEC 1978
 2 PLAC Strasbourg, Bas-Rhin, France
 2 SOUR @SCF54@
-2 SOUR @SBER6@
-2 SOUR @SCF41@
 2 SOUR @SCF33@
-2 SOUR @SBER13@
-2 SOUR @SBER15@
-2 SOUR @SBER16@
-1 OCCU Père oblat selon le relevé familial
-2 SOUR @SCF54@
+2 SOUR @SBER25@
+2 SOUR @SBER26@
+1 OCCU Prêtre oblat de Marie Immaculée
 2 SOUR @SBER6@
-2 SOUR @SCF41@
-2 SOUR @SCF33@
-2 SOUR @SBER13@
-2 SOUR @SBER15@
-2 SOUR @SBER16@
+2 SOUR @SBER25@
+2 SOUR @SBER26@
+1 ORDN
+2 DATE 1926
+2 SOUR @SBER25@
 1 FAMC @F960014@
-1 NOTE L’acte donne Lorenz, né à 19 h 30 et déclaré le 15 octobre. La mention marginale confirme le décès à Strasbourg. Lorent, acte de décès n° 4112. Le répertoire des Oblats donne une autre année pour un Laurent Beringer. Son id
-2 CONC entité reste à vérifier.
+1 NOTE L’acte donne Lorenz, né à 19 h 30 et déclaré le 15 octobre. La mention marginale confirme le décès à Strasbourg. Lorent, acte de décès n° 4112. La liste de 1925 donne Metz et 1900. Le n° 3671 identifie dans le nécrologe l
+2 CONC e père Laurentius Béringer, né en 1899, ordonné en 1926, mort le 4 décembre 1978 à Strasbourg. L’année de naissance, le jour et le lieu du décès concordent avec l’état civil. Le voyage en Pologne reste probable.
 1 SOUR @SCF54@
 1 SOUR @SBER6@
 1 SOUR @SCF41@
@@ -34270,6 +34257,8 @@
 1 SOUR @SBER13@
 1 SOUR @SBER15@
 1 SOUR @SBER16@
+1 SOUR @SBER25@
+1 SOUR @SBER26@
 0 @I960068@ INDI
 1 NAME Théodore /BERINGER/
 2 GIVN Théodore
@@ -34358,12 +34347,9 @@
 2 SOUR @SCF41@
 2 SOUR @SCF33@
 2 SOUR @SBER13@
-1 OCCU Religieuse institutrice
-2 SOUR @SCF56@
-2 SOUR @SBER9@
+1 OCCU Religieuse institutrice selon le relevé familial
 2 SOUR @SCF41@
-2 SOUR @SCF33@
-2 SOUR @SBER13@
+2 SOUR @SBER9@
 1 FAMC @F960014@
 1 NOTE Maria Monika est née à 18 heures et déclarée le 8 juillet. L’arbre dit Monique institutrice en Lorraine. Le fichier des décès nomme Marie Monique, acte n° 8.
 1 SOUR @SCF56@
@@ -44607,7 +44593,8 @@
 1 NOTE À Glatz, l’acte n° 87 donne Julius Joseph, ancien douanier, fils de Hipolit et de Maria née Porejeron. Le SHD et le filtre du relevé de mariage orientent vers Donnelay pour sa naissance, contre Diedenhofen/Metz dans l’acte allema
 2 CONC nd. Il mentionne le mariage avec Madeleine Schwartz à Zoufftgen en novembre 1920, n° 6. Les deux époux sont domiciliés à Wallisfurth. Jules meurt à onze heures à l’hôpital Scheibe de Glatz. Dossier de Caen AC 21 P 439 648. Le r
 2 CONC etour du corps à Thionville est annoncé en septembre 1951. La médaille de 1928 est une attribution probable. Le 11 octobre 1940, le Journal officiel publie une pension avec effet au 16 mars 1938 au nom de Jules Joseph Crouvoisier, pr
-2 CONC éposé des douanes. Les deux prénoms et la profession concordent. Vérifier la naissance sur le dossier de pension.
+2 CONC éposé des douanes. Les deux prénoms et la profession concordent. Vérifier la naissance sur le dossier de pension. La liste du 16 juin 1928 donne pour J.-J. Crouvoisier le recrutement de Sarrebourg et le grade de soldat de réserve da
+2 CONC ns l’artillerie. La section de Thionville annonce la remise de la médaille à un J. Crouvoisier pour le 14 juillet. Les initiales seules ne suffisent pas à établir qu’il s’agit de Jules Joseph.
 1 SOUR @SGHC40@
 1 SOUR @SGHC40_39@
 1 SOUR @SAPC19@
@@ -44625,6 +44612,9 @@
 1 SOUR @SEVD1@
 1 SOUR @SEVD2@
 1 SOUR @SJCR5@
+1 SOUR @SEVD3@
+1 SOUR @SEVD4@
+1 SOUR @SEVD5@
 0 @I965454@ INDI
 1 NAME Louis /CROUVOISIER/
 2 GIVN Louis
@@ -65125,11 +65115,27 @@
 2 DATE 22 APR 1803
 2 PLAC Riedseltz, Bas-Rhin, France
 2 SOUR @SSMR1@
+1 DEAT
+2 DATE 19 AUG 1867
+2 SOUR @SSHB3@
+2 SOUR @SSHB4@
+1 BURI
+2 DATE 21 AUG 1867
+2 PLAC Cimetière Sainte-Cécile, Sheldon, État de New York
+2 SOUR @SSHB3@
+2 SOUR @SSHB4@
 1 FAMC @F967501@
 2 STAT challenged
 1 FAMS @F968507@
-1 NOTE Son mariage la dit fille de Michel Hübsch et d’Ève Kolb. Si ce sont bien l’oncle et la tante du tisserand Michel, elle est sa cousine germaine. À distinguer de Madeleine, née en 1805, qui épouse Jacques Kolb.
+1 NOTE Son mariage la dit fille de Michel Hübsch et d’Ève Kolb. Si ce sont bien l’oncle et la tante du tisserand Michel, elle est sa cousine germaine. À distinguer de Madeleine, née en 1805, qui épouse Jacques Kolb. À Sheldon, le foye
+2 CONC r 49 donne Magdalena Hibsch et la date du 23 avril 1803. La sépulture de Magdalena, épouse de Nicolas Brauner, la dit morte le 19 août à 64 ans. La pierre donne l’année 1867. Inhumée le 21 à Sainte-Cécile de Sheldon. Le lieu d
+2 CONC u décès reste inconnu. La Magdalene du foyer 469 à Sheldon pourrait être la même femme, avec une graphie du nom proche de Brown. Les âges des parents concordent mal.
 1 SOUR @SSMR1@
+1 SOUR @SSHB1@
+1 SOUR @SSHB2@
+1 SOUR @SSHB3@
+1 SOUR @SSHB4@
+1 SOUR @SSHB12@
 0 @I968418@ INDI
 1 NAME Nicolas /BRAUNER/
 2 GIVN Nicolas
@@ -65139,22 +65145,23 @@
 2 DATE 28 NOV 1803
 2 PLAC Riedseltz, Bas-Rhin, France
 2 SOUR @SSMR1@
-2 SOUR @SSMR2@
-2 SOUR @SFB35A@
-2 SOUR @SFB35B@
 1 DEAT
 2 DATE 30 JUL 1883
 2 PLAC Sheldon, État de New York
 2 SOUR @SSMR1@
-2 SOUR @SSMR2@
-2 SOUR @SFB35A@
-2 SOUR @SFB35B@
+2 SOUR @SSHB7@
 1 FAMS @F968507@
-1 NOTE Fils de Nicolas Brauner et de Madelaine Heintz. Un Nicolas Brauner figure sur le manifeste du Franklin à New York le 12 mai 1835. Le village d’origine manque et l’âge du petit Ferdinand pose question.
+1 NOTE Fils de Nicolas Brauner et de Madelaine Heintz. Un Nicolas Brauner figure sur le manifeste du Franklin à New York le 12 mai 1835. Le village d’origine manque et l’âge du petit Ferdinand pose question. Le recensement paroissial de S
+2 CONC heldon donne le 4 décembre 1803 pour Nicolaus. L’annotation sur l’émigration paraît datée du 28 mai 1835. Sa signification reste à établir. Le foyer 469 du recensement fédéral de Sheldon en 1850 réunit probablement ce coupl
+2 CONC e et six de ses enfants. Le nom ressemble à Brown et les âges des parents posent question.
 1 SOUR @SSMR1@
 1 SOUR @SSMR2@
 1 SOUR @SFB35A@
 1 SOUR @SFB35B@
+1 SOUR @SSHB1@
+1 SOUR @SSHB2@
+1 SOUR @SSHB7@
+1 SOUR @SSHB12@
 0 @I968419@ INDI
 1 NAME Ferdinand /BRAUNER/
 2 GIVN Ferdinand
@@ -65181,14 +65188,14 @@
 2 DATE 21 SEP 1830
 2 PLAC Riedseltz, Bas-Rhin, France
 2 SOUR @SSMR1@
-2 SOUR @SSMR2@
-2 SOUR @SFB35B@
 1 FAMC @F968507@
-2 STAT challenged
-1 NOTE Sur le Franklin, une passagère de quatre ans et demi pourrait être cette enfant. Le manifeste ne précise pas les filiations.
+1 NOTE Sur le Franklin, une passagère de quatre ans et demi pourrait être cette enfant. Le manifeste ne précise pas les filiations. La première des sept lignes des enfants à Sheldon donne Margaretha et le 21 septembre 1830. Les deux relev
+2 CONC és concordent.
 1 SOUR @SSMR1@
 1 SOUR @SSMR2@
 1 SOUR @SFB35B@
+1 SOUR @SSHB2@
+1 SOUR @SSHB7@
 0 @I968421@ INDI
 1 NAME Madelaine /BRAUNER/
 2 GIVN Madelaine
@@ -65198,14 +65205,15 @@
 2 DATE 23 OCT 1832
 2 PLAC Riedseltz, Bas-Rhin, France
 2 SOUR @SSMR1@
-2 SOUR @SSMR2@
-2 SOUR @SFB35B@
 1 FAMC @F968507@
-2 STAT challenged
-1 NOTE Sur le Franklin, une passagère de deux ans pourrait être cette enfant. Le manifeste ne précise pas les filiations.
+1 NOTE Sur le Franklin, une passagère de deux ans pourrait être cette enfant. Le manifeste ne précise pas les filiations. La deuxième ligne à Sheldon et le relevé Ott-Masson donnent le 20 octobre 1832, trois jours avant la date retenue pa
+2 CONC r Smith. À contrôler à Riedseltz. Une seconde Magdalene précède Ferdinand au foyer 469 de Sheldon en 1850. Le lien avec les chefs de famille reste implicite.
 1 SOUR @SSMR1@
 1 SOUR @SSMR2@
 1 SOUR @SFB35B@
+1 SOUR @SSHB2@
+1 SOUR @SSHB7@
+1 SOUR @SSHB12@
 0 @I968422@ INDI
 1 NAME Ferdinand /BRAUNER/
 2 GIVN Ferdinand
@@ -65215,14 +65223,84 @@
 2 DATE 19 JUL 1834
 2 PLAC Riedseltz, Bas-Rhin, France
 2 SOUR @SSMR1@
-2 SOUR @SSMR2@
-2 SOUR @SFB35B@
 1 FAMC @F968507@
-2 STAT challenged
-1 NOTE Il porte le prénom de son frère mort dix mois plus tôt. Le 12 mai 1835, il aurait neuf mois révolus. Le Ferdinand du Franklin est donné pour six mois. Identification incertaine.
+1 NOTE Il porte le prénom de son frère mort dix mois plus tôt. Le 12 mai 1835, il aurait neuf mois révolus. Le Ferdinand du Franklin est donné pour six mois. Identification incertaine. Le 17 juillet 1834 de Sheldon et du relevé Ott-Masso
+2 CONC n diffère du 19 juillet relevé par Smith. Cette date lui donnerait aussi neuf mois révolus sur le bateau. Un Ferdinand de 16 ans figure entre la seconde Magdalene et le garçon de 14 ans au foyer 469, à Sheldon en 1850. Le lieu de na
+2 CONC issance paraît reprendre Germany.
 1 SOUR @SSMR1@
 1 SOUR @SSMR2@
 1 SOUR @SFB35B@
+1 SOUR @SSHB2@
+1 SOUR @SSHB7@
+1 SOUR @SSHB12@
+0 @I968423@ INDI
+1 NAME Martin /BRAUNER/
+2 GIVN Martin
+2 SURN BRAUNER
+1 SEX M
+1 BIRT
+2 DATE ABT 1836
+2 SOUR @SSHB2@
+1 FAMC @F968507@
+1 NOTE Quatrième ligne du foyer 49. On lit le nom de Neumann et Williamsville. Le 23 mai proposé par Ott-Masson précéderait l’arrivée du prêtre. Il faut distinguer naissance et baptême. Le garçon de 14 ans du foyer 469 à Sheldon en 1
+2 CONC 850 pourrait être Martin. Le prénom est difficile à lire. La colonne 11 indique qu’il est allé à l’école dans l’année.
+1 SOUR @SSHB1@
+1 SOUR @SSHB2@
+1 SOUR @SSHB5@
+1 SOUR @SSHB7@
+1 SOUR @SSHB8@
+1 SOUR @SSHB12@
+1 SOUR @SSHB13@
+0 @I968424@ INDI
+1 NAME Élisabeth /BRAUNER/
+2 GIVN Élisabeth
+2 SURN BRAUNER
+1 SEX F
+1 BIRT
+2 DATE ABT 1838
+2 SOUR @SSHB2@
+1 FAMC @F968507@
+1 NOTE Elisabetha, cinquième ligne du foyer 49. Les signes de répétition semblent renvoyer à Neumann et à Williamsville comme pour Martin. Le relevé propose le 4 mars. Baptême à rechercher. Une Elizabeth de 12 ans figure au foyer 469
+2 CONC , à Sheldon en 1850. La colonne 11 indique qu’elle est allée à l’école dans l’année. Le rapprochement est probable.
+1 SOUR @SSHB1@
+1 SOUR @SSHB2@
+1 SOUR @SSHB5@
+1 SOUR @SSHB7@
+1 SOUR @SSHB8@
+1 SOUR @SSHB12@
+1 SOUR @SSHB13@
+0 @I968425@ INDI
+1 NAME Marie Françoise /BRAUNER/
+2 GIVN Marie Françoise
+2 SURN BRAUNER
+1 SEX F
+1 BIRT
+2 DATE ABT 1840
+2 SOUR @SSHB2@
+1 FAMC @F968507@
+1 NOTE Maria Francisca, sixième ligne du foyer 49, avec la mention de Sheldon. Le jour et le mois restent à contrôler. La paroisse Sainte-Cécile ne sera fondée qu’en 1848. Frances, 10 ans, au foyer 469, à Sheldon en 1850, est probableme
+2 CONC nt la même enfant. La colonne 11 indique qu’elle est allée à l’école dans l’année.
+1 SOUR @SSHB1@
+1 SOUR @SSHB2@
+1 SOUR @SSHB7@
+1 SOUR @SSHB10@
+1 SOUR @SSHB12@
+1 SOUR @SSHB13@
+0 @I968426@ INDI
+1 NAME Nicolas /BRAUNER/
+2 GIVN Nicolas
+2 SURN BRAUNER
+1 SEX M
+1 BIRT
+2 DATE ABT 1844
+2 SOUR @SSHB2@
+1 FAMC @F968507@
+1 NOTE Nicolaus, septième ligne du foyer 49. Le signe de répétition paraît reprendre Sheldon. À distinguer de son père et de son grand-père du même prénom. Un Nicholas de 6 ans termine la liste du foyer 469, à Sheldon en 1850. Les qua
+2 CONC tre plus jeunes semblent nés dans l’État de New York.
+1 SOUR @SSHB1@
+1 SOUR @SSHB2@
+1 SOUR @SSHB10@
+1 SOUR @SSHB12@
 0 @I969004@ INDI
 1 NAME Anton /WALTER/
 2 GIVN Anton
@@ -87701,7 +87779,10 @@
 1 FAMS @F974396@
 1 NOTE Le témoin de 1898, 32 ans, est beau-frère de Célina. En 1901, même nom, même métier, 35 ans. Son épouse est inscrite Marie Adèle Camus. L’acte de décès de son fils Marc Auguste le nomme en toutes lettres avec feue Marie Camus
 2 CONC . Le 19 juin 1865 correspond au baptême d’un Charles Joseph à Vandeléville. Joseph, cordonnier en 1891, paraît être le père de ce même foyer. En 1906, Charles Joseph est toujours chauffeur chez Durenne. En 1911 à Foug, un Charl
-2 CONC es Legrand de 1865 est pensionnaire avec un Émile de 1890. Le lieu de naissance commun et les deux années concordent. Vérifier le décès à Foug pour confirmer le remariage. Écarter le Charles né à Paris.
+2 CONC es Legrand de 1865 est pensionnaire avec un Émile de 1890. Le lieu de naissance commun et les deux années concordent. Écarter le Charles né à Paris. En 1921, le recensement de Foug donne à Charles Joseph Legrand la même année e
+2 CONC t le même village de naissance. Son épouse est transcrite Aline Hortense Legrand, puis Alice Hortense Dubiard en 1926. L’acte de naissance de Maurice Marcel Dubiard à Montereau donne les prénoms Hortense Aline et cite en marge le m
+2 CONC ariage à Foug avec Charles Joseph Legrand. Les époux y reconnaissent et légitiment Maurice. Le rapprochement avec le père de Marc et d’Émile est probable. Vérifier si l’acte de mariage de Foug le dit veuf de Marie Camus. À Mon
+2 CONC tereau en 1911, Aline Galimard et son fils Raymond sont recensés ensemble. Leurs années de naissance et leur commune, Michery, correspondent au mariage de 1892.
 1 SOUR @SBCM1@
 1 SOUR @SBCM11@
 1 SOUR @SBCM12@
@@ -87717,6 +87798,17 @@
 1 SOUR @SEBL8@
 1 SOUR @SEBL9@
 1 SOUR @SEBL11@
+1 SOUR @SDUB1@
+1 SOUR @SDUB2@
+1 SOUR @SDUB3@
+1 SOUR @SDUB4@
+1 SOUR @SDUB5@
+1 SOUR @SDUB6@
+1 SOUR @SDUB7@
+1 SOUR @SDUB8@
+1 SOUR @SDUB9@
+1 SOUR @SDUB10@
+1 SOUR @SDUB11@
 0 @I974570@ INDI
 1 NAME Jean Baptiste Lucien /BICHET/
 2 GIVN Jean Baptiste Lucien
@@ -97164,11 +97256,19 @@
 1 CHIL @I968420@
 1 CHIL @I968421@
 1 CHIL @I968422@
+1 CHIL @I968423@
+1 CHIL @I968424@
+1 CHIL @I968425@
+1 CHIL @I968426@
 1 MARR
 2 DATE 10 JUL 1828
 2 PLAC Riedseltz, Bas-Rhin, France
 2 SOUR @SSMR1@
+2 SOUR @SSHB1@
+2 SOUR @SSHB7@
 1 SOUR @SSMR1@
+1 SOUR @SSHB1@
+1 SOUR @SSHB7@
 0 @F969007@ FAM
 1 HUSB @I969004@
 1 WIFE @I969005@
@@ -130504,7 +130604,7 @@
 1 TITL Service historique de la Défense • Le parcours des archives françaises rapatriées de Moscou, p. 4 à 6, remise du fonds n° 172 en novembre 2004
 1 NOTE https://www.servicehistorique.sga.defense.gouv.fr/sites/default/files/notices_files/SHDGD_REP_GD_Fonds-MOSCOU.pdf#page=4
 0 @SGRM7@ SOUR
-1 TITL Roland Gautier • Photographie du peloton n° 91 de Dieuze à Lille, collection C. Schwartz, sans identification individuelle
+1 TITL Roland Gautier • Photographie du peloton n° 91 de Dieuze à Lille, collection C. Schwartz, sans identification individuelle • Voir aussi « Peloton », la camionnette et le témoignage de Pierre Tourteaux à Vouziers
 1 NOTE http://garde.rep.mobile.57.free.fr/organisation.htm
 0 @STYS1@ SOUR
 1 TITL Tiroler Landesarchiv • See, MF 0913-2, index rétrospectif des baptêmes, Pircher, p. 6
@@ -136439,4 +136539,109 @@
 0 @SMLD88@ SOUR
 1 TITL Official American Textile Directory • Boston, édition 1917, p. 395, Coaticook, col. 1, Niedner, 34 métiers à tisser
 1 NOTE https://archive.org/download/officialamerican1917bost/page/395.jpg
+0 @SSHB1@ SOUR
+1 TITL Sainte-Cécile de Sheldon, comté de Wyoming, État de New York • recensement paroissial de 1850, famille 49, page de gauche, Nicolas Brauner et Magdalena Hibsch, relevé sur photographie
+1 NOTE https://github.com/nclsppr/racines/blob/main/archives/Sheldon-1850.md#les-parents
+0 @SSHB2@ SOUR
+1 TITL Sainte-Cécile de Sheldon, comté de Wyoming, État de New York • recensement paroissial de 1850, famille 49, page de droite, les sept lignes des enfants Brauner, relevé sur photographie
+1 NOTE https://github.com/nclsppr/racines/blob/main/archives/Sheldon-1850.md#les-enfants
+0 @SSHB3@ SOUR
+1 TITL Sainte-Cécile de Sheldon, comté de Wyoming, État de New York • registre des sépultures, Magdalena Brauner, 21 août, décès le 19 à 64 ans, année complétée par la pierre, relevé sur photographie
+1 NOTE https://github.com/nclsppr/racines/blob/main/archives/Sheldon-1850.md#la-sépulture
+0 @SSHB4@ SOUR
+1 TITL Sainte-Cécile de Sheldon, comté de Wyoming, État de New York • cimetière, pierre de Magdalena, épouse de Nicholas Brauner, décédée le 19 août 1867, relevé sur photographie
+1 NOTE https://github.com/nclsppr/racines/blob/main/archives/Sheldon-1850.md#la-pierre
+0 @SSHB5@ SOUR
+1 TITL Paroisse Saints-Pierre-et-Paul, Williamsville • Les débuts de la mission de Jean Népomucène Neumann en juillet 1836
+1 NOTE https://www.ssppchurch.com/parish-history
+0 @SSHB6@ SOUR
+1 TITL Paul VI • Homélie de canonisation de Jean Népomucène Neumann, 19 juin 1977
+1 NOTE https://www.vatican.va/content/paul-vi/en/homilies/1977/documents/hf_p-vi_hom_19770619.html
+0 @SSHB7@ SOUR
+1 TITL Généalogie Ott-Masson • Descendances 652, couple Brauner et Heubsch 108042 et 108043, enfants dont Martin 108133 et Élisabeth 108041
+1 NOTE https://genealogie.ott-masson.fr/ged4web/fd_28b.htm
+0 @SSHB8@ SOUR
+1 TITL Buffalo & Erie County Public Library • Grosvenor Room, Williamsville, Saints Peter and Paul RC, film 358, p. 23
+1 NOTE https://www.buffalolib.org/sites/default/files/special-collections/guides/ChurchRecordsbyLocation.pdf#page=23
+0 @SSHB9@ SOUR
+1 TITL Brian J. Smith • Williamsville, Saints Peter and Paul, film 1292807, relevé partiel des baptêmes et mariages dès 1836
+1 NOTE https://www.smithancestry.com/places/wmsville/names.htm
+0 @SSHB10@ SOUR
+1 TITL William G. Pomeroy Foundation • Sainte-Cécile de Sheldon, prêtres itinérants puis fondation de la paroisse en 1848
+1 NOTE https://www.wgpfoundation.org/historic-markers/st-cecilias/
+0 @SSHB11@ SOUR
+1 TITL Portrait de Jean Népomucène Neumann • Peintre anonyme, vers 1860, domaine public, Wikimedia Commons, dépôt Joachim Specht
+1 NOTE https://commons.wikimedia.org/wiki/File:Johann_Nepomuk_Neumann.jpg
+0 @SBER25@ SOUR
+1 TITL Oblats de Marie Immaculée • Nécrologe alphabétique, PDF p. 15, n° 03671, Béringer Laurentius, naissance, vœux, ordination et décès
+1 NOTE https://www.omiworld.org/wp-content/uploads/2019.10.27-Necrology-OMI-Index.pdf#page=15
+0 @SBER26@ SOUR
+1 TITL Oblats de Marie Immaculée • Nécrologe par jour, PDF p. 210, 4 décembre, Laurentius Béringer, Strasbourg en 1978
+1 NOTE https://www.omiworld.org/wp-content/uploads/2019.10.27-Necrology-OMI-per-diem.pdf#page=210
+0 @SJCX4@ SOUR
+1 TITL Liste officielle des prisonniers français • n° 42, 22 novembre 1940, p. 16, vue 19, col. droite, Joseph Courvoisier, né à Rang, 403ᵉ DCA
+1 NOTE https://stalags.org/_donotlist/lopg/42.pdf#page=19
+0 @SJCX5@ SOUR
+1 TITL Fichier des décès • Rang (Doubs), 1972, n° 7, Louis Constant Joseph Courvoisier, né à Rang le 7 novembre 1904
+1 NOTE https://www.acte-deces.fr/acte-de-deces-rang
+0 @SGRM28@ SOUR
+1 TITL Wikimaginot • Organisation de la garde républicaine mobile, effectif et montures du peloton à cheval
+1 NOTE https://wikimaginot.eu/V70_glossaire_detail.php?id=1001147
+0 @SGRM29@ SOUR
+1 TITL Claude Cazals • La Garde sous Vichy, 1997, première partie, les 39 montures du peloton
+1 NOTE https://www.force-publique.net/sources/Livres/Cazals/Garde-sous-Vichy.html
+0 @SEVD3@ SOUR
+1 TITL Le Lorrain • 16 juin 1928, p. 5, col. 4, Médaille des Évadés, Alsaciens et Lorrains, décision du 6 juin, recrutement de Sarrebourg. Bibliothèques-Médiathèques de Metz, Prev34
+1 NOTE https://kiosque.limedia.fr/ark:/79345/d56zxgkhkhxjcn92/p5
+0 @SEVD4@ SOUR
+1 TITL Le Lorrain • 12 juillet 1928, p. 3, col. 1, Nouvelles régionales, Thionville, Anciens combattants français, six médailles des Évadés annoncées pour le 14 juillet. Bibliothèques-Médiathèques de Metz, Prev34
+1 NOTE https://kiosque.limedia.fr/ark:/79345/dqr55sd25hb7j80t/p3
+0 @SEVD5@ SOUR
+1 TITL Le Messin • 12 juillet 1928, p. 3, col. 5, Thionville, Anciens combattants français, rendez-vous des sociétaires au café Marty. Bibliothèques-Médiathèques de Metz, P REV 35
+1 NOTE https://kiosque.limedia.fr/ark:/79345/d946ctcrhzb566qx/p3
+0 @SKTC22@ SOUR
+1 TITL Metzer freies Journal • 3 janvier 1924, p. 2, col. 3, Thionville, Standesamt, Roger Crouvoisier parmi les naissances du 23 au 30 décembre. Bibliothèques-Médiathèques de Metz, P REV 16
+1 NOTE https://kiosque.limedia.fr/ark:/79345/db14tt3mtl564b8r/p2
+0 @SDUB1@ SOUR
+1 TITL Archives de Seine-et-Marne • Montereau-Fault-Yonne, 6E323/50, vue 241, mariage n° 18, 9 avril 1892, Léon Galimard et Hortense Aline Dubiard, reconnaissance et légitimation de Raymond
+1 NOTE https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumserv/getImageVisualiseur/DEC/VEC/m_r@@montereau_fault_yonne@@frad077_6e0323_050@@frad077_6e0323_050_241.jpg/N/T17/90/176691
+0 @SDUB2@ SOUR
+1 TITL Archives de Seine-et-Marne • Montereau-Fault-Yonne, 6E323/50, vue 242, fin du mariage n° 18, 9 avril 1892, signatures en haut de la page de gauche
+1 NOTE https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumserv/getImageVisualiseur/DEC/VEC/m_r@@montereau_fault_yonne@@frad077_6e0323_050@@frad077_6e0323_050_242.jpg/N/T17/90/176691
+0 @SDUB3@ SOUR
+1 TITL Archives de Seine-et-Marne • Montereau-Fault-Yonne, 7 E 234, table décennale 1883–1892, vue 100, mariage Galimard et Dubiard
+1 NOTE https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumserv/getImageVisualiseur/DEC/VEC/tables_decennales@@arrondissement_fontainebleau@@frad077_7e0234@@frad077_7e0234_011_100.jpg/N/T17/90/230870
+0 @SDUB4@ SOUR
+1 TITL Archives de Seine-et-Marne • Montereau-Fault-Yonne, 6E323/60, vue 30, naissance n° 102 du 27 juillet 1911, Maurice Marcel Dubiard, né le 25. Mariage Legrand et Dubiard à Foug en marge
+1 NOTE https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumserv/getImageVisualiseur/DEC/VEC/m_r@@montereau_fault_yonne@@frad077_6e0323_060@@frad077_6e0323_060_030.jpg/N/T17/90/176701
+0 @SDUB5@ SOUR
+1 TITL Archives de Seine-et-Marne • Montereau-Fault-Yonne, 6E323/60, vue 31, acte n° 105 bis du 2 août 1911, reconnaissance de Maurice Marcel par sa mère Hortense Aline Dubiard
+1 NOTE https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumserv/getImageVisualiseur/DEC/VEC/m_r@@montereau_fault_yonne@@frad077_6e0323_060@@frad077_6e0323_060_031.jpg/N/T17/90/176701
+0 @SDUB6@ SOUR
+1 TITL Archives de Seine-et-Marne • Montereau-Fault-Yonne, 6E323/60, vue 51, table annuelle de 1911, Maurice Marcel Dubiard, actes nos 102 et 105 bis
+1 NOTE https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumserv/getImageVisualiseur/DEC/VEC/m_r@@montereau_fault_yonne@@frad077_6e0323_060@@frad077_6e0323_060_051.jpg/N/T17/90/176701
+0 @SDUB7@ SOUR
+1 TITL FranceArchives • AD54, Foug, 6 M 33/203, 1921, p. 6-2, l. 25, transcription automatique SocFace, Aline Hortense Legrand
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/66f5a07ce45ab1c36a426bef2aa3e3c31209528f
+0 @SDUB8@ SOUR
+1 TITL FranceArchives • AD54, Foug, 6 M 33/203, 1921, p. 6-2, l. 27, transcription automatique SocFace, Maurice Marcel Legrand, fils, lieu de naissance transcrit Montvreau
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/add6db22c1856d6bc4d874a13e54521c4d0667a0
+0 @SDUB9@ SOUR
+1 TITL FranceArchives • AD54, Foug, 6 M 33/203, 1926, p. 8-2, l. 6, transcription automatique SocFace, Alice Hortense Dubiard
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/a03bb248ce3084825711a7ecdd53ca432a4dea59
+0 @SDUB10@ SOUR
+1 TITL FranceArchives • AD54, Foug, 6 M 33/203, 1926, p. 8-2, l. 7, transcription automatique SocFace, Maurice Legrand, fils, né à Montereau en 1911
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/cc3256eb4c23ca2479d694c320021f1fabe60efb
+0 @SDUB11@ SOUR
+1 TITL Archives de Seine-et-Marne • Montereau-Fault-Yonne, 10 M 438, recensement de 1911, vue 79, image 185, page gauche en bas, nos 2 à 7, Aline Galimard et ses cinq enfants
+1 NOTE https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumserv/getImageVisualiseur/D10M/V10M/600@@frad077_10m438@@frad077_10m438_0185.jpg/N/T17/90/66610
+0 @SSHB12@ SOUR
+1 TITL National Archives, États-Unis • Recensement de 1850, M432, bobine 616, Wyoming County, Sheldon, 24 juillet, p. 59, folio 30, habitation et famille 469, lignes 11 à 18, vue n64
+1 NOTE https://archive.org/details/populationschedu0616unix/page/n64/mode/1up
+0 @SSHB13@ SOUR
+1 TITL Recensement fédéral de 1850 • Instructions aux agents, tableau 1, colonne 11, scolarité au cours de l’année, transcription IPUMS
+1 NOTE https://usa.ipums.org/usa/voliii/inst1850.shtml
+0 @SSHB14@ SOUR
+1 TITL National Archives, États-Unis • Sheldon le 24 juillet 1850, photographie du feuillet entier, voir les trois traits de la colonne 11, lignes 15 à 17
+1 NOTE https://archive.org/download/populationschedu0616unix/page/n64.jpg
 0 TRLR

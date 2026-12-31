@@ -200,12 +200,12 @@ function comingBlock(){
 }
 // For readers who come back, newest first: a day, a title, one line, then the story, the person or the page it opens. Add each publication at the top and keep six.
 const news=[
+ ['31 décembre 2026','Un futur saint à côté de Martin ?','Dans une famille peut-être liée à Liliane, le quatrième enfant ouvre une piste à Williamsville. Pour sa sœur, le scribe a simplement répété les signes de la ligne du dessus.','neumann'],
+ ['31 décembre 2026','Le numéro de Laurent ne change pas','L’année 1900 nous avait fait douter. Chez les Oblats, le n° 3671 et la date du décès permettent de retrouver le frère d’Anne Beringer.','oblat'],
  ['31 décembre 2026','Les trois anniversaires de Gengenbach','Sur la piste de Rose Walter, un chiffre change l’âge de Serafine, un autre déplace son anniversaire de neuf jours. Les deux journaux sont ouverts à la bonne page.','dixmars'],
  ['31 décembre 2026','Était-ce notre Jules à la table des Degeimbre ?','À Beauraing, deux récits du soir du 29 novembre 1932 nomment un Jules Defesche. Celui de la famille avait dix-huit ans. Un homonyme reste possible.','julesbeauraing'],
  ['31 décembre 2026','Héloïse et le témoin de la ligne 100','Une signature sur l’acte de naissance de Cécile nous ramène au recensement de 1891. Le témoin figure probablement juste sous le nom de la mère. Tous deux travaillent dans l’imprimerie.','imprimeriemesnil'],
  ['31 décembre 2026','Les quatre-vingts diamants de Hatice','À Constantinople, une princesse confie quatre-vingts diamants au neveu du peintre Joseph Melling. Elle veut les faire coudre sur un étui à peigne. Une piste du côté de Willy.','hatice'],
- ['31 décembre 2026','Le futur peintre de la ligne 917','En 1906, le nom du patron d’Émile, jeune clerc d’huissier, mène chez les Driesbach. Leur fils Jean a quatre mois. Une piste du côté de Liliane.','clercemile'],
- ['31 décembre 2026','Le père d’Élisabeth est à la page suivante','Sur une branche probable de Lucien, la table des mariages envoie au mauvais couple. Au n° 78, une ouvrière de vingt-deux ans signe juste au-dessus de son père.','deuxleidinger'],
 
 
 ];

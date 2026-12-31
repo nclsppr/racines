@@ -1935,3 +1935,36 @@ main :focus:not(:focus-visible){outline:none}
 .heures-marcel>div+div{border-left:1px solid var(--line)}
 .heures-marcel figcaption,.heritage .heures-marcel figcaption{grid-column:1/-1;margin:16px auto 0;color:var(--muted);max-width:43ch;font:400 15px/1.45 Barlow,Arial,sans-serif}
 .heures-marcel a{color:var(--link);text-decoration:underline;text-underline-offset:3px}
+
+.heritage .h-sheldon{margin:1.55em 0;break-inside:avoid}
+.heritage .h-sheldon figcaption,.h-sheldon-row{display:flex;align-items:baseline;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);padding:11px 0}
+.heritage .h-sheldon figcaption{font:500 24px/1.2 var(--read);text-align:left;color:inherit;flex-wrap:wrap}
+.h-sheldon figcaption span,.h-sheldon-row b,.h-sheldon-row small{font:600 16px/1.45 Barlow,Arial,sans-serif;color:var(--link)}
+.h-sheldon-row span{width:60%;font:400 20px/1.5 var(--read)}
+.h-sheldon-row small{float:right;padding-top:3px;font-variant-numeric:tabular-nums}
+.h-sheldon-row:nth-of-type(2){background:color-mix(in srgb,var(--link) 7%,transparent)}
+.heritage .h-neumann{float:right;width:36%;max-width:215px;margin:.3em 0 1.15em 1.1em;break-inside:avoid}
+.h-neumann img{width:100%;height:auto;display:block}
+.heritage .h-neumann figcaption{font-size:14px;text-align:left}
+@media(max-width:600px){
+ .heritage .h-neumann{float:none;display:flex;align-items:center;width:auto;max-width:none;gap:16px;margin:1.3em 0}
+ .h-neumann img{width:37%}
+ .heritage .h-neumann figcaption{margin:0}
+ .h-sheldon-row span{font-size:17px}
+ .h-sheldon-row small,.h-sheldon-row b,.h-sheldon figcaption span{font-size:14px}
+ .h-sheldon-row small{padding-top:2px}
+ .heritage .h-sheldon figcaption{font-size:20px}
+}
+@media(max-width:365px){
+ .h-sheldon-row{display:block}
+ .h-sheldon-row span{width:100%;display:block}
+}
+
+/* Feuillet de Sheldon (1626 × 2118), mêmes lignes en regard, colonnes 3–4 et 11. */
+.h-school{margin:1.55em 0;break-inside:avoid}
+.h-school-view{display:grid;grid-template-columns:352fr 43fr;gap:6px;cursor:zoom-in}
+.h-school-view span{position:relative;display:block;overflow:hidden;aspect-ratio:352/120}
+.h-school-view span+span{aspect-ratio:43/120}
+.h-school-view span img{display:block;position:absolute;max-width:none;width:461.932%;height:auto;left:-85.227%;top:-765%}
+.h-school-view span+span img{width:3781.395%;left:-3000%}
+.h-school figcaption{color:var(--muted);font:400 15px/1.45 Barlow,Arial,sans-serif;margin:12px 0 0;text-align:left}

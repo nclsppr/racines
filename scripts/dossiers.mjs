@@ -373,10 +373,16 @@ const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,eva
     for(const k of ['MLD56','MLD57','MLD58','MLD61','MLD62','MLD65','MLD69'])assert(article.includes(e(S[k].url)));
     assert.deepEqual(passagesDirects.semainehoffman,['originesleydinger',220]);
     for(const k of [images.janetFoyer,images.heuresHoffman,images.henryBoutique])assert(article.includes(k)&&semaineHoffman().includes(k));
+    assert.deepEqual(passagesDirects.ecolesheldon,['hubsch',15]);
+    assert(ecoleSheldon().includes(images.sheldon1850)&&article.includes(ecoleSheldon()));
+    assert.deepEqual(passagesDirects.sheldon,['hubsch',13]);
+    assert.deepEqual(passagesDirects.neumann,['hubsch',14]);
+    assert(article.includes(images.neumann)&&article.includes('Sept lignes pour huit enfants connus'));
+    for(const k of ['SHB1','SHB2','SHB3','SHB4','SHB5','SHB6','SHB7','SHB8','SHB11'])assert(article.includes(e(S[k].url)));
     assert.deepEqual(passagesDirects.dixmars,['parentsrose',431]);
     assert.deepEqual(passagesDirects.julesbeauraing,['beauraing',22]);
     assert.deepEqual(passagesDirects.deuxpaul,['beauraing',23]);
-    for(const id of ['heritage-beauraing','heritage-serafine']){
+    for(const id of ['heritage-beauraing','heritage-serafine','heritage-neumann']){
       assert(article.includes('id="'+id+'"')&&article.includes('href="#'+id+'"'));
     }
     for(const k of ['VWS13','VWS14','VWS16','VWS17','VWS19','VWS21','VWS23','BJD1','BJD2','BJD3','BJD5'])assert(article.includes(e(S[k].url)));
@@ -447,7 +453,7 @@ for(const [alias,keys] of Object.entries({
   gardemoscou:['GRM5','GRM6','GRM7','CJ1','CF61'],
   garderepublicain:['GRM12','GRM13','GRM14','CPR9','CPR10','CF2','GRM2','GRM3','GRM4'],
   flandre1918:['CJ1','ICR1','ICR14','ICR2','ICR3','ICR15','ICR16','ICR17','ICR18','ICR19','ICR20','JFL1','JFL2','JFL3','JFL4','JFL5','JFL6','JFL7'],julesthionville:['GLZ1','GLZ2','GLZ3','APC19'],
-  zoufftgen:['GLZ1','GLZ4','KTC11','APC19'],evade1928:['GLZ1','EVD1','EVD2'],
+  zoufftgen:['GLZ1','GLZ4','KTC11','APC19'],evade1928:['GLZ1','EVD1','EVD2','EVD3','EVD4','EVD5','JCR5'],
   pictor:['MZ14','MZ16','MZ1'],annamariamenzinger:['MZ14','MZ15','MZ16','MZ18'],
   testamentvalentin:['MZ16','MZ2','MZ19'],jardinvalentin:['MZ19','MZ20','MZ21'],
   nocesmelling:['MZ26','MZ24','MZ25'],baptemesmelling:['MZ27','MZ28','MZ29','MZ31','MZ32','MZ33'],
@@ -466,7 +472,7 @@ for(const [alias,keys] of Object.entries({
   jeannefriche:['JRF13'],deuxfoyersjeanne:['JRF14','JRF15'],embermenil:['MNC13'],augustinejustine:['MNC16'],
   enfantsbarbier:['MNC19','MNC20'],troisprenomsbarbier:['VS80'],deuxdecrets:['BCN3','BCN4'],moncourt1871:['BCN1','BCN2'],vandeleville:['BCN14'],troismariecamus:['BCN18'],
   clercemile:['EBL1','EBL2','EBL3','EBL4','EBL5','EBL16','EBL17'],dentellierescamus:['VDC1','VDC2','VDC3','VDC6','VDC27'],
-  pensionnairesfoug:['EBL5','EBL6','EBL7','VDC15','BCM12','BCM11','EBL1'],
+  pensionnairesfoug:['EBL5','EBL6','EBL7','VDC15','BCM12','BCM11','EBL1','DUB1','DUB2','DUB4','DUB5','DUB7','DUB8','DUB9','DUB10','DUB11'],
   pereswussler:['MWU1','MWU2'],deuxannamaria:['MWU3'],dixseptans:['HSF10','WHK68'],onclejakob:['MWU1','BLB37'],
   ecolehatley:['MLD72','MLD73','MLD74','MLD78'],soeursparker:['MLD49','MLD76','MLD72','MLD77','MLD79','MLD80','MLD81'],
   janetbasket:['MLD56','MLD57','MLD58','MLD20'],semainehoffman:['MLD65','MLD66','MLD67','MLD69','MLD20'],deuxjoe:['MLD59','MLD60','MLD61','MLD62','MLD63','MLD64'],
@@ -508,6 +514,10 @@ for(const [alias,keys] of Object.entries({
   harmoniefreyming:['LMP20','LMP21','LMP9','RFM6','LMP10','RFM7'],
   medaillerose:['LMP20','LMP21','LMP10'],treizeminutes:['BMP21'],
   deuxparoisses:['DIOW4','DIOW5'],hamborn:['DU4','DU6'],
+  ecolesheldon:['SHB1','SHB2','SHB12','SHB13','SHB14'],
+  sheldon:['SHB1','SHB2','SHB3','SHB4','SMR1','FB35A'],
+  neumann:['SHB2','SHB5','SHB6','SHB7','SHB8','SHB9','SHB10','SHB11'],
+  oblat:['CF54','BER15','BER25','BER26','BER16'],
   louismercerie:['PLU8'],franklin:['FB35A','FB35B','SMR1','SMR2','SMR3','SMR4']
 })){
   const [book,index]=passagesDirects[alias];

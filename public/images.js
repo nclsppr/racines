@@ -99,3 +99,5 @@ images.janetFoyer="assets/malden-janet.jpg";
 images.henryBoutique="assets/malden-henry.jpg";
 images.rueQuinze="assets/kurz-quinze.jpg";
 images.rueDeux="assets/kurz-deux.jpg";
+images.neumann="assets/neumann.jpg";
+images.sheldon1850="assets/sheldon-1850.jpg";
