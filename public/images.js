@@ -172,3 +172,7 @@ images.maldenFrancis="assets/malden-francis-1914.webp";
 images.providenceFrances="assets/providence-frances-1927.webp";
 
 images.providenceHarry="assets/providence-harry-1927.webp";
+
+images.beauchet1909="assets/beauchet-jouve-1909.jpg";
+
+images.plumes1931="assets/beauchet-melingue-1931.jpg";

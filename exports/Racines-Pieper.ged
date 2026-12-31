@@ -92907,6 +92907,15 @@
 2 DATE 6 MAR 1782
 2 PLAC Badonvilliers (Meuse)
 2 SOUR @SHLG23@
+1 OCCU Manœuvre
+2 DATE 1 FEB 1801
+2 PLAC Badonvilliers (Meuse)
+2 SOUR @SHLG41@
+1 OCCU Tissier
+2 DATE 3 JAN 1809
+2 PLAC Badonvilliers (Meuse)
+2 SOUR @SHLG39@
+2 SOUR @SHLG40@
 1 OCCU Cultivateur
 2 DATE 2 JUL 1819
 2 PLAC Badonvilliers (Meuse)
@@ -92952,7 +92961,8 @@
 2 CONC éleste. Cultivateur à Badonvilliers en 1819, garde forestier à Luméville puis à Horville, coquetier en 1844 et 1847, manouvrier au mariage de Victor en 1849. Son père et sa mère, Jean Hubert Garnier et Catherine Caboret, sont nomm
 2 CONC és au baptême. La marraine porte le même nom que la mère. Les publications du mariage de Marie le disent déjà garde forestier en 1823. Le 11 mars 1823, il signe au mariage de Marie. L’acte distingue son poste à Luméville du dom
 2 CONC icile à Badonvilliers. Lors de ses premières noces, à dix-sept ans, son père donne son consentement. La lecture du 7 mars dans cet acte est en conflit avec le registre du baptême et le second mariage. On retient le 6. Son frère Jea
-2 CONC n Baptiste a été baptisé le 31 mars 1774 à Badonvilliers, onze jours avant Marie Pezet, sœur de sa future épouse.
+2 CONC n Baptiste a été baptisé le 31 mars 1774 à Badonvilliers, onze jours avant Marie Pezet, sœur de sa future épouse. Manœuvre quand il déclare la mort de son père en 1801. Tissier en janvier 1809, il signe deux actes de décès con
+2 CONC sécutifs, comme père de Marie Anne puis comme fils de Catherine Caboret.
 1 SOUR @SPMTV25@
 1 SOUR @SPMTV26@
 1 SOUR @SHLG1@
@@ -92977,6 +92987,9 @@
 1 SOUR @SHLG29@
 1 SOUR @SHLG31@
 1 SOUR @SHLG34@
+1 SOUR @SHLG39@
+1 SOUR @SHLG40@
+1 SOUR @SHLG41@
 0 @I974787@ INDI
 1 NAME Madelaine /COURTOIS/
 2 GIVN Madelaine
@@ -93062,10 +93075,15 @@
 2 DATE 14 AUG 1920
 2 PLAC Paris 20ᵉ
 2 SOUR @SJGA1@
+1 OCCU Concierge
+2 DATE 1926
+2 PLAC Paris 20ᵉ
+2 SOUR @SJGM7@
 1 FAMS @F974575@
 1 NOTE Elle a 25 ans en juin 1889, à la naissance de sa fille, et 46 au décès de Paul en mai 1910. Sans profession en 1889, elle est concierge en 1910, au 3 rue des Mûriers à Paris. Quatre naissances de 1891 à 1901 situent le ménage ru
 2 CONC e des Gobelins, au 9 puis au 12 puis au 15. Émile meurt au n° 12 en juillet 1894. En août 1916, veuve et toujours concierge à la même adresse, elle signe au mariage d’Alice. Dans le 20ᵉ, elle signe sous Alice en 1916, puis sou
-2 CONC s Georges en 1920. Elle est encore concierge au 3 rue des Mûriers. Le mariage avec Paul ressort dans les relevés de 1888 en Seine-Saint-Denis. Commune à identifier.
+2 CONC s Georges en 1920. Elle est encore concierge au 3 rue des Mûriers. Le mariage avec Paul ressort dans les relevés de 1888 en Seine-Saint-Denis. Commune à identifier. En 1926, Rose Garnier, concierge, est dans le même immeuble que Geor
+2 CONC ges mais dans un autre ménage. En 1931, on y lit Rosalie, veuve née en 1864. En 1936 Rose figure comme mère chez Georges et Jeanne. L’année et Paris concordent.
 1 SOUR @SPMTV32@
 1 SOUR @SPMTV31@
 1 SOUR @SPMTV36@
@@ -93077,6 +93095,9 @@
 1 SOUR @SPMTV42@
 1 SOUR @SJGA1@
 1 SOUR @SJGA7@
+1 SOUR @SJGM5@
+1 SOUR @SJGM6@
+1 SOUR @SJGM7@
 0 @I974791@ INDI
 1 NAME Marie Amélie Eugénie /GARNIER/
 2 GIVN Marie Amélie Eugénie
@@ -93175,20 +93196,37 @@
 2 DATE 13 SEP 1947
 2 PLAC Bagnolet, Seine-Saint-Denis, France
 2 SOUR @SPMTV40@
-1 OCCU Monteur
+1 OCCU Mouleur
 2 DATE 14 AUG 1920
 2 PLAC Paris 20ᵉ
 2 SOUR @SJGA1@
+1 OCCU Mouleur
+2 DATE 1926
+2 PLAC Paris 20ᵉ
+2 SOUR @SJGM7@
+1 OCCU Mouleur
+2 DATE 1931
+2 PLAC Paris 20ᵉ
+2 SOUR @SJGM5@
+1 OCCU Concierge
+2 DATE 1936
+2 PLAC Paris 20ᵉ
+2 SOUR @SJGM6@
 1 FAMC @F974575@
 1 FAMS @F974593@
-1 NOTE Né à onze heures et demie du matin au 123 boulevard de Port-Royal. La mention en marge donne son décès à Bagnolet en 1947. À son mariage, il est monteur et habite au 3 rue des Mûriers. Les renvois 230-2284 et 281-2140 conduisent a
-2 CONC ux décès de son père et de la mère de Jeanne.
+1 NOTE Né à onze heures et demie du matin au 123 boulevard de Port-Royal. La mention en marge donne son décès à Bagnolet en 1947. À son mariage, il est mouleur et habite au 3 rue des Mûriers. Les renvois 230-2284 et 281-2140 conduisent a
+2 CONC ux décès de son père et de la mère de Jeanne. Au 3 rue des Mûriers, le recensement de 1926 et celui de 1931 permettent de relire « mouleur » dans le mariage de 1920. En 1936 il est concierge au 7 rue Vidal-de-la-Blache, professio
+2 CONC n et adresse du témoin de Madeleine deux ans plus tôt.
 1 SOUR @SPMTV40@
 1 SOUR @SPMTV36@
 1 SOUR @SJGA1@
 1 SOUR @SJGA2@
 1 SOUR @SJGA3@
 1 SOUR @SPMTV31@
+1 SOUR @SJGM4@
+1 SOUR @SJGM5@
+1 SOUR @SJGM6@
+1 SOUR @SJGM7@
 0 @I974797@ INDI
 1 NAME Alexandre /RIBEMONT/
 2 GIVN Alexandre
@@ -94016,16 +94054,24 @@
 2 PLAC Paris 11ᵉ
 2 SOUR @SJGA2@
 1 OCCU Tisseur
+2 DATE 9 JUN 1899
+2 PLAC Paris 20ᵉ
+2 SOUR @SJGM1@
+1 OCCU Tisseur
 2 DATE 10 OCT 1901
 2 PLAC Paris 20ᵉ
 2 SOUR @SJVR4@
 1 FAMS @F974591@
-1 NOTE Il signe à la naissance de Jeanne en 1896 et à celle de son fils Oscar en 1901. Il a alors respectivement 27 et 32 ans. Eugénie est dite veuve à son remariage le 7 août 1915.
+1 NOTE Il signe à la naissance de Jeanne en 1896 et à celle de son fils Oscar en 1901. Il a alors respectivement 27 et 32 ans. Eugénie est dite veuve à son remariage le 7 août 1915. Tisseur en juin 1899, il déclare la naissance de Madelei
+2 CONC ne. Jean Gavériaux, tisseur rue des Panoyaux, est témoin. Le lien de ce dernier avec Oscar reste à établir.
 1 SOUR @SJGA2@
 1 SOUR @SJGA3@
 1 SOUR @SJGA1@
 1 SOUR @SJVR4@
 1 SOUR @SJVR1@
+1 SOUR @SJGM1@
+1 SOUR @SJGM3@
+1 SOUR @SJGM4@
 0 @I974838@ INDI
 1 NAME Eugénie Adolphine /RICHEZ/
 2 GIVN Eugénie Adolphine
@@ -94044,6 +94090,10 @@
 2 DATE 23 OCT 1896
 2 PLAC Paris 11ᵉ
 2 SOUR @SJGA2@
+1 OCCU Ménagère
+2 DATE 9 JUN 1899
+2 PLAC Paris 20ᵉ
+2 SOUR @SJGM1@
 1 OCCU Tisseuse
 2 DATE 10 OCT 1901
 2 PLAC Paris 20ᵉ
@@ -94060,7 +94110,8 @@
 1 FAMS @F974591@
 1 FAMS @F974592@
 1 NOTE Les actes de mariage et de décès se lisent tous deux « vingt trois » pour le jour de sa naissance à Bohain. Rue Moret en 1896, rue des Partants en 1901, elle se remarie le 7 août 1915 avec Julien Jouve. Les deux époux donnent le 4
-2 CONC 3 rue des Panoyaux. Elle y meurt à quatre heures du matin. Jeanne donne cette adresse 86 jours plus tard.
+2 CONC 3 rue des Panoyaux. Elle y meurt à quatre heures du matin. Jeanne donne cette adresse 86 jours plus tard. En 1899, elle figure comme ménagère à la naissance de Madeleine. Le 7 janvier 1909, une Eugénie Richez de trente et un ans, d
+2 CONC éjà passementière, signe aux noces de Marie Antoinette Jouve, avec Julien. Tout indique qu’il s’agit des futurs époux.
 1 SOUR @SJGA3@
 1 SOUR @SJGA2@
 1 SOUR @SJGA1@
@@ -94069,6 +94120,12 @@
 1 SOUR @SJVR2@
 1 SOUR @SJVR3@
 1 SOUR @SJVR4@
+1 SOUR @SJGM1@
+1 SOUR @SJGM3@
+1 SOUR @SJGM4@
+1 SOUR @SJVR39@
+1 SOUR @SJVR40@
+1 SOUR @SJVR31@
 0 @I974839@ INDI
 1 NAME Jeanne /GAVÉRIAUX/
 2 GIVN Jeanne
@@ -94089,10 +94146,19 @@
 2 DATE 14 AUG 1920
 2 PLAC Paris 20ᵉ
 2 SOUR @SJGA1@
+1 OCCU Ouvrière
+2 DATE 1931
+2 PLAC Paris 20ᵉ
+2 SOUR @SJGM5@
+1 OCCU Concierge
+2 DATE 1936
+2 PLAC Paris 20ᵉ
+2 SOUR @SJGM6@
 1 FAMC @F974591@
 1 FAMS @F974593@
 1 NOTE Née à quinze heures, avenue Parmentier. L’acte de naissance n° 4643 renvoie au mariage du 14 août 1920 et au décès à Quimper. Le fichier national donne le même jour et le même arrondissement de naissance. Le Georges Gavériau
-2 CONC x né en 1902 dans le 20ᵉ a d’autres parents. En 1901, son père déclare son frère Oscar. À son mariage, le témoin Julien Jouve est très probablement le second mari de sa mère.
+2 CONC x né en 1902 dans le 20ᵉ a d’autres parents. En 1901, son père déclare son frère Oscar. À son mariage, le témoin Julien Jouve est très probablement le second mari de sa mère. Au 3 rue des Mûriers avec Georges en 1926 et en 1
+2 CONC 931. Au 7 rue Vidal-de-la-Blache, le recensement de 1936 répète le métier de concierge par un signe de renvoi. Madeleine, sa sœur, était elle aussi brunisseuse à son premier mariage.
 1 SOUR @SJGA2@
 1 SOUR @SJGA1@
 1 SOUR @SJGA3@
@@ -94101,6 +94167,12 @@
 1 SOUR @SJGA8@
 1 SOUR @SJVR4@
 1 SOUR @SJVR1@
+1 SOUR @SJGM1@
+1 SOUR @SJGM3@
+1 SOUR @SJGM4@
+1 SOUR @SJGM5@
+1 SOUR @SJGM6@
+1 SOUR @SJGM7@
 0 @I974840@ INDI
 1 NAME Julien /JOUVE/
 2 GIVN Julien
@@ -94134,7 +94206,8 @@
 1 NOTE À sa naissance, son père précise ne pas savoir signer. Julien signe à son mariage avec Eugénie Richez, le 7 août 1915. Un témoin du mariage de Jeanne en 1920 porte le même nom, exerce le même métier et habite la même rue. Le
 2 CONC s signatures se ressemblent. Il s’agit très probablement de lui. Le 2 mars 1907, un témoin du mariage de son frère Jean Paul Alphonse se nomme Julien Jouve, étireur au 26 rue Duris. Le témoin se voit donner 29 ans deux mois avan
 2 CONC t son anniversaire. À la classe 1898, Julien est teinturier. Le matricule 3671 donne le 26 rue Duris puis le 43 rue des Panoyaux. Sa campagne contre l’Allemagne est décomptée du 4 août 1914 au 30 janvier 1919. À son décès à hui
-2 CONC t heures quarante, il est manœuvre et veuf d’Eugénie Adolphine Richez. Son acte n° 175, dressé le 14 janvier, concorde avec le matricule et la table.
+2 CONC t heures quarante, il est manœuvre et veuf d’Eugénie Adolphine Richez. Son acte n° 175, dressé le 14 janvier, concorde avec le matricule et la table. Sa sœur Marie Antoinette se marie en janvier 1909. Julien, limonadier, signe au-
+2 CONC dessous d’Eugénie Richez. Il donne la même adresse qu’elle, 3 rue Élisa-Borey, déjà inscrite dans son registre militaire le 17 février 1908.
 1 SOUR @SJGA3@
 1 SOUR @SJGA1@
 1 SOUR @SJVR3@
@@ -94144,6 +94217,8 @@
 1 SOUR @SJVR31@
 1 SOUR @SJVR32@
 1 SOUR @SJVR33@
+1 SOUR @SJVR39@
+1 SOUR @SJVR40@
 0 @I974841@ INDI
 1 NAME Marie Emélie /GARNIER/
 2 GIVN Marie Emélie
@@ -94189,7 +94264,8 @@
 1 NOTE Marie Anne à la naissance de Félicité, Marianne au remariage de Joseph. Son nom se lit Pesey dans les tables de Luméville, Peset ou Pezet dans les actes de mariage. Le garde forestier déclare son décès rue de l’Église le 27 ao
 2 CONC ût 1825. À Dainville, il est à nouveau question du 27 août 1825 et de sa première femme. Les bans de 1823 nomment Marie Anne Pezet comme mère de Marie Garnier. Nicolas Pezet, qui signe au mariage de Marie Garnier en 1823, y est di
 2 CONC t oncle de la mariée. En 1826, un témoin du même nom est beau-frère de Joseph Garnier. Au baptême, elle porte les mêmes prénoms que sa mère et sa marraine. Le 21 décembre 1799 à Demange-aux-Eaux, Marianne Pezet épouse Joseph G
-2 CONC arnier. L’acte rappelle son jour de naissance et ses parents. Le baptême du 4 novembre 1775 figure deux fois dans le registre numérisé, aux vues 18 et 26. Sa sœur Marie a été baptisée le 11 avril 1774.
+2 CONC arnier. L’acte rappelle son jour de naissance et ses parents. Le baptême du 4 novembre 1775 figure deux fois dans le registre numérisé, aux vues 18 et 26. Sa sœur Marie a été baptisée le 11 avril 1774. Le 3 janvier 1809, elle me
+2 CONC t au monde une fille qui reçoit les mêmes prénoms qu’elle. Son âge dans cet acte, vingt-neuf ans, diffère de celui que donne son baptême, trente-trois ans.
 1 SOUR @SHLG8@
 1 SOUR @SHLG9@
 1 SOUR @SHLG13@
@@ -94207,6 +94283,9 @@
 1 SOUR @SHLG31@
 1 SOUR @SHLG34@
 1 SOUR @SHLG35@
+1 SOUR @SHLG37@
+1 SOUR @SHLG38@
+1 SOUR @SHLG39@
 0 @I974843@ INDI
 1 NAME Marie Félicité /GARNIER/
 2 GIVN Marie Félicité
@@ -95389,24 +95468,42 @@
 2 GIVN Jean Hubert
 2 SURN GARNIER
 1 SEX M
+1 DEAT
+2 DATE 31 JAN 1801
+2 PLAC Badonvilliers (Meuse)
+2 SOUR @SHLG41@
+2 SOUR @SHLG42@
+2 SOUR @SHLG40@
 1 FAMS @F974609@
 1 NOTE Nommé avec Catherine Caboret au baptême de leur fils Joseph à Badonvilliers. En 1799 à Demange-aux-Eaux, il est présent au mariage de son fils Joseph, dix-sept ans, et donne son consentement. Les deux parents sont nommés au baptêm
-2 CONC e de Jean Baptiste, le 31 mars 1774, huit ans avant celui de Joseph.
+2 CONC e de Jean Baptiste, le 31 mars 1774, huit ans avant celui de Joseph. Son fils Joseph déclare sa mort le 12 pluviôse an IX. Le décès a eu lieu la veille à onze heures du matin. Catherine est dite veuve à son propre décès en 1809.
 1 SOUR @SHLG23@
 1 SOUR @SHLG28@
 1 SOUR @SHLG29@
 1 SOUR @SHLG34@
+1 SOUR @SHLG38@
+1 SOUR @SHLG40@
+1 SOUR @SHLG41@
+1 SOUR @SHLG42@
 0 @I974903@ INDI
 1 NAME Catherine /CABORET/
 2 GIVN Catherine
 2 SURN CABORET
 1 SEX F
+1 DEAT
+2 DATE 27 JAN 1809
+2 PLAC Badonvilliers (Meuse)
+2 SOUR @SHLG40@
 1 FAMS @F974609@
 1 NOTE Épouse de Jean Hubert Garnier. La marraine qui signe le baptême de Joseph est son homonyme. L’acte de mariage de Joseph et Marianne à Demange-aux-Eaux confirme le nom de la mère du marié. Les deux parents sont nommés au baptêm
-2 CONC e de Jean Baptiste, le 31 mars 1774, huit ans avant celui de Joseph.
+2 CONC e de Jean Baptiste, le 31 mars 1774, huit ans avant celui de Joseph. Le 27 janvier 1809, à dix heures du soir, elle meurt à soixante-douze ans chez son fils Joseph, qui la déclare le lendemain. Juste au-dessus, il déclarait la mort d
+2 CONC e sa petite fille de huit jours.
 1 SOUR @SHLG23@
 1 SOUR @SHLG28@
 1 SOUR @SHLG34@
+1 SOUR @SHLG38@
+1 SOUR @SHLG40@
+1 SOUR @SHLG41@
 0 @I974904@ INDI
 1 NAME Oscar /GAVÉRIAUX/
 2 GIVN Oscar
@@ -95461,6 +95558,18 @@
 2 PLAC Paris 20ᵉ
 2 SOUR @SJVR12@
 2 SOUR @SJVR9@
+1 OCCU Repasseur
+2 DATE 29 MAR 1864
+2 PLAC Paris 20ᵉ
+2 SOUR @SJVR36@
+1 OCCU Émouleur
+2 DATE 11 AUG 1868
+2 PLAC Paris 20ᵉ
+2 SOUR @SJVR37@
+1 OCCU Émouleur
+2 DATE 17 OCT 1870
+2 PLAC Paris 20ᵉ
+2 SOUR @SJVR38@
 1 OCCU Rémouleur
 2 DATE 13 MAY 1896
 2 PLAC Paris 20ᵉ
@@ -95469,7 +95578,9 @@
 1 NOTE Le 9 mai 1878 il déclare la naissance de son fils Julien. L’acte lui donne soixante-dix ans. Il dit ne pas savoir signer. Deux ans plus tard, la déclaration de naissance de Jean Paul Alphonse lui donne encore 70 ans. Les deux actes p
 2 CONC ortent la même adresse. En 1896 son fils Jean, rémouleur comme lui, déclare son décès au 26 rue Duris. Né à Condat dans le Cantal selon cet acte, il aurait alors 79 ans. Il était veuf de Jeanne Bernard avant son mariage avec Ann
 2 CONC e Parent. Le n° 1639 est rappelé au mariage de Jean Paul Alphonse. Le matricule de Julien donne Jean Louis pour le père. Au mariage Jouve et Parent repéré sous les filtres Condat et 1863, le marié est indexé comme né en 1816. Cet
-2 CONC te année est compatible avec le décès de 1896. Vérifier le veuvage de Jeanne Bernard et le prénom Louis avant de fixer sa naissance.
+2 CONC te année est compatible avec le décès de 1896. Vérifier le veuvage de Jeanne Bernard et le prénom Louis avant de fixer sa naissance. Trois déclarations du 20ᵉ, en 1864, 1868 et 1870, donnent Condat pour lieu du mariage. Les âge
+2 CONC s indiqués sont respectivement de 47, 54 et 58 ans pour Jean et de 24, 28 et 30 ans pour Anne. Le premier acte donne le métier de repasseur, les deux suivants celui d’émouleur. Ces trois âges conduiraient à trois années de naissa
+2 CONC nce différentes. Le lieu du mariage est désormais établi, son année reste à confirmer.
 1 SOUR @SJVR3@
 1 SOUR @SJVR1@
 1 SOUR @SJVR8@
@@ -95480,6 +95591,10 @@
 1 SOUR @SJVR33@
 1 SOUR @SJVR34@
 1 SOUR @SJVR35@
+1 SOUR @SJVR36@
+1 SOUR @SJVR37@
+1 SOUR @SJVR38@
+1 SOUR @SJVR39@
 0 @I974908@ INDI
 1 NAME Anne /PARENT/
 2 GIVN Anne
@@ -95488,6 +95603,14 @@
 1 DEAT
 2 DATE BEF 7 AUG 1915
 2 SOUR @SJVR1@
+1 OCCU Journalière
+2 DATE 11 AUG 1868
+2 PLAC Paris 20ᵉ
+2 SOUR @SJVR37@
+1 OCCU Journalière
+2 DATE 17 OCT 1870
+2 PLAC Paris 20ᵉ
+2 SOUR @SJVR38@
 1 OCCU Blanchisseuse
 2 DATE 2 MAR 1907
 2 PLAC Paris 20ᵉ
@@ -95495,7 +95618,8 @@
 1 FAMS @F974611@
 1 NOTE Âgée de 36 ans selon l’acte de naissance de son fils Julien en 1878. Les deux parents sont morts avant le mariage de 1915. À la naissance de Jean Paul Alphonse en 1880, le registre lui en donne 41. Son âge exact reste à vérifier
 2 CONC . En 1907, blanchisseuse et veuve, elle vit au 26 rue Duris avec Jean Paul Alphonse. Elle assiste à son mariage et déclare ne pas savoir signer. Le mariage Jouve et Parent ressort avec le filtre de Condat en 1863. L’année 1839 indiq
-2 CONC uée pour Anne est compatible avec les quarante et un ans de 1880. Vérifier son origine sur l’acte du mariage.
+2 CONC uée pour Anne est compatible avec les quarante et un ans de 1880. Vérifier son origine sur l’acte du mariage. Trois déclarations du 20ᵉ, en 1864, 1868 et 1870, donnent Condat pour lieu du mariage. Les âges indiqués sont respecti
+2 CONC vement de 47, 54 et 58 ans pour Jean et de 24, 28 et 30 ans pour Anne. Le mariage de Marie Antoinette en 1909 donne sa mère comme veuve et situe son domicile passage Ménilmontant.
 1 SOUR @SJVR3@
 1 SOUR @SJVR1@
 1 SOUR @SJVR8@
@@ -95506,6 +95630,10 @@
 1 SOUR @SJVR33@
 1 SOUR @SJVR34@
 1 SOUR @SJVR35@
+1 SOUR @SJVR36@
+1 SOUR @SJVR37@
+1 SOUR @SJVR38@
+1 SOUR @SJVR39@
 0 @I974909@ INDI
 1 NAME Marie /GARNIER/
 2 GIVN Marie
@@ -95605,7 +95733,7 @@
 1 FAMS @F974622@
 1 NOTE Né au 16 passage de Ménilmontant, comme son frère Julien. Le registre de recrutement a été indexé sous « Jena ». Le 2 mars 1907, il épouse Gabrielle Émilie Thomas. Il déclare Jeanne Henriette en 1908. Soldat du 320ᵉ régimen
 2 CONC t d’infanterie, mort pour la France à Vaux-Chapitre. En 1918, une rectification rétablit le 11ᵉ arrondissement de naissance, le nom de sa femme et le 56 rue des Panoyaux. Sa fiche militaire précise comment son corps a été identi
-2 CONC fié et transféré à Douaumont.
+2 CONC fié et transféré à Douaumont. Le Paul Jouve de vingt-huit ans qui signe chez sa sœur en janvier 1909 est très probablement Jean Paul Alphonse. Âge et métier de maroquinier concordent.
 1 SOUR @SJVR8@
 1 SOUR @SJVR3@
 1 SOUR @SJVR9@
@@ -95617,6 +95745,8 @@
 1 SOUR @SJVR26@
 1 SOUR @SJVR27@
 1 SOUR @SJVR28@
+1 SOUR @SJVR39@
+1 SOUR @SJVR40@
 0 @I974914@ INDI
 1 NAME Jean Georges /WAGNER/
 2 GIVN Jean Georges
@@ -96036,13 +96166,18 @@
 2 DATE 21 DEC 1799
 2 PLAC Demange-aux-Eaux (Meuse)
 2 SOUR @SHLG28@
+1 FAMC @F974640@
 1 FAMS @F974624@
-1 NOTE Au mariage de sa fille en décembre 1799 à Demange-aux-Eaux, il signe au bas de l’acte. Le 11 avril 1774, le couple fait baptiser Marie, l’aînée de Marie Anne.
+1 NOTE Au mariage de sa fille en décembre 1799 à Demange-aux-Eaux, il signe au bas de l’acte. Le 11 avril 1774, le couple fait baptiser Marie, l’aînée de Marie Anne. Les deux fiancés signent leur promesse et le mariage du 21 janvier 17
+2 CONC 72. Le curé rapporte une dispense d’affinité accordée le 15. Nicolas naît le 16 novembre.
 1 SOUR @SHLG30@
 1 SOUR @SHLG28@
 1 SOUR @SHLG29@
 1 SOUR @SHLG34@
 1 SOUR @SHLG35@
+1 SOUR @SHLG36@
+1 SOUR @SHLG37@
+1 SOUR @SHLG38@
 0 @I974939@ INDI
 1 NAME Marie Anne /ÉTIENNE/
 2 GIVN Marie Anne
@@ -96051,13 +96186,18 @@
 1 DEAT
 2 DATE BEF 21 DEC 1799
 2 SOUR @SHLG28@
+1 FAMC @F974641@
 1 FAMS @F974624@
-1 NOTE La mère de Marie Anne Pezet porte les mêmes prénoms que sa fille. Elle est déjà décédée au mariage de celle-ci en 1799. Le 11 avril 1774, le couple fait baptiser Marie, l’aînée de Marie Anne.
+1 NOTE La mère de Marie Anne Pezet porte les mêmes prénoms que sa fille. Elle est déjà décédée au mariage de celle-ci en 1799. Le 11 avril 1774, le couple fait baptiser Marie, l’aînée de Marie Anne. Les deux fiancés signent leur pr
+2 CONC omesse et le mariage du 21 janvier 1772. Le curé rapporte une dispense d’affinité accordée le 15. Nicolas naît le 16 novembre.
 1 SOUR @SHLG30@
 1 SOUR @SHLG28@
 1 SOUR @SHLG29@
 1 SOUR @SHLG34@
 1 SOUR @SHLG35@
+1 SOUR @SHLG36@
+1 SOUR @SHLG37@
+1 SOUR @SHLG38@
 0 @I974940@ INDI
 1 NAME Albert Michel Joseph /BABILON/
 2 GIVN Albert Michel Joseph
@@ -96786,6 +96926,256 @@
 1 SOUR @SPTD12@
 1 SOUR @SRSP8@
 1 SOUR @SRSP9@
+0 @I974980@ INDI
+1 NAME Guillaume Jean /JOUVE/
+2 GIVN Guillaume Jean
+2 SURN JOUVE
+1 SEX M
+1 BIRT
+2 DATE 29 MAR 1864
+2 PLAC Paris 20ᵉ
+2 SOUR @SJVR36@
+2 SOUR @SJVR44@
+1 FAMC @F974611@
+1 NOTE Né à sept heures. Le rémouleur Jean, fils du défunt, a trente-deux ans en mai 1896. Guillaume Jean aurait cet âge. Dans la même table, le Jean du lendemain est le fils de Marie Jouve. Le prénom usuel de Guillaume reste à vérifie
+2 CONC r.
+1 SOUR @SJVR36@
+1 SOUR @SJVR44@
+1 SOUR @SJVR45@
+1 SOUR @SJVR12@
+0 @I974981@ INDI
+1 NAME Antoine Jules /JOUVE/
+2 GIVN Antoine Jules
+2 SURN JOUVE
+1 SEX M
+1 BIRT
+2 DATE 11 AUG 1868
+2 PLAC Paris 20ᵉ
+2 SOUR @SJVR37@
+2 SOUR @SJVR46@
+1 FAMC @F974611@
+1 NOTE Né à sept heures, déclaré à quatre heures du soir. Pierre Roux, émouleur à Pantin, signe à côté du second témoin. En 1864, un émouleur de ce nom, quatre ans plus jeune, avait signé pour Guillaume Jean.
+1 SOUR @SJVR37@
+1 SOUR @SJVR46@
+1 SOUR @SJVR36@
+0 @I974982@ INDI
+1 NAME Marie Antoinette /JOUVE/
+2 GIVN Marie Antoinette
+2 SURN JOUVE
+1 SEX F
+1 BIRT
+2 DATE 16 OCT 1870
+2 PLAC Paris 20ᵉ
+2 SOUR @SJVR38@
+2 SOUR @SJVR39@
+2 SOUR @SJVR47@
+1 OCCU Plumassière
+2 DATE 7 JAN 1909
+2 PLAC Paris 11ᵉ
+2 SOUR @SJVR39@
+1 FAMC @F974611@
+1 FAMS @F974637@
+1 NOTE Née à six heures du soir, déclarée le lendemain. Veuve d’Édouard Joseph Morel lors de ses noces avec Eugène Beauchet en 1909. Les âges, le nom Beauchet, le commerce du vin et la rue Mélingue la désignent très probablement com
+2 CONC me la première témoin de son frère Julien en 1915. En 1931, on retrouve à côté du marchand de vins une Marie née à Paris en 1870. La mention de son métier se lit vraisemblablement « plumassière », comme à son mariage.
+1 SOUR @SJVR38@
+1 SOUR @SJVR47@
+1 SOUR @SJVR39@
+1 SOUR @SJVR40@
+1 SOUR @SJVR1@
+1 SOUR @SJVR41@
+1 SOUR @SJVR42@
+1 SOUR @SJVR43@
+0 @I974983@ INDI
+1 NAME Eugène /BEAUCHET/
+2 GIVN Eugène
+2 SURN BEAUCHET
+1 SEX M
+1 BIRT
+2 DATE 1861
+2 PLAC Châteaurenard (Loiret)
+2 SOUR @SJVR39@
+2 SOUR @SJVR41@
+2 SOUR @SJVR42@
+1 OCCU Marchand de vins
+2 DATE 7 JAN 1909
+2 PLAC Paris 11ᵉ
+2 SOUR @SJVR39@
+1 FAMS @F974637@
+1 NOTE Veuf lors du mariage du 7 janvier 1909. Au 19 rue Mélingue en 1926 et en 1931, le département de naissance du marchand de vins est le Loiret. Son épouse est inscrite sous le prénom de Marie.
+1 SOUR @SJVR39@
+1 SOUR @SJVR41@
+1 SOUR @SJVR42@
+1 SOUR @SJVR43@
+0 @I974984@ INDI
+1 NAME Madeleine /GAVÉRIAUX/
+2 GIVN Madeleine
+2 SURN GAVÉRIAUX
+1 SEX F
+1 BIRT
+2 DATE 6 JUN 1899
+2 PLAC Paris 20ᵉ
+2 SOUR @SJGM1@
+2 SOUR @SJGM3@
+2 SOUR @SJGM4@
+1 DEAT
+2 DATE 8 DEC 1969
+2 PLAC Amélie-les-Bains-Palalda (Pyrénées-Orientales)
+2 SOUR @SJGM1@
+1 OCCU Brunisseuse
+2 DATE 7 JAN 1922
+2 PLAC Paris 19ᵉ
+2 SOUR @SJGM3@
+1 OCCU Découpeuse
+2 DATE 4 AUG 1934
+2 PLAC Paris 20ᵉ
+2 SOUR @SJGM4@
+1 FAMC @F974591@
+1 FAMS @F974638@
+1 FAMS @F974639@
+1 NOTE Née à quinze heures au 7 rue de Tlemcen. Les deux mariages confirment le 6 juin, trois jours avant la déclaration. En 1922 elle est brunisseuse, comme Jeanne en 1920. En 1926 les époux sont toujours au 43 bis rue de Belleville. La pr
+2 CONC ofession de Madeleine est laissée en blanc. Son divorce est prononcé en 1932. En 1934 elle est découpeuse au 14 rue des Mûriers. Les deux unions et son décès figurent en marge de la naissance.
+1 SOUR @SJGM1@
+1 SOUR @SJGM2@
+1 SOUR @SJGM3@
+1 SOUR @SJGM4@
+1 SOUR @SJGM8@
+1 SOUR @SJGA1@
+1 SOUR @SJVR4@
+0 @I974985@ INDI
+1 NAME Eugène /JACOB/
+2 GIVN Eugène
+2 SURN JACOB
+1 SEX M
+1 BIRT
+2 DATE 29 DEC 1896
+2 PLAC Paris 19ᵉ
+2 SOUR @SJGM3@
+1 OCCU Inspecteur de police
+2 DATE 7 JAN 1922
+2 PLAC Paris 19ᵉ
+2 SOUR @SJGM3@
+1 FAMS @F974638@
+1 NOTE Inspecteur de police à son mariage en 1922. À la même adresse en 1926, on lit « e. comptable » pour un Eugène Jacob né à Paris en 1896. Ce rapprochement ne suffit pas à affirmer une reconversion. Divorce du 14 novembre 1932, tra
+2 CONC nscrit le 28 avril suivant.
+1 SOUR @SJGM3@
+1 SOUR @SJGM8@
+1 SOUR @SJGM1@
+1 SOUR @SJGM4@
+0 @I974986@ INDI
+1 NAME Lucien /EBERHARD/
+2 GIVN Lucien
+2 SURN EBERHARD
+1 SEX M
+1 BIRT
+2 DATE 26 JAN 1904
+2 PLAC Saint-Quentin, Aisne, France
+2 SOUR @SJGM4@
+1 OCCU Adjudant
+2 DATE 4 AUG 1934
+2 PLAC Paris 20ᵉ
+2 SOUR @SJGM4@
+1 FAMS @F974639@
+1 NOTE Le 4 août 1934, il épouse Madeleine Gavériaux à Paris. Son acte de mariage mentionne la troisième escadrille des formations aériennes d’Afrique occidentale, son domicile à Gao et l’autorisation de son commandant.
+1 SOUR @SJGM4@
+1 SOUR @SJGM1@
+0 @I974987@ INDI
+1 NAME Pierre /GARNIER/
+2 GIVN Pierre
+2 SURN GARNIER
+1 SEX M
+1 BIRT
+2 DATE 5 SEP 1772
+2 PLAC Badonvilliers (Meuse)
+2 SOUR @SHLG38@
+1 BAPM
+2 DATE 5 SEP 1772
+2 PLAC Badonvilliers (Meuse)
+2 SOUR @SHLG38@
+1 FAMC @F974609@
+1 NOTE Né et baptisé le même jour. Pierre Simon est son parrain. En face, le dernier acte est celui de Nicolas Pezet. Leurs cadets se marieront en 1799.
+1 SOUR @SHLG38@
+1 SOUR @SHLG34@
+1 SOUR @SHLG23@
+0 @I974988@ INDI
+1 NAME Nicolas /PEZET/
+2 GIVN Nicolas
+2 SURN PEZET
+1 SEX M
+1 BIRT
+2 DATE 16 NOV 1772
+2 PLAC Badonvilliers (Meuse)
+2 SOUR @SHLG38@
+1 BAPM
+2 DATE 16 NOV 1772
+2 PLAC Badonvilliers (Meuse)
+2 SOUR @SHLG38@
+1 FAMC @F974624@
+1 NOTE Parrain Nicolas Étienne. À la déclaration de naissance de sa nièce Marie en avril 1801, il aurait vingt-huit ans, comme le témoin. Le baptême établit la fratrie. L’identité de l’oncle puis du beau-frère en 1823 et 1826 rest
+2 CONC e à vérifier. Les âges déclarés sont inférieurs d’un an aux âges calculés.
+1 SOUR @SHLG38@
+1 SOUR @SHLG37@
+1 SOUR @SHLG30@
+1 SOUR @SHLG31@
+1 SOUR @SHLG26@
+1 SOUR @SHLG20@
+0 @I974989@ INDI
+1 NAME Marie Anne /GARNIER/
+2 GIVN Marie Anne
+2 SURN GARNIER
+1 SEX F
+1 BIRT
+2 DATE 3 JAN 1809
+2 PLAC Badonvilliers (Meuse)
+2 SOUR @SHLG39@
+1 DEAT
+2 DATE 11 JAN 1809
+2 PLAC Badonvilliers (Meuse)
+2 SOUR @SHLG40@
+1 FAMC @F974595@
+1 NOTE Née à quatre heures du matin, prénommée comme sa mère. Son père déclare sa naissance et, huit jours plus tard, sa mort. Les deux témoins portent les mêmes noms aux deux actes. Sa sœur Marie est née en 1801.
+1 SOUR @SHLG39@
+1 SOUR @SHLG40@
+0 @I974990@ INDI
+1 NAME Claude /PEZET/
+2 GIVN Claude
+2 SURN PEZET
+1 SEX M
+1 DEAT
+2 DATE BEF 21 JAN 1772
+2 SOUR @SHLG37@
+1 FAMS @F974640@
+1 NOTE Père d’Éloy, déjà décédé au mariage de son fils à Badonvilliers.
+1 SOUR @SHLG37@
+0 @I974991@ INDI
+1 NAME Anne /VARNIER/
+2 GIVN Anne
+2 SURN VARNIER
+1 SEX F
+1 DEAT
+2 DATE BEF 21 JAN 1772
+2 SOUR @SHLG37@
+1 FAMS @F974640@
+1 NOTE Mère d’Éloy, déjà décédée à son mariage. La première lettre du nom Varnier appelle une autre lecture, si possible sur le baptême de son fils.
+1 SOUR @SHLG37@
+0 @I974992@ INDI
+1 RESN privacy
+1 NAME Nicolas /ÉTIENNE/
+2 GIVN Nicolas
+2 SURN ÉTIENNE
+1 SEX M
+1 FAMS @F974641@
+1 NOTE Père de Marie Anne. Un Nicolas Étienne est aussi parrain au baptême du fils du couple en novembre 1772.
+1 SOUR @SHLG37@
+1 SOUR @SHLG38@
+0 @I974993@ INDI
+1 RESN privacy
+1 NAME Marie /SIMON/
+2 GIVN Marie
+2 SURN SIMON
+1 SEX F
+1 FAMS @F974641@
+1 NOTE Mère de Marie Anne Étienne dans l’acte de mariage du 21 janvier 1772.
+1 SOUR @SHLG37@
 0 @I940026@ INDI
 1 NAME Thomas /ANDRES/
 2 GIVN Thomas
@@ -109612,11 +110002,15 @@
 2 SOUR @SJGA3@
 1 CHIL @I974839@
 1 CHIL @I974904@
+1 CHIL @I974984@
 1 SOUR @SJGA2@
 1 SOUR @SJGA3@
 1 SOUR @SJGA1@
 1 SOUR @SJVR4@
 1 SOUR @SJVR1@
+1 SOUR @SJGM1@
+1 SOUR @SJGM3@
+1 SOUR @SJGM4@
 0 @F974592@ FAM
 1 HUSB @I974840@
 1 WIFE @I974838@
@@ -109653,6 +110047,7 @@
 1 WIFE @I974842@
 1 CHIL @I974843@
 1 CHIL @I974909@
+1 CHIL @I974989@
 1 MARR
 2 DATE 21 DEC 1799
 2 PLAC Demange-aux-Eaux (Meuse)
@@ -109668,6 +110063,8 @@
 2 SOUR @SHLG28@
 2 SOUR @SHLG29@
 2 SOUR @SHLG31@
+2 SOUR @SHLG39@
+2 SOUR @SHLG40@
 1 SOUR @SHLG9@
 1 SOUR @SHLG8@
 1 SOUR @SHLG2@
@@ -109680,6 +110077,8 @@
 1 SOUR @SHLG28@
 1 SOUR @SHLG29@
 1 SOUR @SHLG31@
+1 SOUR @SHLG39@
+1 SOUR @SHLG40@
 0 @F974596@ FAM
 1 HUSB @I974844@
 1 WIFE @I974843@
@@ -109867,11 +110266,18 @@
 2 SOUR @SHLG23@
 2 SOUR @SHLG28@
 2 SOUR @SHLG29@
+2 SOUR @SHLG38@
+2 SOUR @SHLG40@
+2 SOUR @SHLG41@
 1 CHIL @I974786@
 1 CHIL @I974958@
+1 CHIL @I974987@
 1 SOUR @SHLG23@
 1 SOUR @SHLG28@
 1 SOUR @SHLG29@
+1 SOUR @SHLG38@
+1 SOUR @SHLG40@
+1 SOUR @SHLG41@
 0 @F974610@ FAM
 1 HUSB @I974905@
 1 WIFE @I974906@
@@ -109881,21 +110287,25 @@
 0 @F974611@ FAM
 1 HUSB @I974907@
 1 WIFE @I974908@
-1 MARR Y
-2 SOUR @SJVR3@
-2 SOUR @SJVR1@
-2 SOUR @SJVR9@
-2 SOUR @SJVR12@
-2 SOUR @SJVR34@
-2 SOUR @SJVR35@
+1 MARR
+2 PLAC Condat, Cantal, France
+2 SOUR @SJVR36@
+2 SOUR @SJVR37@
+2 SOUR @SJVR38@
 1 CHIL @I974840@
 1 CHIL @I974913@
+1 CHIL @I974980@
+1 CHIL @I974981@
+1 CHIL @I974982@
 1 SOUR @SJVR3@
 1 SOUR @SJVR1@
 1 SOUR @SJVR9@
 1 SOUR @SJVR12@
 1 SOUR @SJVR34@
 1 SOUR @SJVR35@
+1 SOUR @SJVR36@
+1 SOUR @SJVR37@
+1 SOUR @SJVR38@
 0 @F974612@ FAM
 1 HUSB @I974910@
 1 WIFE @I974909@
@@ -110019,9 +110429,22 @@
 1 WIFE @I974939@
 1 CHIL @I974842@
 1 CHIL @I974959@
+1 CHIL @I974988@
+1 MARR
+2 DATE 21 JAN 1772
+2 PLAC Badonvilliers (Meuse)
+2 SOUR @SHLG30@
+2 SOUR @SHLG28@
+2 SOUR @SHLG29@
+2 SOUR @SHLG36@
+2 SOUR @SHLG37@
+2 SOUR @SHLG38@
 1 SOUR @SHLG30@
 1 SOUR @SHLG28@
 1 SOUR @SHLG29@
+1 SOUR @SHLG36@
+1 SOUR @SHLG37@
+1 SOUR @SHLG38@
 0 @F974625@ FAM
 1 HUSB @I974941@
 1 WIFE @I974935@
@@ -110156,6 +110579,55 @@
 1 SOUR @SRSV15@
 1 SOUR @SRSV16@
 1 SOUR @SRSV17@
+0 @F974637@ FAM
+1 HUSB @I974983@
+1 WIFE @I974982@
+1 MARR
+2 DATE 7 JAN 1909
+2 PLAC Paris 11ᵉ
+2 SOUR @SJVR39@
+2 SOUR @SJVR38@
+2 SOUR @SJVR40@
+1 SOUR @SJVR39@
+1 SOUR @SJVR38@
+1 SOUR @SJVR40@
+0 @F974638@ FAM
+1 HUSB @I974985@
+1 WIFE @I974984@
+1 DIV
+2 DATE 14 NOV 1932
+2 PLAC Tribunal civil de la Seine
+2 SOUR @SJGM3@
+2 SOUR @SJGM4@
+1 MARR
+2 DATE 7 JAN 1922
+2 PLAC Paris 19ᵉ
+2 SOUR @SJGM3@
+2 SOUR @SJGM1@
+2 SOUR @SJGM4@
+1 SOUR @SJGM3@
+1 SOUR @SJGM1@
+1 SOUR @SJGM4@
+0 @F974639@ FAM
+1 HUSB @I974986@
+1 WIFE @I974984@
+1 MARR
+2 DATE 4 AUG 1934
+2 PLAC Paris 20ᵉ
+2 SOUR @SJGM4@
+2 SOUR @SJGM1@
+1 SOUR @SJGM4@
+1 SOUR @SJGM1@
+0 @F974640@ FAM
+1 HUSB @I974990@
+1 WIFE @I974991@
+1 CHIL @I974938@
+1 SOUR @SHLG37@
+0 @F974641@ FAM
+1 HUSB @I974992@
+1 WIFE @I974993@
+1 CHIL @I974939@
+1 SOUR @SHLG37@
 0 @F940036@ FAM
 1 HUSB @I940036@
 1 WIFE @I197@
@@ -126571,7 +127043,7 @@
 1 TITL Limédia • Le Républicain lorrain, 26 janvier 1955, p. 10 · les métiers du magasin et de l’atelier, annonce 371-57
 1 NOTE https://kiosque.limedia.fr/ark:/79345/d75nm26vzr374h63/p10
 0 @SPPM16@ SOUR
-1 TITL Limédia • Metzer freies Journal, 23 mars 1933, p. 6 · naissance d’Albert Michel Auguste chez Auguste Pieper, gendre de M. Babilon
+1 TITL Bibliothèques de Metz • P REV 16, Metzer freies Journal, 23 mars 1933, p. 6. Quinzaine commerciale et vitrine de Wolff, col. 2, naissance d’Albert Michel Auguste chez Auguste Pieper, col. 3 · Limédia
 1 NOTE https://kiosque.limedia.fr/ark:/79345/dq7msvrrlrbv9rg9/p6
 0 @SPPM17@ SOUR
 1 TITL Limédia • Le Républicain lorrain, 28 janvier 1954, p. 2 · faire-part d’Élisabeth Pieper à Merlebach
@@ -148312,4 +148784,88 @@
 0 @SSVL8@ SOUR
 1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 Nr. 1625, table de 1836, Johanna Suhm, p. 22
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482257-252
+0 @SJVR36@ SOUR
+1 TITL Archives de Paris • XXᵉ, V4E 2407, vue 11 en bas à gauche, n° 763. Naissance de Guillaume Jean Jouve le 29 mars 1864, deux émouleurs témoins
+1 NOTE https://archives.paris.fr/_recherche-images/show/367434/image/244557/10/full/3301,/0/default.jpg
+0 @SJVR37@ SOUR
+1 TITL Archives de Paris • XXᵉ, V4E 2452, vue 14 en haut à droite, n° 1989. Antoine Jules Jouve, né le 11 août 1868, Pierre Roux témoin
+1 NOTE https://archives.paris.fr/_recherche-images/show/367690/image/244813/13/full/3160,/0/default.jpg
+0 @SJVR38@ SOUR
+1 TITL Archives de Paris • XXᵉ, V4E 2475, vue 12 en bas à gauche, n° 2649. Marie Antoinette Jouve, née le 16 octobre 1870, déclarée le 17, mariage en marge
+1 NOTE https://archives.paris.fr/_recherche-images/show/367820/image/244943/11/full/3090,/0/default.jpg
+0 @SJVR39@ SOUR
+1 TITL Archives de Paris • XIᵉ, 11M 404, vue 21, à gauche, n° 40. Eugène Beauchet et Marie Antoinette Jouve, 7 janvier 1909. Les témoins au bas de la page
+1 NOTE https://archives.paris.fr/_recherche-images/show/439998/image/317119/20/full/3170,/0/default.jpg
+0 @SJVR40@ SOUR
+1 TITL Archives de Paris • XIᵉ, 11M 404, n° 40 du 7 janvier 1909. Signatures des mariés et des quatre témoins, dont E. Richez et J. Jouve
+1 NOTE https://archives.paris.fr/_recherche-images/show/439998/image/317119/20/640,2014,940,302/full/0/default.jpg
+0 @SJVR41@ SOUR
+1 TITL Archives de Paris • XIXᵉ, 1926, D2M8 304, vue 154 à gauche, ménage 9. Eugène et Marie Beauchet, 19 rue Mélingue
+1 NOTE https://archives.paris.fr/_recherche-images/show/20965/image/20895/153/full/2930,/0/default.jpg
+0 @SJVR42@ SOUR
+1 TITL Archives de Paris • XIXᵉ, 1931, D2M8 457, vue 56 à droite, page 900, 19 rue Mélingue. Eugène et Marie Beauchet
+1 NOTE https://archives.paris.fr/_recherche-images/show/21328/image/21258/55/full/2940,/0/default.jpg
+0 @SJVR43@ SOUR
+1 TITL Archives de Paris • XIXᵉ, 1931, D2M8 457, p. 900. Détail des deux lignes du ménage Beauchet
+1 NOTE https://archives.paris.fr/_recherche-images/show/21328/image/21258/55/1765,1588,1100,152/full/0/default.jpg
+0 @SJVR44@ SOUR
+1 TITL Archives de Paris • XXᵉ, V4E 2407, table, vue 4 à gauche, Guillaume Jean Jouve n° 763 et Jean Jouve n° 774
+1 NOTE https://archives.paris.fr/_recherche-images/show/367435/image/244558/3/full/1796,/0/default.jpg
+0 @SJVR45@ SOUR
+1 TITL Archives de Paris • XXᵉ, V4E 2407, vue 13 à gauche, n° 774 du 30 mars 1864. Jean, fils de Marie Jouve, autre famille
+1 NOTE https://archives.paris.fr/_recherche-images/show/367434/image/244557/12/full/2340,/0/default.jpg
+0 @SJVR46@ SOUR
+1 TITL Archives de Paris • XXᵉ, V4E 2452, table, vue 4 à gauche, Antoine Jules Jouve, n° 1989
+1 NOTE https://archives.paris.fr/_recherche-images/show/367693/image/244816/3/full/1840,/0/default.jpg
+0 @SJVR47@ SOUR
+1 TITL Archives de Paris • XXᵉ, V4E 2475, table, vue 6 en haut à gauche, Marie Antoinette Jouve n° 2649
+1 NOTE https://archives.paris.fr/_recherche-images/show/367824/image/244947/5/full/1798,/0/default.jpg
+0 @SJGM1@ SOUR
+1 TITL Archives de Paris • XXᵉ, V4E 10763, vue 20 en bas à gauche, n° 2169 du 9 juin 1899. Madeleine Gavériaux, deux mariages et le décès en marge
+1 NOTE https://archives.paris.fr/_recherche-images/show/411163/image/288284/19/full/full/0/default.jpg
+0 @SJGM2@ SOUR
+1 TITL Archives de Paris • XXᵉ, D1M9 227, vue 9 à gauche en bas, table des naissances de Madeleine et Oscar Gavériaux
+1 NOTE https://archives.paris.fr/_recherche-images/show/8143/image/8073/8/full/2970,/0/default.jpg
+0 @SJGM3@ SOUR
+1 TITL Archives de Paris • XIXᵉ, 19M 302, vue 5 en bas à gauche, n° 16 du 7 janvier 1922. Mariage d’Eugène Jacob et de Madeleine Gavériaux, divorce en marge
+1 NOTE https://archives.paris.fr/_recherche-images/show/447909/image/325030/4/full/3430,/0/default.jpg
+0 @SJGM4@ SOUR
+1 TITL Archives de Paris • XXᵉ, 20M 395, seconde partie, vue 3 au milieu à droite, n° 1248 du 4 août 1934. Mariage de Lucien Eberhard et de Madeleine Gavériaux
+1 NOTE https://archives.paris.fr/_recherche-images/show/449010/image/326131/2/full/3090,/0/default.jpg
+0 @SJGM5@ SOUR
+1 TITL Archives de Paris • XXᵉ, 1931, D2M8 462, vue 148 en haut à droite, lignes 3 et 4. Georges et Jeanne Garnier au 3 rue des Mûriers
+1 NOTE https://archives.paris.fr/_recherche-images/show/21343/image/21273/147/full/3400,/0/default.jpg
+0 @SJGM6@ SOUR
+1 TITL Archives de Paris • XXᵉ, 1936, D2M8 708, vue 165 à gauche, lignes 13, 14 et 17. Georges, Jeanne et Rose au 7 rue Vidal-de-la-Blache
+1 NOTE https://archives.paris.fr/_recherche-images/show/21749/image/21680/164/full/3610,/0/default.jpg
+0 @SHLG36@ SOUR
+1 TITL AD Meuse • Badonvilliers, E dépôt 18 (1 E 6), vue 35, deuxième acte à droite. Fiançailles d’Éloy Pezet et de Marie Anne Étienne, janvier 1772
+1 NOTE https://archives.meuse.fr/ark:/52669/rf43zxw260s1/dcc5330e-e695-4d34-8445-773dd45155d0
+0 @SHLG37@ SOUR
+1 TITL AD Meuse • Badonvilliers, E dépôt 18 (1 E 6), vue 36, premier acte complet à gauche. Mariage Pezet et Étienne le 21 janvier 1772, dispense du 15
+1 NOTE https://archives.meuse.fr/ark:/52669/rf43zxw260s1/67d645e8-9295-4d09-930e-b3266faecc54
+0 @SHLG38@ SOUR
+1 TITL AD Meuse • Badonvilliers, E dépôt 18 (1 E 6), vue 38, dernier baptême de chaque page. Pierre Garnier le 5 septembre et Nicolas Pezet le 16 novembre 1772
+1 NOTE https://archives.meuse.fr/ark:/52669/rf43zxw260s1/183a78b3-6748-42f7-a400-b30ecb4c7685
+0 @SHLG39@ SOUR
+1 TITL AD Meuse • Badonvilliers, 2 E 26 (3), vue 224, n° 1 à droite. Naissance de Marie Anne Garnier le 3 janvier 1809
+1 NOTE https://archives.meuse.fr/ark:/52669/g60n4q7p13zc/dd05aca5-444b-430a-9587-cb9432ba7c8a
+0 @SHLG40@ SOUR
+1 TITL AD Meuse • Badonvilliers, 2 E 26 (3), vue 235, à gauche. Décès n° 2 de Marie Anne Garnier le 11 janvier 1809 et n° 3 de Catherine Caboret, morte le 27 et déclarée le 28
+1 NOTE https://archives.meuse.fr/ark:/52669/g60n4q7p13zc/85a54768-f6fb-4771-9408-b31055b234ae
+0 @SJGM7@ SOUR
+1 TITL Archives de Paris • XXᵉ, 1926, D2M8 312, vue 109 à droite, lignes 1, 2 et 12. Georges et Jeanne, puis Rose Garnier au 3 rue des Mûriers
+1 NOTE https://archives.paris.fr/_recherche-images/show/20987/image/20917/108/full/3490,/0/default.jpg
+0 @SJGM8@ SOUR
+1 TITL Archives de Paris • XIXᵉ, 1926, D2M8 303, vue 52 en bas à droite. Ménage 11, Eugène et Madeleine Jacob au 43 bis rue de Belleville
+1 NOTE https://archives.paris.fr/_recherche-images/show/20964/image/20894/51/full/3460,/0/default.jpg
+0 @SHLG41@ SOUR
+1 TITL AD Meuse • Badonvilliers, 2 E 26 (3), vue 139, deuxième acte à gauche. Jean Hubert Garnier, mort le 11 pluviôse an IX et déclaré le 12 par son fils Joseph
+1 NOTE https://archives.meuse.fr/ark:/52669/g60n4q7p13zc/0fc61ae0-ab32-4ec3-b208-42abd2a6cb31
+0 @SHLG42@ SOUR
+1 TITL AD Meuse • Badonvilliers, 1 E 637, table décennale, vue 10, page de droite, ligne 6. Jean Hubert Garnier au 12 pluviôse an IX
+1 NOTE https://archives.meuse.fr/ark:/52669/qmcgb6f478nl/6d1ebdad-86ad-49c6-bba9-fcb4557d2007
+0 @SHLG43@ SOUR
+1 TITL AD Meurthe-et-Moselle • Guide, série G, p. 14, officialité de Toul. Dispenses canoniques, G 1314–1323, 1672–1790. Dossier individuel à rechercher
+1 NOTE https://archives.meurthe-et-moselle.fr/sites/default/files/Contenu/Guide/G.pdf#page=14
 0 TRLR

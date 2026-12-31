@@ -1606,6 +1606,22 @@ relative_death_refs[965520]=['VS80']
 relative_death_refs[974970]=['EG10']
 relative_death_refs[974971]=['PFD12']
 relative_death_refs[974972]=['BREI2004']
+relative_birth_refs[974980]=['JVR36', 'JVR44']
+relative_birth_refs[974981]=['JVR37', 'JVR46']
+relative_birth_refs[974982]=['JVR38', 'JVR39', 'JVR47']
+relative_birth_refs[974983]=['JVR39', 'JVR41', 'JVR42']
+relative_birth_refs[974984]=['JGM1', 'JGM3', 'JGM4']
+relative_birth_refs[974985]=['JGM3']
+relative_birth_refs[974986]=['JGM4']
+relative_birth_refs[974987]=['HLG38']
+relative_birth_refs[974988]=['HLG38']
+relative_birth_refs[974989]=['HLG39']
+relative_death_refs[974984]=['JGM1']
+relative_death_refs[974989]=['HLG40']
+relative_death_refs[974902]=['HLG41', 'HLG42', 'HLG40']
+relative_death_refs[974903]=['HLG40']
+relative_death_refs[974990]=['HLG37']
+relative_death_refs[974991]=['HLG37']
 relative_birth_refs[974882]=['VNT10','MLD21']
 relative_death_refs[974882]=['MLD21','VNT10']
 relative_birth_refs[974828]=['SHB18']
@@ -1962,10 +1978,34 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
         occupation(job,['PMTV31'],'29 MAY 1910','Paris 20ᵉ')
         occupation(job,['PMTV42'],'12 AUG 1916','Paris 20ᵉ')
         occupation(job,['JGA1'],'14 AUG 1920','Paris 20ᵉ')
+        occupation(job,['JGM7'],'1926','Paris 20ᵉ')
     elif i==974797:occupation(job,['PMTV42'],'12 AUG 1916','Paris 20ᵉ')
-    elif i in (974796,974839):occupation(job,['JGA1'],'14 AUG 1920','Paris 20ᵉ')
-    elif i==974907:occupation(job,['JVR12'],'13 MAY 1896','Paris 20ᵉ')
-    elif i==974908:occupation(job,['JVR9'],'2 MAR 1907','Paris 20ᵉ')
+    elif i==974796:
+        occupation('Mouleur',['JGA1'],'14 AUG 1920','Paris 20ᵉ')
+        occupation('Mouleur',['JGM7'],'1926','Paris 20ᵉ')
+        occupation('Mouleur',['JGM5'],'1931','Paris 20ᵉ')
+        occupation('Concierge',['JGM6'],'1936','Paris 20ᵉ')
+    elif i==974839:
+        occupation('Brunisseuse',['JGA1'],'14 AUG 1920','Paris 20ᵉ')
+        occupation('Ouvrière',['JGM5'],'1931','Paris 20ᵉ')
+        occupation('Concierge',['JGM6'],'1936','Paris 20ᵉ')
+    elif i in (974982,974983):occupation(job,['JVR39'],'7 JAN 1909','Paris 11ᵉ')
+    elif i==974984:
+        occupation('Brunisseuse',['JGM3'],'7 JAN 1922','Paris 19ᵉ')
+        occupation('Découpeuse',['JGM4'],'4 AUG 1934','Paris 20ᵉ')
+    elif i==974985:occupation(job,['JGM3'],'7 JAN 1922','Paris 19ᵉ')
+    elif i==974986:occupation(job,['JGM4'],'4 AUG 1934','Paris 20ᵉ')
+    elif i==974987:event('BAPM','5 SEP 1772','Badonvilliers (Meuse)',['HLG38'])
+    elif i==974988:event('BAPM','16 NOV 1772','Badonvilliers (Meuse)',['HLG38'])
+    elif i==974907:
+        occupation('Repasseur',['JVR36'],'29 MAR 1864','Paris 20ᵉ')
+        occupation('Émouleur',['JVR37'],'11 AUG 1868','Paris 20ᵉ')
+        occupation('Émouleur',['JVR38'],'17 OCT 1870','Paris 20ᵉ')
+        occupation(job,['JVR12'],'13 MAY 1896','Paris 20ᵉ')
+    elif i==974908:
+        occupation('Journalière',['JVR37'],'11 AUG 1868','Paris 20ᵉ')
+        occupation('Journalière',['JVR38'],'17 OCT 1870','Paris 20ᵉ')
+        occupation(job,['JVR9'],'2 MAR 1907','Paris 20ᵉ')
     elif i==974911:
         occupation('Cabaretier',['HLG33'],'23 OCT 1799','Montigny-lès-Vaucouleurs (Meuse)')
         occupation('Manœuvre',['HLG24'],'2 MAR 1823')
@@ -1982,9 +2022,11 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
         occupation('Manœuvre',['JVR33'],'13 JAN 1926','Paris 20ᵉ')
     elif i==974837:
         occupation(job,['JGA2'],'23 OCT 1896','Paris 11ᵉ')
+        occupation(job,['JGM1'],'9 JUN 1899','Paris 20ᵉ')
         occupation(job,['JVR4'],'10 OCT 1901','Paris 20ᵉ')
     elif i==974838:
         occupation('Ourdisseuse',['JGA2'],'23 OCT 1896','Paris 11ᵉ')
+        occupation('Ménagère',['JGM1'],'9 JUN 1899','Paris 20ᵉ')
         occupation('Tisseuse',['JVR4'],'10 OCT 1901','Paris 20ᵉ')
         occupation('Passementière',['JVR1'],'7 AUG 1915','Paris 20ᵉ')
         occupation('Passementière',['JGA3'],'20 MAY 1920','Paris 20ᵉ')
@@ -1998,6 +2040,8 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     elif i in (974862,974864,974865,974872):occupation(job,refs[:1])
     elif i==974786:
         event('BAPM','6 MAR 1782','Badonvilliers (Meuse)',['HLG23'])
+        occupation('Manœuvre',['HLG41'],'1 FEB 1801','Badonvilliers (Meuse)')
+        occupation('Tissier',['HLG39','HLG40'],'3 JAN 1809','Badonvilliers (Meuse)')
         occupation('Cultivateur',['HLG13'],'2 JUL 1819','Badonvilliers (Meuse)')
         occupation('Garde forestier',['HLG26','HLG24'],'11 MAR 1823','Luméville-en-Ornois (Meuse)')
         occupation('Garde forestier',['HLG14'],'27 AUG 1825','Luméville-en-Ornois (Meuse)')
@@ -2685,7 +2729,9 @@ for f,dad,mum,when,where,ref in parentes.unions:
         event('MARR',refs=ref.split())
         text_line(2,'NOTE','Époux aux naissances de 1885 et 1886. Vérifier leur identité au mariage de Falck.')
     if f==974591:event('MARR',refs=['JVR4','JVR1','JGA3'])
-    if f in (974609,974611):event('MARR',refs=ref.split())
+    if f==974611:event('MARR',location='Condat (Cantal)',refs=['JVR36','JVR37','JVR38'])
+    if f==974638:event('DIV','14 NOV 1932','Tribunal civil de la Seine',['JGM3','JGM4'])
+    if f==974609:event('MARR',refs=ref.split())
     if f==974593:text_line(1,'NOTE','À dix heures quarante, sans contrat de mariage. Les témoins sont Alexandre Ribemont, machiniste, et Julien Jouve, limonadier.')
     if f==974575:
         event('MARR',refs=['PMTV32','PMTV31'])
@@ -3137,6 +3183,12 @@ assert all('2 STAT challenged' not in records[f'@I{i}@'] for i in [974787,974843
 assert '2 DATE 11 MAY 1827' in records['@I974847@'] and '2 DATE 12 MAY 1827' not in records['@I974847@']
 assert {'2 DATE 27 AUG 1825','2 SOUR @SHLG14@','1 NAME Marie Anne /PESEY/'}<=set(records['@I974842@'])
 assert {'2 DATE 3 DEC 1892','2 DATE 25 JUL 1894','2 SOUR @SPMTV41@'}<=set(records['@I974794@'])
+assert {'1 OCCU Mouleur','1 OCCU Concierge','2 SOUR @SJGM6@'}<=set(records['@I974796@'])
+assert {'1 WIFE @I974982@','2 DATE 7 JAN 1909','2 SOUR @SJVR39@'}<=set(records['@F974637@'])
+assert {'1 DIV','2 DATE 14 NOV 1932','1 WIFE @I974984@'}<=set(records['@F974638@'])
+assert {'2 DATE 6 JUN 1899','2 DATE 8 DEC 1969','1 FAMC @F974591@'}<=set(records['@I974984@'])
+assert {'2 DATE 21 JAN 1772','2 SOUR @SHLG37@'}<=set(records['@F974624@'])
+assert {'2 DATE 31 JAN 1801','2 SOUR @SHLG41@'}<=set(records['@I974902@'])
 assert '2 DATE 13 SEP 1947' in records['@I974796@']
 assert {'1 HUSB @I974796@','1 WIFE @I974839@','2 DATE 14 AUG 1920'}<=set(records['@F974593@'])
 assert {'1 OCCU Ourdisseuse','1 OCCU Passementière','2 DATE 20 MAY 1920'}<=set(records['@I974838@'])
