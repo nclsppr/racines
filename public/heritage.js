@@ -17,6 +17,44 @@ const bilanHudnut=()=>{
  </details>`;
 };
 const heritageProof=(title,keys)=>`<details class="h-proof"><summary>${title}</summary>${keys.split(' ').map(ref).join('')}</details>`;
+// Un hiver commence en décembre. Les années seules, les bornes et les proches sont hors champ.
+function hiversFamille(records){
+ const hivers=Array.from({length:21},(_,i)=>({year:1803+i,items:[]}));
+ const vus=new Set();
+ for(const p of Object.values(records)){
+  const match=/^(\d{1,2}) (DEC|JAN|FEB) (\d{4})$/.exec(p.death||'');
+  if(!match)continue;
+  const [,day,month,year]=match, winter=+year-(month==='DEC'?0:1);
+  const ligne=hivers[winter-1803];
+  if(!ligne)continue;
+  const rank=['DEC','JAN','FEB'].indexOf(month)*32+Number(day);
+  const key=[p.given,p.surname,p.death].join('|');
+  if(vus.has(key))continue;
+  vus.add(key);
+  ligne.items.push({p,rank});
+ }
+ for(const row of hivers)row.items.sort((a,b)=>a.rank-b.rank||a.p.id-b.p.id);
+ return hivers;
+}
+function hiver1813(){
+ const rows=hiversFamille(P), cible=rows[10].items;
+ const total=rows.reduce((s,r)=>s+r.items.length,0);
+ const max=Math.max(1,...rows.map(r=>r.items.length));
+ const prev=Math.max(...rows.filter(r=>r.year!==1813).map(r=>r.items.length));
+ return `<figure class="h-digital h-hiver">
+  <figcaption><strong>${cible.length} décès sur ${total}</strong> durant l’hiver 1813–1814
+   <span>Décès datés de décembre à février, sur les 21 hivers qui entourent celui de 1813–1814.</span></figcaption>
+  <div class="h-gel" aria-hidden="true">${rows.map(({year,items})=>`<div class="${year===1813?'pic':''}">
+    <i style="height:${100*items.length/max}%">${items.length?`<b>${items.length}</b>`:''}</i>
+    ${(year-1803)%5===0?`<span>${year}</span>`:''}</div>`).join('')}</div>
+  <small>Chaque barre commence en décembre. Même si on écarte les trois dates de Sarrelouis à vérifier, il reste ${cible.length-3} décès cet hiver-là sur ${total-3} relevés. Les autres hivers en comptent au plus ${prev} chacun.</small>
+  <details><summary>Voir les ${total} noms et les dates</summary>
+   <p>Un hiver par ligne, de décembre 1803 à février 1824. Les fiches d’ascendance, même hypothétiques, entrent dans le calcul si le jour du décès est connu. Les proches en sont exclus. Un nom, des prénoms et un jour de décès identiques ne comptent qu’une fois.</p>
+   <dl>${rows.map(({year,items})=>`<div><dt>${year}–${year+1}</dt><dd>${items.map(({p})=>`<button data-source="${p.id}" class="h-link">${e(nameOf(p))} · ${e(p.died)}</button>`).join('')||'Aucune date relevée'}</dd></div>`).join('')}</dl>
+   ${heritageLink('HVR5','Comment vérifier le décompte')}
+  </details>
+ </figure>`;
+}
 function preuveMartin(){
  return `<figure class="h-digital h-martin">
  <a href="${e(S.SHB20.url)}" target="_blank" rel="noopener noreferrer">${img('martinM','Browner, Martin, 27 ans. Compagnie M, blessé à Cold Harbor le 3 juin, mort à Annapolis le 13 août 1864.','width="943" height="182" loading="lazy"')}</a>
@@ -333,7 +371,8 @@ function heritagePage(){
  <h1 id="h-title">La médaille de papier de Willy Pieper</h1>
  <p>En 1931, un apprenti ferblantier de Merlebach remporte le bronze. Quatre jours après le palmarès, le journal prévient qu’aucune médaille ne sera distribuée.</p>
  <div class="h-tools"><button class="btn" data-tour>Lire l’histoire ${ic('down')}</button><button data-heritage-copy>Partager</button><button data-act="print">Imprimer</button><span role="status" id="h-status"></span></div>
- <div role="navigation" class="h-picks h-digital" aria-label="Cinquante et une histoires à découvrir">
+ <div role="navigation" class="h-picks h-digital" aria-label="Cinquante-deux histoires à découvrir">
+ <a href="#heritage-hiver"><span>1814</span>Dix heures entre deux familles · Willy, Yvette et Lucien ${ic('arrow')}</a>
  <a href="#heritage-coldharbor"><span>1864</span>La lettre M sur la tombe de Martin · piste côté Liliane ${ic('arrow')}</a>
  <a href="#heritage-rombas"><span>1906</span>Les signatures de Rombas · piste côté Willy ${ic('arrow')}</a>
  <a href="#heritage-togus"><span>1886</span>La date gravée à Togus · piste côté Lucien ${ic('arrow')}</a>
@@ -413,6 +452,19 @@ function heritagePage(){
  <p class="h-digital">Suzanne Michel, l’arrière-grand-mère de Willy du côté des Pieper, était couturière à Sarrelouis. Son père Antoine était cordonnier. Et Christian, le père présumé de son mari Joachim Pieper&nbsp;? Les généalogistes en font un autre cordonnier, à Lenzen sur l’Elbe. On espérait le reconnaître à son métier. Puis on a ouvert un livre de 1804 et lu, au milieu d’une longue liste, ${heritagePassage('christianpieper','«&nbsp;45 Schuster&nbsp;»')}. Quarante-cinq cordonniers pour 2&#8239;095 habitants.</p>
  ${heritageProof('La couturière et les cordonniers de Lenzen','SAL1 P1 P2 PLZ1 PLZ2 PLZ15 PLZ13 PLZ14')}
  ${heritageProof('Le palmarès, le rectificatif et les artisans','PP1 PPM20 PPM21 PPM22 PPM23 PPM24 PPM19 PPM1 PPM18 PPM32 PPM33 PPM2 PPM30 PPM31 PPM7 PPM25 PPM26 PPM27 PPM28')}
+ <h3 class="h-digital" id="heritage-hiver" tabindex="-1">Dix heures entre deux familles</h3>
+ <p class="h-digital">Chez les ancêtres possibles de Lucien, deux parents meurent à dix heures d’intervalle. Pour comprendre ce qui les relie, il faut avancer de neuf ans dans les registres.</p>
+ <p class="h-digital">Le 5 février 1814, à onze heures du soir, ${heritageLink('SC32','Élisabeth Schmitt')} meurt. Sa fille Louise Walter a vingt-huit ans. Elle a déjà perdu ${heritageLink('SC31','son père Jean Adam')} le 30 juin précédent.</p>
+ <p class="h-digital">Le lendemain matin, le 6 février à neuf heures, ${heritageLink('SC22','Guillaume Arnu')} meurt à Folkling. Son fils a douze ans. Les deux amis qui déclarent le décès sont déjà venus un mois plus tôt pour ${heritageLink('SC20','Anne Barbier')}, la mère du garçon.</p>
+ <p class="h-digital">En dix heures, Louise et le garçon de Folkling ont chacun perdu le seul parent qui leur restait. Neuf ans plus tard, le 2 septembre 1823, on les retrouve ${heritageLink('SC12','sur la même page du registre de Forbach')}. Le garçon a vingt-deux ans. L’acte le nomme Guillaume Arnould. ${heritageLink('SC13','Il épouse Louise Walter')}, trente-huit ans, veuve d’Antoine Zimmer. On ignore quand ils se sont rencontrés. Et nous n’avons trouvé aucun lien entre cette famille Walter et celle de Rose.</p>
+ <p class="h-digital">Du côté d’Yvette, un troisième acte nous ramène à cette même soirée. Le 5 février, vers dix heures du soir, une heure à peine avant la mère de Louise, ${heritageLink('WR5','Balthasar Wirig')} meurt au moulin de Seingbouse. C’était le ${heritageLink('WR3','neuvième anniversaire de son mariage')} avec Suzanne Bonhomme.</p>
+ ${hiver1813()}
+ <p class="h-digital">Les actes de décès nous donnent quatre dates. Pour les trois de Sarrelouis, il faut encore vérifier les registres. Du côté de Willy, les arbres donnent le 21 décembre pour la mort de la mère de Suzanne Michel, le 30 pour son grand-père et le 31 pour son père. À treize ans, ${heritagePassage('decembre1813','elle aurait perdu les trois en dix jours.')}</p>
+ <p class="h-digital">Que se passait-il dans sa ville&nbsp;? Une ${heritageLink('HVR1','chronique locale')} rapporte que, le 29 novembre 1813, le maire signalait déjà l’arrivée de quatre bateaux de malades venus de Trèves. Les salles de l’hôpital étaient pleines. La caserne aussi.</p>
+ <figure class="h-digital h-neige"><a href="${e(S.HVR2.url)}" target="_blank" rel="noopener noreferrer">${img('wochenblatt1813','Extrait allemand sur les habitants de Sarrelouis occupés à soigner les malades et les blessés en 1813.','width="784" height="327" loading="lazy"')}</a>
+ <figcaption>Un récit publié en 1901 décrit les habitants occupés à soigner les blessés et les malades. ${heritageLink('HVR2','Evangelisches Wochenblatt, 28 juillet 1901, p. 220')}. SULB, domaine public, détail de la colonne de droite.</figcaption></figure>
+ <p class="h-digital">L’${heritageLink('HVR3','inventaire de la garnison')} décrit un registre de soldats admis à l’hospice civil. La chronique évoque une épidémie. Rien ne permet de lui attribuer les trois décès chez les Michel. Ce que nous pouvons compter dépend aussi des actes retrouvés et des branches explorées. Ces dates ne permettent pas de mesurer la mortalité dans ces villages.</p>
+ <div class="h-digital">${heritageProof('Les quatre actes, le mariage et les récits de Sarrelouis','SC20 SC21 SC22 SC32 SC12 SC13 WR6 WR5 WR3 WR4 P1 P2 SAL21 SAL1 HVR1 HVR2 HVR3 HVR4 HVR5')}</div>
  <h3 class="h-digital" id="heritage-rombas" tabindex="-1">Elle écrit les deux noms</h3>
  <p class="h-digital">À Rombas, le 31 juillet 1906, Maria signe juste sous le nom de son mari. Elle est la petite-fille de Gertrude Pieper, peut-être la sœur de Guillaume, notre ancêtre du côté de Willy.</p>
  <p class="h-digital">Au premier feuillet, le greffier qu’elle épouse s’appelle <i>Stanislaus Luzian Kieffer</i>. En bas du second, il a signé <i>Lucien Kieffer</i>. Sur la ligne au-dessous, Maria écrit ${heritageLink('RMK2','<strong>Kieffer Michel</strong>')}. Suivent les signatures d’un ouvrier des forges et d’un instituteur. Franz et Edmund, eux aussi, ont choisi leur prénom français. François et Edmond.</p>
@@ -482,7 +534,8 @@ function heritagePage(){
  <h3 class="h-digital" id="heritage-victoire" tabindex="-1">Elle signe Victoire</h3>
  <p class="h-digital">Une piste côté Willy nous mène chez les parents d’Amélie Garnier, la seconde épouse de Jean Baptiste Hector. Quel prénom sa mère choisissait-elle entre les deux qu’on lui avait donnés ?</p>
  <p class="h-digital">Le 5 novembre 1849, à dix heures du matin, le maire de Luméville inscrit ${heritageLink('PMTV25','Marguerite Victoire Salme')} dans le registre des mariages. Elle a vingt-quatre ans, elle est manouvrière. Elle épouse un sabotier de vingt ans, Victor Céleste Garnier. ${heritageLink('PMTV26','Tournez la page')}. Repérez la grande boucle du V de Garnier. Juste en dessous, la mariée a écrit <i>Victoire Salme</i>. Tout en bas, sa mère, Jeanne Bussy, a signé elle aussi. Elle fabriquait des clous, comme son mari.</p>
- <p class="h-digital">Cinquante et un ans plus tard, c’est Victor qui va déclarer qu’elle est morte chez eux, à ${heritageLink('PMTV27','l’écluse n° 11 de Vacon')}. Cette fois le prénom de sa signature est passé devant. Et deux chiffres ont changé de place. On lui donne pour anniversaire le 12 septembre. Son père, lui, était venu déclarer sa naissance ${heritagePassage('vingtetunseptembre','le 21, six heures après sa venue au monde')}.</p>
+ <p class="h-digital">Le samedi 16 mars 1850, à huit heures du soir, Victoire met au monde ${heritageLink('HLG3','Marie Emélie à Luméville')}. Dans la ${heritageLink('HLG4','table de cette année-là')}, il y a cinq naissances. Une seule sous le nom de Garnier. Nous connaissons maintenant ${heritagePassage('garnier1850','six enfants de Victor et Victoire dans trois communes.')}</p>
+ <p class="h-digital">Le 16 mars 1901, <strong>cinquante et un ans jour pour jour</strong> après la naissance de Marie Emélie, c’est Victor qui va déclarer que Victoire est morte chez eux, à ${heritageLink('PMTV27','l’écluse n° 11 de Vacon')}. Cette fois le prénom de sa signature est passé devant. Et deux chiffres ont changé de place. On lui donne pour anniversaire le 12 septembre. Son père, lui, était venu déclarer sa naissance ${heritagePassage('vingtetunseptembre','le 21, six heures après sa venue au monde')}.</p>
  <p class="h-digital">Leur fils Paul Victor est parti à Paris. En 1889, il est gardien de la paix. Pour déclarer sa fille ${heritageLink('PMTV32','Marie Amélie Eugénie')}, il vient avec un marchand de vins et un employé des postes. Tous trois habitent avenue Ledru-Rollin. Deux ans plus tard, pour la naissance d’Eugène, le père et ses deux témoins ont le même métier. Ce sont ${heritagePassage('ruegobelins','trois gardiens de la paix')}. Sur cinq naissances retrouvées chez Paul et Rose, quatre situent le ménage dans la même rue, celle des Gobelins, au 9, au 12 puis au 15.</p>
  <p class="h-digital">En 1910, on le retrouve journalier. ${heritagePassage('roseaubray','Rose Aubray, sa femme, est concierge')} au 3 rue des Mûriers.</p>
  <figure class="h-digital h-vallee h-carte-tenon">
@@ -492,6 +545,13 @@ function heritagePage(){
  <p class="h-digital">Et voilà qu’au bas de ${heritageLink('PMTV31','la page du 29 mai 1910')}, on retrouve une adresse déjà lue trois fois chez les Muller. Paul est mort la veille, à sept heures du soir, au 4 rue de la Chine. C’est ${heritageLink('PMT3','l’hôpital Tenon')}. Les deux familles de Jean Baptiste se rejoignent dans les registres du même quartier, à dix-neuf ans de distance.</p>
  ${datesTenon()}
  <p class="h-digital">Le 12 août 1916, Alice, la fille de Rose et de Paul, épouse un machiniste, Alexandre Ribemont. Elle a dix-neuf ans. Avec sa mère et deux de ses témoins, dont une lingère, cela fait quatre femmes qui donnent la même adresse, le 3 rue des Mûriers. Regardez ${heritageLink('PMTV42','la page de droite')}. Sous <i>Garnier</i>, on lit <i>Aubray</i>. Soixante-sept ans après le mariage de Victoire à Luméville, voilà de nouveau les signatures d’une mère et de sa fille sur la même page.</p>
+ <p class="h-digital">Gardez le nom d’Aubray en tête. Quatre ans plus tard, le 14 août 1920, c’est Georges, le petit frère d’Alice, qui se marie. Ouvrez ${heritageLink('JGA1','le registre à l’acte 2433')}. Qui signe, encore une fois, juste sous Garnier&nbsp;?</p>
+ <figure class="h-digital h-roses"><div>
+ <a href="${e(S.PMTV42.url)}" target="_blank" rel="noopener noreferrer">${img('roseAlice','Garnier, signature d’Alice, puis Aubray à droite du registre.','width="277" height="181" loading="lazy"')}1916 · Alice et Rose</a>
+ <a href="${e(S.JGA1.url)}" target="_blank" rel="noopener noreferrer">${img('roseGeorges','Garnier, signature de Georges, puis Aubray et Ribemont.','width="370" height="246" loading="lazy"')}1920 · Georges et Rose</a>
+ </div><figcaption>Mariages Ribemont et Garnier du 12 août 1916, Garnier et Gavériaux du 14 août 1920. Détails, Archives de Paris, 20M 312 n° 803 et 20M 337 n° 2433. Téléchargés le 31 décembre 2026, ${heritageLink('JGA4','Licence Ouverte')}.</figcaption></figure>
+ <p class="h-digital">Dans le second extrait, le troisième nom à gauche, Ribemont, est celui du marié de 1916. L’autre témoin, Julien Jouve, nous ramène à la famille de la mariée. Après le nom de sa mère, on lit deux nombres, <strong>281 et 2140</strong>.</p>
+ <p class="h-digital">Dans le ${heritageLink('JGA3','registre 281, à l’acte 2140')}, on retrouve Eugénie Richez, passementière, morte quatre-vingt-six jours avant la noce. C’est chez elle, au 43 rue des Panoyaux, que sa fille Jeanne donne son domicile le jour du mariage. Et le second mari d’Eugénie s’appelait Julien Jouve. Le témoin, limonadier dans la même rue, est donc ${heritagePassage('garnier1920','très probablement le beau-père de Jeanne.')}</p>
  <p class="h-digital">${heritagePassage('victoiresalme','Les deux signatures à Luméville')} · ${heritagePassage('quatretenon','Les quatre actes de Paris')} · ${heritagePassage('nathalievacon','Nathalie, une autre petite-fille')}</p>
  <p class="h-digital">Du second mariage de Jean Baptiste sont nés ${heritagePassage('ruechambon','quatre enfants rue Chambon')}. L’aîné, ${heritageLink('PMT52','Jean André')}, a eu vingt et un ans vingt jours avant de mourir dans la Somme. Sa sœur Marie Amélie ${heritagePassage('anniversairehector','s’est mariée le jour de ses vingt-huit ans')}.</p>
  <h3 class="h-digital" id="heritage-hector1918" tabindex="-1">La Croix de guerre du numéro 723</h3>
@@ -542,6 +602,9 @@ function heritagePage(){
  <p class="h-digital">Dans le numéro de janvier, il suffit de tourner une page pour voir ce qui attend une jeune fille au bout de son apprentissage. Page 34, ${heritageLink('PLU124','une seule colonne')} pour elle et son camarade. Page 33, pour le même travail à la caisse, ${heritageLink('PLU125','deux colonnes')}.</p>
  ${premierSalaire()}
  <p class="h-digital">Ces sept marks cinquante d’écart, on les retrouve aussi à Sarrebruck. En tout, ${heritagePassage('bareme1939','47 des 48 comparaisons')} donnent exactement 10&nbsp;% de plus aux hommes. La seule exception se cache tout en bas du tableau, dans la catégorie de Sarrelouis.</p>
+ <p class="h-digital">Une autre histoire du magasin se lit sur ${heritageLink('TLP2','une enveloppe expédiée à Sarrebruck')}. Pour affranchir le courrier, la maison Pieper imprimait sa façade en rouge, jusque dans le détail des fenêtres qui tournent à l’angle. Comparez le dessin à ${heritageLink('PLU9','la deuxième photo de cette publicité')}. La légende de l’enveloppe donne 1961. ${heritagePassage('quinzefrancs','Le cachet et les quinze francs nous ramènent en 1956.')}</p>
+ <figure class="h-digital h-pragher"><a href="${e(S.TLP5.url)}" target="_blank" rel="noopener noreferrer">${img('pragherPlace','Une passante avec deux sacs traverse la place devant la mairie. Dans une voiture, un visage se tourne vers le photographe.','width="973" height="614" loading="lazy"')}</a>
+ <figcaption>La place du magasin, le 8 septembre 1958. On voit la mairie de Sarrelouis. ${heritageLink('TLP5','Willy Pragher, Großer Markt mit Rathaus')}. Landesarchiv Baden-Württemberg, Abt. Staatsarchiv Freiburg, W 134 Nr. 046483 Bild 1, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>.</figcaption></figure>
  ${heritageProof('Les deux colonnes et la demi-journée de repos','PLU122 PLU123 PLU124 PLU125 PLU126 PLU112 PLU16 PLU113 PLU116 PLU127 PLU117')}
  <p class="h-digital">En 1939, plus d’un an après la mort du fondateur, ${heritagePassage('diplomepieper','le grand magasin reçoit un diplôme du régime nazi')}. Le document désigne l’entreprise. Il ne permet pas de savoir qui était présent à la cérémonie.</p>
  <p class="h-digital">Un bail de 1925 entre la maison Ludwig Pieper et un négociant de Dillingen, Eugen Levy, a laissé une autre trace. Après la guerre, ${heritagePassage('jeannelevy','Eugen et sa femme Johanna')} demandent la restitution de deux biens. Face à eux, ${heritagePassage('susannepieper','Susanne, la veuve de Franz Pieper')}. Nous n’avons pas encore la décision.</p>

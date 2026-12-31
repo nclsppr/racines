@@ -200,12 +200,12 @@ function comingBlock(){
 }
 // For readers who come back, newest first: a day, a title, one line, then the story, the person or the page it opens. Add each publication at the top and keep six.
 const news=[
+ ['31 décembre 2026','Les deux signatures de Rose','En 1916, Rose signe sous sa fille Alice. En 1920, elle signe sous son fils Georges. Deux numéros dans le second acte expliquent qui se tient probablement à côté de lui.','garnier1920'],
+ ['31 décembre 2026','Quatre bateaux à Sarrelouis','Suzanne Michel aurait perdu ses parents et son grand-père en dix jours. Deux récits décrivent la ville cet hiver-là.','decembre1813'],
+ ['31 décembre 2026','Les deux 16 mars','Le sabotier de Luméville déclare sa fille Marie Emélie. Cinquante et un ans jour pour jour après sa naissance, il déclare la mort de sa femme à Vacon.','garnier1850'],
+ ['31 décembre 2026','Quinze francs pour une lettre','L’angle du magasin Pieper tient sur une enveloppe. L’empreinte rouge nous donne une autre date que celle du collectionneur.','quinzefrancs'],
  ['31 décembre 2026','La lettre M sur la tombe de Martin','Sur une piste de Liliane, le nom change et la date aussi. À Annapolis, la compagnie gravée dans la pierre nous ramène au soldat de Sheldon.','annapolis'],
- ['31 décembre 2026','Le salaire d’Elizabeth','À Sheldon, en 1860, un mot du recenseur nous apprend que la sœur probable de Martin gagnait sa vie. Le petit dernier de la maison était encore à l’école.','domestiques'],
- ['31 décembre 2026','Deux jours à Donnelay','Fernand est né le mardi et Léa le jeudi. Pour savoir si leurs mères étaient sœurs, il nous manque la preuve d’un surnom.','deuxfevrier'],
- ['31 décembre 2026','Deux Eugène, deux décrets','Deux ans après le gendarme, un adjudant-chef Crouvoisier reçoit la Médaille militaire. Son lien avec la famille reste à établir.','eugene1949'],
- ['31 décembre 2026','Le prénom de la marraine','Sur la piste de Rose Walter, deux baptêmes éclairent le nom de Franziska. En 1825, la petite Euphrosina porte le prénom de sa marraine.','euphrosina'],
- ['31 décembre 2026','Les signatures de Rombas','En 1906, Maria et Lucien signent l’un sous l’autre. En 1995, le Journal officiel réunit leurs noms sur deux lignes. Gertrude Pieper est bien la grand-mère de Maria. Son acte de décès donne le prénom de sa propre mère, Nanette.','signaturesrombas']
+ ['31 décembre 2026','Le salaire d’Elizabeth','À Sheldon, en 1860, un mot du recenseur nous apprend que la sœur probable de Martin gagnait sa vie. Le petit dernier de la maison était encore à l’école.','domestiques']
 ];
 const newsPages={search:'data-act="search"',questions:'data-archive="3"',dossiers:'data-kin="1"',lucien:'data-act="story"'};
 const newsAction=to=>newsPages[to]?newsPages[to]:typeof to==='number'?`data-id="${to}"`:(([file,i])=>`data-dossier="${file}" data-section="${i}"`)(passagesDirects[to]);

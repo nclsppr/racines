@@ -2158,3 +2158,23 @@ figure.h-francis{clear:both;margin:1.55em auto;max-width:620px}
 .h-martin>div{text-align:center;background:var(--paper,#f4f0e5);padding:1.15em .5em;margin-top:1em;border-block:1px solid currentColor;font-size:.86em}
 .h-martin>div p{font:1.3em/1.5 Georgia,serif;text-align:center;letter-spacing:.07em;margin:.55em 0;text-transform:uppercase}
 .h-martin>div strong{box-shadow:inset 0 -.36em #dba64666}
+
+.heritage .h-hiver,.heritage .h-neige,.heritage .h-roses,.heritage .h-pragher{margin:1.55em 0;clear:both;max-width:100%}
+.heritage .h-neige img,.heritage .h-pragher img,.heritage .h-roses img{display:block;width:100%;height:auto}
+.heritage .h-hiver{border-block:1px solid var(--line);padding:.8em 0;font:500 16px/1.45 Barlow,Arial,sans-serif}
+.h-hiver figcaption strong{font:600 1.65em/1.2 Georgia,serif;color:var(--ink);display:block}
+.h-hiver figcaption span,.h-hiver small{display:block;margin:.5em 0;color:var(--muted);font-size:15px}
+.h-gel{display:grid;grid-template-columns:repeat(21,minmax(0,1fr));height:126px;gap:clamp(2px,.55vw,6px);margin:40px 10px 38px;border-bottom:1px solid currentColor}
+.h-gel div{position:relative;display:flex;align-items:flex-end;justify-content:center}
+.h-gel i{background:var(--link);width:100%;min-height:1px;position:relative;display:block}
+.h-gel b,.h-gel span{position:absolute;left:50%;transform:translateX(-50%);white-space:nowrap;line-height:1.1;font:500 14px/1.1 Barlow,Arial,sans-serif}
+.h-gel b{bottom:calc(100% + 4px)}
+.h-gel span{top:calc(100% + 7px)}
+.h-gel .pic i{background:#bd8124}
+.h-gel .pic :is(b,span){font-weight:700}
+.h-hiver summary{color:var(--link);padding:.6em 0;cursor:pointer}
+.h-hiver dl div{display:grid;grid-template-columns:auto 1fr;gap:.8em;align-items:baseline;border-top:1px solid var(--line);padding:.5em 0}
+.h-hiver dd{min-width:0;margin:0;color:var(--muted)}
+.h-hiver dd button{display:block;white-space:normal;overflow-wrap:anywhere;line-height:1.4;padding:.45em 0}
+.h-roses>div{display:grid;gap:12px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.h-roses>div a{font:600 16px/1.55 Barlow,Arial,sans-serif}

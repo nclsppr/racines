@@ -2388,7 +2388,8 @@
 2 CONC llet mentionne aussi « Lensen ». Trois fiches nomment Christian Pieper et Elisabeth Köhn comme parents. Comparer les pièces du mariage aux baptêmes de Lenzen sous les cotes 24139/1 et 24138. Les visionneuses des deux registres de 17
 2 CONC 93 demandent un pass. Les feuillets restent à lire. Les patentes de Sarrelouis de 1819 et 1820 pourraient documenter son arrivée. Les annexes de mariage décrites sous CLXXVII/3 concernent 1922–1923. La conservation de celles de 182
 2 CONC 0 reste à confirmer. Si les origines proposées sont justes, Joachim et Suzanne étaient tous les deux enfants de cordonniers. Les actes de Sarrelouis et de Lenzen restent à confronter. Un Johann Pieper est père de Gertrud dans le dé
-2 CONC cès de 1903. Sa profession semble se lire Proviantamtsdiener, employé du service des vivres. Vérifier son identité avant de lui attribuer ce métier.
+2 CONC cès de 1903. Sa profession semble se lire Proviantamtsdiener, employé du service des vivres. Vérifier son identité avant de lui attribuer ce métier. Pour 1846, distinguer la liste civile des listes fiscales nominatives, XXIX/9, renv
+2 CONC oi XII/361. Aucune inscription de Joachim n’a encore été vérifiée.
 1 SOUR @SP1@
 1 SOUR @SP2@
 1 SOUR @SP7@
@@ -2426,6 +2427,7 @@
 1 SOUR @SPLZ2@
 1 SOUR @SPLZ15@
 1 SOUR @SRAX1@
+1 SOUR @SSLA3@
 0 @I33@ INDI
 1 NAME Suzanne /MICHEL/
 2 GIVN Suzanne
@@ -2452,7 +2454,8 @@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE Couturière, dite Nanette dans plusieurs arbres. Décès à Sarrelouis le 3 janvier 1872 selon Pillet et nadine35135, le 3 février selon Thomas, laureu et sichel57. L’acte reste à lire. À Saint-Louis, le registre des décès Kb 37 c
 2 CONC ouvre les deux mois. Son père Antoine est dit cordonnier. Les généalogistes donnent le même métier à Christian, père présumé de Joachim. Dans l’acte de décès de Gertrud Pieper, sa mère est appelée Nanette Michel. La compar
-2 CONC aison des actes de Sarrelouis permettra de vérifier si Nanette est bien Suzanne.
+2 CONC aison des actes de Sarrelouis permettra de vérifier si Nanette est bien Suzanne. Elle aurait perdu ses parents et son grand-père en dix jours, en décembre 1813. Des récits locaux évoquent l’afflux de malades. Les dates familiale
+2 CONC s restent à vérifier et les causes des décès sont inconnues.
 1 SOUR @SP1@
 1 SOUR @SP2@
 1 SOUR @SP7@
@@ -2468,6 +2471,9 @@
 1 SOUR @SPLZ1@
 1 SOUR @SPLZ2@
 1 SOUR @SRAX1@
+1 SOUR @SHVR2@
+1 SOUR @SHVR1@
+1 SOUR @SHVR5@
 0 @I34@ INDI
 1 NAME Claude Alexandre /MÜLLER/
 2 GIVN Claude Alexandre
@@ -6942,7 +6948,8 @@
 1 FAMC @F198@
 1 FAMS @F99@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
-1 NOTE Orphelin de ses deux parents en 1814. Manœuvre à son mariage, puis journalier à Verrerie-Sophie. En 1846 il déclare le décès de son épouse avec le garde champêtre Pierre Klein.
+1 NOTE Orphelin de ses deux parents en 1814. Manœuvre à son mariage, puis journalier à Verrerie-Sophie. En 1846 il déclare le décès de son épouse avec le garde champêtre Pierre Klein. Selon les heures déclarées, son père meurt à Fol
+2 CONC kling environ dix heures après la mère de Louise Walter. Guillaume et Louise se marieront neuf ans plus tard.
 1 SOUR @SSC12@
 1 SOUR @SSC20@
 1 SOUR @SSC21@
@@ -6953,6 +6960,8 @@
 1 SOUR @SSC16@
 1 SOUR @SSC1@
 1 SOUR @SSC2@
+1 SOUR @SSC32@
+1 SOUR @SHVR5@
 0 @I199@ INDI
 1 NAME Louise /WALTER/
 2 GIVN Louise
@@ -6975,7 +6984,7 @@
 1 FAMS @F99@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
 1 NOTE Née à huit heures et baptisée le lendemain. Lorsqu’elle se remarie en 1823, elle est veuve d’Antoine Zimmer. À son décès à dix heures et demie du soir, son époux nomme ses parents, Jean Adam Walter et Élisabeth Schmitt. Aucu
-2 CONC n lien établi avec la famille de Rose Walter.
+2 CONC n lien établi avec la famille de Rose Walter. Sa mère meurt le 5 février 1814 à onze heures du soir. Le lendemain matin meurt le père de Guillaume Arnould, son futur mari. Aucun lien établi avec la famille de Rose Walter.
 1 SOUR @SSC30@
 1 SOUR @SSC31@
 1 SOUR @SSC32@
@@ -6986,6 +6995,8 @@
 1 SOUR @SSC1@
 1 SOUR @SSC2@
 1 SOUR @SSMF1@
+1 SOUR @SSC22@
+1 SOUR @SHVR5@
 0 @I204@ INDI
 1 NAME Johann Peter /WEIS/
 2 GIVN Johann Peter
@@ -90765,10 +90776,15 @@
 1 BIRT
 2 DATE 8 JUN 1829
 2 PLAC Horville (Meuse)
+2 SOUR @SHLG1@
 2 SOUR @SPMTV25@
 1 DEAT
 2 DATE BEF 29 MAY 1910
 2 SOUR @SPMTV31@
+1 OCCU Sabotier
+2 DATE 17 MAR 1850
+2 PLAC Luméville-en-Ornois (Meuse)
+2 SOUR @SHLG3@
 1 OCCU Sabotier
 2 DATE 5 NOV 1849
 2 PLAC Luméville-en-Ornois (Meuse)
@@ -90811,7 +90827,8 @@
 1 NOTE À l’écluse n° 11 de Vacon avec Victoire Marguerite en mai 1896. Le frère de la mariée, Louis Garnier, est éclusier à Mauvages. Les actes de naissance de ses filles le disent déjà éclusier en 1864 et en 1866. En 1864 le mair
 2 CONC e précise le n° 11 du canal de la Marne au Rhin. En 1861, à Mauvages, le père de Louis Isidore est encore sabotier. En 1892, il déclare la naissance de sa petite-fille Marie Marguerite puis assiste à la reconnaissance. À Mauvages
 2 CONC , les actes le disent sabotier dès juin 1856 et de nouveau en mai 1859. Né à Horville le 8 juin 1829 selon le mariage de 1849. Sabotier à vingt ans. Il est encore éclusier à 71 ans lorsqu’il déclare le décès de Victoire en 190
-2 CONC 1. Au décès de leur fils Paul en mai 1910, Victor est déjà mort. Sa date de décès reste à trouver.
+2 CONC 1. Au décès de leur fils Paul en mai 1910, Victor est déjà mort. Sa date de décès reste à trouver. La naissance est confirmée à Horville le 8 juin 1829 à six heures du matin. En 1850, il déclare sa fille Marie Emélie avec Jea
+2 CONC n Baptiste Millet, probablement son beau-frère. Son nom suit celui de sa sœur aînée, Magdelaine Ursule, dans la table décennale.
 1 SOUR @SPMT34@
 1 SOUR @SPMT36@
 1 SOUR @SPMT35@
@@ -90830,6 +90847,13 @@
 1 SOUR @SPMTV27@
 1 SOUR @SPMTV29@
 1 SOUR @SPMTV31@
+1 SOUR @SHLG1@
+1 SOUR @SHLG2@
+1 SOUR @SHLG3@
+1 SOUR @SHLG4@
+1 SOUR @SHLG9@
+1 SOUR @SHLG17@
+1 SOUR @SHLG19@
 0 @I974599@ INDI
 1 NAME Victoire Marguerite /SALME/
 2 GIVN Victoire Marguerite
@@ -90858,7 +90882,8 @@
 1 FAMS @F974410@
 1 NOTE Domiciliée à l’écluse n° 11. Présente et consentante à Vacon au mariage de sa fille Amélie Eugénie le 23 mai 1896. Les deux naissances de Vacon la donnent âgée de 38 ans en mai 1864 et de 41 ans en novembre 1866. Isidore Salm
 2 CONC e, garde-pont à Houdelaincourt, est nommé oncle maternel de Louis Isidore dans le mariage du 23 janvier 1892. Les actes de Marie Augustine en 1856 et Paul Victor en 1859 portent à cinq le nombre de ses enfants identifiés. Née Margue
-2 CONC rite Victoire le 21 septembre 1825 selon la naissance et le mariage. Elle signe Victoire Salme le 5 novembre 1849. Le décès de 1901 donne Victoire Marguerite et inverse les chiffres du jour de naissance, le 12 au lieu du 21.
+2 CONC rite Victoire le 21 septembre 1825 selon la naissance et le mariage. Elle signe Victoire Salme le 5 novembre 1849. Le décès de 1901 donne Victoire Marguerite et inverse les chiffres du jour de naissance, le 12 au lieu du 21. Le 16 mar
+2 CONC s 1850 à vingt heures, elle donne naissance à Marie Emélie à Luméville. Elle meurt le même jour du calendrier, 51 ans plus tard.
 1 SOUR @SPMT34@
 1 SOUR @SPMT35@
 1 SOUR @SPMT36@
@@ -90880,6 +90905,9 @@
 1 SOUR @SPMTV27@
 1 SOUR @SPMTV28@
 1 SOUR @SPMTV31@
+1 SOUR @SHLG3@
+1 SOUR @SHLG4@
+1 SOUR @SHLG5@
 0 @I974600@ INDI
 1 NAME Antoine /WERNET/
 2 GIVN Antoine
@@ -91825,7 +91853,7 @@
 1 FAMS @F974575@
 1 NOTE Né à deux heures de l’après-midi, rue sous l’Église, déclaré trois heures après. Un menuisier et un bourrelier, tous deux amis du père, sont témoins. Gardien de la paix avenue Ledru-Rollin en 1889, journalier en 1910. L’ac
 2 CONC te de décès nomme ses parents et donne sa date de naissance exacte à Mauvages. Il meurt à Tenon le 28 mai à 19 heures. Son épouse Rose Aubray est concierge. Quatre naissances de 1891 à 1901 situent le ménage rue des Gobelins, a
-2 CONC u 9 puis au 12 puis au 15. Émile meurt au n° 12 en juillet 1894.
+2 CONC u 9 puis au 12 puis au 15. Émile meurt au n° 12 en juillet 1894. Le renvoi 230-2284 au mariage de Georges identifie le registre de son décès. Un mariage Garnier et Aubray en 1888 est à vérifier en Seine-Saint-Denis.
 1 SOUR @SPMTV18@
 1 SOUR @SPMTV19@
 1 SOUR @SPMTV31@
@@ -91837,6 +91865,8 @@
 1 SOUR @SPMTV39@
 1 SOUR @SPMTV40@
 1 SOUR @SPMTV41@
+1 SOUR @SJGA1@
+1 SOUR @SJGA7@
 0 @I974770@ INDI
 1 NAME Maurice Octave /CROSNIER/
 2 GIVN Maurice Octave
@@ -92105,28 +92135,67 @@
 2 GIVN Joseph
 2 SURN GARNIER
 1 SEX M
+1 OCCU Garde forestier
+2 DATE 12 MAY 1827
+2 PLAC Horville (Meuse)
+2 SOUR @SHLG17@
+1 OCCU Garde forestier
+2 DATE 8 JUN 1829
+2 PLAC Horville (Meuse)
+2 SOUR @SHLG1@
+1 OCCU Coquetier
+2 DATE 11 MAR 1847
+2 PLAC Luméville-en-Ornois (Meuse)
+2 SOUR @SHLG2@
 1 OCCU Manouvrier
 2 DATE 5 NOV 1849
 2 PLAC Luméville-en-Ornois (Meuse)
 2 SOUR @SPMTV25@
 1 FAMS @F974573@
-1 NOTE Domicilié à Luméville, âgé de 67 ans au mariage de son fils Victor.
+1 FAMS @F974595@
+1 NOTE Domicilié à Luméville, âgé de 67 ans au mariage de son fils Victor. Garde forestier à Horville en 1829, il est coquetier à Luméville en 1847, puis manouvrier en 1849. Un Joseph Garnier du même âge et du même métier de coqueti
+2 CONC er est le père de Félicité en 1844. Son époux Millet est ensuite dit gendre par alliance au décès de Magdelaine. Retrouver le mariage Garnier et Courtois pour contrôler la première union. Le père de Félicité est cultivateur e
+2 CONC n 1819 puis garde forestier en 1825, le métier du père de Victor en 1829. Son âge varie un peu selon les actes. Il avait déjà déclaré Magdelaine Ursule à Horville le 12 mai 1827.
 1 SOUR @SPMTV25@
 1 SOUR @SPMTV26@
+1 SOUR @SHLG1@
+1 SOUR @SHLG2@
+1 SOUR @SHLG3@
+1 SOUR @SHLG9@
+1 SOUR @SHLG10@
+1 SOUR @SHLG12@
+1 SOUR @SHLG13@
+1 SOUR @SHLG14@
+1 SOUR @SHLG15@
+1 SOUR @SHLG17@
 0 @I974787@ INDI
 1 NAME Madelaine /COURTOIS/
 2 GIVN Madelaine
 2 SURN COURTOIS
 1 SEX F
+1 BIRT
+2 DATE 21 FEB 1790
+2 PLAC Dainville-aux-Forges (Meuse)
+2 SOUR @SHLG6@
+2 SOUR @SHLG2@
 1 DEAT
 2 DATE 10 MAR 1847
 2 PLAC Luméville-en-Ornois (Meuse)
+2 SOUR @SHLG2@
 2 SOUR @SPMTV25@
 2 SOUR @SPMTV26@
+1 FAMC @F974594@
+2 STAT challenged
 1 FAMS @F974573@
-1 NOTE Le mariage de Victor donne la date de décès de sa mère. Le dix mars est ajouté entre les lignes et approuvé page suivante.
+1 NOTE Le mariage de Victor donne la date de décès de sa mère. Le dix mars est ajouté entre les lignes et approuvé page suivante. L’acte de décès confirme le 10 mars 1847 à trois heures du matin. Née à Dainville-aux-Forges, âgée d
+2 CONC e 57 ans. La Magdelaine née et baptisée sur place le 21 février 1790 aurait cet âge. Filiation et date de naissance probables, à vérifier au mariage avec Joseph. À Horville, sa fille Magdelaine Ursule porte son prénom et peut-êt
+2 CONC re celui de sa grand-mère maternelle.
 1 SOUR @SPMTV25@
 1 SOUR @SPMTV26@
+1 SOUR @SHLG1@
+1 SOUR @SHLG2@
+1 SOUR @SHLG6@
+1 SOUR @SHLG17@
 0 @I974788@ INDI
 1 NAME Nicolas /SALME/
 2 GIVN Nicolas
@@ -92174,9 +92243,14 @@
 2 DATE 12 AUG 1916
 2 PLAC Paris 20ᵉ
 2 SOUR @SPMTV42@
+1 OCCU Concierge
+2 DATE 14 AUG 1920
+2 PLAC Paris 20ᵉ
+2 SOUR @SJGA1@
 1 FAMS @F974575@
 1 NOTE Elle a 25 ans en juin 1889, à la naissance de sa fille, et 46 au décès de Paul en mai 1910. Sans profession en 1889, elle est concierge en 1910, au 3 rue des Mûriers à Paris. Quatre naissances de 1891 à 1901 situent le ménage ru
-2 CONC e des Gobelins, au 9 puis au 12 puis au 15. Émile meurt au n° 12 en juillet 1894. En août 1916, veuve et toujours concierge à la même adresse, elle signe au mariage d’Alice.
+2 CONC e des Gobelins, au 9 puis au 12 puis au 15. Émile meurt au n° 12 en juillet 1894. En août 1916, veuve et toujours concierge à la même adresse, elle signe au mariage d’Alice. Dans le 20ᵉ, elle signe sous Alice en 1916, puis sou
+2 CONC s Georges en 1920. Elle est encore concierge au 3 rue des Mûriers. Le mariage avec Paul ressort dans les relevés de 1888 en Seine-Saint-Denis. Commune à identifier.
 1 SOUR @SPMTV32@
 1 SOUR @SPMTV31@
 1 SOUR @SPMTV36@
@@ -92186,6 +92260,8 @@
 1 SOUR @SPMTV40@
 1 SOUR @SPMTV41@
 1 SOUR @SPMTV42@
+1 SOUR @SJGA1@
+1 SOUR @SJGA7@
 0 @I974791@ INDI
 1 NAME Marie Amélie Eugénie /GARNIER/
 2 GIVN Marie Amélie Eugénie
@@ -92279,14 +92355,25 @@
 2 DATE 29 MAR 1901
 2 PLAC Paris 14ᵉ
 2 SOUR @SPMTV40@
+2 SOUR @SJGA1@
 1 DEAT
 2 DATE 13 SEP 1947
 2 PLAC Bagnolet, Seine-Saint-Denis, France
 2 SOUR @SPMTV40@
+1 OCCU Monteur
+2 DATE 14 AUG 1920
+2 PLAC Paris 20ᵉ
+2 SOUR @SJGA1@
 1 FAMC @F974575@
-1 NOTE Né à onze heures et demie du matin au 123 boulevard de Port-Royal. La mention en marge donne son décès à Bagnolet en 1947.
+1 FAMS @F974593@
+1 NOTE Né à onze heures et demie du matin au 123 boulevard de Port-Royal. La mention en marge donne son décès à Bagnolet en 1947. À son mariage, il est monteur et habite au 3 rue des Mûriers. Les renvois 230-2284 et 281-2140 conduisent a
+2 CONC ux décès de son père et de la mère de Jeanne.
 1 SOUR @SPMTV40@
 1 SOUR @SPMTV36@
+1 SOUR @SJGA1@
+1 SOUR @SJGA2@
+1 SOUR @SJGA3@
+1 SOUR @SPMTV31@
 0 @I974797@ INDI
 1 NAME Alexandre /RIBEMONT/
 2 GIVN Alexandre
@@ -92301,8 +92388,10 @@
 2 PLAC Paris 20ᵉ
 2 SOUR @SPMTV42@
 1 FAMS @F974576@
-1 NOTE Le mariage le dit fils de Benoît Joseph Ribemont, journalier, et d’Adélaïde Uhl. Il habite avec eux rue des Lyanes. Le divorce du 29 mars 1933 est inscrit en marge.
+1 NOTE Un témoin du mariage de Georges en 1920 porte son nom, exerce son métier de machiniste et réside à la même adresse que la famille Garnier. Le mariage le dit fils de Benoît Joseph Ribemont, journalier, et d’Adélaïde Uhl. Il habi
+2 CONC te avec eux rue des Lyanes. Le divorce du 29 mars 1933 est inscrit en marge.
 1 SOUR @SPMTV42@
+1 SOUR @SJGA1@
 0 @I974798@ INDI
 1 NAME Wilhelm /BRÜHMÜLLER/
 2 GIVN Wilhelm
@@ -93062,6 +93151,207 @@
 1 SOUR @SKJD16@
 1 SOUR @SKJD17@
 1 SOUR @SKJD20@
+0 @I974837@ INDI
+1 NAME Oscar /GAVÉRIAUX/
+2 GIVN Oscar
+2 SURN GAVÉRIAUX
+1 SEX M
+1 DEAT
+2 DATE BEF 20 MAY 1920
+2 SOUR @SJGA3@
+1 OCCU Tisseur
+2 DATE 23 OCT 1896
+2 PLAC Paris 11ᵉ
+2 SOUR @SJGA2@
+1 FAMS @F974591@
+1 NOTE Âgé de 27 ans en octobre 1896. Au décès de son épouse Eugénie, le registre la dit veuve de lui en premières noces.
+1 SOUR @SJGA2@
+1 SOUR @SJGA3@
+1 SOUR @SJGA1@
+0 @I974838@ INDI
+1 NAME Eugénie Adolphine /RICHEZ/
+2 GIVN Eugénie Adolphine
+2 SURN RICHEZ
+1 SEX F
+1 BIRT
+2 DATE 28 FEB 1877
+2 PLAC Bohain, Aisne, France
+2 SOUR @SJGA3@
+1 DEAT
+2 DATE 20 MAY 1920
+2 PLAC Paris 20ᵉ
+2 SOUR @SJGA3@
+1 OCCU Ourdisseuse
+2 DATE 23 OCT 1896
+2 PLAC Paris 11ᵉ
+2 SOUR @SJGA2@
+1 OCCU Passementière
+2 DATE 20 MAY 1920
+2 PLAC Paris 20ᵉ
+2 SOUR @SJGA3@
+1 FAMS @F974591@
+1 FAMS @F974592@
+1 NOTE Elle habite rue Moret au moment de la naissance de Jeanne. Remariée à Julien Jouve, elle meurt à quatre heures du matin, au 43 rue des Panoyaux. Sa fille donne cette adresse 86 jours plus tard. Sa date de naissance est donnée par so
+2 CONC n décès.
+1 SOUR @SJGA3@
+1 SOUR @SJGA2@
+1 SOUR @SJGA1@
+1 SOUR @SJGA5@
+0 @I974839@ INDI
+1 NAME Jeanne /GAVÉRIAUX/
+2 GIVN Jeanne
+2 SURN GAVÉRIAUX
+1 SEX F
+1 BIRT
+2 DATE 21 OCT 1896
+2 PLAC Paris 11ᵉ
+2 SOUR @SJGA2@
+2 SOUR @SJGA1@
+2 SOUR @SVS80@
+1 DEAT
+2 DATE 1 NOV 1980
+2 PLAC Quimper (Finistère)
+2 SOUR @SJGA2@
+2 SOUR @SVS80@
+1 OCCU Brunisseuse
+2 DATE 14 AUG 1920
+2 PLAC Paris 20ᵉ
+2 SOUR @SJGA1@
+1 FAMC @F974591@
+1 FAMS @F974593@
+1 NOTE Née à quinze heures, avenue Parmentier. L’acte de naissance n° 4643 renvoie au mariage du 14 août 1920 et au décès à Quimper. Le fichier national donne le même jour et le même arrondissement de naissance. Le Georges Gavériau
+2 CONC x né en 1902 dans le 20ᵉ a d’autres parents.
+1 SOUR @SJGA2@
+1 SOUR @SJGA1@
+1 SOUR @SJGA3@
+1 SOUR @SVS80@
+1 SOUR @SJGA6@
+1 SOUR @SJGA8@
+0 @I974840@ INDI
+1 NAME Julien /JOUVE/
+2 GIVN Julien
+2 SURN JOUVE
+1 SEX M
+1 FAMS @F974592@
+1 NOTE Second mari d’Eugénie Richez. Au mariage de Jeanne, un témoin du même nom est limonadier rue des Panoyaux. L’identité paraît probable. Comparer les signatures avant de lui attribuer le métier.
+1 SOUR @SJGA3@
+1 SOUR @SJGA1@
+0 @I974841@ INDI
+1 NAME Marie Emélie /GARNIER/
+2 GIVN Marie Emélie
+2 SURN GARNIER
+1 SEX F
+1 BIRT
+2 DATE 16 MAR 1850
+2 PLAC Luméville-en-Ornois (Meuse)
+2 SOUR @SHLG3@
+2 SOUR @SHLG4@
+2 SOUR @SHLG5@
+1 FAMC @F974410@
+1 NOTE Née à vingt heures et déclarée le lendemain. Acte n° 2 sur cinq naissances de l’année. Son nom aux deux tables ne désigne qu’une enfant. Rien n’indique si elle vit encore au décès de sa mère.
+1 SOUR @SHLG3@
+1 SOUR @SHLG4@
+1 SOUR @SHLG5@
+1 SOUR @SPMTV27@
+0 @I974842@ INDI
+1 NAME Marie Anne /PESEY/
+2 GIVN Marie Anne
+2 SURN PESEY
+1 SEX F
+1 DEAT
+2 DATE 27 AUG 1825
+2 PLAC Luméville-en-Ornois (Meuse)
+2 SOUR @SHLG14@
+2 SOUR @SHLG15@
+2 SOUR @SHLG16@
+2 SOUR @SHLG9@
+1 FAMS @F974595@
+1 NOTE À la naissance de Félicité en 1819 et à son mariage en 1844, le nom semble écrit Pezet. Le décès du 27 août 1825, rue de l’Église, et les deux tables donnent Pesey. Joseph Garnier, garde forestier, est son époux et le premie
+2 CONC r déclarant. Son remariage probable avec Magdelaine Courtois reste à vérifier.
+1 SOUR @SHLG8@
+1 SOUR @SHLG9@
+1 SOUR @SHLG13@
+1 SOUR @SHLG14@
+1 SOUR @SHLG15@
+1 SOUR @SHLG16@
+0 @I974843@ INDI
+1 NAME Marie Félicité /GARNIER/
+2 GIVN Marie Félicité
+2 SURN GARNIER
+1 SEX F
+1 BIRT
+2 DATE 1 JUL 1819
+2 PLAC Badonvilliers (Meuse)
+2 SOUR @SHLG13@
+2 SOUR @SHLG9@
+1 OCCU Lingère
+2 DATE 23 JUL 1844
+2 PLAC Luméville-en-Ornois (Meuse)
+2 SOUR @SHLG9@
+1 FAMC @F974595@
+2 STAT challenged
+1 FAMS @F974596@
+1 NOTE Elle signe Félicité Garnier à côté de son père. Le rapprochement de celui-ci avec le père de Victor est probable. À Badonvilliers, son père cultivateur la déclare le 2 juillet 1819, le lendemain de sa naissance. Le renvoi au 2
+2 CONC 7 août 1825 dans son mariage permet de retrouver sa mère sous la graphie Pesey.
+1 SOUR @SHLG7@
+1 SOUR @SHLG8@
+1 SOUR @SHLG9@
+1 SOUR @SHLG10@
+1 SOUR @SPMTV24@
+1 SOUR @SHLG2@
+1 SOUR @SHLG13@
+1 SOUR @SHLG14@
+1 SOUR @SHLG15@
+1 SOUR @SHLG16@
+0 @I974844@ INDI
+1 NAME Jean Baptiste /MILLET/
+2 GIVN Jean Baptiste
+2 SURN MILLET
+1 SEX M
+1 OCCU Scieur de long
+2 DATE 23 JUL 1844
+2 PLAC Luméville-en-Ornois (Meuse)
+2 SOUR @SHLG9@
+1 FAMS @F974596@
+1 NOTE Il épouse Marie Félicité Garnier, le 23 juillet 1844 à dix heures. Un homonyme figure sous une autre date dans la table. Gendre par alliance de Magdelaine Courtois en 1847 et probablement témoin à la naissance de Marie Emélie.
+1 SOUR @SHLG9@
+1 SOUR @SHLG10@
+1 SOUR @SPMTV24@
+1 SOUR @SHLG2@
+1 SOUR @SHLG3@
+0 @I974845@ INDI
+1 NAME Nicolas /COURTOIS/
+2 GIVN Nicolas
+2 SURN COURTOIS
+1 SEX M
+1 FAMS @F974594@
+1 NOTE Dit le jeune. Père de l’enfant baptisée à Dainville le 21 février 1790.
+1 SOUR @SHLG6@
+1 SOUR @SHLG2@
+0 @I974846@ INDI
+1 NAME Ursule /PARMENTIER/
+2 GIVN Ursule
+2 SURN PARMENTIER
+1 SEX F
+1 FAMS @F974594@
+1 NOTE Mère de l’enfant baptisée à Dainville le 21 février 1790.
+1 SOUR @SHLG6@
+1 SOUR @SHLG2@
+0 @I974847@ INDI
+1 NAME Magdelaine Ursule /GARNIER/
+2 GIVN Magdelaine Ursule
+2 SURN GARNIER
+1 SEX F
+1 BIRT
+2 DATE 11 MAY 1827
+2 PLAC Horville (Meuse)
+2 SOUR @SHLG17@
+1 FAMC @F974573@
+1 NOTE Sa naissance est déclarée le 12 mai. Le père, garde forestier, précise que sa fille est née la veille à neuf heures du soir. Les tables donnent le jour de l’acte.
+1 SOUR @SHLG17@
+1 SOUR @SHLG18@
+1 SOUR @SHLG19@
+1 SOUR @SHLG1@
 0 @I940026@ INDI
 1 NAME Thomas /ANDRES/
 2 GIVN Thomas
@@ -105367,6 +105657,7 @@
 1 CHIL @I974691@
 1 CHIL @I974763@
 1 CHIL @I974764@
+1 CHIL @I974841@
 1 MARR
 2 DATE 5 NOV 1849
 2 PLAC Luméville-en-Ornois (Meuse)
@@ -105383,6 +105674,7 @@
 2 SOUR @SPMTV26@
 2 SOUR @SPMTV24@
 2 SOUR @SPMTV27@
+2 SOUR @SHLG3@
 1 SOUR @SPMT34@
 1 SOUR @SPMT36@
 1 SOUR @SPMTV17@
@@ -105396,6 +105688,7 @@
 1 SOUR @SPMTV26@
 1 SOUR @SPMTV24@
 1 SOUR @SPMTV27@
+1 SOUR @SHLG3@
 0 @F974411@ FAM
 1 HUSB @I974600@
 1 WIFE @I974601@
@@ -105573,8 +105866,12 @@
 1 HUSB @I974786@
 1 WIFE @I974787@
 1 CHIL @I974598@
+1 CHIL @I974847@
 1 SOUR @SPMTV25@
 1 SOUR @SPMTV26@
+1 SOUR @SHLG1@
+1 SOUR @SHLG2@
+1 SOUR @SHLG17@
 0 @F974574@ FAM
 1 HUSB @I974788@
 1 WIFE @I974789@
@@ -105588,7 +105885,8 @@
 1 MARR Y
 2 SOUR @SPMTV32@
 2 SOUR @SPMTV31@
-2 NOTE Époux selon les actes de 1889 et de 1910. Lieu et date à rechercher.
+2 NOTE Époux selon les actes de 1889 et de 1910. Le relevé de 1888 en Seine-Saint-Denis reste à vérifier.
+2 SOUR @@SJGA7@@
 1 CHIL @I974791@
 1 CHIL @I974793@
 1 CHIL @I974794@
@@ -105596,6 +105894,8 @@
 1 CHIL @I974796@
 1 SOUR @SPMTV32@
 1 SOUR @SPMTV31@
+1 SOUR @SJGA7@
+1 SOUR @SJGA1@
 0 @F974576@ FAM
 1 HUSB @I974797@
 1 WIFE @I974795@
@@ -105756,6 +106056,63 @@
 1 SOUR @SKJD18@
 1 SOUR @SKJD19@
 1 SOUR @SKJD20@
+0 @F974591@ FAM
+1 HUSB @I974837@
+1 WIFE @I974838@
+1 MARR Y
+2 SOUR @SJGA3@
+1 CHIL @I974839@
+1 SOUR @SJGA2@
+1 SOUR @SJGA3@
+1 SOUR @SJGA1@
+0 @F974592@ FAM
+1 HUSB @I974840@
+1 WIFE @I974838@
+1 MARR Y
+2 SOUR @SJGA3@
+1 SOUR @SJGA3@
+0 @F974593@ FAM
+1 HUSB @I974796@
+1 WIFE @I974839@
+1 NOTE À dix heures quarante, sans contrat de mariage. Les témoins sont Alexandre Ribemont, machiniste, et Julien Jouve, limonadier.
+1 MARR
+2 DATE 14 AUG 1920
+2 PLAC Paris 20ᵉ
+2 SOUR @SJGA1@
+2 SOUR @SJGA2@
+1 SOUR @SJGA1@
+1 SOUR @SJGA2@
+0 @F974594@ FAM
+1 HUSB @I974845@
+1 WIFE @I974846@
+1 CHIL @I974787@
+1 SOUR @SHLG6@
+0 @F974595@ FAM
+1 HUSB @I974786@
+1 WIFE @I974842@
+1 NOTE Le père de Félicité est l’époux de Marie Anne Pesey. Son identification au père de Victor Céleste est probable. Vérifier le mariage avec Magdelaine Courtois.
+1 CHIL @I974843@
+1 SOUR @SHLG9@
+1 SOUR @SHLG8@
+1 SOUR @SHLG2@
+1 SOUR @SHLG13@
+1 SOUR @SHLG14@
+1 SOUR @SHLG15@
+1 SOUR @SHLG16@
+0 @F974596@ FAM
+1 HUSB @I974844@
+1 WIFE @I974843@
+1 MARR
+2 DATE 23 JUL 1844
+2 PLAC Luméville-en-Ornois (Meuse)
+2 SOUR @SHLG9@
+2 SOUR @SHLG10@
+2 SOUR @SHLG8@
+2 SOUR @SPMTV24@
+1 SOUR @SHLG9@
+1 SOUR @SHLG10@
+1 SOUR @SHLG8@
+1 SOUR @SPMTV24@
 0 @F940036@ FAM
 1 HUSB @I940036@
 1 WIFE @I197@
@@ -108293,9 +108650,10 @@
 1 SOUR @SSC16@
 1 SOUR @SSC1@
 1 SOUR @SSC2@
+1 SOUR @SSC32@
+1 SOUR @SHVR5@
 1 SOUR @SSC30@
 1 SOUR @SSC31@
-1 SOUR @SSC32@
 1 SOUR @SSMF1@
 0 @F102@ FAM
 1 HUSB @I204@
@@ -119359,7 +119717,8 @@
 1 TITL Insee • Fichier des décès de 1975, François Schmitt, Rosselange, n° 9 (fichier texte annuel)
 1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-183159/deces-1975.txt
 0 @SVS80@ SOUR
-1 TITL Insee • Fichier des décès de 1980, Anne Schmitt, Chartres, n° 656 (fichier texte annuel) • Marie Victoire Mercy, ligne 225 897, Vic-sur-Seille n° 7 et Marie Joséphine Anne Barbier, ligne 227 957, Dieuze n° 70
+1 TITL Insee • Fichier des décès de 1980, Anne Schmitt, Chartres, n° 656 (fichier texte annuel) • Marie Victoire Mercy, ligne 225 897, Vic-sur-Seille n° 7 et Marie Joséphine Anne Barbier, ligne 227 957, Dieuze n° 70 • Jeanne Gavéri
+2 CONC aux, Quimper, n° 1191, ligne 348 012
 1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-184308/deces-1980.txt
 0 @SVS05@ SOUR
 1 TITL Insee • Fichier des décès de 2005, Charles Schmitt, Metz, n° 2080 (fichier texte annuel)
@@ -137638,10 +137997,10 @@
 1 TITL ZDB • Intelligenz-Blatt des Kreises Saarlouis, 1816–1837, collections
 1 NOTE https://zdb-katalog.de/title.xhtml?idn=016433777
 0 @SSLINV6@ SOUR
-1 TITL Stadtarchiv Saarlouis • Inventaire 1815–1941, p. 6, XXIX/9, renvoi XII/361, listes de 1846
+1 TITL Stadtarchiv Saarlouis • Inventaire 1815–1941, p. 6. XXIX/9, renvoi XII/361, listes fiscales nominatives, 1846 à 1857
 1 NOTE https://www.saarlouis.de/media/xwpjea34/findbuch-saarlouis-1815-1941.pdf#page=6
 0 @SSLINV29@ SOUR
-1 TITL Stadtarchiv Saarlouis • Inventaire 1815–1941, p. 29, CLXX/3, population et fiscalité, 1846–1857
+1 TITL Stadtarchiv Saarlouis • Inventaire 1815–1941, p. 29. CLXIX/1, listes et tableaux de 1840 à 1888. CLXX/3, deux lignes de population datées de 1846
 1 NOTE https://www.saarlouis.de/media/xwpjea34/findbuch-saarlouis-1815-1941.pdf#page=29
 0 @SSLINV30@ SOUR
 1 TITL Stadtarchiv Saarlouis • Inventaire 1815–1941, p. 30, CLXX/4, renvoi XII/356, 1871–1885
@@ -141964,7 +142323,7 @@
 1 TITL AD Meuse • Luméville-en-Ornois, 2 E 317 (4), vue 186. Table annuelle des naissances de 1825
 1 NOTE https://archives.meuse.fr/ark:/52669/dkg2rnc8h5f7/ea605350-b710-452e-a931-a2cbcae845eb
 0 @SPMTV24@ SOUR
-1 TITL AD Meuse • Luméville-en-Ornois, 1 E 313, vue 21, première ligne à droite. Table des mariages, Garnier et Salme
+1 TITL AD Meuse • Luméville-en-Ornois, 1 E 313, vue 21, première ligne à droite. Table des mariages, Garnier et Salme • Deux mariages à l’entrée Millet en 1844
 1 NOTE https://archives.meuse.fr/ark:/52669/6jbc3nwktf7v/447cfa91-3e67-4571-adff-1b553d3de698
 0 @SPMTV25@ SOUR
 1 TITL AD Meuse • Luméville-en-Ornois, 2 E 317 (6), vue 130 à droite, mariage n° 4 du 5 novembre 1849. Dates de naissance et parents de Victor et Marguerite Victoire
@@ -142514,4 +142873,115 @@
 0 @SSFA5@ SOUR
 1 TITL Landesarchiv Baden-Württemberg • Staatsarchiv Freiburg, L 10 n° 1624, Gengenbach, p. 16, n° 66. Euphrosina Suhm née à Oberdorf le 18 mai 1825, baptisée le 19
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482256-450
+0 @SHVR1@ SOUR
+1 TITL Lauterer Artillerie Korps • Historisches Dokument. Récit d’après Schu, Chronik der Stadt Saarlouis. Extrait en allemand d’une lettre attribuée au maire Reneauld, 29 novembre 1813. Original à retrouver
+1 NOTE https://lak-fraulautern.de/historische-dokumente/
+0 @SHVR2@ SOUR
+1 TITL Evangelisches Wochenblatt • 28 juillet 1901, n° 30, p. 220, colonne de droite, Aus der Franzosen- und Festungszeit von Saarlouis. SULB, 1905641826_1901, vue 222
+1 NOTE https://digital.sulb.uni-saarland.de/viewer/!image/1905641826_1901/222/-/
+0 @SHVR3@ SOUR
+1 TITL Stadtarchiv Saarlouis • Garnison, boîte 42, IV/86. Entrées de militaires français à l’hospice civil de Sarrelouis, 1813 et 1814. Inventaire p. 3
+1 NOTE https://www.saarlouis.de/media/dbta50mo/04_findbuch-abt-iv-garnison-saarlouis-1697-1833.pdf#page=3
+0 @SHVR4@ SOUR
+1 TITL Stadtarchiv Saarlouis • Garnison, boîte 42, IV/87 et IV/88. Militaires décédés en 1813 et malades de guerre en 1814. Inventaire p. 4
+1 NOTE https://www.saarlouis.de/media/dbta50mo/04_findbuch-abt-iv-garnison-saarlouis-1697-1833.pdf#page=4
+0 @SHVR5@ SOUR
+1 TITL Racines • Les hivers de 1803 à 1824. Méthode de décompte, sources et réserves sur les dates de Sarrelouis
+1 NOTE https://github.com/nclsppr/racines/blob/main/archives/Hiver-1813.md
+0 @STLP1@ SOUR
+1 TITL Philaseiten • Motiv Architektur, contribution 52 de HWS-NRW, 9 octobre 2026. La légende date le pli de janvier 1961
+1 NOTE https://philaseiten.de/beitrag/398380
+0 @STLP2@ SOUR
+1 TITL Collection HWS-NRW • Enveloppe au nom de Ludwig Pieper, empreinte de Sarrelouis du 12 janvier 1956. Détail de la façade, 015 F
+1 NOTE https://philaseiten.wavecdn.net/up/21319177/5/1/d1f31b0c_h.jpeg
+0 @STLP3@ SOUR
+1 TITL Werner Rittmeier • Philatelie-Digital 13/2014, p. 3, tableau Saar-Inland. Du 12 janvier 1949 au 5 juillet 1959
+1 NOTE https://www.philatelie-digital.de/wp-content/uploads/Saarland-mit-Ziel-Frankreich.pdf#page=3
+0 @STLP4@ SOUR
+1 TITL Deutsche Bundesbank • Geschäftsbericht 1959, p. 67, vue 77. Entrée en vigueur du mark en Sarre le 6 juillet 1959
+1 NOTE https://www.bundesbank.de/resource/blob/690112/6e2519298a5ef06374951d43c12b44c3/472B63F073F071307366337C94F8C870/1959-geschaeftsbericht-data.pdf#page=77
+0 @STLP5@ SOUR
+1 TITL Willy Pragher • Saarlouis, Großer Markt mit Rathaus, 8 septembre 1958. Landesarchiv Baden-Württemberg, Abt. Staatsarchiv Freiburg, W 134 Nr. 046483 Bild 1. CC BY 4.0
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-2115187-1
+0 @STLP6@ SOUR
+1 TITL Saarländische Bibliographie • 1985–1986, p. 87, n° 1293 et 1294. Deux notices d’articles illustrés du centenaire, à consulter
+1 NOTE https://digital.sulb.uni-saarland.de/viewer/!image/820058173_0013/99/-/
+0 @SJGA1@ SOUR
+1 TITL Archives de Paris • Paris 20ᵉ, 20M 337, vue 29 en bas à droite, n° 2433. Mariage Garnier et Gavériaux, 14 août 1920. Deux témoins et deux renvois aux décès
+1 NOTE https://archives.paris.fr/_recherche-images/show/448739/image/325860/28/full/3460,/0/default.jpg
+0 @SJGA2@ SOUR
+1 TITL Archives de Paris • Paris 11ᵉ, V4E 9181, vue 8 au milieu à gauche. Naissance de Jeanne Gavériaux, 21 octobre 1896, n° 4643 du 23. Mariage et décès en marge
+1 NOTE https://archives.paris.fr/_recherche-images/show/403492/image/280613/7/full/3590,/0/default.jpg
+0 @SJGA3@ SOUR
+1 TITL Archives de Paris • Paris 20ᵉ, 20D 281, vue 9 à droite, deuxième acte. Eugénie Adolphine Richez, décès n° 2140 du 20 mai 1920, ancienne veuve Gavériaux, épouse Jouve
+1 NOTE https://archives.paris.fr/_recherche-images/show/421119/image/298240/8/full/3360,/0/default.jpg
+0 @SJGA4@ SOUR
+1 TITL Archives de Paris • Conditions de réutilisation des documents numérisés, § 6, Licence Ouverte
+1 NOTE https://archives.paris.fr/archives-numerisees/reutilisation-des-informations-publiques
+0 @SJGA5@ SOUR
+1 TITL CNRTL • Ourdisseur, ourdisseuse et ourdir, disposition des fils de chaîne
+1 NOTE https://www.cnrtl.fr/definition/ourdisseur
+0 @SJGA6@ SOUR
+1 TITL CNRTL • Brunisseur, brunisseuse, métier du polissage
+1 NOTE https://www.cnrtl.fr/definition/brunisseur
+0 @SJGA7@ SOUR
+1 TITL Filae • Seine-Saint-Denis, mariage de Rose Aubray, filtre Paul Victor Garnier, 1888. Relevé à confirmer par l’acte
+1 NOTE https://www.filae.com/search?ln=Aubray&fn=Rose&pln=Garnier&pfn=Paul+Victor&sy=1888&ey=1888&yf=0
+0 @SJGA8@ SOUR
+1 TITL Archives de Paris • Paris 20ᵉ, V4E 10822, vue 13 en haut à droite, n° 3067, 20 août 1902. Georges Gavériaux a d’autres parents
+1 NOTE https://archives.paris.fr/_recherche-images/show/411406/image/288527/12/full/3360,/0/default.jpg
+0 @SHLG1@ SOUR
+1 TITL AD Meuse • Horville, 2 E 255 (3), vue 187 à gauche, n° 3 et table. Victor Céleste Garnier né le 8 juin 1829
+1 NOTE https://archives.meuse.fr/ark:/52669/d3cz4wxsh92p/d4fbdde5-67e0-40a7-abe5-a45a94e83f31
+0 @SHLG2@ SOUR
+1 TITL AD Meuse • Luméville, 2 E 317 (6), vue 94 à gauche, n° 2. Décès de Magdelaine Courtois le 10 mars 1847, déclaration du 11
+1 NOTE https://archives.meuse.fr/ark:/52669/z419gsl0qmt3/8b995932-2a84-4b03-9f19-6ad5b7171c5c
+0 @SHLG3@ SOUR
+1 TITL AD Meuse • Luméville, 2 E 317 (6), vue 145 à gauche, naissance n° 2 de Marie Emélie Garnier, le 16 mars 1850
+1 NOTE https://archives.meuse.fr/ark:/52669/z419gsl0qmt3/3348a415-6c4f-4e66-860c-786aadd5b6a0
+0 @SHLG4@ SOUR
+1 TITL AD Meuse • Luméville, 2 E 317 (6), vue 146. Table annuelle des cinq naissances de 1850
+1 NOTE https://archives.meuse.fr/ark:/52669/z419gsl0qmt3/75cbdbdc-70df-4f7f-a8ba-d874b701e1ba
+0 @SHLG5@ SOUR
+1 TITL AD Meuse • Luméville, 1 E 313, vue 20, page de gauche, cinquième ligne. Naissance de Marie Emélie
+1 NOTE https://archives.meuse.fr/ark:/52669/6jbc3nwktf7v/c1800cda-f977-48de-bd66-e516efd5a499
+0 @SHLG6@ SOUR
+1 TITL AD Meuse • Dainville, 2 E 146 (1), vue 248 à droite. Naissance et baptême de Magdelaine Courtois le 21 février 1790
+1 NOTE https://archives.meuse.fr/ark:/52669/zwv956f3bhgq/aeb1e47e-a40a-4e75-a071-566cdf7ec666
+0 @SHLG7@ SOUR
+1 TITL AD Meuse • Luméville, 2 E 317 (6), vue 35 à droite. Première publication de mariage de Jean Baptiste Millet et Marie Félicité Garnier
+1 NOTE https://archives.meuse.fr/ark:/52669/z419gsl0qmt3/6f12e007-de9f-4e94-ab56-97c3c558a1b8
+0 @SHLG8@ SOUR
+1 TITL AD Meuse • Luméville, 2 E 317 (6), vue 36. Publication du 14 juillet 1844, en milieu de page à gauche
+1 NOTE https://archives.meuse.fr/ark:/52669/z419gsl0qmt3/d3afc17e-2e5d-4538-95ef-a40bee11ca90
+0 @SHLG9@ SOUR
+1 TITL AD Meuse • Luméville, 2 E 317 (6), vue 37 à droite. Mariage n° 2, Jean Baptiste Millet et Marie Félicité Garnier, 23 juillet 1844
+1 NOTE https://archives.meuse.fr/ark:/52669/z419gsl0qmt3/c4212529-5682-47b1-ad26-22ff844a2774
+0 @SHLG10@ SOUR
+1 TITL AD Meuse • Luméville, 2 E 317 (6), vue 38. Suite du mariage, signatures Félicité et Joseph Garnier
+1 NOTE https://archives.meuse.fr/ark:/52669/z419gsl0qmt3/ec53b96c-3eac-4fe1-83ad-935d601620e1
+0 @SHLG12@ SOUR
+1 TITL Geneanet • Histoire des métiers, coquetier, marchand de produits frais
+1 NOTE https://www.geneanet.org/metiers/detail/coquetier-all/Coquetier
+0 @SHLG13@ SOUR
+1 TITL AD Meuse • Badonvilliers, 2 E 26 (4), vue 99 en haut à gauche, n° 6. Marie Félicité née le 1er juillet 1819, déclarée le 2
+1 NOTE https://archives.meuse.fr/ark:/52669/4l31q8hr7cx5/afc468a4-25d0-4e5e-9ba4-1a090b413fb9
+0 @SHLG14@ SOUR
+1 TITL AD Meuse • Luméville, 2 E 317 (4), vue 187 en bas à droite, acte n° 1. Décès de Marie Anne Pesey, 27 août 1825, déclaration par Joseph Garnier
+1 NOTE https://archives.meuse.fr/ark:/52669/dkg2rnc8h5f7/7e7b9bed-bf9d-495c-9f53-fb54d43577f1
+0 @SHLG15@ SOUR
+1 TITL AD Meuse • Luméville, 2 E 317 (4), vue 188 à gauche. Table des trois décès de 1825, Pesey à la ligne du milieu
+1 NOTE https://archives.meuse.fr/ark:/52669/dkg2rnc8h5f7/ae9f9ac2-1f93-4f83-83a2-494a1b8e786c
+0 @SHLG16@ SOUR
+1 TITL AD Meuse • Luméville, 1 E 313, vue 12 à gauche, table décennale. Marie Anne Pesey le 27 août 1825
+1 NOTE https://archives.meuse.fr/ark:/52669/6jbc3nwktf7v/6e7ed6af-ea9e-4311-92ca-32c63d32954f
+0 @SHLG17@ SOUR
+1 TITL AD Meuse • Horville, 2 E 255 (3), vue 172 à droite, acte n° 1 du 12 mai 1827. Magdelaine Ursule Garnier née la veille à neuf heures du soir
+1 NOTE https://archives.meuse.fr/ark:/52669/d3cz4wxsh92p/a3267f40-a66f-4e23-b204-98af6f692b24
+0 @SHLG18@ SOUR
+1 TITL AD Meuse • Horville, 2 E 255 (3), vue 174 à gauche. Table des huit naissances de 1827, colonne « Dates des actes »
+1 NOTE https://archives.meuse.fr/ark:/52669/d3cz4wxsh92p/d7b3541a-dd7b-4eb2-ae07-e084cdaef024
+0 @SHLG19@ SOUR
+1 TITL AD Meuse • Horville, 1 E 251, vue 12 à gauche, table décennale. Magdelaine Ursule puis Victor Céleste sur deux lignes consécutives
+1 NOTE https://archives.meuse.fr/ark:/52669/m5s7g124pzrq/ed44492d-5520-468f-be39-c97b652f80d1
 0 TRLR

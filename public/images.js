@@ -123,3 +123,7 @@ images.tenon1908="assets/tenon-1908.jpg";
 images.mariaCongres="assets/maykemper-congres-1951.png";
 images.francisMaine="assets/francis-maine-1929.png";
 images.martinM="assets/browner-458.png";
+images.wochenblatt1813="assets/wochenblatt-1901-220.jpg";
+images.roseAlice="assets/garnier-aubray-1916.jpg";
+images.roseGeorges="assets/garnier-aubray-1920.jpg";
+images.pragherPlace="assets/sarrelouis-pragher-1958.jpg";
