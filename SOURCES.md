@@ -4392,7 +4392,7 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | BLB27 | [Staatsarchiv Freiburg • L 10 n° 1618, Berghaupten, décès de Theresia Wüßler le 26 mai 1869, n° 15, p. 90, en bas à droite](https://www.landesarchiv-bw.de/plink/?f=5-482250-428) | 0 |
 | BLB28 | [Staatsarchiv Freiburg • L 10 n° 1618, Berghaupten, table des décès de 1869, Wüßler Theresia, n° 15, dernière ligne](https://www.landesarchiv-bw.de/plink/?f=5-482250-433) | 0 |
 | BLB29 | [Staatsarchiv Freiburg • L 10 n° 1629, Gengenbach, décès à Schwärzenbach de Magdalena Wüßler le 3 février 1842, n° 17, en bas à gauche](https://www.landesarchiv-bw.de/plink/?f=5-482261-253) | 0 |
-| BLB30 | [Staatsarchiv Freiburg • L 10 n° 1629, Gengenbach, table de 1842, Magdalena Wüßler, à la lettre W](https://www.landesarchiv-bw.de/plink/?f=5-482261-272) | 0 |
+| BLB30 | [Staatsarchiv Freiburg • L 10 n° 1629, Gengenbach, table de 1842, Magdalena Wüßler, à la lettre W • Cyprian Suhm, n° 74, à la lettre S](https://www.landesarchiv-bw.de/plink/?f=5-482261-272) | 0 |
 | BLB31 | [Staatsarchiv Freiburg • L 10 n° 1618, Berghaupten, naissance de Caroline Walter, 5 novembre 1860, n° 28 p. 449](https://www.landesarchiv-bw.de/plink/?f=5-482250-121) | 0 |
 | BLB32 | [Staatsarchiv Freiburg • L 10 n° 1618, Berghaupten, table des naissances de 1860, Caroline Walter](https://www.landesarchiv-bw.de/plink/?f=5-482250-123) | 0 |
 | BLB33 | [Staatsarchiv Freiburg • L 10 n° 1618, Berghaupten, naissance de Franz Karl Walter le 19 avril 1865, n° 15 p. 9](https://www.landesarchiv-bw.de/plink/?f=5-482250-263) | 0 |
@@ -5261,7 +5261,7 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | PXR5 | [Limédia • Metzer freies Journal, 28 mars 1925, p. 2, Karl Lehmann à Freyming, Joseph Schnur et Adolphe Lehmann à Merlebach](https://kiosque.limedia.fr/ark:/79345/dqhqgrd3qghf4msn/p2.item.r=Lehmann) | 0 |
 | PXR6 | [Limédia • Le Lorrain, 28 mars 1925, p. 2, rubrique « Les morts », Charles Lehmann, Badois de 23 ans, marié, un enfant](https://kiosque.limedia.fr/ark:/79345/d99c80dwm5qrj3kc/p2.item.r=Lehmann) | 0 |
 | PXR7 | [Limédia • Metzer freies Journal, 5 avril 1925, p. 3, tableau commémoratif et appel aux dons, colonne de droite](https://kiosque.limedia.fr/ark:/79345/d9hnk5cl4tmhzdhl/p3.item.r=Lehmann) | 0 |
-| PXR8 | [Agence nationale pour la garantie des droits des mineurs • Le centenaire de la catastrophe du puits Reumaux du 26 mars 1925](https://www.angdm.gouv.fr/puits-reumaux-en-moselle-l-ancien-carreau-houiller-commemore-les-100-ans-de-l-accident-minier-0) | 0 |
+| PXR8 | [Agence nationale pour la garantie des droits des mineurs • Le centenaire de la catastrophe du puits Reumaux du 26 mars 1925 • Bilan de 58 morts publié en 2025, différent des 56 retenus en 2003](https://www.angdm.gouv.fr/puits-reumaux-en-moselle-l-ancien-carreau-houiller-commemore-les-100-ans-de-l-accident-minier-0) | 0 |
 | PXR9 | [Badischer Beobachter • 31 mars 1925, n° 90, une, quatrième colonne, dépêche de Sarrebruck du 30 mars](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/2460461) | 0 |
 | PXR10 | [Badische Landesbibliothek • La dépêche signale la mort du père, du fils et du gendre de la famille Lehmann](https://digital.blb-karlsruhe.de/i3f/v20/2460461/2995,4880,830,730/full/0/default.jpg) | 0 |
 | PXR11 | [Filae • Baptêmes et mentions Lehmann sous le nom de la mère Wussler, de 1890 à 1925](https://www.filae.com/search?ln=Lehmann&mln=Wussler&sy=1890&ey=1925&yf=5) | 0 |
@@ -6342,7 +6342,7 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | AMW58 | [Staatsarchiv Freiburg • Gengenbach, décès de Carolina, n° 115, p. 517, septembre 1840](https://www.landesarchiv-bw.de/plink/?f=5-482261-83) | 0 |
 | AMW59 | [Staatsarchiv Freiburg • Gengenbach, table des décès de 1840](https://www.landesarchiv-bw.de/plink/?f=5-482261-97) | 0 |
 | AMW60 | [Staatsarchiv Freiburg • Gengenbach, Euphrosina Wüßler à Ohlsbach, n° 16, p. 553, janvier 1842](https://www.landesarchiv-bw.de/plink/?f=5-482261-203) | 0 |
-| AMW61 | [Staatsarchiv Freiburg • Gengenbach, table des baptêmes de 1842](https://www.landesarchiv-bw.de/plink/?f=5-482261-231) | 0 |
+| AMW61 | [Staatsarchiv Freiburg • Gengenbach, table des baptêmes de 1842 • Ciprian Suhm, n° 84](https://www.landesarchiv-bw.de/plink/?f=5-482261-231) | 0 |
 | AMW62 | [Staatsarchiv Freiburg • Gengenbach, décès d’Euphrosina, n° 48, p. 36, 19 mars 1842](https://www.landesarchiv-bw.de/plink/?f=5-482261-256) | 0 |
 | AMW64 | [Staatsarchiv Freiburg • Berghaupten, mariage Wüßler et Huber, 18 février 1834, n° 2](https://www.landesarchiv-bw.de/plink/?f=5-482247-55) | 0 |
 | AMW65 | [Staatsarchiv Freiburg • Berghaupten, table des mariages de 1834](https://www.landesarchiv-bw.de/plink/?f=5-482247-58) | 0 |
@@ -8734,7 +8734,7 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | KGE13 | [Annales des mines • Transcription de la notice de 1835, paragraphe sur l’hiver 1813–1814](https://www.annales.org/site/archives/beaunier.html#:~:text=Dans%20l%27hiver%20de%201813,Geislautern%20de%20la%20contagion) | 0 |
 | WGN35 | [GEDBAS • Engelbert Steinbach, Catherine Klein, renvoi à Karlsbrunn n° 292.1 pour la naissance](https://gedbas.genealogy.net/person/show/1261159602) | 0 |
 | WGN36 | [GénéaNied • Bibliothèque, ouvrages en allemand, Karlsbrunn de 1717 à 1900, Treinen et Weiter, notice du livre](https://www.geneanied.fr/Biblioth%C3%A8que_en_Allemand.php) | 0 |
-| ANNL1 | [Archives municipales de Sarreguemines • 9E/6, vue 77, mariage Schmitt et Leidinger du 21 septembre 1874, n° 76, texte, renvoi en marge et signatures](https://archives.sarreguemines.fr/ark:/84138/vn2lzrbdq458/03190389-543c-4041-bab5-5fc324d4d15d) | 2 |
+| ANNL1 | [Archives municipales de Sarreguemines • 9E/6, vue 77, mariage Schmitt et Leidinger du 21 septembre 1874, n° 76, texte, renvoi en marge et signatures • Après les bans et dans la marge, sept extraits de décès](https://archives.sarreguemines.fr/ark:/84138/vn2lzrbdq458/03190389-543c-4041-bab5-5fc324d4d15d) | 2 |
 | ANNL2 | [Archives municipales de Sarreguemines • 9E/6, vue 106, table annuelle des mariages de 1874, n° 76](https://archives.sarreguemines.fr/ark:/84138/vn2lzrbdq458/cae4c965-b877-4d8b-b2f2-11470d395a3c) | 0 |
 | ANNL3 | [Archives municipales de Sarreguemines • 13E/8, vue 187, table décennale, p. 46, Schmitt et Leidinger, n° 76](https://archives.sarreguemines.fr/ark:/84138/2t5jdzk0c9hg/7221e397-feaa-43d7-88f9-2a654dc92483) | 0 |
 | ANNL4 | [Filae • Relevés associatifs, extraits publics, mariage d’Anne Leidinger en 1874 à Sarreguemines, père Pierre, mère Gaudron](https://www.filae.com/search?ln=Leidinger&fn=Anne&ffn=Pierre&mln=Gaudron&sy=1874&ey=1874&lon=7.06747&lat=49.10995&gid=2975964&fc=PPLA3&di=2991627&ri=11071622&pn=Sarreguemines%2C+Moselle%2C+Grand+Est%2C+France&pf=1) | 0 |
@@ -8824,6 +8824,17 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | BIR79 | [Filae • Relevé du Bas-Rhin, recherche en 1748 de Jean Bleichner, conjoint Bircker, père Jean et mère Jung](https://www.filae.com/search?ln=Bleichner&fn=Jean&ffn=Jean&mln=Jung&pln=Bircker&sy=1748&ey=1748&yf=5) | 0 |
 | SBK6 | [Tiroler Landesarchiv • Tiroler Geschichtsquellen 34, notices Landeck et Laudegg, passage sur la commune de See et le changement de juridiction en 1770](https://www.tirol.gv.at/fileadmin/themen/kunst-kultur/landesarchiv/downloads/TGQ34_OCR_Gesamt_homepage.pdf#page=135) | 1 |
 | SBK7 | [Geschichte Tirol • See, histoire locale et ancienne appartenance à la juridiction de Laudeck](https://www.geschichte-tirol.com/posts/see/) | 1 |
+| SFA13 | [Staatsarchiv Freiburg • Gengenbach, L 10 n° 1629, 20 et 21 février 1840, Benedict Suhm, p. 407 à gauche, n° 30, vue 11](https://www.landesarchiv-bw.de/plink/?f=5-482261-11) | 0 |
+| SFA14 | [Staatsarchiv Freiburg • Gengenbach, L 10 n° 1629, table des naissances de 1840, Benedict Suhm, n° 30, vue 46](https://www.landesarchiv-bw.de/plink/?f=5-482261-46) | 0 |
+| SFA15 | [Staatsarchiv Freiburg • Gengenbach, L 10 n° 1629, 20 mai 1842, naissance de Ciprian Suhm, p. 571, n° 84 à gauche, vue 212](https://www.landesarchiv-bw.de/plink/?f=5-482261-212) | 0 |
+| SFA16 | [Staatsarchiv Freiburg • Gengenbach, L 10 n° 1629, 29 mai 1842, décès de Cyprian Suhm à neuf jours, p. 41 n° 74, troisième à gauche, vue 260](https://www.landesarchiv-bw.de/plink/?f=5-482261-260) | 0 |
+| ANNL8 | [Geneanet, arbre anniedupere1 • Jean Dillmann à Waldeck, parents proposés Jean Nicolas Dillmann et Élisabeth Thumser. Piste de lecture à vérifier](https://gw.geneanet.org/anniedupere1?lang=en&n=dillmann&oc=7&p=jean) | 0 |
+| JMS1 | [Malden Public Library • Malden Evening News, fiche M_8960, avis de Mrs Frank A. Masters, Josephine Bruhmiller, 31 août 1967, p. 4, col. 8](https://drive.google.com/file/d/1DpG1AAsp_Lnc9JFh1My6lxDuQn_9mxmL/view) | 0 |
+| JMS2 | [Malden Public Library • Malden Evening News, fiche M_8959, avis de Frank A. Masters, 12 février 1948, p. 6, col. 7. Identité à vérifier](https://drive.google.com/file/d/1bFq_bu6eLATy7eirPCQi76TSfpxxAixS/view) | 0 |
+| JMS3 | [National Archives • Recensement de 1950, Malden, district 23-73, feuille 15, lignes 14 et 15, heures et métier de Charles J. Cure, détail de MLD32](https://1950census.archives.gov/iiif/2/1950census%2F43290879-Massachusetts%2F43290879-Massachusetts-165886%2F43290879-Massachusetts-165886-0016.jpg/2480,1983,1050,118/full/0/default.jpg) | 0 |
+| PXR40 | [Obermosel-Zeitung, 30 mars 1925, p. 2 • Nouvelles de Merlebach, le père, le fils et le gendre dans la famille Lehmann](https://viewer.eluxemburgensia.lu/ark:70795/7gwkz0/articles/DTL99?from=eluxemburgensia&search=Merlebach) | 0 |
+| PXR41 | [Obermosel-Zeitung, 1ᵉʳ avril 1925, p. 2 • Funérailles de Merlebach, 32 cercueils au hall et 22 victimes déjà rapatriées selon le journal](https://viewer.eluxemburgensia.lu/ark:70795/sdztkr/articles/DTL98?from=eluxemburgensia&search=Merlebach) | 0 |
+| PXR42 | [Luxemburger Wort, 31 mars 1925, p. 4 • Von der Grenze, dépêche Havas datée du 30 mars à Metz, deuil à Merlebach et bilan provisoire](https://viewer.eluxemburgensia.lu/ark:70795/pdx43t/articles/DTL74?from=eluxemburgensia&search=Merlebach) | 0 |
 
 ## Pistes annexes
 

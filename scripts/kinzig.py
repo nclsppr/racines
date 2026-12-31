@@ -1070,7 +1070,7 @@ people.extend([
     (969754,None,False,'Ambros','LEHMANN','M',None,None,'Journalier','KLS6 KLS7 KLS4 KLS1','Il épouse Magdalena Müller le 3 juillet 1848. Son nom apparaît en marge du baptême de Carl, puis dans le mariage de son fils en 1869.'),
     (969755,None,False,'Magdalena','MÜLLER','F',None,None,'','KLS4 KLS6 KLS7 KLS1','En 1845, son fils Carl est inscrit sous son nom à elle. Trois ans plus tard, elle épouse Ambros Lehmann.'),
     (969756,969433,False,'Valentin','SUHM','M',None,None,'Journalier','KLS10 KLS11 KLS13 KLS8 KLS1 SHT1 SHT2 SHT3 SHT4','Époux de M. Eva Braig en 1829. Son prénom figure au baptême de Carolina en 1835 et au mariage de sa fille en 1869. L’acte de mariage le dit fils de Martin Suhm et de Magdalena Schönle. Le registre de 1829 lui donne un fils Martin et celui de 1833 un fils Valentin. Les dates de naissance du père et du fils ne doivent pas être confondues.'),
-    (969757,969434,False,'Maria Eva','BRAIG','F',None,None,'','KLS10 KLS11 KLS12 KLS8 KLS1 SHT1 SHT2 SHT6 SHT7','La table des mariages de 1829 abrège son premier prénom en M. Le mariage de sa fille Karoline donne les deux prénoms de sa mère. La suite du mariage, en haut de la page 2, nomme son père Joseph Braig, déjà décédé. Le relevé donne A. Maria Himppele pour sa mère. Il reste à comparer ce nom au baptême de la mariée.')
+    (969757,969434,False,'Maria Eva','BRAIG','F',None,None,'','KLS10 KLS11 KLS12 KLS8 KLS1 SHT1 SHT2 SHT6 SHT7 SFA13 SFA15','La table des mariages de 1829 abrège son premier prénom en M. Le mariage de sa fille Karoline donne les deux prénoms de sa mère. La suite du mariage, en haut de la page 2, nomme son père Joseph Braig, déjà décédé. Le relevé donne A. Maria Himppele pour sa mère. Il reste à comparer ce nom au baptême de la mariée. En 1840 puis en 1842, M. Eva Braig, épouse de Valentin Suhm à Oberdorf, est marraine des deux fils de Benedict Suhm et de Theresia Geiger. Très probablement leur tante par alliance.')
 ])
 unions.extend([
     (969430,969752,969753,'20 MAY 1869',G,'KLS1 KLS2 KLS3'),
@@ -1099,15 +1099,15 @@ events.update({969762:[('BAPM','27 SEP 1829',G,['SHT1'])],969763:[('BAPM','11 FE
 
 # Trois mariages donnent le même couple de parents à Oberdorf. Les témoins homonymes ne sont pas assimilés aux époux.
 people.extend([
-    (969764,969433,False,'Benedict','SUHM','M',None,None,'','SHT9 SHT8 KLS10 KLS11','Frère de Joseph Alois et de Valentin. Le témoin et le parrain homonymes pourraient être cet oncle.'),
+    (969764,969433,False,'Benedict','SUHM','M',None,None,'','SHT9 SHT8 KLS10 KLS11 SFA13 SFA15 SFA16','Frère de Joseph Alois et de Valentin. Le témoin et le parrain homonymes pourraient être cet oncle. À Oberdorf, son fils Benedict porte son prénom. Le petit Ciprian meurt à neuf jours en mai 1842.'),
     (969765,969433,False,'Joseph Alois','SUHM','M',None,None,'Journalier à Oberdorf','SHT8 SHT9 KLS10 KLS11 SFA4 SFA5 SFA1 SFA9 SFA11 SFA12', 'Le 4 novembre 1822, Martin Suhm est témoin à son mariage. Le témoin de Benedict en 1824 est un Joseph Suhm d’Oberdorf. Le père de Joseph et d’Euphrosina est journalier à Oberdorf. Le curé le dit encore journalier à Oberdorf aux baptêmes de Bernhard et de Valentin. Le métier du père en 1831 demande une nouvelle lecture.'),
-    (969766,969437,False,'Theres','GEIGER','F',None,None,'','SHT9 SHT10','À son mariage, la famille Geiger est d’Ohlsbach. Le relevé aide à lire le nom de sa mère.'),
+    (969766,969437,False,'Theres','GEIGER','F',None,None,'','SHT9 SHT10 SFA13 SFA15 SFA16','À son mariage, la famille Geiger est d’Ohlsbach. Le relevé aide à lire le nom de sa mère. Appelée Theresia dans les actes des deux garçons, elle est à Oberdorf en 1840 et en 1842.'),
     (969767,969438,False,'M. Franziska','FAIST','F',None,None,'','SHT8 SFA1 SFA2 SFA3 SFA4 SFA5 SFA6 SFA7 SFA8 SFA9 SFA10 SFA11 SFA12', 'Fille de Joseph Faist et de A. Maria Schwarz, de Hüttersbach, au mariage de 1822. Les deux baptêmes de 1823 et 1825 confirment la lecture du nom, également écrit Faißt. Bernhard en 1827, Valentin en 1829 et Peter en 1831 restent à contrôler. La mère de Michael en 1822 paraît être Franziska Gissler. Elle et Joseph sont nommés aux baptêmes de Bernhard en 1827 et de Valentin en 1829. En 1831, pour lire son nom au baptême de Peter, il faut passer de la page 24 à la page 25.'),
     (969768,None,False,'Jakob','GEIGER','M',None,None,'','SHT9 SHT10','Père de Theres, mariée à Gengenbach en 1824.'),
     (969769,None,False,'Theres','LEHMANN','F',None,None,'','SHT9 SHT10','Mère de Theres Geiger. Aucune parenté établie avec les autres Lehmann du récit.')
 ])
 unions.extend([
-    (969435,969764,969766,'25 NOV 1824',G,'SHT9 SHT10'),
+    (969435,969764,969766,'25 NOV 1824',G,'SHT9 SHT10 SFA13 SFA15 SFA16'),
     (969436,969765,969767,'4 NOV 1822',G,'SHT8 SFA1 SFA2 SFA3 SFA4 SFA5 SFA9 SFA11 SFA12'),
     (969437,969768,969769,None,None,'SHT9 SHT10')
 ])
@@ -1133,3 +1133,12 @@ events.update({969774:[('BAPM','8 AUG 1827',G,['SFA9'])],969775:[('BAPM','7 SEP 
 people.append((969776,969436,False,'Peter','SUHM','M',('29 JUN 1831','Oberdorf, Gengenbach, Bade, Allemagne'),None,'','SFA12 SFA11 SHT8','Baptisé le lendemain. Peter Faißt de Hüttersbach figure déjà au baptême de Valentin en 1829.'))
 birth_refs[969776]=['SFA12']
 events[969776]=[('BAPM','30 JUN 1831',G,['SFA12'])]
+
+# Les deux frères d’Oberdorf. Les renvois dans les tables portent sur deux séries de numéros.
+people.extend([
+ (969777,969435,False,'Benedict','SUHM','M',('20 FEB 1840','Oberdorf, Gengenbach, Bade, Allemagne'),None,'','SFA13 SFA14 SHT9','Né à cinq heures du soir, baptisé le lendemain à trois heures de l’après-midi. Il porte le prénom de son père. Le curé cite M. Eva Braig, épouse de Valentin Suhm.'),
+ (969778,969435,False,'Ciprian','SUHM','M',('20 MAY 1842','Oberdorf, Gengenbach, Bade, Allemagne'),('29 MAY 1842','Oberdorf, Gengenbach, Bade, Allemagne'),'','SFA15 AMW61 SFA16 BLB30 SHT9','Le registre passe de Ciprian à Cyprian. L’âge de neuf jours au décès et les noms des deux parents concordent. La marraine est très probablement la femme de son oncle Valentin.')
+])
+birth_refs.update({969777:['SFA13','SFA14'],969778:['SFA15','AMW61']})
+death_refs[969778]=['SFA16','BLB30']
+events[969777]=[('BAPM','21 FEB 1840',G,['SFA13'])]

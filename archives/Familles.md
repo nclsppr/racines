@@ -4584,6 +4584,18 @@ Sources · [VNT6](https://archive.org/details/annualreportofto1914wake/page/250/
 
 Sources · [MLD11](https://numerique.banq.qc.ca/patrimoine/details/52327/3002708) · [BQE1](https://www.interment.net/data/canada/qc/stanstead/crystal/crystal_ac.htm) · [BQE2](https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Boucher_Evelyn-Ella&pid=2058174) · [BQE3](https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Bruhmuller_Edwin&pid=2058175) · [MLD36](https://www.townshipsarchives.ca/uploads/r/eastern-townships-resource-centre/2/b/6/2b6ece1a18003f6b965476126a16ec81c46f12b21df8625d01bcad385b7803cc/ET_Honour_Roll_-_alphabetical.pdf#page=12)
 
+### Josephine, sous le prénom de Frank
+
+En 1938 à Malden, les quatre sœurs de Julius sont nommées dans le journal. Parmi elles, Josephine Masters. En 1941, à côté des trois mêmes sœurs, elle est devenue Mme Frank Masters. En 1959, surprise. On lit Josephine Nasrus, dans la même rue que Catherine Cure. L’index du journal donne enfin les deux noms ensemble en 1967, sous la lettre M. Sur la fiche de Mme Frank A. Masters, entre parenthèses, on lit Josephine Bruhmiller. Une seule voyelle la sépare de Bruhmuller. La fratrie rend l’identification très probable. Le 31 août est la date de parution. L’avis complet reste à lire, tout comme celui du Frank A. Masters de la fiche précédente.
+
+Sources · [MLD17](https://drive.google.com/file/d/18jbBmQIZWEntBcKeZL3gqgGvUc61ZahE/view) · [MLD18](https://drive.google.com/file/d/1VEo_txyF1RbQRntg3MG22K_Sbw7F4Vwv/view) · [MLD20](https://drive.google.com/file/d/1bttThc6OCaZfoWNwsScMaqSxxb1-tTZh/view) · [JMS1](https://drive.google.com/file/d/1DpG1AAsp_Lnc9JFh1My6lxDuQn_9mxmL/view) · [JMS2](https://drive.google.com/file/d/1bFq_bu6eLATy7eirPCQi76TSfpxxAixS/view)
+
+### Le métier caché à droite de la feuille
+
+Dans le recensement de Malden en 1950, suivez la ligne de Charles J. Cure, le mari de Catherine. Au milieu, un 40 pour les heures travaillées la semaine précédente. Juste à droite, un seul mot anglais, Toolgrinder. Charles affûte les outils. La case voisine précise ce que fabrique l’usine, des radios et des radars. En dessous, sur la ligne de Catherine, les trois cases restent vides. Son activité à la maison tient dans une lettre, H.
+
+Sources · [MLD32](https://1950census.archives.gov/iiif/2/1950census%2F43290879-Massachusetts%2F43290879-Massachusetts-165886%2F43290879-Massachusetts-165886-0016.jpg/full/3200,/0/default.jpg) · [JMS3](https://1950census.archives.gov/iiif/2/1950census%2F43290879-Massachusetts%2F43290879-Massachusetts-165886%2F43290879-Massachusetts-165886-0016.jpg/2480,1983,1050,118/full/0/default.jpg) · [MLD33](https://usa.ipums.org/usa/voliii/inst1950.shtml)
+
 ## [Les verriers de Creutzwald et les familles de Merlebach](https://racines.pieper.fr/#bonhomme)
 
 De Suzanne Bonhomme à deux foyers situés vers 1590. En suivant sa mère, on retrouve aussi les meuniers de Ditschwiller.
@@ -8084,9 +8096,9 @@ Sources · [PXR7](https://kiosque.limedia.fr/ark:/79345/d9hnk5cl4tmhzdhl/p3.item
 
 ### Qui était le gendre cité dans la dépêche ?
 
-Le 31 mars 1925, le Badischer Beobachter publie une dépêche de Sarrebruck. Elle rapporte que la famille Lehmann de Merlebach a perdu un père, un fils et un gendre. Les deux premiers se retrouvent dans la table des décès. La dépêche ne nomme aucun des trois. Joseph Schnur, le troisième mineur de Berghaupten, partageait leur village d’origine. Ce seul point commun ne permet pas de lui donner une épouse Lehmann. Les actes de mariage et les dossiers des familles secourues après la catastrophe pourraient éclaircir le lien.
+Le 31 mars 1925, le Badischer Beobachter publie une dépêche de Sarrebruck. Elle rapporte que la famille Lehmann de Merlebach a perdu un père, un fils et un gendre. Les deux premiers se retrouvent dans la table des décès. La dépêche ne nomme aucun des trois. Joseph Schnur, le troisième mineur de Berghaupten, partageait leur village d’origine. Ce seul point commun ne permet pas de lui donner une épouse Lehmann. Les actes de mariage et les dossiers des familles secourues après la catastrophe pourraient éclaircir le lien. La veille, l’Obermosel-Zeitung racontait déjà la même scène. D’abord deux veuves de mineurs, l’une avec neuf enfants, l’autre avec huit. Puis, dans la famille Lehmann, le père, le fils et le gendre. Les phrases se suivent presque mot pour mot. Ces deux journaux semblent reprendre une même dépêche. Le nom du gendre manque dans les deux.
 
-Sources · [PXR9](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/2460461) · [PXR10](https://digital.blb-karlsruhe.de/i3f/v20/2460461/2995,4880,830,730/full/0/default.jpg) · [PXR3](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/334) · [PXR5](https://kiosque.limedia.fr/ark:/79345/dqhqgrd3qghf4msn/p2.item.r=Lehmann) · [PXR7](https://kiosque.limedia.fr/ark:/79345/d9hnk5cl4tmhzdhl/p3.item.r=Lehmann) · [PXR1](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/3660300)
+Sources · [PXR9](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/2460461) · [PXR10](https://digital.blb-karlsruhe.de/i3f/v20/2460461/2995,4880,830,730/full/0/default.jpg) · [PXR3](https://www.archives57.com/ark:/23948/1205294.1899025/dao/0/334) · [PXR5](https://kiosque.limedia.fr/ark:/79345/dqhqgrd3qghf4msn/p2.item.r=Lehmann) · [PXR7](https://kiosque.limedia.fr/ark:/79345/d9hnk5cl4tmhzdhl/p3.item.r=Lehmann) · [PXR1](https://digital.blb-karlsruhe.de/blbz/periodical/pageview/3660300) · [PXR40](https://viewer.eluxemburgensia.lu/ark:70795/7gwkz0/articles/DTL99?from=eluxemburgensia&search=Merlebach)
 
 ### Françoise et Anna, deux sœurs possibles
 
@@ -9500,9 +9512,9 @@ Sources · [PXR39](https://kiosque.limedia.fr/ark:/79345/dh8hf46czn6jkfr4/p2) ·
 
 ### Pourquoi les nombres changent
 
-Le 28 mars, le journal de Metz annonce 51 morts. Trois blessés succombent à leur tour selon L’Éclair de l’Est du 31 mars. Le 5 avril, le tableau du souvenir comporte deux colonnes de 27 noms. En juillet, la répartition des dons compte 39 lignes pour les veuves et les orphelins et 17 pour les parents des célibataires décédés. Ces 56 lignes rejoignent le bilan publié par les Houillères en 2003. Les listes ne se superposent pas exactement. En avril on lit à la fois Joseph Schmidt et Joseph Schmitt. En juillet on ne retrouve qu’un Joseph Schmidt. Il faudrait confronter les actes avant de conclure à un doublon.
+Le 28 mars 1925, la presse de Metz annonce 51 morts. Trois blessés succombent à leur tour. Le 30 mars, la dépêche de Metz donne 54 morts. Le 5 avril, le tableau du souvenir comporte deux colonnes de 27 noms. En juillet, on compte 39 lignes de secours aux veuves et aux orphelins et 17 aux parents des célibataires décédés. Ces 56 lignes rejoignent le bilan des Houillères de 2003. En 2025, l’Agence nationale pour la garantie des droits des mineurs retient 58 morts sans liste nominative. Les documents ne se recouvrent pas exactement. En avril, Joseph Schmidt et Joseph Schmitt figurent tous deux au tableau. En juillet, on ne retrouve qu’un Joseph Schmidt. Les différences de chiffres ne suffisent à établir ni un doublon ni la date d’un autre décès.
 
-Sources · [PXR5](https://kiosque.limedia.fr/ark:/79345/dqhqgrd3qghf4msn/p2.item.r=Lehmann) · [PXR37](https://kiosque.limedia.fr/ark:/31124/drl3fq3j702d6bxj/p1) · [PXR7](https://kiosque.limedia.fr/ark:/79345/d9hnk5cl4tmhzdhl/p3.item.r=Lehmann) · [PXR39](https://kiosque.limedia.fr/ark:/79345/dh8hf46czn6jkfr4/p2) · [EXN14](https://www.declic-communication.fr/wp-content/uploads/2021/10/BrochureFinDuCharbonAFreymingMerlebachHistoireDhommes_compressed.pdf#page=10)
+Sources · [PXR5](https://kiosque.limedia.fr/ark:/79345/dqhqgrd3qghf4msn/p2.item.r=Lehmann) · [PXR37](https://kiosque.limedia.fr/ark:/31124/drl3fq3j702d6bxj/p1) · [PXR7](https://kiosque.limedia.fr/ark:/79345/d9hnk5cl4tmhzdhl/p3.item.r=Lehmann) · [PXR39](https://kiosque.limedia.fr/ark:/79345/dh8hf46czn6jkfr4/p2) · [EXN14](https://www.declic-communication.fr/wp-content/uploads/2021/10/BrochureFinDuCharbonAFreymingMerlebachHistoireDhommes_compressed.pdf#page=10) · [PXR41](https://viewer.eluxemburgensia.lu/ark:70795/sdztkr/articles/DTL98?from=eluxemburgensia&search=Merlebach) · [PXR42](https://viewer.eluxemburgensia.lu/ark:70795/pdx43t/articles/DTL74?from=eluxemburgensia&search=Merlebach) · [PXR8](https://www.angdm.gouv.fr/puits-reumaux-en-moselle-l-ancien-carreau-houiller-commemore-les-100-ans-de-l-accident-minier-0)
 
 ### Le policier d’Ohlsbach
 
@@ -9599,6 +9611,24 @@ Sources · [SFA9](https://www.landesarchiv-bw.de/plink/?f=5-482256-512) · [SFA1
 Sur une branche encore hypothétique de Rose Walter, deux cousins naissent à Oberdorf. Le 7 septembre 1829 à sept heures du matin, Joseph Suhm et Franziska Faißt ont un fils. À cinq heures du soir, le garçon est baptisé Valentin. Son oncle porte le même prénom. Vingt jours après, cet oncle, Valentin Suhm, devient lui aussi père d’un garçon, Martin. Leurs deux noms se lisent à la lettre S dans la même table de Gengenbach. En février 1833, le petit Martin aura un frère. Ses parents l’appelleront Valentin. Les deux cousins Valentin ont chacun leur acte et leur place dans l’arbre.
 
 Sources · [SFA11](https://www.landesarchiv-bw.de/plink/?f=5-482256-567) · [RHG119](https://www.landesarchiv-bw.de/plink/?f=5-482256-577) · [SHT1](https://www.landesarchiv-bw.de/plink/?f=5-482256-568) · [SHT2](https://www.landesarchiv-bw.de/plink/?f=5-482257-91) · [SHT8](https://www.landesarchiv-bw.de/plink/?f=5-482258-147) · [KLS10](https://www.landesarchiv-bw.de/plink/?f=5-482258-220) · [KLS11](https://www.landesarchiv-bw.de/plink/?f=5-482258-221)
+
+### La marraine qui revient au baptême
+
+À Oberdorf, sur une piste encore incertaine du côté de Rose Walter, un petit garçon reçoit le prénom de son père. Benedict Suhm naît le 20 février 1840 à cinq heures du soir. Vingt-deux heures plus tard, on le baptise à Gengenbach. Regardez la fin de l’acte, après les noms des parents, Benedict Suhm et Theresia Geiger. Le curé présente M. Eva Braig comme la femme de Valentin Suhm. C’est très probablement la tante du petit garçon par alliance. Onze ans plus tôt, elle a épousé le frère de son père. Son nom va reparaître dans la même famille.
+
+Sources · [SFA13](https://www.landesarchiv-bw.de/plink/?f=5-482261-11) · [SFA14](https://www.landesarchiv-bw.de/plink/?f=5-482261-46) · [SHT9](https://www.landesarchiv-bw.de/plink/?f=5-482258-174) · [KLS10](https://www.landesarchiv-bw.de/plink/?f=5-482258-220) · [KLS11](https://www.landesarchiv-bw.de/plink/?f=5-482258-221)
+
+### Neuf jours en mai
+
+En mai 1842, deux ans après le baptême de Benedict, la marraine M. Eva Braig revient auprès de son petit frère. Pour suivre l’enfant, il faut changer une lettre et ne pas se tromper de numéro. Dans le registre des naissances, au n° 84, il s’appelle Ciprian. Dans celui des décès, au n° 74, on lit Cyprian. Mêmes parents, même village d’Oberdorf. Né le 20 mai, il meurt le 29. Le curé donne son âge en jours. Il en avait neuf.
+
+Sources · [SFA15](https://www.landesarchiv-bw.de/plink/?f=5-482261-212) · [AMW61](https://www.landesarchiv-bw.de/plink/?f=5-482261-231) · [SFA16](https://www.landesarchiv-bw.de/plink/?f=5-482261-260) · [BLB30](https://www.landesarchiv-bw.de/plink/?f=5-482261-272) · [SFA13](https://www.landesarchiv-bw.de/plink/?f=5-482261-11)
+
+### Les vingt-deux absents du hall
+
+Le 30 mars 1925, il y a trente-deux cercueils au puits Reumaux. Or, ce jour-là, la dépêche de Metz annonce déjà cinquante-quatre morts. Où sont les vingt-deux autres ? Selon l’Obermosel-Zeitung, vingt-deux corps avaient déjà été ramenés au pays. Le journal les dit originaires de la Sarre. Il avait aussi annoncé le transport de deux mineurs, Karl et Barbier, à la mairie de Sarreguemines. On ignore où placer ces deux noms dans le décompte. La dépêche explique l’écart entre les nombres. Pour connaître le trajet de chacun, il faudrait les registres d’inhumation.
+
+Sources · [PXR41](https://viewer.eluxemburgensia.lu/ark:70795/sdztkr/articles/DTL98?from=eluxemburgensia&search=Merlebach) · [PXR42](https://viewer.eluxemburgensia.lu/ark:70795/pdx43t/articles/DTL74?from=eluxemburgensia&search=Merlebach) · [PXR40](https://viewer.eluxemburgensia.lu/ark:70795/7gwkz0/articles/DTL99?from=eluxemburgensia&search=Merlebach) · [PXR34](https://kiosque.limedia.fr/ark:/79345/dbtzt40t0hchf3g0/p1) · [PXR35](https://kiosque.limedia.fr/ark:/79345/dbtzt40t0hchf3g0/p3) · [PXR37](https://kiosque.limedia.fr/ark:/31124/drl3fq3j702d6bxj/p1)
 
 ## [Les treize enfants de Riedseltz](https://racines.pieper.fr/#riedseltz)
 
@@ -9869,6 +9899,18 @@ Sources · [ANNL6](https://www.filae.com/search?ln=Schmitt&ffn=Jean+Georges&mln=
 Sur cette branche probable de Lucien, un frère et une sœur Leidinger épousent à sept mois d’intervalle une Schmitt et un Schmitt. Aurait-on deux mariages entre les mêmes familles ? Regardez les parents. Marguerite, née à Forbach, est fille de Charles Schmitt et de Catherine Arnoul. Johann Georg, né à Éguelshardt, est fils de Johann Georg Schmitt et de Magdalena Dillmann. Les deux mariés ne sont donc pas frère et sœur. Une parenté plus lointaine reste possible.
 
 Sources · [LY27](https://www.archives57.com/ark:/23948/1450718.1828640/dao/0/44) · [ANNL1](https://archives.sarreguemines.fr/ark:/84138/vn2lzrbdq458/03190389-543c-4041-bab5-5fc324d4d15d) · [BEX13](https://archives.sarreguemines.fr/ark:/84138/n1fmprj47gc6/5ea5e4fd-fc58-41de-ac82-841db52f3e0f) · [SC9](https://www.archives57.com/ark:/23948/1441251.1822557/dao/0/36) · [SC1](https://www.archives57.com/ark:/23948/1441250.1822556/dao/0/566) · [SC2](https://www.archives57.com/ark:/23948/1441250.1822556/dao/0/567) · [LF1](https://www.archives57.com/ark:/23948/1448833.1828641/dao/0/157) · [LY29](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/612) · [BEX4](https://www.archives57.com/ark:/23948/1329881.1822190/dao/0/655) · [GA2](https://www.archives57.com/ark:/23948/1329882.1822191/dao/0/22)
+
+### Sept extraits de décès pour un mariage
+
+Le 21 septembre 1874 à Sarreguemines, les parents de Johann Georg Schmitt et ses quatre grands-parents tiennent en quelques lignes entre les bans et les signatures. L’officier énumère leurs six extraits de décès. Il arrive au bout de la ligne avec Waldeck, reprend dans la marge pour préciser la commune d’Éguelshardt, puis passe à la famille d’Anne Leidinger. Là, un septième extrait concerne Marguerite Gaudron, la mère d’Anne. Son père Pierre, lui, est dans la salle. Les signatures Leidinger se suivent au bas de la page.
+
+Sources · [ANNL1](https://archives.sarreguemines.fr/ark:/84138/vn2lzrbdq458/03190389-543c-4041-bab5-5fc324d4d15d) · [BEX13](https://archives.sarreguemines.fr/ark:/84138/n1fmprj47gc6/5ea5e4fd-fc58-41de-ac82-841db52f3e0f) · [GA2](https://www.archives57.com/ark:/23948/1329882.1822191/dao/0/22)
+
+### Quatre fois le mois de janvier
+
+Johann Georg Schmitt est né le 19 octobre 1850. Il n’a connu aucun de ses quatre grands-parents. En déchiffrant leurs dates de décès au milieu de son mariage, on retrouve quatre fois le mot Januar. Du côté du père, Elisabetha en 1826 et Georg en 1836, à Éguelshardt. Du côté de la mère, une autre Elisabetha à Waldeck en 1835 et Nicolaus Dillmann à Stockbronn, commune de Bitche, en 1848. Le nom de la seconde Elisabetha ressemble à Dumser. Un arbre propose Thumser. Les quatre actes de décès permettraient de vérifier cette lecture et de retrouver le nom de la première.
+
+Sources · [ANNL1](https://archives.sarreguemines.fr/ark:/84138/vn2lzrbdq458/03190389-543c-4041-bab5-5fc324d4d15d) · [ANNL8](https://gw.geneanet.org/anniedupere1?lang=en&n=dillmann&oc=7&p=jean)
 
 ## [De Merlebach à Civray en 1939](https://racines.pieper.fr/#civray)
 

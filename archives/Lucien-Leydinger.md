@@ -447,3 +447,13 @@ Le [relevé par double page](Naissances-1907.md) permet de retrouver 13 numéros
 6. **Archives des mines et dossiers d’évacuation.** Examiner les noms des épouses et les années de naissance des enfants. [Le foyer de Thollet](https://racines.pieper.fr/#dossierthollet) peut concerner deux Jean de générations différentes.
 
 [Références détaillées](../SOURCES.md) · [Chroniques et dossiers](Familles.md)
+
+## Les lampes de Reumaux, 30 mars 1925
+
+Le lien entre les Lehmann et Rose Walter reste hypothétique. La [dépêche Havas datée du 30 mars](https://viewer.eluxemburgensia.lu/ark:70795/pdx43t/articles/DTL74?from=eluxemburgensia&search=Merlebach) annonce 54 morts. Le [récit publié le 1ᵉʳ avril](https://viewer.eluxemburgensia.lu/ark:70795/sdztkr/articles/DTL98?from=eluxemburgensia&search=Merlebach) explique pourquoi le hall ne comptait que 32 cercueils. Selon lui, 22 corps avaient déjà été rapatriés. Le lieu des funérailles de chacun reste à établir. Les chiffres rétrospectifs des [Houillères en 2003](https://www.declic-communication.fr/wp-content/uploads/2021/10/BrochureFinDuCharbonAFreymingMerlebachHistoireDhommes_compressed.pdf#page=10) et de [l’Agence nationale pour la garantie des droits des mineurs en 2025](https://www.angdm.gouv.fr/puits-reumaux-en-moselle-l-ancien-carreau-houiller-commemore-les-100-ans-de-l-accident-minier-0) divergent, 56 et 58 morts respectivement.
+
+Dans [l’Obermosel-Zeitung du 30 mars](https://viewer.eluxemburgensia.lu/ark:70795/7gwkz0/articles/DTL99?from=eluxemburgensia&search=Merlebach) et [le Badischer Beobachter du 31 mars](https://digital.blb-karlsruhe.de/i3f/v20/2460461/2995,4880,830,730/full/0/default.jpg), on lit dans le même ordre les enfants de deux veuves puis le récit du père, du fils et du gendre Lehmann. Les textes paraissent reprendre une seule dépêche. Le gendre reste anonyme.
+
+## Les quatre grands-parents de Johann Georg Schmitt
+
+Sur la piste de la fratrie Leidinger de Falck, voir le [mariage du 21 septembre 1874 à Sarreguemines, 9E/6, n° 76](https://archives.sarreguemines.fr/ark:/84138/vn2lzrbdq458/03190389-543c-4041-bab5-5fc324d4d15d). Après les bans, six extraits de décès pour Johann Georg et un pour Anne. Les quatre grands-parents du marié sont morts en janvier selon cet acte. Les registres de Bitche et d’Éguelshardt permettraient de préciser les jours et les noms de naissance des deux Elisabetha.

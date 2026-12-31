@@ -2233,3 +2233,19 @@ figure.h-francis{clear:both;margin:1.55em auto;max-width:620px}
 .h-marques div a+a{border-left:1px solid currentColor}
 .h-marques a span{font-variant-numeric:tabular-nums;letter-spacing:.08em}
 .h-marques svg{display:block;width:min(105px,85%);height:auto;margin:.45em auto;fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round}
+
+.h-lampes{display:grid;grid-template-columns:repeat(3,1fr);margin:24px 0;padding:18px 0;border-block:1px solid var(--line);text-align:center}
+.h-lampes div{display:flex;flex-direction:column-reverse;justify-content:flex-end;align-items:center;padding:0 12px}
+.h-lampes div+div{border-left:1px solid var(--line)}
+.h-lampes dt{font:500 16px/1.26 Barlow,Arial,sans-serif;max-width:14ch;text-wrap:balance}
+.h-lampes dd{font:500 clamp(40px,6vw,54px)/1 var(--big);margin:0 0 7px;font-variant-numeric:lining-nums}
+.malden-outils{margin:20px auto}
+.malden-outils img{display:block;width:100%;height:auto}
+.malden-outils figcaption{color:var(--muted);font:400 16px/1.4 Barlow,Arial,sans-serif;margin:9px 0}
+@media(max-width:520px){
+ .h-lampes{display:block;padding:6px 0;text-align:left}
+ .h-lampes div{flex-direction:row-reverse;gap:12px;padding:8px 0}
+ .h-lampes div+div{border-left:0;border-top:1px solid var(--line)}
+ .h-lampes dd{min-width:2ch;text-align:right;font-size:34px;margin:0}
+ .h-lampes dt{max-width:none}
+}

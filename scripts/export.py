@@ -1490,6 +1490,7 @@ relative_death_refs.update({
     974861:['WGN10','WGN32'],974865:['WGN14','WGN34'],974868:['WGN17'],974870:['WGN18'],974871:['BREI1994','WGN20']})
 relative_birth_refs[960020]=['LF6','GA2','ANNL1']
 relative_birth_refs[974873]=['ANNL1']
+for i in (974924,974925,974926,974927):relative_death_refs[i]=['ANNL1']
 for i in (974874,974875):relative_death_refs[i]=['ANNL1']
 for i in range(974876,974882):relative_birth_refs[i]=['ANNL6']
 relative_birth_refs[974883]=['FNY1']
@@ -1545,7 +1546,7 @@ relative_birth_refs[969358]=['BAW4','BAW17']
 for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     refs=sources.split()
     person(i,g,s,sex,private=(960025<=i<=960038 or i>=960075 and i!=960160 and not 960443<=i<=960456 and not 960460<=i<=960477 and not 960480<=i<=960526 and not 965081<=i<=965595 and not 965609<=i<=965678 and not 965710<=i<=965761 and not 969300<=i<=969689 and not 969700<=i<=969773 and not 965812<=i<=965948 and not 971500<=i<=971683
-            and i not in (974914,974915,974916,974917,974918,974919,974920,974921,974922,974923,974909,974910,974911,974902,974903,974855,974840,974841,974843,974844,974845,974846,974847,974829,974830,974831,974834,974835,974827,974823,974824,974825,974826,974798,974799,974786,974787,974788,974789,974783,974784,974740,974741,960319,967051,967052,974015,974016,974281,974407,974450,974451,974452,974464,974466,974471,974473,974475,974517,974519,974529,974530,974542,974543,974544,974545,974546,974575,974595,974598,974599,974600,974601,974603) and not 970118<=i<=970162 and not birth) and not death)
+            and i not in (974928,974914,974915,974916,974917,974918,974919,974920,974921,974922,974923,974909,974910,974911,974902,974903,974855,974840,974841,974843,974844,974845,974846,974847,974829,974830,974831,974834,974835,974827,974823,974824,974825,974826,974798,974799,974786,974787,974788,974789,974783,974784,974740,974741,960319,967051,967052,974015,974016,974281,974407,974450,974451,974452,974464,974466,974471,974473,974475,974517,974519,974529,974530,974542,974543,974544,974545,974546,974575,974595,974598,974599,974600,974601,974603) and not 970118<=i<=970162 and not birth) and not death)
     if i in (974591,974554):
         event('EVEN','BET 1940 AND 1944','Comté de Cook, Illinois (États-Unis)',['MFX1','MFX2','MFX3','MFX4','MFX7'])
         text_line(2,'TYPE','Enregistrement aux États-Unis')
@@ -1956,6 +1957,7 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     elif i==974602:
         occupation(job,['PMT28'],'1931','Void (Meuse)')
         occupation('Propriétaire cultivateur',['PMTV6'],'1936','Void (Meuse)')
+    elif i==974516:occupation(job,['MLD32','JMS3'],'APR 1950',parentes.MALDEN_MA)
     elif i==974269:occupation(job,['MLD1','MLD89','MLD90','MLD91'],'JAN 1920','Malden, Massachusetts, États-Unis')
     elif i==974883:occupation(job,['FNY4','FNY5','FNY1'],'1870','Sheldon (New York, États-Unis)')
     elif i==974882:
@@ -3347,6 +3349,10 @@ assert {'2 DATE 5 MAY 1906','2 DATE 16 AUG 1993','2 SOUR @SROS57@'}<=set(records
 assert {'2 DATE 29 JUN 1934','2 SOUR @SJCR19@'}<=set(records['@I14@'])
 assert '2 DATE 5 APR 1897' not in records['@I974882@']
 assert '1 OCCU Employée à la tenue des comptes' in records['@I974269@']
+assert {'2 DATE 20 MAY 1842','2 DATE 29 MAY 1842','1 FAMC @F969435@'}<=set(records['@I969778@'])
+assert '2 DATE 21 FEB 1840' in records['@I969777@']
+assert '1 OCCU Affûteur d’outils' in records['@I974516@']
+assert all('1 DEAT' not in records['@I%d@'%i] for i in (974267,974928,969777))
 assert '2 DATE 30 JUN 1831' in records['@I969776@']
 assert {'2 DATE 21 SEP 1874','1 HUSB @I974873@','1 WIFE @I960020@','2 SOUR @SANNL1@'}<=set(records['@F974602@'])
 assert {'1 OCCU Servante','2 DATE 5 JAN 1854','2 SOUR @SANNL1@'}<=set(records['@I960020@'])

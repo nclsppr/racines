@@ -142,3 +142,5 @@ images.richez1915="assets/richez-jouve-1915.jpg";
 images.jouvetemoin="assets/gaveriaux-garnier-1920.jpg";
 
 images.vitus1674="assets/bouquenom-1674.png";
+
+images.outilsMalden="assets/malden-outils-1950.jpg";

@@ -373,7 +373,8 @@ function heritagePage(){
  <h1 id="h-title">La médaille de papier de Willy Pieper</h1>
  <p>En 1931, un apprenti ferblantier de Merlebach remporte le bronze. Quatre jours après le palmarès, le journal prévient qu’aucune médaille ne sera distribuée.</p>
  <div class="h-tools"><button class="btn" data-tour>Lire l’histoire ${ic('down')}</button><button data-heritage-copy>Partager</button><button data-act="print">Imprimer</button><span role="status" id="h-status"></span></div>
- <div role="navigation" class="h-picks h-digital" aria-label="Cinquante-cinq histoires à découvrir">
+ <div role="navigation" class="h-picks h-digital" aria-label="Cinquante-six histoires à découvrir">
+ <a href="#heritage-lampes"><span>1925</span>Les trente-deux lampes de Reumaux · piste côté Lucien ${ic('arrow')}</a>
  <a href="#heritage-bouquenom"><span>1674</span>Un Tyrolien et deux marques · piste côté Yvette ${ic('arrow')}</a>
  <a href="#heritage-eugenie"><span>1915</span>Les quatre témoins d’Eugénie · piste côté Willy ${ic('arrow')}</a>
  <a href="#heritage-fontaine"><span>1880</span>Sept enfants, puis un mot pour le grand-père · piste côté Liliane ${ic('arrow')}</a>
@@ -848,6 +849,7 @@ function heritagePage(){
  <p class="h-digital">Tout au bas de ${heritageLink('BEX13','la page')}, les deux époux signent, chacun en commençant par son nom. «&nbsp;Defesche Henri&nbsp;», «&nbsp;Leidinger Elisabeth&nbsp;». En dessous, une seconde main trace le même nom. ${heritagePassage('deuxleidinger','Celle de son père.')}</p>
  <p class="h-digital"><strong>Entre les deux sœurs, il y a le mariage de leur frère.</strong> Le 12 février 1874, à Stiring-Wendel, ${heritageLink('LY27','Pierre Leidinger fils épouse Marguerite Schmitt')}. Retenez les deux noms. On va les retrouver en sens inverse.</p>
  <p class="h-digital">Le 21 septembre 1874, à dix heures, le charpentier revient à Sarreguemines. <strong>Anne Leidinger épouse Johann Georg Schmitt.</strong> Le troisième mariage de la fratrie en 272 jours. La petite sœur d’Élisabeth a vingt ans, elle est servante à Sarreguemines. ${heritageLink('ANNL1','Dans la marge du n° 76')}, l’officier a noté la présence du père et la date du décès de la mère. Anne avait alors dix-sept jours.</p>
+ <p class="h-digital">Avant de descendre aux signatures, arrêtez-vous à la fin des bans. L’officier énumère ${heritagePassage('septdeces','sept extraits de décès')}. Un seul pour Anne. Les six autres concernent les parents et les grands-parents de Johann Georg. Dans ce long paragraphe en allemand, un mot revient ${heritagePassage('quatrejanviers','quatre fois, une pour chacun des grands-parents')}. <em lang="de">Januar</em>.</p>
  <p class="h-digital">Il y a donc deux mariages Leidinger et Schmitt en 1874. Pourtant, Johann Georg et Marguerite ont des parents différents. Descendez au bas de l’acte d’Anne. Après Schmitt, vous verrez deux fois Leidinger, côte à côte cette fois. ${heritagePassage('anneleidinger','Reconnaissez-vous la signature du charpentier ?')}</p>
  <p class="h-digital">Douze jours après les noces d’Anne, ${heritageLink('LF1','Marie naît à Stiring-Wendel')}. La petite fille porte le nom de Leidinger. C’est chez Marguerite et Pierre que la famille vient de s’agrandir.</p>
  <p class="h-digital">${heritagePassage('troisnoces','Les trois mariages et les deux familles Schmitt')} · ${heritagePassage('registredefesche','Comparer les cinq mariages, du 75 au 79')}</p>
@@ -955,13 +957,21 @@ function heritagePage(){
  <p>Le Républicain Lorrain donne vingt-six ans à Lucien. La cigogne de la page six permet de refaire le calcul. Son anniversaire tombe en août. Ce mercredi-là, Lucien a encore vingt-cinq ans.</p>
  <p>C’est Nicolas, l’un de ses petits-enfants, qui l’a reconnu dans ${heritageLink('R1','ce récit du Républicain Lorrain')}. Pour retrouver les deux hommes à la sortie du puits, on peut aussi <button class="h-link" data-act="story">descendre avec eux pendant vingt-six heures</button>.</p>
  <div class="h-digital h-reumaux">
- <h3>Les lampes de Reumaux</h3>
- <p>Le lundi 30 mars 1925, à Reumaux, les familles entrent dans le hall où les mineurs viennent chercher leur paie. Les places de droite leur sont réservées. Sous la verrière, trente-deux cercueils de bois clair. Sur chacun, ${heritagePassage('lampesreumaux','une lampe de mineur allumée')}.</p>
+ <h3 id="heritage-lampes" tabindex="-1">Les trente-deux lampes de Reumaux</h3>
+ <p>Le lundi 30 mars 1925, à Merlebach, tous les magasins sont fermés. ${heritageLink('PXR42','Même les réverbères portent le deuil')}. Au puits Reumaux, les familles entrent dans le hall où les mineurs viennent chercher leur paie. Les places de droite leur sont réservées. Sous la verrière, trente-deux cercueils de bois clair. Sur chacun, ${heritagePassage('lampesreumaux','une lampe de mineur allumée')}.</p>
  <p>Quatre jours plus tôt, la cage du puits est tombée. Parmi les morts, ${heritagePassage('puitsreumaux','Adolphe Lehmann et son fils Charles')}. Le drame a peut-être déjà touché la famille de Lucien, trente-sept ans avant son sauvetage. Françoise Wussler, la femme d’Adolphe, pourrait être une tante de Rose, la mère de Lucien.</p>
- <p>Pour retrouver les deux veuves dans la liste des dons, il faut chercher leurs maris. À la ligne 10, Charles, marié à Élisabeth Zart depuis moins de dix mois le jour de l’accident. À la ligne 23, son père, Adolphe. ${heritagePassage('secourslehmann','Les deux lignes se terminent de la même façon')}. Un enfant. Six cents francs.</p>
+ <p>Dans la dépêche de Metz, datée de ce même lundi, on lit déjà cinquante-quatre morts. Pourquoi, alors, trente-deux lampes&nbsp;? ${heritageLink('PXR41','Un journal luxembourgeois donne la réponse')}. La veille des obsèques, vingt-deux des mineurs avaient été ramenés au pays.</p>
+ <dl class="h-lampes" aria-label="Le décompte du 30 mars 1925">
+ <div><dt>Cercueils dans le hall</dt><dd>32</dd></div>
+ <div><dt>Corps déjà rapatriés</dt><dd>22</dd></div>
+ <div><dt>Morts annoncés le 30 mars</dt><dd>54</dd></div>
+ </dl>
+ <p>Ce bilan est provisoire. ${heritagePassage('vingtdeuxretours','D’où venaient les vingt-deux autres mineurs&nbsp;?')}</p>
+ <p>Pour retrouver les deux veuves Lehmann dans la liste des dons, il faut chercher leurs maris. À la ligne 10, Charles, marié à Élisabeth Zart depuis moins de dix mois le jour de l’accident. À la ligne 23, son père, Adolphe. ${heritagePassage('secourslehmann','Les deux lignes se terminent de la même façon')}. Un enfant. Six cents francs.</p>
  <p>Sur le ${heritagePassage('bilanreumaux','tableau du souvenir')} du 5 avril, un seul nom sépare le fils du père. C’est celui de Joseph Schnur. Lui aussi venait de Berghaupten.</p>
+ <p>Et le gendre&nbsp;? Le 30 mars, ${heritageLink('PXR40','l’Obermosel-Zeitung')} annonce que les Lehmann ont perdu un père, un fils et un gendre. Le lendemain, ${heritageLink('PXR10','le Badischer Beobachter')} reprend presque mot pour mot la même nouvelle. On ne peut donc pas compter deux témoignages indépendants. ${heritagePassage('gendrelehmann','Le troisième homme reste à identifier.')}</p>
  </div>
- ${heritageProof('Le sauvetage de Lucien et les familles de 1925','R1 R2 R4 R7 R8 R9 R10 R11 R14 LY3 LMP2 L9 LMP5 PXR1 PXR3 PXR5 PXR7 PXR34 PXR35 PXR36 PXR37 PXR38 PXR39 LMW18 LMW19 LMW6 LMW26 BAW3 WUS2')}
+ ${heritageProof('Le sauvetage de Lucien et les familles de 1925','R1 R2 R4 R7 R8 R9 R10 R11 R14 LY3 LMP2 L9 LMP5 PXR1 PXR3 PXR5 PXR7 PXR34 PXR35 PXR36 PXR37 PXR38 PXR39 PXR40 PXR41 PXR42 PXR10 PXR8 EXN14 LMW18 LMW19 LMW6 LMW26 BAW3 WUS2')}
  </section>
 
  <section class="h-leaf h-paint" id="chapitre-4">
