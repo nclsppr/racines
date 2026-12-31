@@ -144,3 +144,7 @@ images.jouvetemoin="assets/gaveriaux-garnier-1920.jpg";
 images.vitus1674="assets/bouquenom-1674.png";
 
 images.outilsMalden="assets/malden-outils-1950.jpg";
+
+images.tulleJacquet="assets/tulle-babsy-2012.jpg";
+
+images.barbaraSheldon="assets/sheldon-trois-lignes-1870.jpg";

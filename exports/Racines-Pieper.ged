@@ -34930,6 +34930,7 @@
 2 SOUR @SEJO3@
 2 SOUR @SEJO4@
 2 SOUR @SJCR18@
+2 SOUR @STSC21@
 1 EVEN
 2 DATE FROM 30 AUG 1944 TO 13 SEP 1944
 2 PLAC Haute-Marne
@@ -34944,7 +34945,7 @@
 1 NOTE Naissance n° 7. Le dossier GR 16 P 151738 et la liste du maquis Max et Vivay donnent le 17 octobre 1911. Du 30 août au 13 septembre 1944, ses services sont homologués. Au n° 1633 bis du registre d’Auberive, on croit lire Courvoisie
 2 CONC r Eugène. La période va du 28 août au 30 septembre. La date de naissance manque. L. Fontaine identifie l’adjudant à l’homme de Juvelize. Le sergent-chef Eugène Hubert né en 1905 est un autre homme. Décès n° 1289. Le lien ave
 2 CONC c Joseph reste à confirmer. En 1949, un adjudant-chef Eugène Crouvoisier reçoit la Médaille militaire après dix-neuf ans de services. Il pourrait s’agir de cet Eugène, mais le décret ne donne ni lieu ni date de naissance. Vérif
-2 CONC ier son état signalétique et des services.
+2 CONC ier son état signalétique et des services. Le nom d’Eugène figure immédiatement avant ceux de Lucien et Marcel dans le répertoire de Vincennes. Sa ligne est la seule des trois avec une homologation FFI.
 1 SOUR @SCJ9@
 1 SOUR @SDEF2@
 1 SOUR @SFFI52M@
@@ -34959,6 +34960,7 @@
 1 SOUR @SEJO3@
 1 SOUR @SEJO4@
 1 SOUR @SJCR18@
+1 SOUR @STSC21@
 0 @I965078@ INDI
 1 NAME Adèle /CROUVOISIER/
 2 GIVN Adèle
@@ -46032,37 +46034,28 @@
 2 DATE 16 MAR 1926
 2 PLAC Juvelize
 2 SOUR @SAPC8@
-2 SOUR @SAPC9@
-2 SOUR @SDGC56@
-2 SOUR @SDGC56_39@
-2 SOUR @SAPC17@
-2 SOUR @SAPC18@
 1 DEAT
 2 DATE 15 FEB 1952
 2 PLAC Kampot (Cambodge)
 2 SOUR @SAPC8@
-2 SOUR @SAPC9@
-2 SOUR @SDGC56@
-2 SOUR @SDGC56_39@
 2 SOUR @SAPC17@
-2 SOUR @SAPC18@
 1 OCCU Garde à la 1ʳᵉ légion de marche de la garde républicaine
+2 DATE 1952
 2 SOUR @SAPC8@
-2 SOUR @SAPC9@
-2 SOUR @SDGC56@
-2 SOUR @SDGC56_39@
 2 SOUR @SAPC17@
-2 SOUR @SAPC18@
 1 FAMC @F964151@
 2 STAT challenged
 1 NOTE La légende de la photo de classe de 1937 à Juvelize situe un Lucien Crouvoisier au rang du haut, septième en comptant l’instituteur. Lucien aurait alors onze ans. Le service historique de la Défense donne le matricule 2871 et la me
-2 CONC ntion « Mort pour la France ». Il meurt à l’hôpital de Kampot des suites de ses blessures. Le nom de sa mère provient de l’arbre de Dominique Graffard. Le mémorial des gendarmes signale trois décorations à titre posthume.
+2 CONC ntion « Mort pour la France ». Il meurt à l’hôpital de Kampot des suites de ses blessures. Le nom de sa mère provient de l’arbre de Dominique Graffard. Le mémorial des gendarmes signale trois décorations à titre posthume. L
+2 CONC e dossier de Résistance GR 16 P 151739, au nom de Lucien Crouvoisier, n’indique dans l’index ni date ni commune de naissance. Aucune attribution au garde de Juvelize.
 1 SOUR @SAPC8@
 1 SOUR @SAPC9@
 1 SOUR @SDGC56@
 1 SOUR @SDGC56_39@
 1 SOUR @SAPC17@
 1 SOUR @SAPC18@
+1 SOUR @STSC21@
+1 SOUR @STSC25@
 0 @I965487@ INDI
 1 NAME Apolline Léa /CROUVOISIER/
 2 GIVN Apolline Léa
@@ -46324,13 +46317,14 @@
 2 DATE 28 SEP 1849
 2 PLAC Réchicourt-la-Petite, Meurthe-et-Moselle, France
 2 SOUR @SGTD9@
-2 SOUR @SGTD8@
-2 SOUR @SFTD9@
 1 FAMS @F964160@
-1 NOTE Hthomas indique qu’après la mort de Paul en 1873, elle se remarie à Donnelay le 20 juin 1876 avec Adolphe Vamy.
+1 NOTE Hthomas indique qu’après la mort de Paul en 1873, elle se remarie à Donnelay le 20 juin 1876 avec Adolphe Vamy. En 1921 à Toul une Marie Louise Vannière apparaît comme belle-mère dans le ménage de Marie Eugénie. La transcriptio
+2 CONC n donne 1841 et Toul, en désaccord avec l’arbre. Vérifier la feuille avant tout rapprochement.
 1 SOUR @SGTD9@
 1 SOUR @SGTD8@
 1 SOUR @SFTD9@
+1 SOUR @STSC15@
+1 SOUR @STSC10@
 0 @I965503@ INDI
 1 NAME Christine /CROUVOISIER/
 2 GIVN Christine
@@ -46612,17 +46606,12 @@
 2 DATE 24 NOV 1870
 2 PLAC Donnelay
 2 SOUR @SGTD10@
-2 SOUR @SGTD8@
-2 SOUR @SGTD9@
 2 SOUR @SFTD9@
-2 SOUR @SVPT2@
-2 SOUR @SVPT3@
-2 SOUR @SVPT4@
 1 FAMC @F964160@
 2 STAT challenged
 1 FAMS @F964164@
 1 NOTE Le relevé de naissance sous les noms de Paul et de Vanière et l’index du mariage avec Louise Oberle donnent 1870. Le 24 novembre, également attribué à Paul, est la date proposée par l’arbre hthomas. La gémellité reste à vér
-2 CONC ifier dans les deux actes.
+2 CONC ifier dans les deux actes. En 1896, les noms de Victor et Paul, garçons jardiniers âgés de 25 ans, se suivent dans un ménage de Toul. L’âge commun renforce la piste des deux frères sans prouver leur gémellité.
 1 SOUR @SGTD10@
 1 SOUR @SGTD8@
 1 SOUR @SGTD9@
@@ -46630,6 +46619,10 @@
 1 SOUR @SVPT2@
 1 SOUR @SVPT3@
 1 SOUR @SVPT4@
+1 SOUR @STSC1@
+1 SOUR @STSC2@
+1 SOUR @STSC3@
+1 SOUR @STSC4@
 0 @I965516@ INDI
 1 NAME Louise /OBERLE/
 2 GIVN Louise
@@ -46655,35 +46648,21 @@
 2 DATE 24 NOV 1870
 2 PLAC Donnelay
 2 SOUR @SGTD13@
-2 SOUR @SGTD8@
-2 SOUR @SGTD9@
 2 SOUR @SFTD9@
-2 SOUR @SFTD13@
-2 SOUR @SPTD4@
-2 SOUR @SFTD23@
-2 SOUR @SFTD24@
-2 SOUR @SVPT1@
-2 SOUR @SVPT5@
-2 SOUR @SVPT6@
+1 OCCU Jardinier
+2 DATE 1898
+2 PLAC Toul, Meurthe-et-Moselle, France
 2 SOUR @SVPT7@
-1 OCCU Jardinier à Toul en 1898
-2 SOUR @SGTD13@
-2 SOUR @SGTD8@
-2 SOUR @SGTD9@
-2 SOUR @SFTD9@
-2 SOUR @SFTD13@
-2 SOUR @SPTD4@
-2 SOUR @SFTD23@
-2 SOUR @SFTD24@
-2 SOUR @SVPT1@
-2 SOUR @SVPT5@
-2 SOUR @SVPT6@
-2 SOUR @SVPT7@
+1 OCCU Jardinier patron
+2 DATE 1901
+2 PLAC Toul, Meurthe-et-Moselle, France
+2 SOUR @STSC5@
 1 FAMC @F964160@
 2 STAT challenged
 1 FAMS @F964165@
 1 NOTE Le relevé de sa naissance indique 1870. Le 24 novembre, comme pour son frère Victor, vient de l’arbre hthomas. Le relevé du mariage avec Thiébaut permet de retrouver le nom de Vanière, sans préciser l’année de naissance de Pau
-2 CONC l. Les bans paraissent à Toul en janvier 1898. Son épouse est déjà veuve en mars 1924.
+2 CONC l. Les bans paraissent à Toul en janvier 1898. Son épouse est déjà veuve en mars 1924. À Toul, le recensement de 1901 désigne Paul comme jardinier patron avec sa femme Marie Eugénie Thiébaut, deux garçons et un jardinier domesti
+2 CONC que. Cinq ans auparavant, le garçon jardinier du même nom se trouvait juste après Victor.
 1 SOUR @SGTD13@
 1 SOUR @SGTD8@
 1 SOUR @SGTD9@
@@ -46696,6 +46675,13 @@
 1 SOUR @SVPT5@
 1 SOUR @SVPT6@
 1 SOUR @SVPT7@
+1 SOUR @STSC2@
+1 SOUR @STSC1@
+1 SOUR @STSC5@
+1 SOUR @STSC6@
+1 SOUR @STSC7@
+1 SOUR @STSC8@
+1 SOUR @STSC9@
 0 @I965518@ INDI
 1 NAME Marie Eugénie /THIÉBAUT/
 2 GIVN Marie Eugénie
@@ -46704,30 +46690,23 @@
 1 DEAT
 2 DATE 9 MAR 1924
 2 PLAC Nancy
-2 SOUR @SGTD14@
-2 SOUR @SGTD13@
 2 SOUR @SPTD4@
 2 SOUR @SPTD5@
-2 SOUR @SPTD6@
-2 SOUR @SFTD13@
-2 SOUR @SFTD24@
-2 SOUR @SVPT5@
-2 SOUR @SVPT7@
-1 OCCU Sans profession déclarée en 1898, maraîchère à Toul en 1924
-2 SOUR @SGTD14@
-2 SOUR @SGTD13@
+1 OCCU Jardinière
+2 DATE 1921
+2 PLAC Toul, Meurthe-et-Moselle, France
+2 SOUR @STSC10@
+1 OCCU Maraîchère
+2 DATE 1924
+2 PLAC Toul, Meurthe-et-Moselle, France
 2 SOUR @SPTD4@
 2 SOUR @SPTD5@
-2 SOUR @SPTD6@
-2 SOUR @SFTD13@
-2 SOUR @SFTD24@
-2 SOUR @SVPT5@
-2 SOUR @SVPT7@
 1 FAMC @F964166@
 2 STAT challenged
 1 FAMS @F964165@
 1 NOTE Son faire-part, paru à Nancy le 11 mars 1924, la nomme Eugénie et la dit maraîchère. La rubrique d’état civil précise Marie Eugénie, 48 ans, jardinière, veuve Crouvoisier, de Toul. Le service est annoncé pour le 13 mars à 1
-2 CONC 1 h en l’église Saint-Evre de Toul.
+2 CONC 1 h en l’église Saint-Evre de Toul. En 1901 la transcription la donne sans profession. En 1921 elle est jardinière en tête du ménage, avec quatre des enfants. Le millésime 1855 de cette transcription est incompatible avec les 25 a
+2 CONC ns du premier recensement et les 48 ans de 1924.
 1 SOUR @SGTD14@
 1 SOUR @SGTD13@
 1 SOUR @SPTD4@
@@ -46737,6 +46716,14 @@
 1 SOUR @SFTD24@
 1 SOUR @SVPT5@
 1 SOUR @SVPT7@
+1 SOUR @STSC6@
+1 SOUR @STSC5@
+1 SOUR @STSC10@
+1 SOUR @STSC11@
+1 SOUR @STSC12@
+1 SOUR @STSC13@
+1 SOUR @STSC14@
+1 SOUR @STSC15@
 0 @I965519@ INDI
 1 NAME Pierre Marie Joseph /CROUVOISIER/
 2 GIVN Pierre Marie Joseph
@@ -46811,18 +46798,11 @@
 2 DATE 27 AUG 1899
 2 PLAC Toul, Meurthe-et-Moselle, France
 2 SOUR @SGTD15@
-2 SOUR @SGTD13@
-2 SOUR @SGTD14@
-2 SOUR @SFTD16@
-2 SOUR @SPTD4@
-2 SOUR @SPTD5@
 2 SOUR @SVPT8@
-2 SOUR @SVPT22@
-2 SOUR @SVPT23@
 1 FAMC @F964165@
 2 STAT challenged
 1 NOTE La rubrique des naissances de Toul donne les trois prénoms Georges Paul Benoit en septembre 1899. L’index militaire de Toul pour la classe 1919 transcrit le troisième prénom « Benoist ». La graphie d’état civil reste à vérifi
-2 CONC er. L’avis de mars 1924 cite Georges en tête de la fratrie.
+2 CONC er. L’avis de mars 1924 cite Georges en tête de la fratrie. Georges a dix-huit mois en 1901, suivi de René, quatre mois.
 1 SOUR @SGTD15@
 1 SOUR @SGTD13@
 1 SOUR @SGTD14@
@@ -46832,6 +46812,8 @@
 1 SOUR @SVPT8@
 1 SOUR @SVPT22@
 1 SOUR @SVPT23@
+1 SOUR @STSC7@
+1 SOUR @STSC5@
 0 @I965523@ INDI
 1 NAME René Armand /CROUVOISIER/
 2 GIVN René Armand
@@ -46840,57 +46822,23 @@
 1 BIRT
 2 DATE 17 NOV 1900
 2 PLAC Toul, Meurthe-et-Moselle, France
-2 SOUR @SGTD16@
-2 SOUR @SGTD13@
-2 SOUR @SGTD14@
+2 SOUR @SEG4@
 2 SOUR @SCF4@
-2 SOUR @SFTD13@
-2 SOUR @SFTD17@
-2 SOUR @SFTD18@
-2 SOUR @SPTD4@
-2 SOUR @SPTD8@
-2 SOUR @SPTD6@
-2 SOUR @SFTD21@
-2 SOUR @SVPT20@
-2 SOUR @SVPT22@
-2 SOUR @SVPT25@
 1 DEAT
 2 DATE 3 DEC 1972
 2 PLAC Chaumont (Haute-Marne)
-2 SOUR @SGTD16@
-2 SOUR @SGTD13@
-2 SOUR @SGTD14@
+2 SOUR @SEG4@
 2 SOUR @SCF4@
-2 SOUR @SFTD13@
-2 SOUR @SFTD17@
-2 SOUR @SFTD18@
-2 SOUR @SPTD4@
-2 SOUR @SPTD8@
-2 SOUR @SPTD6@
-2 SOUR @SFTD21@
-2 SOUR @SVPT20@
-2 SOUR @SVPT22@
-2 SOUR @SVPT25@
 1 OCCU Télégraphiste à Nancy en 1925
-2 SOUR @SGTD16@
-2 SOUR @SGTD13@
-2 SOUR @SGTD14@
-2 SOUR @SCF4@
-2 SOUR @SFTD13@
-2 SOUR @SFTD17@
-2 SOUR @SFTD18@
-2 SOUR @SPTD4@
+2 DATE 1925
+2 PLAC Nancy, Meurthe-et-Moselle, France
 2 SOUR @SPTD8@
-2 SOUR @SPTD6@
-2 SOUR @SFTD21@
-2 SOUR @SVPT20@
-2 SOUR @SVPT22@
-2 SOUR @SVPT25@
 1 FAMC @F964165@
 2 STAT challenged
 1 FAMS @F964167@
 1 NOTE La presse et les relevés donnent René Armand. Hthomas lit Arnaud et indique le 18 novembre. L’index national donne le 17 novembre pour René, né à Toul et mort à Chaumont, acte n° 345. Le rapprochement et le jour sont à vérifie
-2 CONC r. En avril 1925, ses bans avec Eugénie Hurel paraissent à Nancy.
+2 CONC r. En avril 1925, ses bans avec Eugénie Hurel paraissent à Nancy. Le 17 novembre 1900 concorde avec l’âge de quatre mois au recensement de 1901 et avec la ligne 166 691 du fichier des décès de 1972. La transcription de 1921 donn
+2 CONC e 1906, à vérifier sur image.
 1 SOUR @SGTD16@
 1 SOUR @SGTD13@
 1 SOUR @SGTD14@
@@ -46905,6 +46853,9 @@
 1 SOUR @SVPT20@
 1 SOUR @SVPT22@
 1 SOUR @SVPT25@
+1 SOUR @STSC8@
+1 SOUR @STSC11@
+1 SOUR @SEG4@
 0 @I965524@ INDI
 1 NAME Marcel Louis /CROUVOISIER/
 2 GIVN Marcel Louis
@@ -46914,23 +46865,28 @@
 2 DATE 29 FEB 1904
 2 PLAC Toul, Meurthe-et-Moselle, France
 2 SOUR @SGTD17@
-2 SOUR @SGTD13@
-2 SOUR @SGTD14@
 2 SOUR @SFTD14@
-2 SOUR @SPTD4@
+2 SOUR @STSC21@
+1 OCCU Chauffeur d’automobile
+2 DATE 1926
+2 PLAC Nancy, Meurthe-et-Moselle, France
 2 SOUR @SPTD9@
-2 SOUR @SPTD11@
-1 OCCU Chauffeur d’automobile à Nancy en 1926
-2 SOUR @SGTD17@
-2 SOUR @SGTD13@
-2 SOUR @SGTD14@
-2 SOUR @SFTD14@
-2 SOUR @SPTD4@
-2 SOUR @SPTD9@
-2 SOUR @SPTD11@
+2 SOUR @STSC16@
+1 OCCU Chauffeur
+2 DATE 1931
+2 PLAC Nancy, Meurthe-et-Moselle, France
+2 SOUR @STSC18@
 1 FAMC @F964165@
 2 STAT challenged
-1 NOTE Ses bans de juin 1926 le disent chauffeur d’automobile, domicilié au 17 rue du Téméraire. Une annonce de 1925 à cette adresse mentionne déjà un conducteur d’automobile du même nom, sans prénom.
+1 ASSO @I974929@
+2 RELA Épouse possible
+2 SOUR @SPTD9@
+2 SOUR @STSC18@
+2 SOUR @STSC19@
+2 SOUR @SEG4@
+1 NOTE Ses bans de juin 1926 le disent chauffeur d’automobile, domicilié au 17 rue du Téméraire. Une annonce de 1925 à cette adresse mentionne déjà un conducteur d’automobile du même nom, sans prénom. Deux recensements à Nancy le d
+2 CONC onnent chauffeur. En 1931, Blanche est son épouse. Le dossier GR 16 P 151740 porte le prénom Marcel, Toul et le même 29 février 1904. Le répertoire indique deux homologations, RIF et DIR. Cette dernière rubrique réunit déporté
+2 CONC s et internés résistants. Le dossier est indispensable pour distinguer ces deux parcours.
 1 SOUR @SGTD17@
 1 SOUR @SGTD13@
 1 SOUR @SGTD14@
@@ -46938,6 +46894,15 @@
 1 SOUR @SPTD4@
 1 SOUR @SPTD9@
 1 SOUR @SPTD11@
+1 SOUR @STSC12@
+1 SOUR @STSC16@
+1 SOUR @STSC18@
+1 SOUR @STSC19@
+1 SOUR @STSC20@
+1 SOUR @STSC21@
+1 SOUR @STSC22@
+1 SOUR @STSC23@
+1 SOUR @STSC24@
 0 @I965525@ INDI
 1 NAME Georgette Marie Emélie /CROUVOISIER/
 2 GIVN Georgette Marie Emélie
@@ -46947,41 +46912,20 @@
 2 DATE 13 MAY 1906
 2 PLAC Toul, Meurthe-et-Moselle, France
 2 SOUR @SGTD18@
-2 SOUR @SGTD13@
-2 SOUR @SGTD14@
-2 SOUR @SFTD13@
-2 SOUR @SPTD4@
-2 SOUR @SPTD10@
 2 SOUR @SCF4@
-2 SOUR @SFTD22@
-2 SOUR @SVPT11@
 1 DEAT
 2 DATE 13 JAN 1987
 2 PLAC Lunéville
-2 SOUR @SGTD18@
-2 SOUR @SGTD13@
-2 SOUR @SGTD14@
-2 SOUR @SFTD13@
-2 SOUR @SPTD4@
-2 SOUR @SPTD10@
 2 SOUR @SCF4@
-2 SOUR @SFTD22@
-2 SOUR @SVPT11@
 1 OCCU Employée de commerce en 1926
-2 SOUR @SGTD18@
-2 SOUR @SGTD13@
-2 SOUR @SGTD14@
-2 SOUR @SFTD13@
-2 SOUR @SPTD4@
+2 DATE 1926
+2 PLAC Nancy, Meurthe-et-Moselle, France
 2 SOUR @SPTD10@
-2 SOUR @SCF4@
-2 SOUR @SFTD22@
-2 SOUR @SVPT11@
 1 FAMC @F964165@
 2 STAT challenged
 1 FAMS @F964168@
 1 NOTE Les bans de juillet 1926 la disent employée de commerce, domiciliée à Toul et résidant à Nancy. Ils nomment André Sérier, menuisier à Toul. Le fichier des décès confirme le lieu et la date de naissance de Georgette, acte de dé
-2 CONC cès n° 14.
+2 CONC cès n° 14. La transcription de 1921 donne bien une fille née en 1906 à Toul. Celle de 1926 place une Georgette de la même année juste après Marcel. Son lien avec lui y est douteux, à vérifier sur la feuille.
 1 SOUR @SGTD18@
 1 SOUR @SGTD13@
 1 SOUR @SGTD14@
@@ -46991,6 +46935,9 @@
 1 SOUR @SCF4@
 1 SOUR @SFTD22@
 1 SOUR @SVPT11@
+1 SOUR @STSC13@
+1 SOUR @STSC17@
+1 SOUR @STSC16@
 0 @I965526@ INDI
 1 NAME Louis /CROUVOISIER/
 2 GIVN Louis
@@ -46999,17 +46946,14 @@
 1 BIRT
 2 DATE DEC 1907
 2 PLAC Toul, Meurthe-et-Moselle, France
-2 SOUR @SGTD19@
-2 SOUR @SFTD14@
-2 SOUR @SFTD15@
-2 SOUR @SPTD4@
-2 SOUR @SPTD5@
-2 SOUR @SPTD6@
 2 SOUR @SPTD7@
+2 SOUR @SFTD14@
+2 SOUR @STSC14@
 1 FAMC @F964165@
 2 STAT challenged
 1 NOTE L’état civil de Toul cite une naissance du 12 au 19 décembre 1907 au nom de Louis. Les faire-part de 1924 et 1926 le citent parmi les enfants. Un Léon né en 1907 sous les mêmes noms de parents apparaît aussi dans les relevés. I
-2 CONC l faut le registre pour savoir si ce sont deux enfants ou deux lectures.
+2 CONC l faut le registre pour savoir si ce sont deux enfants ou deux lectures. En 1921 la transcription donne Louis, 1907, avec à la fois les indications homme et fille. En 1931 un Louis né à Toul est dit frère du chauffeur Marcel, menuisi
+2 CONC er chez Thirion, mais la lecture donne 1917. Ne pas lui attribuer ce métier sans vérifier les deux feuilles.
 1 SOUR @SGTD19@
 1 SOUR @SFTD14@
 1 SOUR @SFTD15@
@@ -47017,6 +46961,8 @@
 1 SOUR @SPTD5@
 1 SOUR @SPTD6@
 1 SOUR @SPTD7@
+1 SOUR @STSC14@
+1 SOUR @STSC20@
 0 @I965527@ INDI
 1 NAME Benoît /THIÉBAUT/
 2 GIVN Benoît
@@ -65907,7 +65853,8 @@
 2 CONC , à Sheldon en 1850. La colonne 11 indique qu’elle est allée à l’école dans l’année. Le rapprochement est probable. Ott-Masson donne John Fontaine pour époux. Une Elizabeth Fontaine meurt à Sheldon le 24 mai 1930, jour indiq
 2 CONC ué par cet arbre, n° 33922. Le nom de jeune fille manque à l’index. Le décès de 1930 reste à confirmer par la filiation. Foyer probable du 27 juillet 1860 à Sheldon, habitation 632. À la ligne 32, Elizabeth a 22 ans. Domestic i
 2 CONC ndique un travail domestique rémunéré. La cohabitation de 1870 et le mot « Father » en 1880 rendent l’identification avec Elizabeth du ménage Fountain très probable. Le recenseur lui donne 30 puis 40 ans, deux ans de moins qu’
-2 CONC attendu. En 1880, sept enfants sont inscrits sous son nom, suivis de son père Nicholas Browner, 77 ans. La filiation de chacun des enfants du côté paternel reste à vérifier.
+2 CONC attendu. En 1880, sept enfants sont inscrits sous son nom, suivis de son père Nicholas Browner, 77 ans. La filiation de chacun des enfants du côté paternel reste à vérifier. À Strykersville, un relevé de sépulture mentionne Eliza
+2 CONC beth Fontaine, 1838–1930. Une piste à vérifier auprès de Saint Marys, le relevé ne donne ni ses parents ni son nom de naissance.
 1 SOUR @SSHB1@
 1 SOUR @SSHB2@
 1 SOUR @SSHB5@
@@ -65927,6 +65874,7 @@
 1 SOUR @SFNY5@
 1 SOUR @SFNY6@
 1 SOUR @SFNY7@
+1 SOUR @SFNY9@
 0 @I968425@ INDI
 1 NAME Marie Françoise /BRAUNER/
 2 GIVN Marie Françoise
@@ -94646,10 +94594,12 @@
 2 SOUR @SFNY2@
 2 SOUR @SFNY6@
 1 FAMC @F974606@
-1 NOTE Quatre mois sur la page 47 de 1870 puis dix ans à la ligne 10 de 1880. La colonne 21 porte une marque de fréquentation scolaire dans l’année. Enfant du foyer d’Elizabeth Fountain. Père à vérifier.
+1 NOTE Quatre mois sur la page 47 de 1870 puis dix ans à la ligne 10 de 1880. La colonne 21 porte une marque de fréquentation scolaire dans l’année. Enfant du foyer d’Elizabeth Fountain. Père à vérifier. En colonne 13 on croit lire Ja
+2 CONC n’y pour janvier. Une autre Barbara, née dans l’Ohio, apparaît à la page précédente. Le mois de naissance reste à vérifier.
 1 SOUR @SFNY1@
 1 SOUR @SFNY2@
 1 SOUR @SFNY6@
+1 SOUR @SFNY8@
 0 @I974888@ INDI
 1 NAME Mary /FONTAINE/
 2 GIVN Mary
@@ -94884,12 +94834,20 @@
 2 SOUR @SROS57@
 1 FAMC @F974607@
 2 STAT challenged
-1 NOTE Décès n° 65, ligne 379 403 du fichier de 1993. Père et mère à contrôler sur la naissance du 5 mai. Aucune gémellité établie.
+1 ASSO @I974933@
+2 RELA Épouse possible
+2 SOUR @SMCT1@
+2 SOUR @SMCT3@
+2 SOUR @SMCT4@
+1 NOTE Décès n° 65, ligne 379 403 du fichier de 1993. Père et mère à contrôler sur la naissance du 5 mai. Aucune gémellité établie. Le Lorrain du 8 avril 1934 nomme un agriculteur de Moncourt avec Jeanne Lucie Jacquet. Un relevé de m
+2 CONC ariage correspond aux mêmes prénoms et aux parents de Jeanne. Le jour des noces reste à établir.
 1 SOUR @SROS57@
 1 SOUR @SKMC12@
 1 SOUR @SKMC17@
 1 SOUR @SKMC18@
 1 SOUR @SKMC19@
+1 SOUR @SMCT3@
+1 SOUR @SMCT4@
 0 @I974901@ INDI
 1 NAME Marie Léonie Odile /HENRY/
 2 GIVN Marie Léonie Odile
@@ -95235,6 +95193,112 @@
 1 SOUR @SMLD18@
 1 SOUR @SJMS1@
 1 SOUR @SJMS2@
+0 @I974929@ INDI
+1 NAME Blanche Augustine /PRÉVEREZ/
+2 GIVN Blanche Augustine
+2 SURN PRÉVEREZ
+1 SEX F
+1 BIRT
+2 DATE 14 MAR 1904
+2 PLAC Passy-Grigny, Marne, France
+2 SOUR @SEG4@
+1 DEAT
+2 DATE 3 JUN 1972
+2 PLAC Ajaccio (Corse)
+2 SOUR @SEG4@
+1 ASSO @I965524@
+2 RELA Époux possible
+2 SOUR @SPTD9@
+2 SOUR @STSC18@
+2 SOUR @STSC19@
+2 SOUR @SEG4@
+1 NOTE Très probablement la Blanche des bans de Marcel Crouvoisier à Nancy, en 1926. En 1931, la femme du chauffeur est prénommée Blanche et dite née en 1904 à Passy-Grigny. Le fichier national donne à Blanche Augustine Preverez cette m
+2 CONC ême commune et le décès n° 309 à Ajaccio. Vérifier le mariage.
+1 SOUR @SEG4@
+1 SOUR @SPTD9@
+1 SOUR @STSC18@
+1 SOUR @STSC19@
+0 @I974930@ INDI
+1 NAME Joseph Victor Auguste /JACQUET/
+2 GIVN Joseph Victor Auguste
+2 SURN JACQUET
+1 SEX M
+1 BIRT
+2 DATE 15 DEC 1880
+2 PLAC Ley (Moselle)
+2 SOUR @SMCT1@
+1 DEAT
+2 DATE 1958
+2 SOUR @SMCT2@
+1 FAMS @F974621@
+1 NOTE Appelé Émile par son petit-fils, qui situe sa mort en 1958. Selon son récit, il quitte Moncourt en août 1914 et retrouve sa femme et leurs deux filles en 1919. La durée de sa captivité est inconnue. Expulsé en 1940, il retrouve l
+2 CONC e Limousin avec les siens.
+1 SOUR @SMCT1@
+1 SOUR @SMCT2@
+1 SOUR @SMCT5@
+1 SOUR @SMCT6@
+1 SOUR @SRHO14@
+0 @I974931@ INDI
+1 NAME Marie Eugénie /VAIMBOIS/
+2 GIVN Marie Eugénie
+2 SURN VAIMBOIS
+1 SEX F
+1 BIRT
+2 DATE 30 JUL 1882
+2 PLAC Trondes, Meurthe-et-Moselle, France
+2 SOUR @SMCT1@
+1 FAMS @F974621@
+1 NOTE Son petit-fils se rappelle les cartes de Corrèze qu’elle avait gardées, dont une à bordure ajourée. Il situe son mariage à Moncourt le 15 janvier 1907 et le séjour du couple à Bonnac-la-Côte entre novembre 1940 et octobre 1945.
+1 SOUR @SMCT1@
+1 SOUR @SMCT2@
+1 SOUR @SMCT5@
+1 SOUR @SMCT6@
+1 SOUR @SRHO14@
+0 @I974932@ INDI
+1 NAME Marie Émilienne /JACQUET/
+2 GIVN Marie Émilienne
+2 SURN JACQUET
+1 SEX F
+1 BIRT
+2 DATE 15 NOV 1907
+2 PLAC Ley (Moselle)
+2 SOUR @SMCT1@
+2 SOUR @SMCT7@
+1 DEAT
+2 DATE 21 OCT 1998
+2 PLAC Dieuze (Moselle)
+2 SOUR @SMCT7@
+1 FAMC @F974621@
+2 STAT challenged
+1 NOTE Le récit de son fils donne les prénoms de ses parents et de sa sœur. Le fichier national confirme le jour et le lieu de sa naissance. Décès n° 54 à Dieuze.
+1 SOUR @SMCT1@
+1 SOUR @SMCT2@
+1 SOUR @SMCT5@
+1 SOUR @SMCT7@
+1 SOUR @SRHO14@
+0 @I974933@ INDI
+1 NAME Jeanne Lucie /JACQUET/
+2 GIVN Jeanne Lucie
+2 SURN JACQUET
+1 SEX F
+1 BIRT
+2 DATE 18 OCT 1911
+2 PLAC Moncourt (Moselle)
+2 SOUR @SMCT1@
+2 SOUR @SMCT5@
+1 FAMC @F974621@
+2 STAT challenged
+1 ASSO @I974900@
+2 RELA Époux possible
+2 SOUR @SMCT1@
+2 SOUR @SMCT3@
+2 SOUR @SMCT4@
+1 NOTE Son neveu situe sa naissance à Moncourt. Très probablement l’épouse d’Émile Auguste Kissel. L’index du train n° 34 mentionne une Jeanne Kissel. Il manque son âge ou son nom de naissance pour la reconnaître.
+1 SOUR @SMCT1@
+1 SOUR @SMCT3@
+1 SOUR @SMCT4@
+1 SOUR @SMCT5@
+1 SOUR @SRHO14@
 0 @I940026@ INDI
 1 NAME Thomas /ANDRES/
 2 GIVN Thomas
@@ -99753,6 +99817,8 @@
 2 SOUR @SVPT5@
 2 SOUR @SVPT6@
 2 SOUR @SVPT7@
+2 SOUR @STSC5@
+2 SOUR @STSC6@
 1 SOUR @SGTD13@
 1 SOUR @SGTD14@
 1 SOUR @SPTD4@
@@ -99760,6 +99826,8 @@
 1 SOUR @SVPT5@
 1 SOUR @SVPT6@
 1 SOUR @SVPT7@
+1 SOUR @STSC5@
+1 SOUR @STSC6@
 0 @F964166@ FAM
 1 HUSB @I965527@
 1 WIFE @I965528@
@@ -108349,6 +108417,21 @@
 1 WIFE @I974927@
 1 CHIL @I974875@
 1 SOUR @SANNL1@
+0 @F974621@ FAM
+1 HUSB @I974930@
+1 WIFE @I974931@
+2 NOTE Date et lieu d’après leur petit-fils. Millésime recoupé par le relevé de mariage. Acte à vérifier.
+1 CHIL @I974932@
+1 CHIL @I974933@
+1 MARR
+2 DATE 15 JAN 1907
+2 PLAC Moncourt (Moselle)
+2 SOUR @SMCT1@
+2 SOUR @SMCT5@
+2 SOUR @SMCT6@
+1 SOUR @SMCT1@
+1 SOUR @SMCT5@
+1 SOUR @SMCT6@
 0 @F940036@ FAM
 1 HUSB @I940036@
 1 WIFE @I197@
@@ -122371,7 +122454,7 @@
 1 TITL Insee via Acte-Décès • Étienne Alexandre Jean Kaleta, décès à Kaltenhouse le 20 juin 2002, n° 11
 1 NOTE https://www.acte-deces.fr/recherche-deces-famille-kaleta
 0 @SEG4@ SOUR
-1 TITL Insee • Fichier des décès de 1972, Eugène dit Pierre Ritchen, 23 avril à Créhange, n° 24
+1 TITL Insee • Fichier des décès de 1972, Blanche Augustine Preverez, ligne 156 133, Ajaccio n° 309. René Crouvoisier, ligne 166 691, Chaumont n° 345. Eugène dit Pierre Ritchen, 23 avril à Créhange, n° 24
 1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-183014/deces-1972.txt
 0 @SEG5@ SOUR
 1 TITL Insee • Fichier des décès de 2001, Alexandre Kaleta n° 9 et Marie Hélène Jeanette Leydinger n° 276
@@ -144456,7 +144539,7 @@
 1 TITL AD Moselle, NUM/3W70/35 • Train n° 34, 18 novembre 1940, Haute-Vienne. Index Geneanet, recherche de Claire Crouvoisier. Image à vérifier
 1 NOTE https://en.geneanet.org/archival-registers/view/2187508/6?individu_filter=54927608
 0 @SRHO14@ SOUR
-1 TITL AD Moselle, NUM/3W70/35 • Même index du train n° 34, entrées successives. Vérifier les lignes sur la liste manuscrite
+1 TITL AD Moselle, NUM/3W70/35 • Train n° 34, 18 novembre 1940, Haute-Vienne. Index Geneanet du registre, Claire Crouvoisier, Clément Deplanche, Jacquet, Rassemusse et Kissel. Feuillets et groupes à contrôler
 1 NOTE https://pt.geneanet.org/registos/view/2187508/6
 0 @SRHO15@ SOUR
 1 TITL IPNS, 1er décembre 2023 • Récit de Roger Lefevre sur l’exode de Ley, recueilli en 1993. Note de la rédaction sur les trois communes d’accueil de Donnelay
@@ -144527,7 +144610,7 @@
 1 TITL Donnelay, paysage avec croix. Photographie de Havang(nl), 8 juin 2017, Wikimedia Commons, CC0 1.0
 1 NOTE https://commons.wikimedia.org/wiki/File:Donnelay_(Moselle)_paysage_avec_croix.jpg
 0 @SLIH11@ SOUR
-1 TITL CICR • Prisonniers de 1914–1918, P 2130. Liste du 6 février 1915, Paul Provot du 138ᵉ, première ligne, Fontgombault
+1 TITL CICR • Prisonniers de 1914–1918, P 2130. Liste du 6 février 1915, Paul Provot du 138ᵉ, première ligne, Fontgombault • Mention du 29 octobre dans la colonne de droite
 1 NOTE https://grandeguerre.icrc.org/fr/List/1341580/897/2130/
 0 @SLIH12@ SOUR
 1 TITL CICR • Prisonniers de 1914–1918, P 3851. Auguste Humbert du 138ᵉ au dépôt de Fontgombault, 31 décembre 1914
@@ -144536,7 +144619,7 @@
 1 TITL CICR • Prisonniers de 1914–1918, P 3853. Aimé Husson du 138ᵉ au dépôt de Fontgombault, 31 décembre 1914
 1 NOTE https://grandeguerre.icrc.org/fr/List/1341580/897/3853/
 0 @SLIH14@ SOUR
-1 TITL CICR • Prisonniers de 1914–1918, P 5086. De Fontgombault à Issoudun. Auguste Humbert et Aimé Husson, lignes 8 et 9
+1 TITL CICR • Prisonniers de 1914–1918, P 5086. De Fontgombault à Issoudun. Auguste Humbert et Aimé Husson, lignes 8 et 9 • Feuille 178-26, lignes 1 à 9, date de mutation distincte de celle de l’envoi
 1 NOTE https://grandeguerre.icrc.org/fr/List/1341580/897/5086/
 0 @SLIH15@ SOUR
 1 TITL CICR • Prisonniers de 1914–1918, P 5743. Contre-épreuve. Un autre Paul Provot du 158ᵉ à Bressuire
@@ -145473,10 +145556,10 @@
 1 TITL Nos Origines • Fiche 2058175, Edwin Kenneth et Coaticook, même contribution que la fiche Boucher, parents du mari absents
 1 NOTE https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Bruhmuller_Edwin&pid=2058175
 0 @SFNY1@ SOUR
-1 TITL NARA • Sheldon, 23 juin 1870, M593, bobine 1119, vue 650, p. 46, lignes 38 à 40. Habitation 375, famille 377, John D. A. Fountain, Elizabeth et John
+1 TITL NARA • Sheldon, 23 juin 1870, M593, bobine 1119, vue 650, p. 46, lignes 38 à 40. Habitation 375, famille 377, John D. A. Fountain, Elizabeth et John • Autre Barbara à la ligne 32, née dans l’Ohio
 1 NOTE https://archive.org/download/populationschedu1119unit/page/n650.jpg
 0 @SFNY2@ SOUR
-1 TITL NARA • Sheldon, 23 juin 1870, M593, bobine 1119, vue 651, p. 47, lignes 1 à 4. Suite du foyer, Nicholas Brauner à la quatrième ligne
+1 TITL NARA • Sheldon, 23 juin 1870, M593, bobine 1119, vue 651, p. 47, lignes 1 à 4. Suite du foyer, Nicholas Brauner à la quatrième ligne • Lignes 3 et 31, deux bébés de quatre mois
 1 NOTE https://archive.org/download/populationschedu1119unit/page/n651.jpg
 0 @SFNY3@ SOUR
 1 TITL U.S. Census Bureau • 1870, Instructions to Assistant Marshals, vue 12. Tenue de la maison et travail domestique salarié
@@ -145699,4 +145782,115 @@
 0 @SPXR42@ SOUR
 1 TITL Luxemburger Wort, 31 mars 1925, p. 4 • Von der Grenze, dépêche Havas datée du 30 mars à Metz, deuil à Merlebach et bilan provisoire
 1 NOTE https://viewer.eluxemburgensia.lu/ark:70795/pdx43t/articles/DTL74?from=eluxemburgensia&search=Merlebach
+0 @STSC1@ SOUR
+1 TITL FranceArchives • AD54, 6 M 33/527, 1896 à Toul, p. 158-2, ligne 7, Victor Crouvoisier, 25 ans. Transcription automatique SocFace, original à vérifier
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/8da9c2fad9c8c87f45ade32242c1304c6dbe2513
+0 @STSC2@ SOUR
+1 TITL FranceArchives • AD54, 6 M 33/527, 1896 à Toul, p. 158-2, ligne 8, Paul Crouvoisier, 25 ans. Transcription automatique SocFace, original à vérifier
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/8a526f05d83a73a7a0759a61f8813117faa1abd4
+0 @STSC3@ SOUR
+1 TITL FranceArchives • AD54, 6 M 33/527, 1896 à Toul, p. 158-2, ligne 5, Claude Christophe, chef du ménage. Transcription automatique SocFace, original à vérifier
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/68efdeb56af9f2e74ea63426c470715b450541de
+0 @STSC4@ SOUR
+1 TITL FranceArchives • AD54, 6 M 33/527, 1896 à Toul, p. 158-2, ligne 6, Barbe Joséphine Albert, épouse. Transcription automatique SocFace, original à vérifier
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/6e5684d85863272baa1f24796886f4e445cf840f
+0 @STSC5@ SOUR
+1 TITL FranceArchives • AD54, 6 M 33/527, 1901 à Toul, p. 151-2, ligne 12, Paul, jardinier patron. Transcription automatique SocFace, original à vérifier
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/613207574825fa1fbb2dd9d00256f98c663c19a7
+0 @STSC6@ SOUR
+1 TITL FranceArchives • AD54, 6 M 33/527, 1901 à Toul, p. 151-2, ligne 13, Marie Eugénie Thiébaut, 25 ans. Transcription automatique SocFace, original à vérifier
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/3f0ec3d4dcae99f8d82d8e4e425a1905a61d037e
+0 @STSC7@ SOUR
+1 TITL FranceArchives • AD54, 6 M 33/527, 1901 à Toul, p. 151-2, ligne 14, Georges, dix-huit mois. Transcription automatique SocFace, original à vérifier
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/f13fa3686890ebef1c823bbbe2c48b7f2a8b626c
+0 @STSC8@ SOUR
+1 TITL FranceArchives • AD54, 6 M 33/527, 1901 à Toul, p. 151-2, ligne 15, René, quatre mois. Transcription automatique SocFace, original à vérifier
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/cab00ca743bb233abdd47aa7992d91ae3fc16b22
+0 @STSC9@ SOUR
+1 TITL FranceArchives • AD54, 6 M 33/527, 1901 à Toul, p. 151-2, ligne 16, Alphonse Joseph Grégoire, jardinier domestique. Transcription automatique SocFace, original à vérifier
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/3551889823df8ca642a170922169b64e9c084087
+0 @STSC10@ SOUR
+1 TITL FranceArchives • AD54, 6 M 33/527, 1921 à Toul, p. 155-1, ligne 8, Marie Eugénie, jardinière, chef du ménage. Transcription automatique SocFace, original à vérifier
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/349cba1c8cbd3505692069a5bda27727341211da
+0 @STSC11@ SOUR
+1 TITL FranceArchives • AD54, 6 M 33/527, 1921 à Toul, p. 155-1, ligne 9, René Armand, date et lieu douteux. Transcription automatique SocFace, original à vérifier
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/5f0080d3cc845270b81d091b4504d9b17be4cc24
+0 @STSC12@ SOUR
+1 TITL FranceArchives • AD54, 6 M 33/527, 1921 à Toul, p. 155-1, ligne 10, Marcel, né en 1904 à Toul. Transcription automatique SocFace, original à vérifier
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/017e4052e91bab410302c2ba5cd43f30e51710b7
+0 @STSC13@ SOUR
+1 TITL FranceArchives • AD54, 6 M 33/527, 1921 à Toul, p. 155-1, ligne 11, Georgette Marie, née en 1906 à Toul. Transcription automatique SocFace, original à vérifier
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/bb5527c520e33acc165616bbd18b2977e9570eda
+0 @STSC14@ SOUR
+1 TITL FranceArchives • AD54, 6 M 33/527, 1921 à Toul, p. 155-1, ligne 12, Louis, né en 1907, lien incohérent. Transcription automatique SocFace, original à vérifier
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/3e767251e073e9f6a1b9a9060d5274e71257e4c8
+0 @STSC15@ SOUR
+1 TITL FranceArchives • AD54, 6 M 33/527, 1921 à Toul, p. 155-1, ligne 13, Marie Louise Vannière, belle-mère. Transcription automatique SocFace, original à vérifier
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/c220611ac9054e548410e347d98566aea7c70a5d
+0 @STSC16@ SOUR
+1 TITL FranceArchives • AD54, 6 M 33/394, 1926 à Nancy, p. 1120-1, ligne 17, Marcel, chauffeur. Transcription automatique SocFace, original à vérifier
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/803d7ecfd888242c0a92ef6be1edf71d684d890d
+0 @STSC17@ SOUR
+1 TITL FranceArchives • AD54, 6 M 33/394, 1926 à Nancy, p. 1120-1, ligne 18, Georgette, relation à vérifier. Transcription automatique SocFace, original à vérifier
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/b2d8db0ba6b2f25516ce9fa928832a801d564f20
+0 @STSC18@ SOUR
+1 TITL FranceArchives • AD54, 6 M 33/394, 1931 à Nancy, p. 377-2, ligne 9, Marcel, chauffeur. Transcription automatique SocFace, original à vérifier
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/670ab9818f02e011e87cd989695bdc3813857311
+0 @STSC19@ SOUR
+1 TITL FranceArchives • AD54, 6 M 33/394, 1931 à Nancy, p. 377-2, ligne 10, Blanche, épouse, née à Passy-Grigny en 1904. Transcription automatique SocFace, original à vérifier
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/a79b8392da49696a8c20ed5ca2a972495953fda6
+0 @STSC20@ SOUR
+1 TITL FranceArchives • AD54, 6 M 33/394, 1931 à Nancy, p. 377-2, ligne 11, Louis, frère, menuisier, millésime à vérifier. Transcription automatique SocFace, original à vérifier
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/7d9249443a4fa24c6e5ab2b158219612a78c7674
+0 @STSC21@ SOUR
+1 TITL Service historique de la Défense • Vincennes, dossiers de la Résistance, lettre C, page 913 du PDF. Eugène, Lucien et Marcel Crouvoisier, GR 16 P 151738 à 151740
+1 NOTE https://www.museedelaresistanceenligne.org/musee/doc/pdf/ressource_source/SHDGR_16P_C.pdf#page=913
+0 @STSC22@ SOUR
+1 TITL Musée de la Résistance en ligne • Recherche familiale sur un résistant, définition des catégories RIF et DIR
+1 NOTE https://www.museedelaresistanceenligne.org/musee/doc/pdf/ressource_methodologique/17.pdf#page=1
+0 @STSC23@ SOUR
+1 TITL Service historique de la Défense • Caen, AC 21 P, inventaire de 2018 des déportés et internés résistants, p. 435 du PDF, entre Croutte et Croux
+1 NOTE https://www.museedelaresistanceenligne.org/musee/doc/pdf/ressource_source/249.pdf#page=435
+0 @STSC24@ SOUR
+1 TITL Mémoire des hommes • Marcel Crouvoisier, notice de la base des titres et services pour faits de résistance, né à Toul le 29 février 1904
+1 NOTE https://www.memoiredeshommes.defense.gouv.fr/recherche-globale/rechercher-dans-les-bases-nominatives?detail=4198365
+0 @STSC25@ SOUR
+1 TITL Mémoire des hommes • Lucien Crouvoisier, index de la Résistance, naissance non renseignée, identité à établir
+1 NOTE https://www.memoiredeshommes.defense.gouv.fr/recherche-globale/rechercher-dans-les-bases-nominatives?detail=4198364
+0 @SMCT1@ SOUR
+1 TITL Michel Rassemusse • Limousin pendant dix ans, malgré lui, Généalogie Lorraine, n° 177, septembre 2015, p. 30. Moncourt, les trois civils de 1914 et les deux filles du couple Jacquet et Vaimbois
+1 NOTE https://www.genealogie-lorraine.fr/file/revue/177%20Genealogie%20Lorraine.pdf#page=32
+0 @SMCT2@ SOUR
+1 TITL Michel Rassemusse • Généalogie Lorraine, n° 177, p. 31. Les cartes, le portrait d’Émile Jacquet jeune, les 55 mois de séparation et l’arrivée à Bonnac-la-Côte en 1940
+1 NOTE https://www.genealogie-lorraine.fr/file/revue/177%20Genealogie%20Lorraine.pdf#page=33
+0 @SMCT3@ SOUR
+1 TITL Le Lorrain du 8 avril 1934 • Rubrique de Dieuze, Émile Auguste Kissel et Jeanne Lucie Jacquet, extrait indexé dans la bibliothèque de Geneanet, page à vérifier
+1 NOTE https://en.geneanet.org/fonds/bibliotheque/?go=1&nom=JACQUET&prenom=&prenom_operateur=&size=50&with_variantes_nom=&with_variantes_prenom=
+0 @SMCT4@ SOUR
+1 TITL Filae • Mariage de Jeanne Lucie Jacquet, filtres sur les noms des deux parents et du conjoint Émile Auguste Kissel. Relevés associatifs à vérifier sur les actes
+1 NOTE https://www.filae.com/search?ln=Jacquet&fn=Jeanne+Lucie&ffn=Joseph+Victor+Auguste&mln=Vaimbois&mfn=Marie+Eugenie&pln=Kissel&pfn=Emile+Auguste
+0 @SMCT5@ SOUR
+1 TITL Filae • Les deux filles Jacquet dans les relevés de naissance et de mariage, filtres Jacquet et Vaimbois. Relevés associatifs à vérifier sur les actes
+1 NOTE https://www.filae.com/search?ln=Jacquet&ffn=Joseph+Victor+Auguste&mln=Vaimbois&mfn=Marie+Eugenie
+0 @SMCT6@ SOUR
+1 TITL Filae • Mariage Jacquet et Vaimbois, filtre de 1907. Relevés associatifs à vérifier sur les actes
+1 NOTE https://www.filae.com/search?ln=Vaimbois&pln=Jacquet&sy=1907&ey=1907&yf=5
+0 @SMCT7@ SOUR
+1 TITL Insee • Fichier des décès de 1998, Marie Émilienne Jacquet, ligne 452 040, naissance à Ley et décès à Dieuze n° 54
+1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-190302/deces-1998.txt
+0 @SMCT8@ SOUR
+1 TITL Historique du 58ᵉ régiment d’infanterie pendant la campagne 1914–1919, Avignon, p. 4, vue 30. Les avant-postes du 10 août et Lagarde le soir
+1 NOTE https://horizon14-18.eu/wa_files/58RI.pdf#page=30
+0 @SMCT9@ SOUR
+1 TITL Babsy • La Corrèze à Tulle, 4 septembre 2012, Wikimedia Commons, CC BY-SA 3.0. Vue actuelle pour évoquer les cartes postales
+1 NOTE https://commons.wikimedia.org/wiki/File:La_Corr%C3%A8ze_%C3%A0_Tulle.JPG
+0 @SLIH17@ SOUR
+1 TITL CICR • Liste P 5085, feuille 178-25, deux dernières lignes. De Fontgombault à Issoudun, à lire avec la feuille 178-26
+1 NOTE https://grandeguerre.icrc.org/fr/List/1341580/897/5085/
+0 @SFNY8@ SOUR
+1 TITL IPUMS USA • Instructions fédérales de 1870, paragraphe Ages. Au 1ᵉʳ juin, l’âge des enfants de moins d’un an se compte en douzièmes
+1 NOTE https://usa.ipums.org/usa/voliii/inst1870.shtml
+0 @SFNY9@ SOUR
+1 TITL PeopleLegacy • Elizabeth Fontaine, 1838–1930, Saint Marys Cemetery à Strykersville. Relevé sans filiation, identité à vérifier
+1 NOTE https://peoplelegacy.com/elizabeth_fontaine-563W3o
 0 TRLR

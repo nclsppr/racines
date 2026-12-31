@@ -1530,6 +1530,27 @@ relative_birth_refs[974913]=['JVR8']
 relative_death_refs[974912]=['HLG24']
 relative_birth_refs[974909]=['HLG26']
 relative_birth_refs[974910]=['HLG26']
+relative_birth_refs[974929]=['EG4']
+relative_birth_refs[974930]=['MCT1']
+relative_birth_refs[974931]=['MCT1']
+relative_birth_refs[974932]=['MCT1', 'MCT7']
+relative_birth_refs[974933]=['MCT1', 'MCT5']
+relative_death_refs[974929]=['EG4']
+relative_death_refs[974930]=['MCT2']
+relative_death_refs[974932]=['MCT7']
+relative_birth_refs[965486]=['APC8']
+relative_birth_refs[965502]=['GTD9']
+relative_birth_refs[965515]=['GTD10', 'FTD9']
+relative_birth_refs[965517]=['GTD13', 'FTD9']
+relative_birth_refs[965522]=['GTD15', 'VPT8']
+relative_birth_refs[965523]=['EG4', 'CF4']
+relative_birth_refs[965524]=['GTD17', 'FTD14', 'TSC21']
+relative_birth_refs[965525]=['GTD18', 'CF4']
+relative_birth_refs[965526]=['PTD7', 'FTD14', 'TSC14']
+relative_death_refs[965486]=['APC8', 'APC17']
+relative_death_refs[965518]=['PTD4', 'PTD5']
+relative_death_refs[965523]=['EG4', 'CF4']
+relative_death_refs[965525]=['CF4']
 relative_birth_refs[974882]=['VNT10','MLD21']
 relative_death_refs[974882]=['MLD21','VNT10']
 relative_birth_refs[974828]=['SHB18']
@@ -1957,6 +1978,18 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     elif i==974602:
         occupation(job,['PMT28'],'1931','Void (Meuse)')
         occupation('Propriétaire cultivateur',['PMTV6'],'1936','Void (Meuse)')
+    elif i==965524:
+        occupation('Chauffeur d’automobile',['PTD9','TSC16'],'1926','Nancy (Meurthe-et-Moselle)')
+        occupation('Chauffeur',['TSC18'],'1931','Nancy (Meurthe-et-Moselle)')
+    elif i==965517:
+        occupation('Jardinier',['VPT7'],'1898','Toul (Meurthe-et-Moselle)')
+        occupation('Jardinier patron',['TSC5'],'1901','Toul (Meurthe-et-Moselle)')
+    elif i==965518:
+        occupation('Jardinière',['TSC10'],'1921','Toul (Meurthe-et-Moselle)')
+        occupation('Maraîchère',['PTD4','PTD5'],'1924','Toul (Meurthe-et-Moselle)')
+    elif i==965486:occupation(job,['APC8','APC17'],'1952')
+    elif i==965523:occupation(job,['PTD8'],'1925','Nancy (Meurthe-et-Moselle)')
+    elif i==965525:occupation(job,['PTD10'],'1926','Nancy (Meurthe-et-Moselle)')
     elif i==974516:occupation(job,['MLD32','JMS3'],'APR 1950',parentes.MALDEN_MA)
     elif i==974269:occupation(job,['MLD1','MLD89','MLD90','MLD91'],'JAN 1920','Malden, Massachusetts, États-Unis')
     elif i==974883:occupation(job,['FNY4','FNY5','FNY1'],'1870','Sheldon (New York, États-Unis)')
@@ -2621,6 +2654,7 @@ for f,dad,mum,when,where,ref in parentes.unions:
     if f==964040:
         event('MARB','20 JAN 1925','Metz',['CPR15','CPR44'])
         event('MARB','20 JAN 1925','Nancy',['PTD2','PTD3'])
+    if f==974621:text_line(2,'NOTE','Date et lieu d’après leur petit-fils. Millésime recoupé par le relevé de mariage. Acte à vérifier.')
     if f==964165:event('MARB','17 JAN 1898','Toul',['VPT7'])
     if f==964167:event('MARB','24 APR 1925','Nancy',['PTD8'])
     if f==964168:event('MARB','20 JUL 1926','Nancy',['PTD10'])
@@ -3353,6 +3387,10 @@ assert {'2 DATE 20 MAY 1842','2 DATE 29 MAY 1842','1 FAMC @F969435@'}<=set(recor
 assert '2 DATE 21 FEB 1840' in records['@I969777@']
 assert '1 OCCU Affûteur d’outils' in records['@I974516@']
 assert all('1 DEAT' not in records['@I%d@'%i] for i in (974267,974928,969777))
+assert '2 DATE 15 JAN 1907' in records['@F974621@']
+assert '2 DATE 3 JUN 1972' in records['@I974929@']
+assert '2 DATE 21 OCT 1998' in records['@I974932@']
+assert '1 DEAT' not in records['@I974933@']
 assert '2 DATE 30 JUN 1831' in records['@I969776@']
 assert {'2 DATE 21 SEP 1874','1 HUSB @I974873@','1 WIFE @I960020@','2 SOUR @SANNL1@'}<=set(records['@F974602@'])
 assert {'1 OCCU Servante','2 DATE 5 JAN 1854','2 SOUR @SANNL1@'}<=set(records['@I960020@'])

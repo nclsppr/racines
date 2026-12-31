@@ -2249,3 +2249,23 @@ figure.h-francis{clear:both;margin:1.55em auto;max-width:620px}
  .h-lampes dd{min-width:2ch;text-align:right;font-size:34px;margin:0}
  .h-lampes dt{max-width:none}
 }
+
+.h-carte-moncourt{margin:28px auto 34px}
+.h-carte-moncourt>a{display:block;position:relative;background:#fff9e8;aspect-ratio:700/480;box-shadow:0 4px 13px #12263926;transform:rotate(-1.2deg);width:96%;margin:auto}
+.h-carte-moncourt svg{display:block;width:100%;height:auto;color:#61472688}
+.h-carte-moncourt img{position:absolute;inset:5.625% 4.29%;width:91.42%;height:auto;max-width:none}
+.h-carte-moncourt figcaption,.lecture-barbara figcaption{font:400 16px/1.45 Barlow,Arial,sans-serif;color:var(--muted);margin:18px 0 0}
+.h-toul{border-collapse:collapse;width:100%;font:400 clamp(16px,2vw,19px)/1.35 Barlow,Arial,sans-serif;text-align:left;margin:25px 0}
+.h-toul caption{font:500 24px/1.15 var(--big);text-align:left;text-wrap:balance;margin:0 0 14px}
+.h-toul th,.h-toul td{border-block:1px solid var(--line);padding:10px clamp(4px,1vw,12px);text-align:left;overflow-wrap:anywhere}
+.h-toul th{font-weight:600}
+.h-toul thead th{vertical-align:bottom;font-size:15px;color:var(--muted)}
+.h-toul :is(td,th):first-child{padding-left:0;white-space:nowrap;overflow-wrap:normal}
+.h-toul :is(td,th):last-child{padding-right:0}
+#heritage-toul,#heritage-dentellemoncourt{margin:42px 0 0;padding-top:24px;border-top:1px solid var(--line);font:600 clamp(28px,4vw,36px)/1.14 var(--big)}
+.h-toul tbody tr:last-child{background-color:#bb87231a}
+.h-toul tbody tr:last-child th{padding-left:4px}
+.h-toul td:nth-child(2){font-variant-numeric:tabular-nums;white-space:nowrap}
+.lecture-barbara{margin:20px auto}
+.lecture-barbara img{display:block;width:100%;height:auto}
+.lecture-barbara figcaption{margin-top:8px}

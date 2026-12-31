@@ -373,7 +373,9 @@ function heritagePage(){
  <h1 id="h-title">La médaille de papier de Willy Pieper</h1>
  <p>En 1931, un apprenti ferblantier de Merlebach remporte le bronze. Quatre jours après le palmarès, le journal prévient qu’aucune médaille ne sera distribuée.</p>
  <div class="h-tools"><button class="btn" data-tour>Lire l’histoire ${ic('down')}</button><button data-heritage-copy>Partager</button><button data-act="print">Imprimer</button><span role="status" id="h-status"></span></div>
- <div role="navigation" class="h-picks h-digital" aria-label="Cinquante-six histoires à découvrir">
+ <div role="navigation" class="h-picks h-digital" aria-label="Cinquante-huit histoires à découvrir">
+ <a href="#heritage-dentellemoncourt"><span>1914</span>Les cartes que Marie Eugénie a gardées · piste côté Liliane ${ic('arrow')}</a>
+ <a href="#heritage-toul"><span>1904</span>Le chauffeur né un 29 février · piste côté Liliane ${ic('arrow')}</a>
  <a href="#heritage-lampes"><span>1925</span>Les trente-deux lampes de Reumaux · piste côté Lucien ${ic('arrow')}</a>
  <a href="#heritage-bouquenom"><span>1674</span>Un Tyrolien et deux marques · piste côté Yvette ${ic('arrow')}</a>
  <a href="#heritage-eugenie"><span>1915</span>Les quatre témoins d’Eugénie · piste côté Willy ${ic('arrow')}</a>
@@ -1101,6 +1103,7 @@ function heritagePage(){
   </details>
   <figcaption>${heritagePassage('tournerlapage','La famille 377 à cheval sur deux pages')} · Recensement américain de 1870, Archives nationales des États-Unis, M593, bobine 1119, vues 650 et 651.</figcaption>
  </figure>
+ <p class="h-digital">Un détail a failli nous échapper. Deux pages, deux petites Barbara. L’une a cinq mois et l’autre quatre. Le recenseur semble pourtant avoir inscrit le même mois de naissance. ${heritagePassage('deuxbarbara','Comparer les deux lignes, puis celle du petit Louis.')}</p>
  <p class="h-digital">À la quatrième ligne de la page 47, un nom ressort. Que fait un Brauner chez les Fountain&nbsp;? La feuille de 1870 les réunit sous un même toit. Celle de 1880 pose une question de plus. Quel lien unit chacun à la personne en tête du foyer&nbsp;?</p>
  <p class="h-digital">Cette fois, c’est Elizabeth qui vient en premier. Elle est veuve. Sous son nom, <strong>deux fils et cinq filles</strong>. Le plus jeune, Edward, a un an. Tout en bas, Nicholas, 77 ans. Son nom a encore changé d’orthographe. Suivez la dernière ligne du doigt jusqu’à la huitième colonne.</p>
  <figure class="h-digital h-fontaine">
@@ -1211,11 +1214,31 @@ function heritagePage(){
  ${agesDonnelay()}
  <p class="h-digital">Voici le détail qui nous a fait revenir aux listes d’expulsés de 1940. Dans ${heritageLink('RHO14','l’index du train n° 34')}, cherchez entre Lucie Farjon et Clément Deplanche. Vous lirez «&nbsp;Crouvoisier Claire&nbsp;». Puis, juste au-dessous, encore «&nbsp;Crouvoisier Claire&nbsp;». La mère et la fille auraient eu 45 et 18 ans. Deux passagères ou une ligne comptée deux fois&nbsp;? ${heritagePassage('train34','Il nous manque les âges sur la liste du 18 novembre')}.</p>
  <p class="h-digital">${heritagePassage('deuxclaire','Les trois actes de Saint-Laurent-de-Chamousset')} · ${heritagePassage('deuxcentenaires','La parenté à vérifier')}</p>
+ <h3 class="h-digital" id="heritage-dentellemoncourt" tabindex="-1">Les cartes que Marie Eugénie a gardées</h3>
+ <p class="h-digital">Les jours de pluie, Michel regardait les cartes de sa grand-mère. Sur l’une d’elles, de petits trous couraient tout autour du bord. On aurait dit de la dentelle.</p>
+ <p class="h-digital">Cette grand-mère, c’est <strong>Marie Eugénie Vaimbois</strong>. Sa fille Jeanne a très probablement épousé ${heritagePassage('deuxemile','Émile Kissel')}, qui pourrait être le neveu de Marie Louise Crouvoisier. C’est par cette piste, du côté de Liliane, que nous sommes arrivés jusqu’au ${heritageLink('MCT1','récit de Michel Rassemusse')}.</p>
+ <p class="h-digital">Moncourt, août 1914. Des soldats français emmènent trois hommes du village. Le mari de Marie Eugénie est l’un d’eux. Lui aussi se fait appeler Émile. Quand il part, leur petite Jeanne n’a pas encore trois ans. Sa grande sœur, Marie Émilienne, en a six.</p>
+ <p class="h-digital"><strong>Pendant près de deux ans, aucune nouvelle.</strong> Et puis Marie Eugénie apprend qu’Émile est en Corrèze. Ils commencent à s’écrire. Les cartes montrent Tulle et la campagne alentour. Dans l’adresse, le village de Marie Eugénie a changé de nom. On écrit désormais <i lang="de">Monthoffen in Lothringen</i>.</p>
+ ${carteMoncourt()}
+ <p class="h-digital">En 1919, les petites filles retrouvent leur père. Selon Michel, la séparation a duré ${heritagePassage('cinquantecinqmois','cinquante-cinq mois')}. Il ignore combien de temps son grand-père est resté prisonnier. Michel n’avait que onze ans quand Émile est mort. De toutes les cartes qu’il aimait regarder, très peu ont survécu aux déménagements, à l’humidité et aux souris.</p>
+ <p class="h-digital">Et pourtant, l’histoire entre cette famille et le Limousin n’est pas finie. Le 17 novembre 1940, les habitants de Moncourt montent dans des cars pour la gare de Gelucourt. Où les envoie-t-on&nbsp;? Michel raconte qu’à Avricourt, les voyageurs regardent de quel côté s’engage le train. Il part vers l’ouest.</p>
+ <p class="h-digital">Reprenez ${heritageLink('RHO14','l’index du train des deux Claire')}. On y trouve Émile Jacquet, Marie Jacquet, Paul Rassemusse, puis une seconde Marie Jacquet. ${heritagePassage('bonnac','La mère et la fille&nbsp;?')} Cette fois, Marie Eugénie et Émile passent près de cinq ans ensemble à Bonnac-la-Côte. En octobre 1945, au retour, il reste deux maisons et l’église, raconte leur petit-fils.</p>
+ <p class="h-digital">${heritageLink('MCT2','Voir Émile jeune et lire la suite du témoignage')} · ${heritagePassage('cartescorreze','Ce que Michel en a gardé')}</p>
  <p class="h-digital">Le 14 juillet 1928 se prépare à Thionville. Rendez-vous à ${heritageLink('EVD5','huit heures et quart précises au café Marty')}. Les anciens combattants doivent se ranger derrière le drapeau de la section pour la revue de la garnison. Sur ${heritageLink('EVD4','les sept noms annoncés')}, six doivent recevoir la Médaille des Évadés. Le quatrième, J. Crouvoisier, pourrait bien être ${heritagePassage('evade1928','Jules Joseph, le douanier')}, un cousin possible de Joseph, le garde de Dieuze.</p>
  <p class="h-digital">Quinze ans plus tard, c’est en Silésie que l’on retrouve Jules Joseph. Sur ${heritageLink('GLZ1','son acte de décès')}, le même village revient deux fois. Wallisfurth, le domicile de Jules, puis celui de ${heritagePassage('julesthionville','sa femme Madeleine')}.</p>
  <p class="h-digital">À Falck, en 1937, ${heritageLink('CJF1','une tombola pour assurer les sportifs')} semble nous ramener au même homme. Le président du club s’appelle Crouvoisier, il travaille aux douanes. Mais en novembre, ${heritageLink('CJF2','le journal ajoute une lettre')} après le nom du premier président. Un <strong>A</strong>. À Donnelay, à quatre ans d’écart, sont nés <em>deux</em> futurs douaniers Crouvoisier. Le deuxième s’appelait ${heritagePassage('tombolafalck','André Jules')}. Sa parenté avec Liliane et son passage à Falck restent à prouver.</p>
  <p class="h-digital">À Juvelize est aussi né un autre ${heritagePassage('maquislasalle','Eugène Crouvoisier')}, en 1911. Sa parenté avec Joseph reste à établir. Pour le retrouver parmi les résistants, cherchez la onzième ligne de la liste du maquis Max et Vivay. À droite de son nom, la période reconnue s’achève le 13 septembre 1944. Remontez la colonne, puis redescendez-la. Sur cette seule page, neuf autres lignes finissent le même jour.</p>
  <p class="h-digital">Le ${heritageLink('EJO4','9 octobre 1949')}, en haut de la troisième colonne, on découvre la Médaille militaire accordée le 3 octobre à un Eugène Crouvoisier. L’adjudant-chef a dix-neuf ans de services, deux de moins que le gendarme décoré deux ans plus tôt. Est-ce l’homme du maquis&nbsp;? Il manque encore son état de services. ${heritagePassage('eugene1949','De Jeunesse à Bourgoin, retrouver la ligne d’Eugène')}</p>
+ <h3 class="h-digital" id="heritage-toul" tabindex="-1">Le chauffeur né un 29 février</h3>
+ <p class="h-digital">À la ${heritageLink('TSC21','page 913 de l’inventaire de la Résistance')}, descendez de deux lignes après Eugène. Vous êtes chez un autre Crouvoisier, sur une branche probable de Liliane. À côté du prénom Marcel, une date saute aux yeux. <strong>29 février 1904, Toul.</strong></p>
+ <p class="h-digital">Ces trois indices nous ramènent au fils d’une jardinière, ${heritagePassage('patrontoul','Marie Eugénie Thiébaut')}. Marcel est chauffeur à Nancy. Dans les ${heritageLink('PTD9','bans du 4 juin 1926')}, il habite au 17, rue du Téméraire. Cinq ans plus tard, ${heritagePassage('blanchepassy','on le retrouve avec Blanche')}. Il est toujours chauffeur.</p>
+ <p class="h-digital">Maintenant, faites glisser votre doigt vers la droite sur la ligne de Marcel. Le mot «&nbsp;Homologué&nbsp;» apparaît deux fois.</p>
+ <table class="h-digital h-toul"><caption>Les trois lignes Crouvoisier du répertoire GR 16 P</caption><thead><tr><th scope="col">Prénom</th><th scope="col">Cote</th><th scope="col">Homologations</th></tr></thead>
+ <tbody><tr><th scope="row">Eugène</th><td>151738</td><td>FFI</td></tr>
+ <tr><th scope="row">Lucien</th><td>151739</td><td>Aucune mention</td></tr>
+ <tr><th scope="row">Marcel</th><td>151740</td><td>RIF et DIR</td></tr></tbody></table>
+ <p class="h-digital">Pour Eugène, ce sont les Forces françaises de l’intérieur. Pour Marcel, la Résistance intérieure française et une seconde rubrique qui réunit ${heritageLink('TSC22','les déportés et les internés résistants')}. Pour savoir ce que Marcel a vécu, il nous manque ${heritagePassage('troisdossiers','le dossier lui-même')}. Ces deux mentions concernent Marcel. Elles ne permettent aucune conclusion sur le parcours de Joseph.</p>
+ <p class="h-digital">Entre les deux, il y a Lucien. Pas de date de naissance, pas de commune. ${heritagePassage('luciensansdate','Peut-on reconnaître le garçon de la photo de classe de Juvelize&nbsp;?')}</p>
  <h3 class="h-digital" id="heritage-bisping" tabindex="-1">La signature de Louise</h3>
  <p class="h-digital">À la page 124 du registre de Bisping, une piste du côté de Liliane commence par une rature. Nous sommes le 6 septembre 1740. Le curé écrit trois fois le même prénom. Christophe vient de naître. Christophe, le père, est manœuvre. Et voici ${heritagePassage('bisping','le troisième Christophe')}, le parrain, qui signe au bas de l’acte. Au-dessus du mot rayé, on lit le nom du nouveau-né. Caps.</p>
  <p class="h-digital">À côté de lui signe Louise Caps. Trois jours plus tard, sur la même page, une autre marraine fait une marque. Le curé dessine une boucle autour, pour qu’on sache à qui elle appartient.</p>
@@ -1341,4 +1364,20 @@ function heritageStart(){
   marks.forEach((b,j)=>i===j?b.setAttribute('aria-current','true'):b.removeAttribute('aria-current'));
   line.scrollLeft=marks[i].offsetLeft-line.clientWidth/2+marks[i].offsetWidth/2;
  });
+}
+
+function carteMoncourt(){
+ const bord=(n,point)=>Array.from({length:n},(_,i)=>{
+  const [x,y]=point(i);
+  return `<circle cx="${x}" cy="${y}" r="6"/>`;
+ }).join('');
+ const trous=bord(17,i=>[30+40*i,16])+bord(16,i=>[50+40*i,464])
+   +bord(11,i=>[16,40+40*i])+bord(11,i=>[684,40+40*i]);
+ return `<figure class="h-digital h-carte-moncourt">
+  <a href="${e(S.MCT9.url)}" target="_blank" rel="noopener noreferrer">
+   <svg aria-hidden="true" viewBox="0 0 700 480"><g fill="currentColor">${trous}</g></svg>
+   <img src="${e(images.tulleJacquet)}" width="1280" height="853" loading="lazy" alt="Le cours de la Corrèze entre les deux quais de Tulle, en 2012.">
+  </a>
+  <figcaption>Un trou par mois de séparation. Nous avons imaginé cette bordure de 55 trous d’après le souvenir de Michel. La vue de Tulle date du 4 septembre 2012. ${heritageLink('MCT9','Photo de Babsy, Wikimedia Commons')} · <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 3.0</a>.</figcaption>
+ </figure>`;
 }

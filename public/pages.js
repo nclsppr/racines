@@ -200,12 +200,12 @@ function comingBlock(){
 }
 // For readers who come back, newest first: a day, a title, one line, then the story, the person or the page it opens. Add each publication at the top and keep six.
 const news=[
+ ['31 décembre 2026', 'Les cartes de Marie Eugénie', 'En Corrèze, un mari écrit. À Moncourt, sa femme garde les cartes. Leur petit-fils se souvient de celle qui ressemblait à de la dentelle. Piste côté Liliane.', 'cartescorreze'],
+ ['31 décembre 2026', 'Un chauffeur né le 29 février', 'Dans le répertoire de la Résistance, trois Crouvoisier se suivent. Seul Marcel, de Toul, porte deux mentions d’homologation.', 'troisdossiers'],
+ ['31 décembre 2026', 'Les deux garçons jardiniers', 'En 1896, Victor et Paul ont le même âge, le même métier et vivent sous le même toit. La piste des jumeaux de Donnelay se précise.', 'jardiniers'],
  ['31 décembre 2026', 'Les trente-deux lampes de Reumaux', 'La presse annonce déjà 54 morts. Un journal luxembourgeois explique où sont passés les 22 autres. La parenté des Lehmann avec Rose reste à établir.', 'vingtdeuxretours'],
  ['31 décembre 2026', 'Sept extraits pour un mariage', 'Aux noces d’Anne Leidinger, en 1874, quatre fois le même mois apparaît dans les papiers du marié.', 'septdeces'],
- ['31 décembre 2026', 'La marraine des deux frères', 'Sur une piste badoise de Rose, Maria Eva Braig revient deux ans plus tard au baptême du petit frère de Benedict.', 'marrainebraig'],
- ['31 décembre 2026', 'Le Tyrol écrit dans le registre', 'Landeck ou Laudeck ? Une lettre dans le mariage de 1674 change la piste du côté d’Yvette.', 'bouquenom'],
- ['31 décembre 2026', 'La marque de Mathias', 'Un témoin en 1729, un père en 1748. Trois traits semblables et une dispense de parenté à Siewiller.', 'marquesbircker'],
- ['31 décembre 2026', 'Quatre femmes signent avec Eugénie', 'À Paris en 1915, une marchande de vin, une blanchisseuse, une cartonnière et une passementière sont témoins au même mariage. Cinq ans plus tard, deux traits sous un nom nous mettent sur la piste du marié.', 'quatretemoins']
+ ['31 décembre 2026', 'La marraine des deux frères', 'Sur une piste badoise de Rose, Maria Eva Braig revient deux ans plus tard au baptême du petit frère de Benedict.', 'marrainebraig']
 ];
 const newsPages={search:'data-act="search"',questions:'data-archive="3"',dossiers:'data-kin="1"',lucien:'data-act="story"'};
 const newsAction=to=>newsPages[to]?newsPages[to]:typeof to==='number'?`data-id="${to}"`:(([file,i])=>`data-dossier="${file}" data-section="${i}"`)(passagesDirects[to]);

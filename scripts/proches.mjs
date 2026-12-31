@@ -1162,6 +1162,8 @@ assert.deepEqual(parentsOf(974875),[974926,974927]);
 for(const id of [969777,969778])assert.deepEqual(parentsOf(id),[969764,969766]);
 assert.equal(kinship.get(974267).get(974928).possible,true);
 assert.equal(relatives[974516].occupation,'Affûteur d’outils');
+for(const id of [974932,974933])assert.deepEqual(parentsOf(id),[974930,974931]);
+for(const [a,b] of [[965524,974929],[974900,974933]])assert.equal(kinship.get(a).get(b).possible,true);
 assert.deepEqual(parentsOf(974873),[974874,974875]);
 for(let id=974876;id<=974881;id++)assert.deepEqual(parentsOf(id),[974873,960020]);
 assert(!relatives[974876].died&&!relatives[974879].died);

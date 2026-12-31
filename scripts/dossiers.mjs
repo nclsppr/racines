@@ -202,7 +202,7 @@ const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,eva
     assert(article.includes(e(S.PCH7.url))&&article.includes('≈ 7 s')&&article.includes('25 s'));
     const sommaire=article.split('class="h-picks ')[1].split('</div>')[0];
     const ancres=[...sommaire.matchAll(/href="#(heritage-[^"]+)"/g)].map(m=>m[1]);
-    assert.equal(ancres.length,56);
+    assert.equal(ancres.length,58);
     for(const src of ['TLP2','TLP5','HLG3','HLG4','JGA1','JGA3','JGA4'])assert(article.includes(e(S[src].url)),src);
     for(const pic of ['roseGeorges','roseAlice','pragherPlace'])assert(images[pic]&&article.includes(images[pic]));
     assert.deepEqual(passagesDirects.garnier1920,['muller',50]);
@@ -222,22 +222,30 @@ const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,eva
     for(const src of ['KGE1','KGE3','KGE7','KGE9'])assert(article.includes(e(S[src].url)));
     assert(article.includes('7 décès sur 24')&&article.includes(images.wochenblatt1813));
     assert(dossiers.sarrelouis.sections[4][2].includes('HVR1'));
-    assert.equal(ancres[0],'heritage-lampes');
-    assert.equal(ancres[1],'heritage-bouquenom');
+    assert.deepEqual(ancres.slice(0,2),['heritage-dentellemoncourt','heritage-toul']);
+    assert.equal((carteMoncourt().match(/<circle /g)||[]).length,55);
+    assert(article.includes(images.tulleJacquet));
+    assert(barbara1870().includes(images.barbaraSheldon));
+    for(const src of ['TSC21','TSC22','PTD9','MCT1','MCT2','MCT9','RHO14'])assert(article.includes(e(S[src].url)),src);
+    assert.deepEqual(passagesDirects.cinquantecinqmois,['crouvoisier',100]);
+    assert.deepEqual(passagesDirects.troisdossiers,['crouvoisier',105]);
+    assert.deepEqual(passagesDirects.deuxbarbara,['hubsch',24]);
+    assert.equal(ancres[2],'heritage-lampes');
+    assert.equal(ancres[3],'heritage-bouquenom');
     for(const src of ['SBK4','SBK5','SBK6','SBK7','BIR62','BIR73','BIR74'])assert(article.includes(e(S[src].url)),src);
     assert.equal(1770-1674,96);
     assert(article.includes('96 ans')&&article.includes('Laudeck'));
     assert(article.includes(images.vitus1674));
     assert.equal((Date.UTC(1748,1,20)-Date.UTC(1748,0,29))/86400000,22);
     assert.deepEqual(passagesDirects.dispensebircker,['originesbreyer',173]);
-    assert.equal(ancres[2],'heritage-eugenie');
+    assert.equal(ancres[4],'heritage-eugenie');
     for(const k of ['JVR1','JVR4','JVR6','JVR7','HLG23','PRHF3'])assert(article.includes(e(S[k].url)),k);
     for(const pic of ['richez1915','jouvetemoin'])assert(images[pic]&&article.includes(images[pic]));
     assert.equal((Date.UTC(1920,7,14)-Date.UTC(1920,4,20))/86400000,86);
     assert(dossiers.muller.sections[51][1].includes('Deux seulement signent'));
     assert(dossiers.muller.sections[55][1].includes('pas visibles'));
-    assert.equal(ancres[3],'heritage-fontaine');
-    assert.equal(ancres[4],'heritage-elisabeth');
+    assert.equal(ancres[5],'heritage-fontaine');
+    assert.equal(ancres[6],'heritage-elisabeth');
     const grm=campagnesJoseph();
     assert.equal(grm.split('<b></b>').length-1,79);
     assert.equal(grm.split('<i></i>').length-1,2);
@@ -245,12 +253,12 @@ const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,eva
     for(const src of ['JCR19','FNY1','FNY2','FNY6'])assert(article.includes(e(S[src].url)),src);
     for(const pic of ['fontaine46','fontaine47','fontaine80'])assert(images[pic]&&article.includes(images[pic]));
     assert(article.includes('Quatre des sept enfants'));
-    assert.equal(ancres[5],'heritage-hiver');
+    assert.equal(ancres[7],'heritage-hiver');
     assert.equal((Date.UTC(1874,8,21)-Date.UTC(1873,11,23))/86400000,272);
     assert.equal((Date.UTC(1874,9,3)-Date.UTC(1874,8,21))/86400000,12);
     for(const src of ['LY27','ANNL1','LF1'])assert(article.includes(e(S[src].url)));
     for(const src of ['ANN1','ANN2','ANN3','ANN5','ANN16','ANN17'])assert(article.includes(e(S[src].url)));
-    assert.equal(new Set(ancres).size,56);
+    assert.equal(new Set(ancres).size,58);
     for(const id of ancres)assert(article.includes('id="'+id+'"'),id);
     assert(article.includes('id="heritage-victoire"')&&article.includes('href="#heritage-victoire"'));
     for(const k of ['PMTV25','PMTV26','PMTV27','PMTV32','PMTV31','PMTV35','CHAL2'])assert(article.includes(e(S[k].url)));
@@ -698,6 +706,18 @@ for(const [alias,keys] of Object.entries({
   vingtdeuxretours:['PXR41', 'PXR42', 'PXR40', 'PXR34', 'PXR35', 'PXR37'],
   josephinemasters:['MLD17', 'MLD18', 'MLD20', 'JMS1', 'JMS2'],
   affuteurmalden:['MLD32', 'JMS3', 'MLD33'],
+  cartescorreze:['MCT2', 'MCT1', 'MCT4', 'MCT5'],
+  deuxemile:['MCT3', 'MCT4', 'MCT1', 'MCT5', 'MCT6', 'MCT7', 'KJD4', 'KMC5', 'KMC12', 'KMC19', 'ROS57'],
+  cinquantecinqmois:['MCT1', 'MCT8', 'MCT2'],
+  bonnac:['RHO14', 'MCT2', 'MCT1', 'MCT7', 'RHO13'],
+  jardiniers:['TSC1', 'TSC2', 'TSC3', 'TSC4', 'FTD9', 'GTD10', 'GTD13', 'VPT7'],
+  patrontoul:['TSC5', 'TSC6', 'TSC7', 'TSC8', 'TSC9', 'TSC10', 'TSC11', 'TSC12', 'TSC13', 'TSC14', 'TSC15', 'PTD4', 'PTD5', 'VPT8'],
+  blanchepassy:['PTD9', 'TSC16', 'TSC17', 'PTD10', 'TSC13', 'TSC18', 'TSC19', 'EG4'],
+  troisdossiers:['TSC21', 'TSC22', 'TSC23', 'TSC24', 'GTD17', 'FTD14', 'TSC12', 'TSC18', 'PTD9'],
+  luciensansdate:['TSC21', 'TSC25', 'APC8', 'DEF2', 'FFI52M'],
+  deuxavantjulius:['LIH1', 'LIH11', 'LIH15', 'LIH16'],
+  onziemes:['LIH17', 'LIH14', 'LIH12', 'LIH13'],
+  deuxbarbara:['FNY1', 'FNY2', 'FNY8', 'FNY6', 'FNY9'],
   troiswilliam:['MLD18', 'MLD1', 'MLD89', 'MLD92', 'MLD93', 'MLD94', 'MLD95', 'MLD96', 'MLD97', 'MLD98'],
   billprince:['MLD109', 'MLD108', 'MLD98', 'MLD101', 'MLD18', 'MLD92', 'MLD99'],
   plongeurs:['MLD102', 'MLD103', 'MLD104', 'MLD107', 'MLD98', 'MLD110'],
@@ -831,7 +851,7 @@ for(const [alias,ref] of Object.entries({josefwalter:'HAG1',hagenbach:'HAG3',fra
     quatreousix:'AMW68', michaeldohlsbach:'AMW307',
     sepulturesholling:'HEL12', trou1685:'HEL8', andre1684:'HEL8', ottonville1693:'HEL13', enfantseblinger:'HEL1', valmunster1618:'HEL3',
     holling1676:'HEL10', sophie1939:'SRW1', departs1913:'MGB1', entredeuxlettres:'LY66', peter1913:'WSM12', serafineouvriere:'VWL9',
-    deuxclaire:'RHO1',train34:'RHO13',deuxcentenaires:'RHO4',lihons:'LIH1',paulcrovisier:'LIH9',feuille1890:'WSM1', benedictsuhm:'KLS10',magdalenaschonle:'SHT1',carlmuller:'VWL8',carolinasuhm:'KLS17',valentinjanvier:'WSM3', valentinscies:'WSM9', katharinawussler:'WSM14', fanfare1955:'WSM17', cartonnerie1950:'WSM20',
+    deuxclaire:'RHO1',cartescorreze:'MCT2',deuxemile:'MCT3',cinquantecinqmois:'MCT1',bonnac:'RHO14',jardiniers:'TSC1',patrontoul:'TSC5',blanchepassy:'PTD9',troisdossiers:'TSC21',luciensansdate:'TSC21',deuxavantjulius:'LIH1',onziemes:'LIH17',train34:'RHO13',deuxcentenaires:'RHO4',lihons:'LIH1',paulcrovisier:'LIH9',feuille1890:'WSM1', benedictsuhm:'KLS10',magdalenaschonle:'SHT1',carlmuller:'VWL8',carolinasuhm:'KLS17',valentinjanvier:'WSM3', valentinscies:'WSM9', katharinawussler:'WSM14', fanfare1955:'WSM17', cartonnerie1950:'WSM20',
     joseph1861:'JWO15', partageohlsbach:'JWO17', mateus1558:'SAE1', apollonia1601:'VRG23', deuxmattheus:'VRG23', saanen1640:'VRG23',
     saaneverssarre:'SAE2', huitreutler:'VRG23', mereetfille1749:'VRG44', cousines1731:'VRG44', deuxfoisleber:'VRG44', annabarbara1735:'VRG44',
     stiringcharente:'SRW2', rinner1937:'SRW4',
@@ -878,7 +898,7 @@ for (const [anchor,ref] of Object.entries({
     enfantsaugustin:'PKT268',freresaugustin:'PAU16',pachtenaugustin:'PKT80',angelikabalzer:'PAU1',
     articlepachten:'PKH84',laliberte:'PAU21',bernhardwalter:'BWF1',luisewalter:'BWF3',
     lettremartin:'VSO13',bubenbach:'VSO15',forbachschmitt:'VSO16',malden:'MLD1',
-    melrose:'MLD6',coaticook:'MLD11',atelieraugust:'MLD19',royalvictoria:'MLD17',deuxservices:'BVA1',frankjacob:'TGS2',mineslens:'LEN1',freressuhm:'SHT9',marrainebraig:'SFA13',cipriansuhm:'SFA15',vingtdeuxretours:'PXR41',septdeces:'ANNL1',quatrejanviers:'ANNL1',josephinemasters:'MLD17',affuteurmalden:'MLD32',annapolis:'ANN2',domestiques:'ANN16',eugene1949:'EJO4',kissel:'KJD4',deuxfevrier:'BREI1994',euphrosina:'SFA5',roder1814:'KGE1',ecoledesmines:'KGE7',deuxmardis:'KGE1',deuxmagdalena:'KGE1',deuxfrancoisnieser:'WGN1',annegorges:'WGN9',deuxfoisjumeaux:'WGN16',anneleidinger:'ANNL1',schmittegel:'ANNL6',troisnoces:'LY27',marrainefaist:'SFA9',vingtjours:'SFA11',annavint:'VNT1',medaillevint:'VNT9',wakefield:'VNT6',deuxstanstead:'MLD11',tournerlapage:'FNY1',perefontaine:'FNY6',tonneliersheldon:'FNY4',sixkissel:'KMC22',deuxcolard:'KMC8',moncourt1906:'KMC17',tempete:'NYB7',augustboston:'NYB1',enfantsfalck:'MLD15',westernland:'MLD27',silverstreet:'MLD14',soeursmalden:'MLD17',mullermathieu:'PMH1',merchen:'GHM1',
+    melrose:'MLD6',coaticook:'MLD11',atelieraugust:'MLD19',royalvictoria:'MLD17',deuxservices:'BVA1',frankjacob:'TGS2',mineslens:'LEN1',freressuhm:'SHT9',marrainebraig:'SFA13',cipriansuhm:'SFA15',vingtdeuxretours:'PXR41',septdeces:'ANNL1',quatrejanviers:'ANNL1',josephinemasters:'MLD17',affuteurmalden:'MLD32',annapolis:'ANN2',domestiques:'ANN16',eugene1949:'EJO4',kissel:'KJD4',deuxfevrier:'BREI1994',euphrosina:'SFA5',roder1814:'KGE1',ecoledesmines:'KGE7',deuxmardis:'KGE1',deuxmagdalena:'KGE1',deuxfrancoisnieser:'WGN1',annegorges:'WGN9',deuxfoisjumeaux:'WGN16',anneleidinger:'ANNL1',schmittegel:'ANNL6',troisnoces:'LY27',marrainefaist:'SFA9',vingtjours:'SFA11',annavint:'VNT1',medaillevint:'VNT9',wakefield:'VNT6',deuxstanstead:'MLD11',tournerlapage:'FNY1',perefontaine:'FNY6',deuxbarbara:'FNY1',tonneliersheldon:'FNY4',sixkissel:'KMC22',deuxcolard:'KMC8',moncourt1906:'KMC17',tempete:'NYB7',augustboston:'NYB1',enfantsfalck:'MLD15',westernland:'MLD27',silverstreet:'MLD14',soeursmalden:'MLD17',mullermathieu:'PMH1',merchen:'GHM1',
     beninghamann:'GHM13',moulinhamann:'GHM62',gaspardfrison:'GHM77'
 })){
   const [book,i]=passagesDirects[anchor];
