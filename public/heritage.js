@@ -396,7 +396,8 @@ function heritagePage(){
  <h1 id="h-title">La médaille de papier de Willy Pieper</h1>
  <p>En 1931, un apprenti ferblantier de Merlebach remporte le bronze. Quatre jours après le palmarès, le journal prévient qu’aucune médaille ne sera distribuée.</p>
  <div class="h-tools"><button class="btn" data-tour>Lire l’histoire ${ic('down')}</button><button data-heritage-copy>Partager</button><button data-act="print">Imprimer</button><span role="status" id="h-status"></span></div>
- <div role="navigation" class="h-picks h-digital" aria-label="Soixante histoires à découvrir">
+ <div role="navigation" class="h-picks h-digital" aria-label="Soixante et une histoires à découvrir">
+ <a href="#heritage-leintrey"><span>1872</span>Les six enfants d’Adélaïde · piste côté Liliane ${ic('arrow')}</a>
  <a href="#heritage-panoyaux"><span>1915</span>La femme qui signait Émilie · piste côté Willy ${ic('arrow')}</a>
  <a href="#heritage-dentellemoncourt"><span>1914</span>Les cartes que Marie Eugénie a gardées · piste côté Liliane ${ic('arrow')}</a>
  <a href="#heritage-toul"><span>1904</span>Le chauffeur né un 29 février · piste côté Liliane ${ic('arrow')}</a>
@@ -1270,6 +1271,22 @@ function heritagePage(){
  ${agesDonnelay()}
  <p class="h-digital">Voici le détail qui nous a fait revenir aux listes d’expulsés de 1940. Dans ${heritageLink('RHO14','l’index du train n° 34')}, cherchez entre Lucie Farjon et Clément Deplanche. Vous lirez «&nbsp;Crouvoisier Claire&nbsp;». Puis, juste au-dessous, encore «&nbsp;Crouvoisier Claire&nbsp;». La mère et la fille auraient eu 45 et 18 ans. Deux passagères ou une ligne comptée deux fois&nbsp;? ${heritagePassage('train34','Il nous manque les âges sur la liste du 18 novembre')}.</p>
  <p class="h-digital">${heritagePassage('deuxclaire','Les trois actes de Saint-Laurent-de-Chamousset')} · ${heritagePassage('deuxcentenaires','La parenté à vérifier')}</p>
+ <h3 class="h-digital" id="heritage-leintrey" tabindex="-1">Les six enfants d’Adélaïde</h3>
+ <p class="h-digital">Dans le recensement de Leintrey, une petite Marie Louise de dix ans se cache entre sa sœur Joséphine et son frère Auguste. Pour la retrouver, il a fallu laisser de côté son nom et chercher celui de sa mère.</p>
+ <p class="h-digital">Sur une branche encore incertaine de Liliane, la mère de Paul Victor Crouvoisier s’appelle ${heritageLink('CIV29P','Marie Louise Gissel')}. À Leintrey, en 1862, on trouve une petite ${heritageLink('KJD1','Marie Louise Kissel')}. Si c’est la même personne, sa mère serait <strong>Adélaïde André</strong>.</p>
+ <p class="h-digital">En 1872, ${heritageLink('LXR2','Adélaïde est à la ligne 23')}. Trois lignes plus bas, voici Marie Louise, avec un R. La transcription automatique a rangé toute la fratrie sous le nom de <em>Rissel</em>.</p>
+ <table class="h-digital h-leintrey" aria-describedby="leintrey-note">
+  <caption>Les enfants qui vivent avec Adélaïde</caption>
+  <thead><tr><th scope="col">Prénom</th><th scope="col">Leintrey<br>1872</th><th scope="col">Xures<br>1881</th></tr></thead>
+  <tbody>${[
+   ['Édouard',14],['Joséphine',12,21,'LXR11'],['Marie Louise',10],['Auguste',8],['Joseph',5,14,'LXR12'],['Prosper',3,12,'LXR13']
+  ].map(([nom,age,ageXures,sourceXures],i)=>`<tr><th scope="row">${nom}</th><td>${heritageLink('LXR'+(i+3),age+' ans')}</td><td>${sourceXures?heritageLink(sourceXures,ageXures+' ans'):'—'}</td></tr>`).join('')}</tbody>
+ </table>
+ <p class="h-digital" id="leintrey-note">Touchez un âge pour voir la transcription de FranceArchives. Un tiret signifie que l’enfant ne figure pas dans ce ménage à Xures. Les pages manuscrites restent à vérifier.</p>
+ <p class="h-digital"><strong>Six âges sur six</strong> concordent. En retranchant chaque âge de 1872, on retrouve les ${heritagePassage('sixkissel','six années de naissance des enfants Kissel')} données par les relevés. À Xures, neuf ans plus tard, on reconnaît Joséphine, Joseph et Prosper. Chacun a exactement neuf ans de plus que sur la liste de Leintrey.</p>
+ <p class="h-digital">Regardez maintenant comment s’appelle ${heritageLink('LXR9','le père à Xures')}. Lui a gardé son K. Sur la même page, ses enfants ont un R. Avant d’ajouter un troisième nom à Marie Louise, il faudra voir comment la plume du recenseur formait ces deux lettres.</p>
+ <p class="h-digital">${heritagePassage('lignevingtsix','Marie Louise à la ligne 26')} · ${heritagePassage('bergerxures','Le métier du père à Xures')}</p>
+ ${heritageProof('Les deux ménages et les registres à vérifier','LXR1 LXR2 LXR5 LXR9 LXR10 LXR11 LXR12 LXR13 KMC3 KJD1 KMC4 KMC5 LXR24 LXR27 LXR25 LXR26')}
  <h3 class="h-digital" id="heritage-dentellemoncourt" tabindex="-1">Les cartes que Marie Eugénie a gardées</h3>
  <p class="h-digital">Les jours de pluie, Michel regardait les cartes de sa grand-mère. Sur l’une d’elles, de petits trous couraient tout autour du bord. On aurait dit de la dentelle.</p>
  <p class="h-digital">Cette grand-mère, c’est <strong>Marie Eugénie Vaimbois</strong>. Sa fille Jeanne a très probablement épousé ${heritagePassage('deuxemile','Émile Kissel')}, qui pourrait être le neveu de Marie Louise Crouvoisier. C’est par cette piste, du côté de Liliane, que nous sommes arrivés jusqu’au ${heritageLink('MCT1','récit de Michel Rassemusse')}.</p>
@@ -1283,6 +1300,7 @@ function heritagePage(){
  <p class="h-digital">Le 14 juillet 1928 se prépare à Thionville. Rendez-vous à ${heritageLink('EVD5','huit heures et quart précises au café Marty')}. Les anciens combattants doivent se ranger derrière le drapeau de la section pour la revue de la garnison. Sur ${heritageLink('EVD4','les sept noms annoncés')}, six doivent recevoir la Médaille des Évadés. Le quatrième, J. Crouvoisier, pourrait bien être ${heritagePassage('evade1928','Jules Joseph, le douanier')}, un cousin possible de Joseph, le garde de Dieuze.</p>
  <p class="h-digital">Quinze ans plus tard, c’est en Silésie que l’on retrouve Jules Joseph. Sur ${heritageLink('GLZ1','son acte de décès')}, le même village revient deux fois. Wallisfurth, le domicile de Jules, puis celui de ${heritagePassage('julesthionville','sa femme Madeleine')}.</p>
  <p class="h-digital">À Falck, en 1937, ${heritageLink('CJF1','une tombola pour assurer les sportifs')} semble nous ramener au même homme. Le président du club s’appelle Crouvoisier, il travaille aux douanes. Mais en novembre, ${heritageLink('CJF2','le journal ajoute une lettre')} après le nom du premier président. Un <strong>A</strong>. À Donnelay, à quatre ans d’écart, sont nés <em>deux</em> futurs douaniers Crouvoisier. Le deuxième s’appelait ${heritagePassage('tombolafalck','André Jules')}. Sa parenté avec Liliane et son passage à Falck restent à prouver.</p>
+ <p class="h-digital">À la ${heritageLink('DJB1','page 121 du répertoire des Douanes')}, entre Cridlig et Cuenot, on lit simplement «&nbsp;Crouvoisier Jules&nbsp;». Lequel des deux&nbsp;? La date qui suit les départage. Le 4 mai 1894 est la date de naissance d’${heritageLink('STD1','André Jules')}. Sa fiche est très probablement celle que l’inventaire de 1938–1939 classe au ${heritageLink('DJB2','7ᵉ bataillon de Metz')}. Il reste à trouver sa brigade en 1937.</p>
  <p class="h-digital">À Juvelize est aussi né un autre ${heritagePassage('maquislasalle','Eugène Crouvoisier')}, en 1911. Sa parenté avec Joseph reste à établir. Pour le retrouver parmi les résistants, cherchez la onzième ligne de la liste du maquis Max et Vivay. À droite de son nom, la période reconnue s’achève le 13 septembre 1944. Remontez la colonne, puis redescendez-la. Sur cette seule page, neuf autres lignes finissent le même jour.</p>
  <p class="h-digital">Le ${heritageLink('EJO4','9 octobre 1949')}, en haut de la troisième colonne, on découvre la Médaille militaire accordée le 3 octobre à un Eugène Crouvoisier. L’adjudant-chef a dix-neuf ans de services, deux de moins que le gendarme décoré deux ans plus tôt. Est-ce l’homme du maquis&nbsp;? Il manque encore son état de services. ${heritagePassage('eugene1949','De Jeunesse à Bourgoin, retrouver la ligne d’Eugène')}</p>
  <h3 class="h-digital" id="heritage-toul" tabindex="-1">Le chauffeur né un 29 février</h3>

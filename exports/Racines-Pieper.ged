@@ -44947,10 +44947,13 @@
 2 SOUR @SSTD1@
 2 SOUR @SCJF1@
 2 SOUR @SCJF2@
+2 SOUR @SDJB1@
+2 SOUR @SDJB2@
 1 FAMC @F964142@
 2 STAT challenged
-1 NOTE Le décès n° 50, dressé le 29 janvier 1974, nomme ses parents Louis Crouvoisier et Marie Chamant. L’initiale A. du président de l’A. S. Falck en novembre 1937 est compatible, mais on ignore les affectations d’André Jules. Le p
-2 CONC rénom Jules et la classe de 1914 justifient le contrôle de la vue 663 à Sarrebourg. Il n’avait que vingt ans lors des combats de Lihons. Un autre Jules de Donnelay avait vingt-quatre ans.
+1 NOTE Le décès n° 50, dressé le 29 janvier 1974, nomme ses parents Louis Crouvoisier et Marie Chamant. L’initiale A. du président de l’A. S. Falck en novembre 1937 est compatible avec son prénom. Il manque un document le situant à F
+2 CONC alck. Le prénom Jules et la classe de 1914 justifient le contrôle de la vue 663 à Sarrebourg. Il n’avait que vingt ans lors des combats de Lihons. Un autre Jules de Donnelay avait vingt-quatre ans. La cote 1C-0031036/1, au nom de Ju
+2 CONC les Crouvoisier né le 4 mai 1894, le désigne très probablement. L’inventaire de 1938–1939 la classe avec le 7ᵉ bataillon de douaniers de Metz. La brigade reste à établir.
 1 SOUR @SGHC41@
 1 SOUR @SCF4@
 1 SOUR @SGHC41_41@
@@ -44962,6 +44965,8 @@
 1 SOUR @SSTD1@
 1 SOUR @SCJF1@
 1 SOUR @SCJF2@
+1 SOUR @SDJB1@
+1 SOUR @SDJB2@
 0 @I965460@ INDI
 1 NAME Louis Nicolas /CROUVOISIER/
 2 GIVN Louis Nicolas
@@ -45056,7 +45061,8 @@
 1 FAMS @F964143@
 1 NOTE Au mariage de Paul Victor en 1928, puis à son décès en 1977, le nom de sa mère s’écrit Gissel. Les relevés donnent Kissel au mariage de François en 1888 et pour trois naissances à Donnelay. Les noms de Jean Michel Kissel et d
 2 CONC ’Adélaïde André reviennent à Leintrey et au mariage. Origine et filiation probables. Vérifier les originaux de 1862 et de 1888. Le relevé du décès ne suffit pas à en fixer la date. Joseph Alphonse, le mari de Marie Léonie Col
-2 CONC lard, pourrait être son frère. Rechercher la signature de leur père aux deux mariages.
+2 CONC lard, pourrait être son frère. Rechercher la signature de leur père aux deux mariages. À Leintrey en 1872, la transcription donne Marie Louise Rissel, dix ans, entre Joséphine et Auguste dans la famille d’Adélaïde André. Les si
+2 CONC x âges concordent. Vérifier la première lettre du nom sur le registre.
 1 SOUR @SCIV29P@
 1 SOUR @SCIV29G@
 1 SOUR @SGHC42@
@@ -45077,6 +45083,13 @@
 1 SOUR @SKMC2@
 1 SOUR @SKMC5@
 1 SOUR @SKMC8@
+1 SOUR @SLXR5@
+1 SOUR @SLXR2@
+1 SOUR @SLXR1@
+1 SOUR @SLXR4@
+1 SOUR @SLXR6@
+1 SOUR @SLXR9@
+1 SOUR @SLXR25@
 0 @I965464@ INDI
 1 NAME Marie-Adélaïde Victoire /CROUVOISIER/
 2 GIVN Marie-Adélaïde Victoire
@@ -46647,11 +46660,34 @@
 2 PLAC Donnelay
 2 SOUR @SGTD10@
 2 SOUR @SFTD9@
+1 OCCU Jardinier à Lay-Saint-Christophe, probablement vigneron à Rosières en 1911
+2 SOUR @SGTD10@
+2 SOUR @SGTD8@
+2 SOUR @SGTD9@
+2 SOUR @SFTD9@
+2 SOUR @SVPT2@
+2 SOUR @SVPT3@
+2 SOUR @SVPT4@
+2 SOUR @STSC1@
+2 SOUR @STSC2@
+2 SOUR @STSC3@
+2 SOUR @STSC4@
+2 SOUR @SLVC1@
+2 SOUR @SLVC2@
+2 SOUR @SLVC4@
+2 SOUR @SLVC5@
+2 SOUR @SLVC9@
+2 SOUR @SLVC10@
+2 SOUR @SLVC11@
+2 SOUR @SLVC12@
+2 SOUR @SLVC13@
 1 FAMC @F964160@
 2 STAT challenged
 1 FAMS @F964164@
 1 NOTE Le relevé de naissance sous les noms de Paul et de Vanière et l’index du mariage avec Louise Oberle donnent 1870. Le 24 novembre, également attribué à Paul, est la date proposée par l’arbre hthomas. La gémellité reste à vér
-2 CONC ifier dans les deux actes. En 1896, les noms de Victor et Paul, garçons jardiniers âgés de 25 ans, se suivent dans un ménage de Toul. L’âge commun renforce la piste des deux frères sans prouver leur gémellité.
+2 CONC ifier dans les deux actes. En 1896, les noms de Victor et Paul, garçons jardiniers âgés de 25 ans, se suivent dans un ménage de Toul. L’âge commun renforce la piste des deux frères sans prouver leur gémellité. À Lay-Saint-Chri
+2 CONC stophe, la transcription indique jardinier en 1901 et en 1906, avec l’hospice comme employeur. En 1911, le père de Pierre, Jeanne et Marie semble devenu vigneron chez Parisot à Rosières-aux-Salines. Distinguer le Victor de Dombasle
+2 CONC , né en 1875.
 1 SOUR @SGTD10@
 1 SOUR @SGTD8@
 1 SOUR @SGTD9@
@@ -46663,6 +46699,15 @@
 1 SOUR @STSC2@
 1 SOUR @STSC3@
 1 SOUR @STSC4@
+1 SOUR @SLVC1@
+1 SOUR @SLVC2@
+1 SOUR @SLVC4@
+1 SOUR @SLVC5@
+1 SOUR @SLVC9@
+1 SOUR @SLVC10@
+1 SOUR @SLVC11@
+1 SOUR @SLVC12@
+1 SOUR @SLVC13@
 0 @I965516@ INDI
 1 NAME Louise /OBERLE/
 2 GIVN Louise
@@ -46674,11 +46719,22 @@
 2 SOUR @SGTD11@
 2 SOUR @SGTD10@
 2 SOUR @SFTD12@
+2 SOUR @SLVC2@
+2 SOUR @SLVC5@
+2 SOUR @SLVC1@
+2 SOUR @SLVC3@
+2 SOUR @SLVC9@
 1 FAMS @F964164@
-1 NOTE L’arbre hthomas donne son mariage à Saint-Max. Les relevés d’état civil permettent de retrouver trois enfants du couple.
+1 NOTE L’arbre hthomas donne son mariage à Saint-Max. Les relevés d’état civil permettent de retrouver trois enfants du couple. À Lay-Saint-Christophe, la transcription du recensement de 1901 la donne âgée de vingt et un ans auprès d
+2 CONC e Victor et du petit Pierre. En 1906, on lit « Essey les Mancy » pour sa naissance en 1879. Vérifier Essey-lès-Nancy. Son absence du ménage transcrit à Rosières en 1911 ne dit rien du sort de Louise.
 1 SOUR @SGTD11@
 1 SOUR @SGTD10@
 1 SOUR @SFTD12@
+1 SOUR @SLVC2@
+1 SOUR @SLVC5@
+1 SOUR @SLVC1@
+1 SOUR @SLVC3@
+1 SOUR @SLVC9@
 0 @I965517@ INDI
 1 NAME Paul /CROUVOISIER/
 2 GIVN Paul
@@ -46780,10 +46836,13 @@
 2 SOUR @SVPT10@
 2 SOUR @SVPT22@
 2 SOUR @SVPT24@
+2 SOUR @SLVC3@
+2 SOUR @SLVC6@
+2 SOUR @SLVC10@
 1 FAMC @F964164@
 2 STAT challenged
 1 NOTE Deux journaux de juillet 1900 annoncent sa naissance à Toul sous ses trois prénoms. On les retrouve dans le répertoire militaire de la classe 1920 à Nancy. Un acte de décès au seul prénom de Pierre est indexé à Paris. Son identi
-2 CONC té reste à établir.
+2 CONC té reste à établir. À Lay-Saint-Christophe, Pierre a huit mois en 1901. En 1906 puis en 1911 à Rosières-aux-Salines, la mention de Toul et de 1900 accompagne son prénom.
 1 SOUR @SGTD12@
 1 SOUR @SGTD10@
 1 SOUR @SGTD11@
@@ -46792,6 +46851,9 @@
 1 SOUR @SVPT10@
 1 SOUR @SVPT22@
 1 SOUR @SVPT24@
+1 SOUR @SLVC3@
+1 SOUR @SLVC6@
+1 SOUR @SLVC10@
 0 @I965520@ INDI
 1 NAME Jeanne Marie /CROUVOISIER/
 2 GIVN Jeanne Marie
@@ -46803,12 +46865,21 @@
 2 SOUR @SFTD12@
 2 SOUR @SGTD10@
 2 SOUR @SGTD11@
+2 SOUR @SLVC7@
+2 SOUR @SLVC11@
+2 SOUR @SLVC4@
+2 SOUR @SLVC9@
 1 FAMC @F964164@
 2 STAT challenged
-1 NOTE Le relevé de sa naissance apparaît sous le nom de Victor Crouvoisier et le patronyme maternel Oberle. Vérifier la filiation sur l’acte.
+1 NOTE Le relevé de sa naissance apparaît sous le nom de Victor Crouvoisier et le patronyme maternel Oberle. Vérifier la filiation sur l’acte. Lieu de naissance probable au vu des deux transcriptions du ménage de Victor, « Lay st Julie
+2 CONC n » en 1906 puis « Lay s Chaitophe » en 1911. Chercher à Lay-Saint-Christophe, où résidait le couple en 1901 et en 1906.
 1 SOUR @SFTD12@
 1 SOUR @SGTD10@
 1 SOUR @SGTD11@
+1 SOUR @SLVC7@
+1 SOUR @SLVC11@
+1 SOUR @SLVC4@
+1 SOUR @SLVC9@
 0 @I965521@ INDI
 1 NAME Marie Louise Charlotte /CROUVOISIER/
 2 GIVN Marie Louise Charlotte
@@ -46821,14 +46892,23 @@
 2 SOUR @SPTD12@
 2 SOUR @SGTD10@
 2 SOUR @SGTD11@
+2 SOUR @SLVC8@
+2 SOUR @SLVC12@
+2 SOUR @SLVC4@
+2 SOUR @SLVC9@
 1 FAMC @F964164@
 2 STAT challenged
 1 NOTE Le relevé de sa naissance apparaît sous le nom de Victor Crouvoisier et le patronyme maternel Oberle. Le 20 janvier 1924, le journal de Nancy publie les bans d’une jeune femme de ces trois prénoms, domiciliée à Rosières-aux-Salin
-2 CONC es, avec Nicolas Eugène Augustin Leloup, sapeur-pompier.
+2 CONC es, avec Nicolas Eugène Augustin Leloup, sapeur-pompier. Lieu de naissance probable au vu des deux transcriptions du ménage de Victor, « Lay st Julien » en 1906 puis « Lay s Chaitophe » en 1911. Chercher à Lay-Saint-Christophe, o
+2 CONC ù résidait le couple en 1901 et en 1906.
 1 SOUR @SFTD12@
 1 SOUR @SPTD12@
 1 SOUR @SGTD10@
 1 SOUR @SGTD11@
+1 SOUR @SLVC8@
+1 SOUR @SLVC12@
+1 SOUR @SLVC4@
+1 SOUR @SLVC9@
 0 @I965522@ INDI
 1 NAME Georges Paul Benoît /CROUVOISIER/
 2 GIVN Georges Paul Benoît
@@ -46869,7 +46949,7 @@
 2 PLAC Chaumont (Haute-Marne)
 2 SOUR @SEG4@
 2 SOUR @SCF4@
-1 OCCU Télégraphiste à Nancy en 1925
+1 OCCU Télégraphiste à Nancy en 1925 et à Bar-le-Duc en 1931
 2 DATE 1925
 2 PLAC Nancy, Meurthe-et-Moselle, France
 2 SOUR @SPTD8@
@@ -46878,7 +46958,7 @@
 1 FAMS @F964167@
 1 NOTE La presse et les relevés donnent René Armand. Hthomas lit Arnaud et indique le 18 novembre. L’index national donne le 17 novembre pour René, né à Toul et mort à Chaumont, acte n° 345. Le rapprochement et le jour sont à vérifie
 2 CONC r. En avril 1925, ses bans avec Eugénie Hurel paraissent à Nancy. Le 17 novembre 1900 concorde avec l’âge de quatre mois au recensement de 1901 et avec la ligne 166 691 du fichier des décès de 1972. La transcription de 1921 donn
-2 CONC e 1906, à vérifier sur image.
+2 CONC e 1906, à vérifier sur image. En 1931, René Armand est télégraphiste aux PTT à Bar-le-Duc. Le recenseur inscrit Toul et 1900 à côté de son nom.
 1 SOUR @SGTD16@
 1 SOUR @SGTD13@
 1 SOUR @SGTD14@
@@ -46896,6 +46976,7 @@
 1 SOUR @STSC8@
 1 SOUR @STSC11@
 1 SOUR @SEG4@
+1 SOUR @SCXB1@
 0 @I965524@ INDI
 1 NAME Marcel Louis /CROUVOISIER/
 2 GIVN Marcel Louis
@@ -47042,6 +47123,7 @@
 2 SOUR @SPTD8@
 2 SOUR @SITD1@
 2 SOUR @SVPT20@
+2 SOUR @SCXB1@
 1 DEAT
 2 DATE 6 MAY 1998
 2 PLAC Châteauvillain (Haute-Marne)
@@ -47050,13 +47132,16 @@
 2 SOUR @SPTD8@
 2 SOUR @SITD1@
 2 SOUR @SVPT20@
+2 SOUR @SCXB1@
 1 FAMS @F964167@
-1 NOTE Les bans paraissent à Nancy le 24 avril 1925. La presse la dit domiciliée à Toul. Un relevé du mariage donne ses trois prénoms et l’année 1904. Le fichier des décès concorde, acte n° 7 à Châteauvillain.
+1 NOTE Les bans paraissent à Nancy le 24 avril 1925. La presse la dit domiciliée à Toul. Un relevé du mariage donne ses trois prénoms et l’année 1904. Le fichier des décès concorde, acte n° 7 à Châteauvillain. En 1931 à Bar-le-Duc
+2 CONC , on lit Eugénie Laurence Hurel sur la ligne de l’épouse de René, entre le télégraphiste et Paulette Marie. Son année de naissance et le renvoi à Toul concordent.
 1 SOUR @SFTD21@
 1 SOUR @SFTD17@
 1 SOUR @SPTD8@
 1 SOUR @SITD1@
 1 SOUR @SVPT20@
+1 SOUR @SCXB1@
 0 @I965530@ INDI
 1 NAME André /SÉRIER/
 2 GIVN André
@@ -47151,12 +47236,22 @@
 2 SURN CROUVOISIER
 1 SEX F
 1 BIRT
-2 DATE 1926
-2 SOUR @SVPT21@
+2 DATE 8 JUN 1926
+2 PLAC Toul, Meurthe-et-Moselle, France
+2 SOUR @SCXB1@
+2 SOUR @SBRX5@
+1 DEAT
+2 DATE 30 APR 2012
+2 PLAC Chaumont (Haute-Marne)
+2 SOUR @SBRX5@
 1 FAMC @F964167@
 2 STAT challenged
-1 NOTE Le seul arbre de J. Strauss repéré dans Filae par la recherche René Crouvoisier et Hurel donne ce prénom et ce millésime. La filiation reste à corroborer.
+1 NOTE À Bar-le-Duc en 1931, le recenseur note Paulette Marie, née à Toul en 1926, fille du chef de ménage René Armand, juste après Eugénie Hurel. L’arbre de J. Strauss ajoute le prénom Eugénie. Le fichier des décès ne donne que Pa
+2 CONC ulette. La naissance du 8 juin et le décès à Chaumont sont très probables, à confirmer sur les actes, notamment pour la filiation maternelle.
 1 SOUR @SVPT21@
+1 SOUR @SCXB1@
+1 SOUR @SBRX5@
+1 SOUR @SCXB2@
 0 @I965531@ INDI
 1 NAME Johann /ROLLAR/
 2 GIVN Johann
@@ -93529,7 +93624,7 @@
 2 SOUR @SKMC2@
 1 FAMS @F974588@
 1 NOTE Père probable de Marie Louise, au vu des relevés de Leintrey en 1862 et de Donnelay en 1888. Mariage probable à Vého en 1858. Les relevés suggèrent six enfants jusqu’en 1869. Vérifier les naissances sur les registres de Vého e
-2 CONC t de Leintrey.
+2 CONC t de Leintrey. Dans les transcriptions de Xures, Jean Michel, puis Michel, est berger en 1881, 1886 et 1891. Le nom passe de Kissel à Rissel. Adélaïde et les enfants permettent de suivre le ménage. Relire les pages manuscrites.
 1 SOUR @SKJD1@
 1 SOUR @SKJD2@
 1 SOUR @SKJD4@
@@ -93540,6 +93635,13 @@
 1 SOUR @SKMC3@
 1 SOUR @SKMC4@
 1 SOUR @SKMC5@
+1 SOUR @SLXR1@
+1 SOUR @SLXR2@
+1 SOUR @SLXR9@
+1 SOUR @SLXR10@
+1 SOUR @SLXR14@
+1 SOUR @SLXR18@
+1 SOUR @SLXR24@
 0 @I974830@ INDI
 1 NAME Adélaïde /ANDRÉ/
 2 GIVN Adélaïde
@@ -93551,7 +93653,8 @@
 2 SOUR @SKMC1@
 1 FAMS @F974588@
 1 NOTE Mère probable de Marie Louise, au vu des relevés de Leintrey en 1862 et de Donnelay en 1888. Mariage probable à Vého en 1858. Les relevés suggèrent six enfants jusqu’en 1869. Vérifier les naissances sur les registres de Vého e
-2 CONC t de Leintrey.
+2 CONC t de Leintrey. En cherchant à son nom, on retrouve à Leintrey en 1872 les six enfants attendus sous le nom de Rissel. À Xures en 1881, trois enfants portent encore ce nom dans la transcription, tandis que le père est indexé Kissel
+2 CONC . La mention « berger » se répète sur les cinq lignes, sans permettre de lui attribuer un métier.
 1 SOUR @SKJD1@
 1 SOUR @SKJD3@
 1 SOUR @SKJD4@
@@ -93562,6 +93665,13 @@
 1 SOUR @SKMC3@
 1 SOUR @SKMC4@
 1 SOUR @SKMC5@
+1 SOUR @SLXR1@
+1 SOUR @SLXR2@
+1 SOUR @SLXR9@
+1 SOUR @SLXR10@
+1 SOUR @SLXR15@
+1 SOUR @SLXR19@
+1 SOUR @SLXR24@
 0 @I974831@ INDI
 1 NAME Émile /COIFFIER/
 2 GIVN Émile
@@ -94802,11 +94912,15 @@
 2 SOUR @SKMC6@
 1 FAMC @F974588@
 2 STAT challenged
-1 NOTE Rechercher la naissance à Vého puis à Leintrey. Ne pas le confondre avec Joseph Édouard de 1859 dont le mariage avec Reeb ressort avec une mère Adrian.
+1 NOTE Rechercher la naissance à Vého puis à Leintrey. Ne pas le confondre avec Joseph Édouard de 1859 dont le mariage avec Reeb ressort avec une mère Adrian. Le fils aîné transcrit Edouard Rissel a quatorze ans en 1872 à Leintrey. So
+2 CONC n âge concorde avec le relevé de 1858.
 1 SOUR @SKMC3@
 1 SOUR @SKMC6@
 1 SOUR @SKMC7@
 1 SOUR @SKMC1@
+1 SOUR @SLXR3@
+1 SOUR @SLXR2@
+1 SOUR @SLXR27@
 0 @I974892@ INDI
 1 NAME Marie Joséphine /KISSEL/
 2 GIVN Marie Joséphine
@@ -94817,9 +94931,15 @@
 2 SOUR @SKMC3@
 1 FAMC @F974588@
 2 STAT challenged
-1 NOTE Naissance signalée en 1860, filiation à vérifier à Leintrey. Plusieurs entrées de relevé peuvent correspondre au même événement.
+1 NOTE Naissance signalée en 1860, filiation à vérifier à Leintrey. Plusieurs entrées de relevé peuvent correspondre au même événement. Probablement la Joséphine Rissel de douze ans à Leintrey en 1872, puis de vingt et un ans à Xure
+2 CONC s en 1881, chaque fois à la suite d’Adélaïde André.
 1 SOUR @SKMC3@
 1 SOUR @SKMC1@
+1 SOUR @SLXR4@
+1 SOUR @SLXR2@
+1 SOUR @SLXR11@
+1 SOUR @SLXR10@
+1 SOUR @SLXR25@
 0 @I974893@ INDI
 1 NAME Auguste /KISSEL/
 2 GIVN Auguste
@@ -94830,9 +94950,12 @@
 2 SOUR @SKMC4@
 1 FAMC @F974588@
 2 STAT challenged
-1 NOTE Un seul garçon retenu pour les mentions de 1864. Chercher son acte à Leintrey.
+1 NOTE Un seul garçon retenu pour les mentions de 1864. Chercher son acte à Leintrey. Le recensement de Leintrey de 1872 propose un Auguste de huit ans juste après Marie Louise, sous le nom transcrit Rissel.
 1 SOUR @SKMC4@
 1 SOUR @SKMC1@
+1 SOUR @SLXR6@
+1 SOUR @SLXR2@
+1 SOUR @SLXR25@
 0 @I974894@ INDI
 1 NAME Joseph Alphonse /KISSEL/
 2 GIVN Joseph Alphonse
@@ -94844,6 +94967,7 @@
 2 SOUR @SKMC5@
 2 SOUR @SKMC8@
 2 SOUR @SKMC20@
+2 SOUR @SLXR21@
 1 DEAT
 2 DATE 1927
 2 PLAC Moncourt (Moselle)
@@ -94853,7 +94977,8 @@
 1 FAMC @F974588@
 2 STAT challenged
 1 FAMS @F974607@
-1 NOTE Même année de naissance et mêmes parents recherchés à la naissance, au mariage et au décès. Prénom abrégé en Joseph. L’arbre propose les 8 mars 1867 et 23 avril 1927. Vérifier les jours sur actes.
+1 NOTE Même année de naissance et mêmes parents recherchés à la naissance, au mariage et au décès. Prénom abrégé en Joseph. L’arbre propose les 8 mars 1867 et 23 avril 1927. Vérifier les jours sur actes. Joseph a cinq ans à Leintr
+2 CONC ey, quatorze puis dix-neuf à Xures dans les transcriptions au nom de Rissel. Le matricule 589 de Nancy, classe 1887, rend ses deux prénoms et la graphie Kissel. Vérifier les parents sur la fiche.
 1 SOUR @SKMC5@
 1 SOUR @SKMC8@
 1 SOUR @SKMC9@
@@ -94861,6 +94986,11 @@
 1 SOUR @SKMC11@
 1 SOUR @SKMC12@
 1 SOUR @SKMC20@
+1 SOUR @SLXR7@
+1 SOUR @SLXR12@
+1 SOUR @SLXR16@
+1 SOUR @SLXR21@
+1 SOUR @SLXR26@
 0 @I974895@ INDI
 1 NAME Prosper /KISSEL/
 2 GIVN Prosper
@@ -94868,12 +94998,22 @@
 1 SEX M
 1 BIRT
 2 DATE 1869
+2 PLAC Leintrey, Meurthe-et-Moselle, France
 2 SOUR @SKMC5@
+2 SOUR @SLXR22@
 1 FAMC @F974588@
 2 STAT challenged
-1 NOTE Dernier enfant trouvé dans les relevés de cette série. Vérifier l’acte à Leintrey.
+1 NOTE Dernier enfant trouvé dans les relevés de cette série. Vérifier l’acte à Leintrey. Probablement le Prosper transcrit Rissel de 1872 à 1891 auprès d’Adélaïde André. Le répertoire militaire de Nancy donne Kissel, né à Lein
+2 CONC trey en 1869, matricule 532. Distinguer celui que le recensement de 1931 à Heillecourt fait naître à Moncourt en 1896.
 1 SOUR @SKMC5@
 1 SOUR @SKMC1@
+1 SOUR @SLXR8@
+1 SOUR @SLXR13@
+1 SOUR @SLXR17@
+1 SOUR @SLXR20@
+1 SOUR @SLXR22@
+1 SOUR @SLXR23@
+1 SOUR @SLXR26@
 0 @I974896@ INDI
 1 NAME Marie Léonie /COLLARD/
 2 GIVN Marie Léonie
@@ -94969,8 +95109,11 @@
 2 SOUR @SMCT1@
 2 SOUR @SMCT3@
 2 SOUR @SMCT4@
+2 SOUR @SMXJ1@
+2 SOUR @SMXJ2@
 1 NOTE Décès n° 65, ligne 379 403 du fichier de 1993. Père et mère à contrôler sur la naissance du 5 mai. Aucune gémellité établie. Le Lorrain du 8 avril 1934 nomme un agriculteur de Moncourt avec Jeanne Lucie Jacquet. Un relevé de m
-2 CONC ariage correspond aux mêmes prénoms et aux parents de Jeanne. Le jour des noces reste à établir.
+2 CONC ariage correspond aux mêmes prénoms et aux parents de Jeanne. Le jour des noces reste à établir. Le filtre de 1937 fait ressortir le mariage dans les deux sens. Vérifier les registres de Moncourt en 1937 puis en 1934, année du jour
+2 CONC nal. Ni la commune ni le jour ne sont acquis.
 1 SOUR @SROS57@
 1 SOUR @SKMC12@
 1 SOUR @SKMC17@
@@ -94978,6 +95121,8 @@
 1 SOUR @SKMC19@
 1 SOUR @SMCT3@
 1 SOUR @SMCT4@
+1 SOUR @SMXJ1@
+1 SOUR @SMXJ2@
 0 @I974901@ INDI
 1 NAME Marie Léonie Odile /HENRY/
 2 GIVN Marie Léonie Odile
@@ -95506,12 +95651,17 @@
 2 SOUR @SMCT1@
 2 SOUR @SMCT3@
 2 SOUR @SMCT4@
-1 NOTE Son neveu situe sa naissance à Moncourt. Très probablement l’épouse d’Émile Auguste Kissel. L’index du train n° 34 mentionne une Jeanne Kissel. Il manque son âge ou son nom de naissance pour la reconnaître.
+2 SOUR @SMXJ1@
+2 SOUR @SMXJ2@
+1 NOTE Son neveu situe sa naissance à Moncourt. Très probablement l’épouse d’Émile Auguste Kissel. L’index du train n° 34 mentionne une Jeanne Kissel. Il manque son âge ou son nom de naissance pour la reconnaître. Le filtre de 193
+2 CONC 7 fait ressortir le mariage dans les deux sens. Vérifier les registres de Moncourt en 1937 puis en 1934, année du journal. Ni la commune ni le jour ne sont acquis.
 1 SOUR @SMCT1@
 1 SOUR @SMCT3@
 1 SOUR @SMCT4@
 1 SOUR @SMCT5@
 1 SOUR @SRHO14@
+1 SOUR @SMXJ1@
+1 SOUR @SMXJ2@
 0 @I974934@ INDI
 1 NAME Gabrielle Émilie /THOMAS/
 2 GIVN Gabrielle Émilie
@@ -108680,6 +108830,7 @@
 2 SOUR @SKMC1@
 2 SOUR @SKMC2@
 2 SOUR @SKMC22@
+2 SOUR @SLXR24@
 2 NOTE Mariage à confirmer. Millésime du relevé, lieu à vérifier sur acte.
 1 SOUR @SKJD1@
 1 SOUR @SKJD2@
@@ -108690,6 +108841,7 @@
 1 SOUR @SKMC1@
 1 SOUR @SKMC2@
 1 SOUR @SKMC22@
+1 SOUR @SLXR24@
 0 @F974589@ FAM
 1 HUSB @I974831@
 1 WIFE @I965465@
@@ -126209,7 +126361,7 @@
 1 TITL Filae • Arbre de Breyer Philippe, Wucherjohnny, Marie Anne Breyer en 1938 avec les critères Philippe Breyer et Elfriede Hildegarde Schmitt
 1 NOTE https://www.filae.com/search?ln=Breyer&fn=Marie+Anne&mln=Schmitt&ffn=Philippe&mfn=Elfriede+Hildegarde&fln=Breyer
 0 @SBRX5@ SOUR
-1 TITL Insee • Fichier des personnes décédées en 2012, Marie Anne Breyer, Metz n° 961
+1 TITL Insee • Fichier des personnes décédées en 2012, Marie Anne Breyer, Metz n° 961 • Paulette Crouvoisier, née le 8 juin 1926 à Toul, décédée le 30 avril 2012 à Chaumont, n° 186, ligne 229 948
 1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-191851/deces-2012.txt
 0 @SBRX6@ SOUR
 1 TITL Le Républicain Lorrain • Marianne Wucher née Breyer, avis du 3 mai 2012, Libra Memoria
@@ -146907,4 +147059,144 @@
 0 @SANNL11@ SOUR
 1 TITL Filae • Extraits des relevés associatifs, filtres Schmitt, Jean Georges, Anne Leidinger et Éguelshardt, 1904, décès de Joséphine, naissance estimée vers 1883
 1 NOTE https://www.filae.com/search?ln=Schmitt&ffn=Jean+Georges&mln=Leidinger&mfn=Anne&sy=1904&ey=1904&yf=5&lon=7.49190&lat=49.01890&gid=6437483&fc=ADM4&di=2991627&ri=11071622&pn=%C3%89guelshardt%2C+Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SLXR1@ SOUR
+1 TITL AD54 • Recensement de Leintrey, 1872, 6 M 33/306, p. 6-1, l. 22, Jean Michel Rissel, 42 ans. Transcription automatique SocFace sur FranceArchives
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/48f5a82b11b8422fe81988b8bcc24156f1218e15
+0 @SLXR2@ SOUR
+1 TITL AD54 • Recensement de Leintrey, 1872, 6 M 33/306, p. 6-1, l. 23, Adélaïde André, 42 ans. Transcription automatique SocFace sur FranceArchives
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/9ca891d8136070b86cc8b4a780d853661fc0aca6
+0 @SLXR3@ SOUR
+1 TITL AD54 • Recensement de Leintrey, 1872, 6 M 33/306, p. 6-1, l. 24, Edouard Rissel, 14 ans. Transcription automatique SocFace sur FranceArchives
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/013ce2a89ce24abe363ca1eaa8922420d8dff139
+0 @SLXR4@ SOUR
+1 TITL AD54 • Recensement de Leintrey, 1872, 6 M 33/306, p. 6-1, l. 25, Joséphine Rissel, 12 ans. Transcription automatique SocFace sur FranceArchives
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/378d4cae6f8565cdbb8bedf04d18ad8a408d4c85
+0 @SLXR5@ SOUR
+1 TITL AD54 • Recensement de Leintrey, 1872, 6 M 33/306, p. 6-1, l. 26, Marie Louise Rissel, 10 ans. Transcription automatique SocFace sur FranceArchives
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/2438feb3639c7dea425665278076dd4162789685
+0 @SLXR6@ SOUR
+1 TITL AD54 • Recensement de Leintrey, 1872, 6 M 33/306, p. 6-1, l. 27, Auguste Rissel, 8 ans. Transcription automatique SocFace sur FranceArchives
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/b4e9edccf520a7c160bd539e2b9b3d610d764b14
+0 @SLXR7@ SOUR
+1 TITL AD54 • Recensement de Leintrey, 1872, 6 M 33/306, p. 6-1, l. 28, Joseph Rissel, 5 ans. Transcription automatique SocFace sur FranceArchives
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/f207709f913a799caa064de888aeab9a8c56454e
+0 @SLXR8@ SOUR
+1 TITL AD54 • Recensement de Leintrey, 1872, 6 M 33/306, p. 6-1, l. 29, Prosper Rissel, 3 ans. Transcription automatique SocFace sur FranceArchives
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/392ef68da3156d7309bb5295518fd62f17a18114
+0 @SLXR9@ SOUR
+1 TITL AD54 • Recensement de Xures, 1881, 6 M 33/600, p. 4-2, l. 20, Jean Michel Kissel, 51 ans. Transcription automatique SocFace sur FranceArchives
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/53cf187473a7c4d03f218422e954634b24e34bd0
+0 @SLXR10@ SOUR
+1 TITL AD54 • Recensement de Xures, 1881, 6 M 33/600, p. 4-2, l. 21, Adélaïde André, 51 ans. Transcription automatique SocFace sur FranceArchives
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/aa2cc527a067728cba155ca96074c5eece27ed1a
+0 @SLXR11@ SOUR
+1 TITL AD54 • Recensement de Xures, 1881, 6 M 33/600, p. 4-2, l. 22, Joséphine Rissel, 21 ans. Transcription automatique SocFace sur FranceArchives
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/bd9405863f6c9b4f971662cf7619a8eeb5955b5a
+0 @SLXR12@ SOUR
+1 TITL AD54 • Recensement de Xures, 1881, 6 M 33/600, p. 4-2, l. 23, Joseph Rissel, 14 ans. Transcription automatique SocFace sur FranceArchives
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/e44c540943853565eaad6fa8f0e84225f2cf4c2a
+0 @SLXR13@ SOUR
+1 TITL AD54 • Recensement de Xures, 1881, 6 M 33/600, p. 4-2, l. 24, Prosper Rissel, 12 ans. Transcription automatique SocFace sur FranceArchives
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/2da796404d2aa655112dd05aa51d2c5ed6e06712
+0 @SLXR14@ SOUR
+1 TITL AD54 • Recensement de Xures, 1886, 6 M 33/600, p. 4-1, l. 19, Jean Michel Rissel, 55 ans. Transcription automatique SocFace sur FranceArchives
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/a9b1ecaf1f3ca09975fb7e04d0b6b77a2f481a35
+0 @SLXR15@ SOUR
+1 TITL AD54 • Recensement de Xures, 1886, 6 M 33/600, p. 4-1, l. 20, Adélaïde André, 55 ans. Transcription automatique SocFace sur FranceArchives
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/8f5e2a8b8d9d578d77d9d515ea3119ab8bf8a58e
+0 @SLXR16@ SOUR
+1 TITL AD54 • Recensement de Xures, 1886, 6 M 33/600, p. 4-1, l. 21, Joseph Rissel, 19 ans. Transcription automatique SocFace sur FranceArchives
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/882c88fe4e5b9f1243b6efde624e2c277ba81448
+0 @SLXR17@ SOUR
+1 TITL AD54 • Recensement de Xures, 1886, 6 M 33/600, p. 4-1, l. 22, Prosper Rissel, 16 ans. Transcription automatique SocFace sur FranceArchives
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/d4b4732f66a54f4de17a8d9ab0c1a5dbd3084fde
+0 @SLXR18@ SOUR
+1 TITL AD54 • Recensement de Xures, 1891, 6 M 33/600, p. 4-2, l. 15, Michel Rissel, 60 ans. Transcription automatique SocFace sur FranceArchives
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/67018ed7746cdba1e86de41e8a008d8bb5b36e0a
+0 @SLXR19@ SOUR
+1 TITL AD54 • Recensement de Xures, 1891, 6 M 33/600, p. 4-2, l. 16, Adélaïde André, 60 ans. Transcription automatique SocFace sur FranceArchives
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/a80f46f914c17c6b0fcb661c7f69f1e5472370ac
+0 @SLXR20@ SOUR
+1 TITL AD54 • Recensement de Xures, 1891, 6 M 33/600, p. 4-2, l. 17, Prosper Rissel, 21 ans. Transcription automatique SocFace sur FranceArchives
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/c57cc9a52a01454864dda40cfb56c1a97661d409
+0 @SLXR21@ SOUR
+1 TITL AD54 • FranceArchives, Matricule de Joseph Alphonse Kissel, né à Leintrey en 1867, Nancy, classe 1887, n° 589, 1 R 246
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/3fe27bec37e162aef2130285ab4fc4a709e1b65a
+0 @SLXR22@ SOUR
+1 TITL AD54 • FranceArchives, Matricule de Prosper Kissel, né à Leintrey en 1869, Nancy, classe 1889, n° 532, 1 R 254
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/679454ee9e6d87f69e2f3abf304a370422b4d678
+0 @SLXR23@ SOUR
+1 TITL AD54 • FranceArchives, Heillecourt, 1931, 6 M 33/255, p. 9-1, l. 23. Autre Prosper Kissel, né à Moncourt en 1896. Transcription SocFace
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/d84b8b405213264761a5d9a284dee98e3873f6ab
+0 @SLXR27@ SOUR
+1 TITL AD54 • Inventaire des microfilms, p. 172, Vého, 5 Mi 555/R 2, naissances de 1793 à 1869. Registres à consulter
+1 NOTE https://archives.meurthe-et-moselle.fr/sites/default/files/Contenu/Guide/5Mi.pdf#page=172
+0 @SLXR24@ SOUR
+1 TITL AD54 • Inventaire des microfilms, p. 173, Vého, 5 Mi 555/R 3, mariages de 1836 à 1881. Registres à consulter
+1 NOTE https://archives.meurthe-et-moselle.fr/sites/default/files/Contenu/Guide/5Mi.pdf#page=173
+0 @SLXR25@ SOUR
+1 TITL AD54 • Inventaire des microfilms, p. 90, Leintrey, 5 Mi 306/R 3, naissances de 1793 à 1866. Registres à consulter
+1 NOTE https://archives.meurthe-et-moselle.fr/sites/default/files/Contenu/Guide/5Mi.pdf#page=90
+0 @SLXR26@ SOUR
+1 TITL AD54 • Inventaire des microfilms, p. 91, Leintrey, 5 Mi 306/R 5, naissances de 1865 à 1880. Registres à consulter
+1 NOTE https://archives.meurthe-et-moselle.fr/sites/default/files/Contenu/Guide/5Mi.pdf#page=91
+0 @SDJB1@ SOUR
+1 TITL SAEF • Fiches signalétiques des bataillons de douaniers, 1938–1939. Répertoire p. 121, 1C-0031036/1. Crouvoisier Jules, 4 mai 1894
+1 NOTE https://www.economie.gouv.fr/files/files/directions_services/saef/docs_joints/rech_en_arch/G%C3%A9n%C3%A9alogie/FR_SAEF_1431_1C-0031022_1C-0031064.pdf?v=1757072719#page=121
+0 @SDJB2@ SOUR
+1 TITL SAEF • Fiches signalétiques des bataillons de douaniers, 1938–1939. Répertoire p. 2, 1C-0031036/1. Préposés et brigadiers, affectation Metz, 7ᵉ bataillon, A à K
+1 NOTE https://www.economie.gouv.fr/files/files/directions_services/saef/docs_joints/rech_en_arch/G%C3%A9n%C3%A9alogie/FR_SAEF_1431_1C-0031022_1C-0031064.pdf?v=1757072719#page=2
+0 @SMXJ1@ SOUR
+1 TITL Filae • Mariage, recherche par Émile Auguste Kissel, conjoint et parents, filtres Moncourt et 1937. Relevé associatif à vérifier sur acte
+1 NOTE https://www.filae.com/search?ln=Kissel&fn=Emile+Auguste&pln=Jacquet&pfn=Jeanne+Lucie&ffn=Joseph&mln=Colard&mfn=Marie&sy=1937&ey=1937&yf=5&lon=6.6369&lat=48.71796&gid=2993376&fc=PPL&di=2991627&ri=11071622&pn=Moncourt%2C+Moselle%2C+Grand+
+2 CONC Est%2C+France&pf=1
+0 @SMXJ2@ SOUR
+1 TITL Filae • Mariage, recherche par Jeanne Lucie Jacquet, conjoint et parents, filtres Moncourt et 1937. Relevé associatif à vérifier sur acte
+1 NOTE https://www.filae.com/search?ln=Jacquet&fn=Jeanne+Lucie&ffn=Joseph+Victor+Auguste&mln=Vaimbois&mfn=Marie+Eugenie&pln=Kissel&pfn=Emile+Auguste&sy=1937&ey=1937&yf=5&lon=6.6369&lat=48.71796&gid=2993376&fc=PPL&di=2991627&ri=11071622&pn=Monc
+2 CONC ourt%2C+Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SLVC1@ SOUR
+1 TITL AD54 • Recensement de Lay-Saint-Christophe, 1901, 6 M 33/303, p. 10-2, l. 10, Victor Crouvoisier, 30 ans. Transcription automatique SocFace sur FranceArchives
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/166d4d6f0ecd2003221127c48162028f311cfd91
+0 @SLVC2@ SOUR
+1 TITL AD54 • Recensement de Lay-Saint-Christophe, 1901, 6 M 33/303, p. 10-2, l. 11, Louise Oberlé, 21 ans. Transcription automatique SocFace sur FranceArchives
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/85678129b5de437d44124d62cc8ef8c827b0cbf8
+0 @SLVC3@ SOUR
+1 TITL AD54 • Recensement de Lay-Saint-Christophe, 1901, 6 M 33/303, p. 10-2, l. 12, Pierre Crouvoisier, 8 mois. Transcription automatique SocFace sur FranceArchives
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/8d76adc5fde65ce031bf18672a4292f94b682a18
+0 @SLVC4@ SOUR
+1 TITL AD54 • Recensement de Lay-Saint-Christophe, 1906, 6 M 33/303, p. 14-2, l. 4, Victor Crouvoisier. Transcription automatique SocFace sur FranceArchives
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/eff736f6eaf320fa036fe32d26bb73f2787d7339
+0 @SLVC5@ SOUR
+1 TITL AD54 • Recensement de Lay-Saint-Christophe, 1906, 6 M 33/303, p. 14-2, l. 5, Louise Oberlé. Transcription automatique SocFace sur FranceArchives
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/f6c95d46026d275c417e3b8ae7deecd88182fddf
+0 @SLVC6@ SOUR
+1 TITL AD54 • Recensement de Lay-Saint-Christophe, 1906, 6 M 33/303, p. 14-2, l. 6, Pierre Crouvoisier. Transcription automatique SocFace sur FranceArchives
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/1392bfd7b2a071e4cf59bd606ac2bab4869f6b70
+0 @SLVC7@ SOUR
+1 TITL AD54 • Recensement de Lay-Saint-Christophe, 1906, 6 M 33/303, p. 14-2, l. 7, Jeanne Crouvoisier. Transcription automatique SocFace sur FranceArchives
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/ca18c123f5ed118275da31e46f72f43c63e63e91
+0 @SLVC8@ SOUR
+1 TITL AD54 • Recensement de Lay-Saint-Christophe, 1906, 6 M 33/303, p. 14-2, l. 8, Marie Crouvoisier. Transcription automatique SocFace sur FranceArchives
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/7ca6717623c9cc29d60060038ab6c4a8bb286db1
+0 @SLVC9@ SOUR
+1 TITL AD54 • Recensement de Rosières-aux-Salines, 1911, 6 M 33/461, p. 39-2, l. 2, Victor Crouvoisier. Transcription automatique SocFace sur FranceArchives
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/6fd36b30ddaadeda0321f993f550a0f840a6992b
+0 @SLVC10@ SOUR
+1 TITL AD54 • Recensement de Rosières-aux-Salines, 1911, 6 M 33/461, p. 39-2, l. 3, Pierre Crouvoisier. Transcription automatique SocFace sur FranceArchives
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/f79fc303f586256bfc251813d74ef1fa0757aaf0
+0 @SLVC11@ SOUR
+1 TITL AD54 • Recensement de Rosières-aux-Salines, 1911, 6 M 33/461, p. 39-2, l. 4, Jeanne Crouvoisier. Transcription automatique SocFace sur FranceArchives
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/ac5c3667770a362edf0228ecc7e17d839d2bc4bb
+0 @SLVC12@ SOUR
+1 TITL AD54 • Recensement de Rosières-aux-Salines, 1911, 6 M 33/461, p. 39-2, l. 5, Marie Crouvoisier. Transcription automatique SocFace sur FranceArchives
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/ae5afeadb9d2132380549193205b33b6d85c7173
+0 @SLVC13@ SOUR
+1 TITL AD54 • FranceArchives, homonyme né à Dombasle en 1875, Nancy, classe 1895, matricule 946, 1 R 1275
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/71f93cd12d691df23a0259eb390e3eb126f57ac5
+0 @SCXB1@ SOUR
+1 TITL AD55 • Bar-le-Duc, recensement de 1931, 6 M 26, vue 238, p. 471, rue Voltaire, ménage 33, nᵒˢ 101 à 103, René Armand Crouvoisier, Eugénie Laurence Hurel et Paulette Marie
+1 NOTE https://archives.meuse.fr/ark:/52669/8ntzj52w0mxr/a0b1929e-2503-4d1a-b0a4-accff424a2ae
+0 @SCXB2@ SOUR
+1 TITL Filae • Arbre de J. Strauss, Paulette Marie Eugénie Crouvoisier, filtres René, Hurel et 2012. Indice à vérifier
+1 NOTE https://www.filae.com/search?ln=Crouvoisier&fn=Paulette&mln=Hurel&ffn=Rene&sy=2012&ey=2012&yf=5
 0 TRLR
