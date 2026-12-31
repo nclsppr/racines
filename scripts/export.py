@@ -1316,16 +1316,23 @@ relative_birth_refs[902136]=['PMH64','PMH17','PMH50']
 relative_birth_refs[902113]=['PMH19','PMH20']
 relative_death_refs[902107]=['PMT2']
 relative_death_refs[902136]=['PMT1']
+relative_death_refs[902135]=['PMT22']
 relative_death_refs[902113]=['PMT4']
 relative_birth_refs.update({
     902135:['PMT9'],902137:['PMT8'],902139:['PMH67','PMH17','PMH18'],
-    974583:['PMT9'],974584:['PMT9'],974585:['PMT10'],974586:['PMT15'],
+    974583:['PMT41','PMT9','PMT34'],974584:['PMT9'],974585:['PMT10'],974586:['PMT15'],
     974587:['PMT11'],974588:['PMT12'],974589:['PMT13'],974590:['PMT16']
 })
 relative_death_refs[974586]=['PMT19']
 relative_death_refs[974587]=['PMT11']
 relative_death_refs[974588]=['PMT17']
 relative_death_refs[974589]=['PMT18']
+relative_birth_refs[974596]=relative_death_refs[974596]=['PMT39','PMT40']
+relative_birth_refs[974597]=['PMT34']
+relative_birth_refs[974602]=['PMT29','PMT30']
+relative_death_refs[974602]=['PMT30','PMT31']
+relative_birth_refs.update({974604:['PMT45','PMT46'],974605:['PMT47','PMT48'],974606:['PMT49'],974607:['PMT53','PMT54']})
+relative_death_refs.update({974604:['PMT51','PMT52'],974606:['PMT50'],974607:['PMT54','PMT55']})
 relative_birth_refs[902122]=['PMH47']
 relative_birth_refs[960138]=['PFD23','PFD22']
 relative_death_refs[960138]=['PFD23','PFD4']
@@ -1426,14 +1433,17 @@ relative_birth_refs[969358]=['BAW4','BAW17']
 for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     refs=sources.split()
     person(i,g,s,sex,private=(960025<=i<=960038 or i>=960075 and i!=960160 and not 960443<=i<=960456 and not 960460<=i<=960477 and not 960480<=i<=960526 and not 965081<=i<=965595 and not 965609<=i<=965678 and not 965710<=i<=965761 and not 969300<=i<=969689 and not 969700<=i<=969751 and not 965812<=i<=965948 and not 971500<=i<=971683
-            and i not in (960319,967051,967052,974015,974016,974281,974407,974450,974451,974452,974464,974466,974471,974473,974475,974517,974519,974529,974530,974542,974543,974544,974545,974546,974575) and not 970118<=i<=970162 and not birth) and not death)
+            and i not in (960319,967051,967052,974015,974016,974281,974407,974450,974451,974452,974464,974466,974471,974473,974475,974517,974519,974529,974530,974542,974543,974544,974545,974546,974575,974595,974598,974599,974600,974601,974603) and not 970118<=i<=970162 and not birth) and not death)
     if i in (902137,902107,902113):event('RESI','14 FEB 1885','6 rue des Amandiers, Paris 20ᵉ',['PMT8'])
     if i in (960019,970001):event('RESI','23 DEC 1873','Sarreguemines (Moselle)',['BEX13'])
     if i in (970096,970097):event('RESI','23 DEC 1873','Beauraing, Belgique',['BEX13'])
     if i in (902107,902113):event('RESI','31 JAN 1891','41 rue des Amandiers, Paris 20ᵉ',['PMT4'])
+    if i in (974598,974599):event('RESI','MAY 1896','Écluse n° 11, Vacon (Meuse)',['PMT36','PMT34'])
+    if i in (974583,974597):event('RESI','14 MAR 1901','7 rue Chambon, Void (Meuse)',['PMT29','PMT30'])
     if i in (902135,974583):
         event('RESI','20 APR 1889','21 rue Duris, Paris 20ᵉ',['PMT9'])
         event('RESI','19 JUN 1890','26 rue Duris, Paris 20ᵉ',['PMT12'])
+        event('RESI','18 FEB 1893','26 rue Duris, Paris 20ᵉ',['PMT22'])
     if i in (974517,974579,974580,974581,974582):
         event('RESI','1911','Hatley, Québec, Canada',['MLD77'])
         event('RESI','1901','Hatley, Québec, Canada',['MLD72','MLD73'])
@@ -1652,11 +1662,21 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     elif i==902113:occupation(job,['PMT4'],'31 JAN 1891','Paris 20ᵉ')
     elif i in (902137,974590):occupation(job,['PMT8'],'14 FEB 1885','Paris 20ᵉ')
     elif i==902135:
-        occupation('Journalière',['PMT10','PMT15','PMT9','PMT13'],'','Paris 20ᵉ')
+        occupation('Journalière',['PMT10','PMT15','PMT9','PMT13','PMT22'],'','Paris 20ᵉ')
         occupation('Vernisseuse',['PMT11','PMT12'],'','Paris 20ᵉ')
     elif i==974583:
         occupation('Découpeur',['PMT15','PMT11','PMT12','PMT13'],'','Paris 20ᵉ')
         occupation('Journalier',['PMT9'],'20 APR 1889','Paris 20ᵉ')
+        occupation('Journalier',['PMT22'],'20 FEB 1893','Paris 20ᵉ')
+        occupation('Manœuvre',['PMT34','PMT38'],'23 MAY 1896','Void (Meuse)')
+        occupation('Manœuvre',['PMT29'],'14 MAR 1901','Void (Meuse)')
+    elif i==974595:
+        occupation('Laboureur',['PMT41'],'10 SEP 1859','Farschviller (Moselle)')
+        occupation('Cultivateur',['PMT34'],'23 MAY 1896','Farschviller (Moselle)')
+    elif i==974598:occupation(job,['PMT34','PMT36'],'MAY 1896','Vacon (Meuse)')
+    elif i==974603:occupation(job,['PMT35'],'23 MAY 1896','Mauvages (Meuse)')
+    elif i==974604:occupation(job,['PMT51','PMT52'],'29 MAR 1918','Courtemanche (Somme)')
+    elif i==974602:occupation(job,['PMT28'],'1931','Void (Meuse)')
     elif i in (960019,970001):occupation(job,['BEX13'],'23 DEC 1873','Sarreguemines (Moselle)')
     elif i==970096:occupation(job,['BEX13'],'23 DEC 1873','Beauraing, Belgique')
     elif i==974511:occupation(job,['AVS15'],'29 JUL 1893','Sarreguemines (Moselle)')

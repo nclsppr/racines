@@ -170,6 +170,13 @@ const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,eva
       assert(pieperVoyages(section).includes(e(S[ref].url)));
     }
     assert(pieperVoyages(54).includes(images.bremen1929));
+    assert.equal(gallery[25][0],'palais-bosphore');
+    assert(article.includes('heritage-hatice')&&article.includes(e(S.MZ47.url)));
+    assert(article.includes(images.hector1893)&&article.includes(images.muller1893));
+    for(const [name,i,k] of [['deuxnomshector',35,'PMT22'],['nocevacon',36,'PMT34'],['hectorvoid',37,'PMT28'],['ruechambon',38,'PMT44'],['jeanandrehector',39,'PMT52'],['anniversairehector',40,'PMT47'],['hatice',19,'MZ47']]){
+      const [book,index]=passagesDirects[name];
+      assert.equal(index,i);assert(dossiers[book].sections[i][2].includes(k));
+    }
     assert(article.includes(images.marguerite1889)&&article.includes(e(S.PMT9.url)));
     for(const [name,i,k] of [['margueriteprince',32,'PMT4'],['nocehector',33,'PMT9'],['enfantshector',34,'PMT14']]){
       assert.deepEqual(passagesDirects[name],['muller',i]);

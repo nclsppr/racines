@@ -85,7 +85,7 @@ function openReference(){
  if(key.startsWith('chercher='))return search(readSearch(key));
  if(key==='heritage')return go(6);
  if(key==='lucien')return go(7);
- if(['heritage-janet','heritage-tramway','heritage-roue','heritage-maria','heritage-celina','heritage-mercy','heritage-wussler','heritage-catherine','heritage-avre','heritage-paula','heritage-dries','heritage-dentelle','heritage-elisabeth','heritage-mayenne','heritage-noel','heritage-bisping','heritage-hebams','heritage-marcus','heritage-valentin','heritage-rosa','heritage-coffre','heritage-soeurs','heritage-bernard','heritage-bremen','heritage-comptoir','heritage-lea','heritage-freres','heritage-jacob','heritage-gueblanche','heritage-august','heritage-lucien','heritage-trevisse'].includes(key)){
+ if(['heritage-janet','heritage-tramway','heritage-roue','heritage-maria','heritage-celina','heritage-mercy','heritage-wussler','heritage-catherine','heritage-avre','heritage-paula','heritage-hatice','heritage-dries','heritage-dentelle','heritage-elisabeth','heritage-mayenne','heritage-noel','heritage-bisping','heritage-hebams','heritage-marcus','heritage-valentin','heritage-rosa','heritage-coffre','heritage-soeurs','heritage-bernard','heritage-bremen','heritage-comptoir','heritage-lea','heritage-freres','heritage-jacob','heritage-gueblanche','heritage-august','heritage-lucien','heritage-trevisse'].includes(key)){
    if(tab!==6)go(6);
    A.close();
    address(key);

@@ -57537,11 +57537,15 @@
 2 SOUR @SMZ42@
 2 SOUR @SMZ35@
 2 SOUR @SMZ45@
+2 SOUR @SMZ46@
+2 SOUR @SMZ47@
+2 SOUR @SMZ48@
 1 FAMC @F960460@
 2 STAT challenged
 1 FAMS @F960474@
 1 NOTE Fils du menuisier Nicolas. Une étude de sa famille donne pour mère Agnès Metzinger. La biographie allemande écrit Metzingen sans indiquer de prénom. Le lien aux Pieper reste à vérifier. En 1776, il écrit de Strasbourg à la margr
-2 CONC ave de Bade pour lui expliquer pourquoi il a ouvert une école. Il peint sa fille Marie-Louise au pastel.
+2 CONC ave de Bade pour lui expliquer pourquoi il a ouvert une école. Il peint sa fille Marie-Louise au pastel. Son neveu et élève Antoine Ignace, fils de Christophe selon Richard Melling, travaille pour Hatice Sultan à Constantinople. Fré
+2 CONC déric Hitzel a publié une transcription de plusieurs billets de la princesse.
 1 SOUR @SMZ7@
 1 SOUR @SMZ25@
 1 SOUR @SMZ34@
@@ -57551,6 +57555,9 @@
 1 SOUR @SMZ42@
 1 SOUR @SMZ35@
 1 SOUR @SMZ45@
+1 SOUR @SMZ46@
+1 SOUR @SMZ47@
+1 SOUR @SMZ48@
 0 @I960475@ INDI
 1 NAME Josepha /LENGELACHER/
 2 GIVN Josepha
@@ -61972,7 +61979,7 @@
 1 FAMS @F902104@
 1 NOTE À Paris, il est journalier en 1891 et en 1898. Son acte de décès le dit né à Saint-Avold, fils de Pierre Muller et de Catherine Mathieu, veuf de Marguerite. Le nom de celle-ci semble écrit Pratz. Mort le 24 août à une heure du so
 2 CONC ir, déclaré le 25. La date de naissance exacte vient des arbres. Homme de peine en 1885 et 1889. Au décès de son épouse en janvier 1891, il est dit sans profession. Le 8 septembre 1890, le grand-père d’Albert Émile, 70 ans, sign
-2 CONC e au 26 rue Duris.
+2 CONC e au 26 rue Duris. Le 20 février 1893, le décès de sa fille Marguerite le situe boulevard de Ménilmontant. Les 75 ans indiqués dépassent de près de trois ans l’âge qu’implique la naissance proposée en octobre 1820.
 1 SOUR @SPMT2@
 1 SOUR @SPMT1@
 1 SOUR @SPMT3@
@@ -61984,6 +61991,7 @@
 1 SOUR @SPMT9@
 1 SOUR @SPMT12@
 1 SOUR @SPMT17@
+1 SOUR @SPMT22@
 0 @I902108@ INDI
 1 NAME Marguerite /MULLER/
 2 GIVN Marguerite
@@ -62118,7 +62126,7 @@
 2 SOUR @SPMT4@
 1 FAMS @F902104@
 1 NOTE Nommée Prince en 1885, Printz en 1889. Les deux mariages donnent le même époux et la même adresse. L’acte 435 confirme le décès de Marguerite Prince à 56 ans, au 4 rue de la Chine. Elle habite 41 rue des Amandiers avec Bernard
-2 CONC . Son père se prénomme Jacques et sa mère Marguerite. Le nom de cette dernière reste à contrôler. La date de naissance exacte vient des arbres.
+2 CONC . Son père se prénomme Jacques et sa mère Marguerite. Le nom de cette dernière reste à contrôler. La date de naissance exacte vient des arbres. Le décès de sa fille en 1893 donne encore le nom de Printz.
 1 SOUR @SPMT4@
 1 SOUR @SPMT5@
 1 SOUR @SPMT6@
@@ -62129,6 +62137,7 @@
 1 SOUR @SPMT3@
 1 SOUR @SPMH19@
 1 SOUR @SPMH20@
+1 SOUR @SPMT22@
 0 @I902114@ INDI
 1 NAME Jean /BESIER/
 2 GIVN Jean
@@ -62701,16 +62710,25 @@
 2 DATE 19 JUN 1890
 2 PLAC 26 rue Duris, Paris 20ᵉ
 2 SOUR @SPMT12@
+1 RESI
+2 DATE 18 FEB 1893
+2 PLAC 26 rue Duris, Paris 20ᵉ
+2 SOUR @SPMT22@
 1 BIRT
 2 DATE 3 APR 1857
 2 PLAC Saint-Avold
 2 SOUR @SPMT9@
+1 DEAT
+2 DATE 18 FEB 1893
+2 PLAC Paris 20ᵉ
+2 SOUR @SPMT22@
 1 OCCU Journalière
 2 PLAC Paris 20ᵉ
 2 SOUR @SPMT10@
 2 SOUR @SPMT15@
 2 SOUR @SPMT9@
 2 SOUR @SPMT13@
+2 SOUR @SPMT22@
 1 OCCU Vernisseuse
 2 PLAC Paris 20ᵉ
 2 SOUR @SPMT11@
@@ -62718,7 +62736,9 @@
 1 FAMC @F902104@
 1 FAMS @F974402@
 1 NOTE La date de naissance au mariage l’identifie à l’aînée des deux Marguerite. Elle signe en 1889, en présence de ses parents. Journalière en 1885, 1887, 1889 et 1891, vernisseuse en 1888 et 1890. Le mariage nomme Jean, Herminie e
-2 CONC t Émilie Marie Marguerite. En 1890 son père Bernard déclare la mort d’Albert Émile. Au décès du premier Albert, la famille habite 10 impasse du Montferrat.
+2 CONC t Émilie Marie Marguerite. En 1890 son père Bernard déclare la mort d’Albert Émile. Au décès du premier Albert, la famille habite 10 impasse du Montferrat. Elle meurt chez elle, au 26 rue Duris, le 18 février 1893 à huit heure
+2 CONC s et demie du soir. Jean Baptiste déclare le décès le 20. La table la donne sous Hector et sous Muller, chaque fois au n° 677. La veuve de Pierre Muller de 1901 est une autre femme. Le second mariage de son veuf à Vacon confirme l
+2 CONC e 18 février 1893 à Paris.
 1 SOUR @SPMT9@
 1 SOUR @SPMT10@
 1 SOUR @SPMT15@
@@ -62732,6 +62752,14 @@
 1 SOUR @SPMT17@
 1 SOUR @SPMT18@
 1 SOUR @SPMT19@
+1 SOUR @SPMT22@
+1 SOUR @SPMT23@
+1 SOUR @SPMT24@
+1 SOUR @SPMT25@
+1 SOUR @SPMT26@
+1 SOUR @SPMT27@
+1 SOUR @SPMT34@
+1 SOUR @SPMT36@
 0 @I902136@ INDI
 1 NAME Bernard /MULLER/
 2 GIVN Bernard
@@ -87701,6 +87729,11 @@
 2 SURN HECTOR
 1 SEX M
 1 RESI
+2 DATE 14 MAR 1901
+2 PLAC 7 rue Chambon, Void (Meuse)
+2 SOUR @SPMT29@
+2 SOUR @SPMT30@
+1 RESI
 2 DATE 20 APR 1889
 2 PLAC 21 rue Duris, Paris 20ᵉ
 2 SOUR @SPMT9@
@@ -87708,10 +87741,16 @@
 2 DATE 19 JUN 1890
 2 PLAC 26 rue Duris, Paris 20ᵉ
 2 SOUR @SPMT12@
+1 RESI
+2 DATE 18 FEB 1893
+2 PLAC 26 rue Duris, Paris 20ᵉ
+2 SOUR @SPMT22@
 1 BIRT
 2 DATE 10 SEP 1859
 2 PLAC Farschviller (Moselle)
+2 SOUR @SPMT41@
 2 SOUR @SPMT9@
+2 SOUR @SPMT34@
 1 OCCU Découpeur
 2 PLAC Paris 20ᵉ
 2 SOUR @SPMT15@
@@ -87722,9 +87761,26 @@
 2 DATE 20 APR 1889
 2 PLAC Paris 20ᵉ
 2 SOUR @SPMT9@
+1 OCCU Journalier
+2 DATE 20 FEB 1893
+2 PLAC Paris 20ᵉ
+2 SOUR @SPMT22@
+1 OCCU Manœuvre
+2 DATE 23 MAY 1896
+2 PLAC Void (Meuse)
+2 SOUR @SPMT34@
+2 SOUR @SPMT38@
+1 OCCU Manœuvre
+2 DATE 14 MAR 1901
+2 PLAC Void (Meuse)
+2 SOUR @SPMT29@
+1 FAMC @F974408@
 1 FAMS @F974402@
+1 FAMS @F974409@
 1 NOTE Le mariage le dit journalier. Les naissances de 1887, 1888, 1890 et 1891 le disent découpeur. Le consentement de son père Mathias, cultivateur, est reçu par un notaire à Puttelange. En juillet 1891, il signe avec Nicolas Hector, oncl
-2 CONC e du petit Armand. Les parents sont alors dits journaliers. Il déclare le décès d’Albert Ernest Alexandre le 3 juillet 1887 dans le 19ᵉ arrondissement.
+2 CONC e du petit Armand. Les parents sont alors dits journaliers. Il déclare le décès d’Albert Ernest Alexandre le 3 juillet 1887 dans le 19ᵉ arrondissement. Né à trois heures du matin, déclaré à onze heures. En 1893 il déclare l
+2 CONC e décès de Marguerite au 26 rue Duris. Le 23 mai 1896 à Vacon, son père est présent. Les annexes donnent son extrait de naissance et l’acte de décès de sa mère avec sa traduction. Manœuvre à Void, il déclare Lucien Marcel e
+2 CONC n 1901.
 1 SOUR @SPMT9@
 1 SOUR @SPMT15@
 1 SOUR @SPMT11@
@@ -87733,6 +87789,19 @@
 1 SOUR @SPMT17@
 1 SOUR @SPMT18@
 1 SOUR @SPMT19@
+1 SOUR @SPMT22@
+1 SOUR @SPMT34@
+1 SOUR @SPMT35@
+1 SOUR @SPMT36@
+1 SOUR @SPMT37@
+1 SOUR @SPMT38@
+1 SOUR @SPMT39@
+1 SOUR @SPMT40@
+1 SOUR @SPMT41@
+1 SOUR @SPMT42@
+1 SOUR @SPMT43@
+1 SOUR @SPMT29@
+1 SOUR @SPMT30@
 0 @I974584@ INDI
 1 NAME Jean /HECTOR/
 2 GIVN Jean
@@ -87743,8 +87812,12 @@
 2 PLAC Saint-Avold
 2 SOUR @SPMT9@
 1 FAMC @F974402@
-1 NOTE Le mariage le donne inscrit à Saint-Avold comme fils de Marguerite Muller. Premier des trois enfants reconnus et légitimés le 20 avril 1889. Sa naissance reste à lire.
+1 NOTE Le mariage le donne inscrit à Saint-Avold comme fils de Marguerite Muller. Premier des trois enfants reconnus et légitimés le 20 avril 1889. Sa naissance reste à lire. Un candidat convaincant à Void en 1931 est préparateur en pharm
+2 CONC acie, né en 1879 à Saint-Avold, époux de Léontine Mailfert. La transcription de Briey en 1926 donne 1859. Vérifier la filiation au mariage du couple avant de réunir les foyers.
 1 SOUR @SPMT9@
+1 SOUR @SPMT28@
+1 SOUR @SPMT32@
+1 SOUR @SPMT33@
 0 @I974585@ INDI
 1 NAME Herminie /HECTOR/
 2 GIVN Herminie
@@ -87795,10 +87868,15 @@
 2 PLAC Vaucouleurs (Meuse)
 2 SOUR @SPMT11@
 1 FAMC @F974402@
-1 NOTE Née au 21 rue Duris à onze heures du soir, reconnue par son père le lendemain. Le mariage des parents et le décès figurent en marge. Le témoin Jean Muller est découpeur au 6 rue des Amandiers.
+1 NOTE Née au 21 rue Duris à onze heures du soir, reconnue par son père le lendemain. Le mariage des parents et le décès figurent en marge. Le témoin Jean Muller est découpeur au 6 rue des Amandiers. La sœur de Lucien, recensée à Voi
+2 CONC d en 1931, est très probablement elle. Les prénoms usuels, les années et lieux de naissance et le remariage du père concordent. Le registre ne précise pas le jour de naissance d’Émilie.
 1 SOUR @SPMT11@
 1 SOUR @SPMT9@
 1 SOUR @SPMT14@
+1 SOUR @SPMT28@
+1 SOUR @SPMT29@
+1 SOUR @SPMT30@
+1 SOUR @SPMT34@
 0 @I974588@ INDI
 1 NAME Albert Émile Jean Baptiste /HECTOR/
 2 GIVN Albert Émile Jean Baptiste
@@ -88689,6 +88767,251 @@
 1 SOUR @SMLD41@
 1 SOUR @SMLD42@
 1 SOUR @SMLD71@
+0 @I974595@ INDI
+1 NAME Mathias /HECTOR/
+2 GIVN Mathias
+2 SURN HECTOR
+1 SEX M
+1 OCCU Laboureur
+2 DATE 10 SEP 1859
+2 PLAC Farschviller (Moselle)
+2 SOUR @SPMT41@
+1 OCCU Cultivateur
+2 DATE 23 MAY 1896
+2 PLAC Farschviller (Moselle)
+2 SOUR @SPMT34@
+1 FAMS @F974408@
+1 NOTE Il déclare la naissance de son fils à Farschviller en 1859 et le décès de son épouse en 1883. En 1889, il consent au mariage de son fils par acte notarié. En 1896 il est présent à Vacon.
+1 SOUR @SPMT41@
+1 SOUR @SPMT39@
+1 SOUR @SPMT40@
+1 SOUR @SPMT9@
+1 SOUR @SPMT34@
+1 SOUR @SPMT35@
+0 @I974596@ INDI
+1 NAME Marguerite /WERNET/
+2 GIVN Marguerite
+2 SURN WERNET
+1 SEX F
+1 BIRT
+2 PLAC Farschviller (Moselle)
+2 SOUR @SPMT39@
+2 SOUR @SPMT40@
+1 DEAT
+2 DATE 4 NOV 1883
+2 PLAC Farschviller (Moselle)
+2 SOUR @SPMT39@
+2 SOUR @SPMT40@
+1 FAMC @F974411@
+1 FAMS @F974408@
+1 NOTE Margaretha dans la copie allemande, Marguerite dans sa traduction. Morte à 55 ans à sept heures du soir, déclarée le 5 novembre par Mathias Hector.
+1 SOUR @SPMT39@
+1 SOUR @SPMT40@
+1 SOUR @SPMT41@
+1 SOUR @SPMT34@
+0 @I974597@ INDI
+1 NAME Amélie Eugénie /GARNIER/
+2 GIVN Amélie Eugénie
+2 SURN GARNIER
+1 SEX F
+1 RESI
+2 DATE 14 MAR 1901
+2 PLAC 7 rue Chambon, Void (Meuse)
+2 SOUR @SPMT29@
+2 SOUR @SPMT30@
+1 BIRT
+2 DATE 26 MAY 1864
+2 PLAC Vacon (Meuse)
+2 SOUR @SPMT34@
+1 FAMC @F974410@
+1 FAMS @F974409@
+1 NOTE Elle signe à Vacon trois jours avant ses 32 ans. Les deux publications à Void sont des dimanches. Son frère Louis est témoin, son père et sa mère sont présents.
+1 SOUR @SPMT34@
+1 SOUR @SPMT35@
+1 SOUR @SPMT36@
+1 SOUR @SPMT42@
+1 SOUR @SPMT43@
+1 SOUR @SPMT29@
+1 SOUR @SPMT30@
+0 @I974598@ INDI
+1 NAME Victor Céleste /GARNIER/
+2 GIVN Victor Céleste
+2 SURN GARNIER
+1 SEX M
+1 RESI
+2 DATE MAY 1896
+2 PLAC Écluse n° 11, Vacon (Meuse)
+2 SOUR @SPMT36@
+2 SOUR @SPMT34@
+1 OCCU Éclusier
+2 DATE MAY 1896
+2 PLAC Vacon (Meuse)
+2 SOUR @SPMT34@
+2 SOUR @SPMT36@
+1 FAMS @F974410@
+1 NOTE À l’écluse n° 11 de Vacon avec Victoire Marguerite en mai 1896. Le frère de la mariée, Louis Garnier, est éclusier à Mauvages.
+1 SOUR @SPMT34@
+1 SOUR @SPMT36@
+1 SOUR @SPMT35@
+0 @I974599@ INDI
+1 NAME Victoire Marguerite /SALME/
+2 GIVN Victoire Marguerite
+2 SURN SALME
+1 SEX F
+1 RESI
+2 DATE MAY 1896
+2 PLAC Écluse n° 11, Vacon (Meuse)
+2 SOUR @SPMT36@
+2 SOUR @SPMT34@
+1 FAMS @F974410@
+1 NOTE Domiciliée à l’écluse n° 11. Présente et consentante à Vacon au mariage de sa fille Amélie Eugénie le 23 mai 1896.
+1 SOUR @SPMT34@
+1 SOUR @SPMT35@
+1 SOUR @SPMT36@
+0 @I974600@ INDI
+1 NAME Antoine /WERNET/
+2 GIVN Antoine
+2 SURN WERNET
+1 SEX M
+1 FAMS @F974411@
+1 NOTE Père de Marguerite, déjà mort à la déclaration du 5 novembre 1883. Anton dans le texte allemand, Antoine dans la traduction.
+1 SOUR @SPMT39@
+1 SOUR @SPMT40@
+0 @I974601@ INDI
+1 NAME Marie Catherine /THIL/
+2 GIVN Marie Catherine
+2 SURN THIL
+1 SEX F
+1 FAMS @F974411@
+1 NOTE Déjà décédée en novembre 1883. La copie allemande paraît porter Thil. Dans la traduction française, l’initiale ressemble à un C. Vérifier au mariage avec Antoine Wernet.
+1 SOUR @SPMT39@
+1 SOUR @SPMT40@
+0 @I974602@ INDI
+1 NAME Lucien Marcel /HECTOR/
+2 GIVN Lucien Marcel
+2 SURN HECTOR
+1 SEX M
+1 BIRT
+2 DATE 14 MAR 1901
+2 PLAC Void (Meuse)
+2 SOUR @SPMT29@
+2 SOUR @SPMT30@
+1 DEAT
+2 DATE 1 OCT 1982
+2 PLAC Void-Vacon (Meuse)
+2 SOUR @SPMT30@
+2 SOUR @SPMT31@
+1 OCCU Cultivateur
+2 DATE 1931
+2 PLAC Void (Meuse)
+2 SOUR @SPMT28@
+1 FAMC @F974409@
+1 NOTE Né à huit heures du matin, déclaré à quatre heures de l’après-midi. En 1931, au 15 rue Notre-Dame à Void, il vit avec Émilie, donnée pour sa sœur. Ils ont très probablement le même père. Mention de décès en marge, confir
+2 CONC mée par le fichier Insee.
+1 SOUR @SPMT29@
+1 SOUR @SPMT30@
+1 SOUR @SPMT31@
+1 SOUR @SPMT28@
+1 SOUR @SPMT34@
+1 SOUR @SPMT44@
+0 @I974603@ INDI
+1 NAME Louis /GARNIER/
+2 GIVN Louis
+2 SURN GARNIER
+1 SEX M
+1 OCCU Éclusier
+2 DATE 23 MAY 1896
+2 PLAC Mauvages (Meuse)
+2 SOUR @SPMT35@
+1 FAMC @F974410@
+2 STAT challenged
+1 NOTE Frère d’Amélie Eugénie et témoin à son mariage à Vacon. Il a 34 ans et habite Mauvages. Sa naissance doit encore confirmer qu’il a les deux mêmes parents.
+1 SOUR @SPMT35@
+1 SOUR @SPMT34@
+0 @I974604@ INDI
+1 NAME Jean André /HECTOR/
+2 GIVN Jean André
+2 SURN HECTOR
+1 SEX M
+1 BIRT
+2 DATE 9 MAR 1897
+2 PLAC Void (Meuse)
+2 SOUR @SPMT45@
+2 SOUR @SPMT46@
+1 DEAT
+2 DATE 29 MAR 1918
+2 PLAC Courtemanche (Somme)
+2 SOUR @SPMT51@
+2 SOUR @SPMT52@
+1 OCCU Soldat au 65ᵉ bataillon de chasseurs à pied
+2 DATE 29 MAR 1918
+2 PLAC Courtemanche (Somme)
+2 SOUR @SPMT51@
+2 SOUR @SPMT52@
+1 FAMC @F974409@
+1 NOTE Né au 33 rue Chambon. Mort pour la France au sud de Courtemanche, vingt jours après son 21ᵉ anniversaire. Classe 1917, matricule 728 au recrutement de Verdun. Jugement à Saint-Mihiel le 14 décembre 1921, transcrit à Void le 19.
+1 SOUR @SPMT45@
+1 SOUR @SPMT46@
+1 SOUR @SPMT51@
+1 SOUR @SPMT52@
+1 SOUR @SPMT44@
+0 @I974605@ INDI
+1 NAME Marie Amélie /HECTOR/
+2 GIVN Marie Amélie
+2 SURN HECTOR
+1 SEX F
+1 BIRT
+2 DATE 6 APR 1898
+2 PLAC Void (Meuse)
+2 SOUR @SPMT47@
+2 SOUR @SPMT48@
+1 FAMC @F974409@
+1 FAMS @F974412@
+1 NOTE Née au 11 rue Chambon. Les deux actes de naissance donnent son mariage à Laneuville-au-Rupt le jour de ses 28 ans. Les prénoms de son mari sont inversés en marge du sien.
+1 SOUR @SPMT47@
+1 SOUR @SPMT48@
+1 SOUR @SPMT53@
+1 SOUR @SPMT44@
+0 @I974606@ INDI
+1 NAME Lucie Marie /HECTOR/
+2 GIVN Lucie Marie
+2 SURN HECTOR
+1 SEX F
+1 BIRT
+2 DATE 3 SEP 1899
+2 PLAC Void (Meuse)
+2 SOUR @SPMT49@
+1 DEAT
+2 DATE 16 JUN 1900
+2 PLAC Void (Meuse)
+2 SOUR @SPMT50@
+1 FAMC @F974409@
+1 NOTE Née et décédée au 7 rue Chambon. Le 16 juin, elle meurt à trois heures de l’après-midi. Son père déclare le décès deux heures plus tard.
+1 SOUR @SPMT49@
+1 SOUR @SPMT50@
+1 SOUR @SPMT44@
+0 @I974607@ INDI
+1 NAME Joseph Charles /MOUROT/
+2 GIVN Joseph Charles
+2 SURN MOUROT
+1 SEX M
+1 BIRT
+2 DATE 14 MAR 1898
+2 PLAC Laneuville-au-Rupt (Meuse)
+2 SOUR @SPMT53@
+2 SOUR @SPMT54@
+1 DEAT
+2 DATE 2 NOV 1981
+2 PLAC Commercy (Meuse)
+2 SOUR @SPMT54@
+2 SOUR @SPMT55@
+1 FAMS @F974412@
+1 NOTE Fils de Félix Onésime Mourot et Marie Blandine Martin. Charles Joseph sur la mention de mariage à Void, Joseph Charles dans son acte de naissance. Même épouse, date et commune. Les deux mentions de mariage peuvent provenir du mêm
+2 CONC e avis.
+1 SOUR @SPMT53@
+1 SOUR @SPMT54@
+1 SOUR @SPMT47@
+1 SOUR @SPMT55@
 0 @I940026@ INDI
 1 NAME Thomas /ANDRES/
 2 GIVN Thomas
@@ -100721,6 +101044,57 @@
 1 SOUR @SMLD15@
 1 SOUR @SMLD6@
 1 SOUR @SMLD30@
+0 @F974408@ FAM
+1 HUSB @I974595@
+1 WIFE @I974596@
+1 CHIL @I974583@
+1 SOUR @SPMT41@
+1 SOUR @SPMT34@
+1 SOUR @SPMT39@
+1 SOUR @SPMT40@
+0 @F974409@ FAM
+1 HUSB @I974583@
+1 WIFE @I974597@
+1 CHIL @I974602@
+1 CHIL @I974604@
+1 CHIL @I974605@
+1 CHIL @I974606@
+1 MARR
+2 DATE 23 MAY 1896
+2 PLAC Vacon (Meuse)
+2 SOUR @SPMT34@
+2 SOUR @SPMT35@
+2 SOUR @SPMT36@
+2 SOUR @SPMT42@
+2 SOUR @SPMT43@
+1 SOUR @SPMT34@
+1 SOUR @SPMT35@
+1 SOUR @SPMT36@
+1 SOUR @SPMT42@
+1 SOUR @SPMT43@
+0 @F974410@ FAM
+1 HUSB @I974598@
+1 WIFE @I974599@
+1 CHIL @I974597@
+1 CHIL @I974603@
+1 SOUR @SPMT34@
+1 SOUR @SPMT36@
+0 @F974411@ FAM
+1 HUSB @I974600@
+1 WIFE @I974601@
+1 CHIL @I974596@
+1 SOUR @SPMT39@
+1 SOUR @SPMT40@
+0 @F974412@ FAM
+1 HUSB @I974607@
+1 WIFE @I974605@
+1 MARR
+2 DATE 6 APR 1926
+2 PLAC Laneuville-au-Rupt (Meuse)
+2 SOUR @SPMT47@
+2 SOUR @SPMT53@
+1 SOUR @SPMT47@
+1 SOUR @SPMT53@
 0 @F940036@ FAM
 1 HUSB @I940036@
 1 WIFE @I197@
@@ -135456,4 +135830,121 @@
 0 @SEBL17@ SOUR
 1 TITL Archives de la Meuse • Bar-le-Duc, E dépôt 460/F1 (26), recensement de 1921, vue 216, p. 429, rue Traversière, nos 12864 à 12868, les Driesbach et leurs trois enfants
 1 NOTE https://archives.meuse.fr/ark:/52669/vsjlp2b7z0nc/ad94fcdd-6ae4-4da3-8ac0-0a1dbb3ae9b5
+0 @SPMT22@ SOUR
+1 TITL Archives de Paris • Paris 20ᵉ, V4E 10666, décès n° 677 du 20 février 1893, Marguerite Muller, épouse Hector, décédée le 18, en bas à gauche, vue 6
+1 NOTE https://archives.paris.fr/_recherche-images/show/410687/image/287808/5/full/3904,/0/default.jpg
+0 @SPMT23@ SOUR
+1 TITL Archives de Paris • Paris 20ᵉ, V4E 10666, table du 1ᵉʳ janvier au 21 mars 1893, Hector, Marguerite Muller, n° 677, page de gauche, vue 4
+1 NOTE https://archives.paris.fr/_recherche-images/show/410689/image/287810/3/full/3160,/0/default.jpg
+0 @SPMT24@ SOUR
+1 TITL Archives de Paris • Paris 20ᵉ, V4E 10666, même table, Muller, Marguerite, femme Hector, n° 677, en bas à droite, vue 5
+1 NOTE https://archives.paris.fr/_recherche-images/show/410689/image/287810/4/full/3420,/0/default.jpg
+0 @SPMT25@ SOUR
+1 TITL Archives de Paris • Paris 20ᵉ, D1M9 958, décès de 1893 à 1902, Muller, deux Marguerite en 1893 et 1894 à gauche et une en 1901 à droite, vue 10
+1 NOTE https://archives.paris.fr/_recherche-images/show/11066/image/10996/9/full/2140,/0/default.jpg
+0 @SPMT26@ SOUR
+1 TITL Archives de Paris • Paris 20ᵉ, D1M9 957, décès de 1893 à 1902, Hector Marguerite, 20 février 1893, à gauche, vue 13
+1 NOTE https://archives.paris.fr/_recherche-images/show/11057/image/10987/12/full/2950,/0/default.jpg
+0 @SPMT27@ SOUR
+1 TITL Archives de Paris • Paris 20ᵉ, V4E 10816, décès n° 3524 du 21 août 1901, homonyme Marguerite Muller, veuve de Pierre Muller, à gauche, vue 8
+1 NOTE https://archives.paris.fr/_recherche-images/show/411379/image/288500/7/full/2200,/0/default.jpg
+0 @SPMT28@ SOUR
+1 TITL Archives départementales de la Meuse • Void, 6 M 64, recensement de 1931, ménages de Jean et Lucien Hector, personnes 73 à 76 et 112 à 113, vue 3 sur 18
+1 NOTE https://archives.meuse.fr/ark:/52669/nw92vtljr6d4/1e4ade96-8f1e-4499-805b-133eefbba58f
+0 @SPMT29@ SOUR
+1 TITL Archives départementales de la Meuse • Void, 2 E 587 (33), naissance n° 5 de Lucien Marcel Hector, 14 mars 1901, en bas à droite, vue 159 sur 267
+1 NOTE https://archives.meuse.fr/ark:/52669/r76l43wfmz8x/49933b7c-df35-4631-ab35-9fb9949b3081
+0 @SPMT30@ SOUR
+1 TITL Archives départementales de la Meuse • Void, 2 E 587 (33), suite du n° 5, prénoms de Lucien Marcel, signature du père et mention de décès, vue 160
+1 NOTE https://archives.meuse.fr/ark:/52669/r76l43wfmz8x/b136ee97-688c-458f-a85e-75d1b781c8de
+0 @SPMT31@ SOUR
+1 TITL Insee via MatchID • Lucien Marcel Hector, 14 mars 1901 à Void, décès du 1ᵉʳ octobre 1982 à Void-Vacon, n° 24, fichier de 1982, ligne 222792
+1 NOTE https://deces.matchid.io/id/5fLUS05qfVAb
+0 @SPMT32@ SOUR
+1 TITL FranceArchives, SocFace • AD54, Briey, 6 M 33/98, recensement de 1926, p. 36-2, ligne 7, Jean Hector, transcription automatique à vérifier
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/95c3e7ff2098a591da2df5273db2d8afb3909659
+0 @SPMT33@ SOUR
+1 TITL Filae • Piste de mariage Hector et Mailfert en Meurthe-et-Moselle, recherche ciblée sur 1908, relevé associatif partiellement masqué
+1 NOTE https://www.filae.com/search?ln=Hector&fn=Jean&pln=Mailfert&sy=1908&ey=1908&yf=0
+0 @SMZ46@ SOUR
+1 TITL Richard Melling • Badische Heimat, 1950, p. 42, Anton Ignaz, fils de Christoph, neveu et élève de Joseph, et le palais de Hatice
+1 NOTE https://badische-heimat.de/wp-content/uploads/2020/01/1950_1_melling.pdf#page=11
+0 @SMZ47@ SOUR
+1 TITL Frédéric Hitzel • « Melling ve Hatice Sultan Mektuplaşması », Osmanlı Dünyasında Bilim ve Eğitim, IRCICA, Istanbul, 2001, p. 225, transcriptions des billets 8 et 11
+1 NOTE https://isamveri.org/pdfdrg/D083550/2001/2001_HITZELF.pdf#page=7
+0 @SMZ48@ SOUR
+1 TITL Frédéric Hitzel • Même étude, p. 224, conservation en mains privées, turc en caractères latins et emploi de l’italien
+1 NOTE https://isamveri.org/pdfdrg/D083550/2001/2001_HITZELF.pdf#page=6
+0 @SMZ49@ SOUR
+1 TITL Habertürk • 14 décembre 2014, fac-similé et transcription d’un autre billet de Hatice à Melling, le châle et la chaise
+1 NOTE https://www.haberturk.com/gundem/haber/1019103-iste-latin-alfabesinin-turkcede-ilk-kullanilisinin-asirlar-onceki-ornekleri
+0 @SMZ50@ SOUR
+1 TITL Université Kadir Has, fonds İstanbul Ansiklopedisi • H26002, Reşad Ekrem Koçu, 24 août 1936, article sur les lettres en caractères latins
+1 NOTE https://istanbulansiklopedisi.org/handle/rek/29578
+0 @SPMT34@ SOUR
+1 TITL Archives départementales de la Meuse • Vacon, 2 E 537 (9), mariage n° 1 du 23 mai 1896, Jean Baptiste Hector et Amélie Eugénie Garnier, décès de Marguerite Muller à Paris, vue 47 sur 143
+1 NOTE https://archives.meuse.fr/ark:/52669/b4q286np139z/14a60d8f-9157-45b9-9a27-941123ad2a9a
+0 @SPMT35@ SOUR
+1 TITL Archives départementales de la Meuse • Vacon, 2 E 537 (9), fin de l’acte, témoins, signatures et table des mariages de 1896, vue 48 sur 143
+1 NOTE https://archives.meuse.fr/ark:/52669/b4q286np139z/94c65ec1-b60c-4742-a787-3f10c46567bf
+0 @SPMT36@ SOUR
+1 TITL Archives départementales de la Meuse • Vacon, 2 E 537 (9), annexes du mariage, certificat de publication à Void, les parents de la mariée à l’écluse n° 11, vue 52 sur 143
+1 NOTE https://archives.meuse.fr/ark:/52669/b4q286np139z/303f4391-1cd4-456c-8c3c-de7698f620d5
+0 @SPMT37@ SOUR
+1 TITL Archives départementales de la Meuse • Vacon, 2 E 537 (9), annexes du mariage, certificat du maire de Void du 10 mai 1896, Jean Baptiste Hector, manœuvre, vue 53 sur 143
+1 NOTE https://archives.meuse.fr/ark:/52669/b4q286np139z/b4e0a06e-43af-4ffd-84a7-90981213a6cb
+0 @SPMT38@ SOUR
+1 TITL Archives départementales de la Meuse • Vacon, 2 E 537 (9), annexes du mariage, extrait du rôle de 1896 de Void, article 422, certifié le 11 mai, 5 francs et 1 centime, vue 54 sur 143
+1 NOTE https://archives.meuse.fr/ark:/52669/b4q286np139z/d7d9112e-1452-413b-b89d-08cbf0e03a87
+0 @SPMT39@ SOUR
+1 TITL Archives départementales de la Meuse • Vacon, 2 E 537 (9), annexes du mariage, copie allemande du décès n° 8, Margaretha Wernet à Farschweiler, 4 novembre 1883, vue 55 sur 143
+1 NOTE https://archives.meuse.fr/ark:/52669/b4q286np139z/4efec9fe-fc76-4d4d-b8c5-6367e21e6343
+0 @SPMT40@ SOUR
+1 TITL Archives départementales de la Meuse • Vacon, 2 E 537 (9), annexes du mariage, suite et traduction française certifiée de l’acte n° 8 du 5 novembre 1883, Marguerite Wernet et ses parents, vue 56 sur 143
+1 NOTE https://archives.meuse.fr/ark:/52669/b4q286np139z/dd0d68e3-5538-4efd-be57-5171ee94fb63
+0 @SPMT41@ SOUR
+1 TITL Archives départementales de la Meuse • Vacon, 2 E 537 (9), annexes du mariage, extrait de naissance n° 42, Farschviller, Jean Baptiste Hector le 10 septembre 1859, vue 57 sur 143
+1 NOTE https://archives.meuse.fr/ark:/52669/b4q286np139z/9f126a76-08c1-49d5-981a-81ebcc26f6d8
+0 @SPMT42@ SOUR
+1 TITL Archives départementales de la Meuse • Void, 2 E 587 (32), première publication des bans du couple Hector et Garnier, 10 mai 1896, n° 13, vue 202
+1 NOTE https://archives.meuse.fr/ark:/52669/3xwb79hf51kg/5d525778-b589-444c-b9ec-f68645232577
+0 @SPMT43@ SOUR
+1 TITL Archives départementales de la Meuse • Void, 2 E 587 (32), seconde publication, 17 mai 1896, n° 15, vue 203
+1 NOTE https://archives.meuse.fr/ark:/52669/3xwb79hf51kg/5f610ea1-7f97-4cb4-9143-4c524d52ab0b
+0 @SPMT44@ SOUR
+1 TITL Archives départementales de la Meuse • Void, 1 E 583, table décennale des naissances, Jean André, Marie Amélie, Lucie Marie et Lucien Marcel Hector, vue 174 sur 185
+1 NOTE https://archives.meuse.fr/ark:/52669/2kvrdfbzwn46/93fe7293-d2e8-4e9e-8504-b8f8c6208a07
+0 @SPMT45@ SOUR
+1 TITL Archives départementales de la Meuse • Void, 2 E 587 (32), naissance n° 1 du 9 mars 1897, Jean André Hector, début, vue 246
+1 NOTE https://archives.meuse.fr/ark:/52669/3xwb79hf51kg/95225724-7aa7-4c11-b65b-e7790e3b8cff
+0 @SPMT46@ SOUR
+1 TITL Archives départementales de la Meuse • Void, 2 E 587 (32), fin de l’acte n° 1, Jean André Hector, 1897, vue 247
+1 NOTE https://archives.meuse.fr/ark:/52669/3xwb79hf51kg/d04f66d3-a61f-496d-b027-0911d849394d
+0 @SPMT47@ SOUR
+1 TITL Archives départementales de la Meuse • Void, 2 E 587 (33), naissance n° 5 de Marie Amélie Hector, 6 avril 1898 et mariage du 6 avril 1926 en marge, vue 2
+1 NOTE https://archives.meuse.fr/ark:/52669/r76l43wfmz8x/4e7af392-099d-4cac-8a37-c2c10503fb3d
+0 @SPMT48@ SOUR
+1 TITL Archives départementales de la Meuse • Void, 2 E 587 (33), suite du n° 5, Marie Amélie Hector, 1898, vue 3
+1 NOTE https://archives.meuse.fr/ark:/52669/r76l43wfmz8x/550d96f7-99de-4a20-9802-155d5542536d
+0 @SPMT49@ SOUR
+1 TITL Archives départementales de la Meuse • Void, 2 E 587 (33), naissance n° 15 de Lucie Marie Hector, 3 septembre 1899, vue 63
+1 NOTE https://archives.meuse.fr/ark:/52669/r76l43wfmz8x/d6eb5237-16b9-4c0c-a648-bf2e711b24ce
+0 @SPMT50@ SOUR
+1 TITL Archives départementales de la Meuse • Void, 2 E 587 (33), décès n° 11 de Lucie Marie Hector, 16 juin 1900, vue 141
+1 NOTE https://archives.meuse.fr/ark:/52669/r76l43wfmz8x/e57fb2b6-520b-4c12-82c6-736af1d3361e
+0 @SPMT51@ SOUR
+1 TITL Mémoire des hommes • Jean André Hector, 65ᵉ bataillon de chasseurs à pied, fiche des morts pour la France, Verdun, classe 1917, matricule 728
+1 NOTE https://www.memoiredeshommes.defense.gouv.fr/conflits-et-operations-2/premiere-guerre-mondiale/morts-pour-la-france-de-la-premiere-guerre-mondiale/faire-une-recherche?detail=4586077
+0 @SPMT52@ SOUR
+1 TITL Ministère des Armées • Fiche manuscrite de Jean André Hector, mort au sud de Courtemanche, jugement du 14 décembre 1921 et transcription à Void le 19
+1 NOTE https://www.memoiredeshommes.defense.gouv.fr/_recherche-images/show/4586077/image/4531794/0?size=!1500,1500
+0 @SPMT53@ SOUR
+1 TITL Archives départementales de la Meuse • Laneuville-au-Rupt, 2 E 286 (13), naissance n° 1 du 14 mars 1898, Joseph Charles Mourot, mention de mariage, vue 81
+1 NOTE https://archives.meuse.fr/ark:/52669/c9x2l3tjmbf1/f612ba46-d7e1-401e-91ed-ec75a7f43969
+0 @SPMT54@ SOUR
+1 TITL Archives départementales de la Meuse • Laneuville-au-Rupt, 2 E 286 (13), suite de l’acte n° 1 de 1898, Joseph Charles Mourot, décès en marge, vue 82
+1 NOTE https://archives.meuse.fr/ark:/52669/c9x2l3tjmbf1/9b4f35a4-5075-41b1-bfe1-bef8c7edea7b
+0 @SPMT55@ SOUR
+1 TITL Insee via MatchID • Joseph Charles Mourot, décès du 2 novembre 1981 à Commercy, acte n° 169, ligne 223195
+1 NOTE https://deces.matchid.io/id/eIwAOGpDWV5b
 0 TRLR

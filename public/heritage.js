@@ -102,7 +102,8 @@ function heritagePage(){
  <h1 id="h-title">La médaille de papier de Willy Pieper</h1>
  <p>En 1931, un apprenti ferblantier de Merlebach remporte le bronze. Quatre jours après le palmarès, le journal prévient qu’aucune médaille ne sera distribuée.</p>
  <div class="h-tools"><button class="btn" data-tour>Lire l’histoire ${ic('down')}</button><button data-heritage-copy>Partager</button><button data-act="print">Imprimer</button><span role="status" id="h-status"></span></div>
- <div role="navigation" class="h-picks h-digital" aria-label="Vingt-neuf histoires à découvrir">
+ <div role="navigation" class="h-picks h-digital" aria-label="Trente histoires à découvrir">
+ <a href="#heritage-hatice"><span>XVIIIᵉ</span>Les quatre-vingts diamants de Hatice, une piste côté Willy ${ic('arrow')}</a>
  <a href="#heritage-dries"><span>1906</span>Le futur peintre de la ligne 917, une piste côté Liliane ${ic('arrow')}</a>
  <a href="#heritage-dentelle"><span>1886</span>Les trois dentellières, une piste côté Liliane ${ic('arrow')}</a>
  <a href="#heritage-elisabeth"><span>1873</span>Le père d’Élisabeth est à la page suivante, une piste côté Lucien ${ic('arrow')}</a>
@@ -159,6 +160,18 @@ function heritagePage(){
  <p class="h-digital">Suzanne Michel, l’arrière-grand-mère de Willy du côté des Pieper, était couturière à Sarrelouis. Son père Antoine était cordonnier. Et Christian, le père présumé de son mari Joachim Pieper&nbsp;? Les généalogistes en font un autre cordonnier, à Lenzen sur l’Elbe. On espérait le reconnaître à son métier. Puis on a ouvert un livre de 1804 et lu, au milieu d’une longue liste, ${heritagePassage('christianpieper','«&nbsp;45 Schuster&nbsp;»')}. Quarante-cinq cordonniers pour 2&#8239;095 habitants.</p>
  ${heritageProof('La couturière et les cordonniers de Lenzen','SAL1 P1 P2 PLZ1 PLZ2 PLZ15 PLZ13 PLZ14')}
  ${heritageProof('Le palmarès, le rectificatif et les artisans','PP1 PPM20 PPM21 PPM22 PPM23 PPM24 PPM19 PPM1 PPM18 PPM32 PPM33 PPM2 PPM30 PPM31 PPM7 PPM25 PPM26 PPM27 PPM28')}
+ <h3 class="h-digital" id="heritage-hatice" tabindex="-1">Les quatre-vingts diamants de Hatice</h3>
+ <p class="h-digital">Une piste encore incertaine du côté de Willy nous emmène à Constantinople à la fin du XVIIIᵉ siècle. Un mercredi matin, Hatice Sultan, sœur du sultan Selim III, envoie quatre-vingts diamants à Antoine Ignace Melling. Il doit les faire coudre dès maintenant. Les autres suivront.</p>
+ <p class="h-digital">À quoi sont destinés ces diamants&nbsp;? À <strong>un étui à peigne</strong>.</p>
+ <figure class="h-landscape h-digital">
+ ${heritagePhoto(25,'Le palais de Hatice Sultan et les embarcations sur le Bosphore')}
+ <figcaption>Le palais de Hatice Sultan sur le Bosphore. Gravure d’après Antoine Ignace Melling. ${heritageLink('MZ10','Voir la gravure en grand')} · Domaine public.</figcaption>
+ </figure>
+ <p class="h-digital">L’homme qui a aménagé ce palais doit aussi livrer une moustiquaire. Quand arrivera-t-elle&nbsp;? Hatice la veut pour demain. Quelques lignes plus bas dans ${heritageLink('MZ47','la transcription des billets')}, c’est dimanche. Les robes et l’étui sont arrivés, écrit la princesse. Elle demande qu’on installe la moustiquaire mercredi.</p>
+ <p class="h-digital">On aimerait pouvoir compter les jours de retard. Les deux billets n’ont ni mois ni année. Rien ne garantit même qu’il s’agisse du même étui ou de la même moustiquaire.</p>
+ <p class="h-digital">Pour voir comment Hatice écrivait, regardez ${heritageLink('MZ49','le billet du jeudi')}. En haut, «&nbsp;Melling Calfa&nbsp;». Le texte est en turc, écrit en caractères latins. Tout en bas, le jour est en italien.</p>
+ <p class="h-digital">Et le peintre de Saint-Avold&nbsp;? ${heritageLink('MZ46','Joseph Melling')} était l’oncle d’Antoine et lui avait enseigné la peinture à Strasbourg. C’est par la mère de Joseph, Agnès Metzinger, que ${heritagePassage('hatice','la piste remonte vers les Pieper')}. Le baptême de Marie Marguerite, qui serait la sœur d’Agnès, manque encore.</p>
+ ${heritageProof('Les billets de Hatice et la famille des peintres','MZ47 MZ48 MZ49 MZ50 MZ10 MZ46 MZ34 MZ25 MZ1 MZ7 MZ2 MZ11')}
  <h3 class="h-digital" id="heritage-bernard" tabindex="-1">Deux Marguerite, une signature</h3>
  <p class="h-digital">Une piste du côté de Willy nous mène à la mairie du 20ᵉ arrondissement de Paris. Deux femmes sont là, devant le même registre. Toutes deux s’appellent Marguerite. L’une vient de déclarer qu’elle ne sait pas signer. Juste sous ces mots, l’autre écrit son prénom en toutes lettres.</p>
  ${signatureMuller()}
@@ -168,7 +181,13 @@ function heritagePage(){
  <p class="h-digital">Il a fallu passer du 20ᵉ au 19ᵉ arrondissement. Dans ${heritageLink('PMT21','une table')}, l’enfant s’appelle Ernest Alexandre. Dans ${heritageLink('PMT20','l’autre')}, Albert Ernest. La première indique le 3 juin. La seconde donne un numéro, le 1565. Et là, ${heritageLink('PMT19','dans l’acte de décès')}, les trois prénoms se rejoignent enfin. Albert Ernest Alexandre est mort le 2 juillet 1887. Il avait un mois.</p>
  <p class="h-digital">Un ${heritagePassage('enfantshector','autre Albert')} naît en 1890. Son grand-père Bernard signe à sa naissance, puis, moins de trois mois plus tard, ${heritageLink('PMT17','à son décès')}.</p>
  <p class="h-digital">En 1891, ${heritageLink('PMT4','Marguerite, la mère')}, puis ${heritageLink('PMT1','Bernard, son fils')}, meurent à 326 jours d’intervalle. ${heritageLink('PMT2','Bernard, le père')}, meurt en 1898. Les ${heritagePassage('bernardprintz','trois actes')} donnent le 4 rue de la Chine. C’était ${heritageLink('PMT3','l’hôpital Tenon')}.</p>
- ${heritageProof('Les deux mariages et les registres de Paris','PMT8 PMT9 PMT16 PMT10 PMT11 PMT14 PMT15 PMT19 PMT20 PMT21 PMT12 PMT17 PMT13 PMT18 PMT4 PMT5 PMT6 PMT1 PMT2 PMT3 PMH17 PMH18 PMH19 PMH20 PMH64 M11')}
+ <p class="h-digital">Et la jeune femme qui avait signé en 1889&nbsp;? Quatre ans plus tard, la mairie la classe deux fois. Essayez de la retrouver dans ces deux pages.</p>
+ ${tablesMarguerite()}
+ <p class="h-digital">Les deux noms conduisent à la même adresse, au 26 rue Duris. Marguerite y meurt le samedi 18 février 1893 à huit heures et demie du soir. Elle a 35 ans. Le lundi, c’est son mari qui signe.</p>
+ <p class="h-digital">Il faut avancer de trente-huit ans et changer de département pour retrouver le prénom d’Émilie. Sur ${heritagePassage('hectorvoid','une seule double page du village de Void')}, deux foyers Hector se font face.</p>
+ <p class="h-digital">À droite, chez le cultivateur Lucien Hector, on lit «&nbsp;sa sœur&nbsp;». C’est très probablement notre Émilie, née à Paris en 1888. Pour comprendre pourquoi ils ont deux mères différentes, il faut ouvrir ${heritagePassage('nocevacon','le seul mariage de Vacon en 1896')}.</p>
+ <p class="h-digital">Du second mariage de Jean Baptiste sont nés ${heritagePassage('ruechambon','quatre enfants rue Chambon')}. L’aîné, ${heritageLink('PMT52','Jean André')}, a eu vingt et un ans vingt jours avant de mourir dans la Somme. Sa sœur Marie Amélie ${heritagePassage('anniversairehector','s’est mariée le jour de ses vingt-huit ans')}.</p>
+ ${heritageProof('Les mariages et les registres de Paris et de la Meuse','PMT8 PMT9 PMT16 PMT10 PMT11 PMT14 PMT15 PMT19 PMT20 PMT21 PMT12 PMT17 PMT13 PMT18 PMT4 PMT5 PMT6 PMT1 PMT2 PMT3 PMH17 PMH18 PMH19 PMH20 PMH64 M11 PMT22 PMT23 PMT24 PMT25 PMT26 PMT27 PMT28 PMT29 PMT30 PMT34 PMT35 PMT44 PMT47 PMT51 PMT52 PMT53')}
  </section>
 
  <section class="h-leaf" id="chapitre-1">
