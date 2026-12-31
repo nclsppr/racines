@@ -13922,8 +13922,8 @@
 2 STAT challenged
 1 FAMS @F375@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Éric Pfeiffer le cite comme père de Marie Élisabeth Bircker. Un Jean Jacques, fils d’Henri et de Catherine selon un relevé de mariage, épouse Anne Marguerite Wagner en 1729. Les actes de Siewiller doivent encore établir s’il s
-2 CONC ’agit du même époux en 1741.
+1 NOTE Éric Pfeiffer le cite comme père de Marie Élisabeth Bircker. Le 25 janvier 1729 à Siewiller, un Jean Jacques Bircker, fils d’Henri et de Catherine Buchholzer, épouse une Wagner. Une mention de veuvage ou de filiation dans le maria
+2 CONC ge de 1741 permettrait de vérifier s’il s’agit du même homme.
 1 SOUR @SEP750@
 1 SOUR @SEP1500@
 1 SOUR @SEP1501@
@@ -13933,6 +13933,7 @@
 1 SOUR @STYS87@
 1 SOUR @STYS88@
 1 SOUR @STYS63@
+1 SOUR @SBIR62@
 0 @I751@ INDI
 1 NAME Marie Catherine /BAUMGARTEN/
 2 GIVN Marie Catherine
@@ -18872,9 +18873,9 @@
 2 STAT challenged
 1 FAMS @F750@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE À Siewiller, le prêtre note le décès d’Henri le 13 janvier 1742 et son inhumation le 15. Il lui donne environ 64 ans. Sa naissance vers 1678 se déduit donc aussi du registre. Le mariage de Jean Jacques Bircker avec Anne Marguerit
-2 CONC e Wagner en 1729 ressort sous les prénoms de parents Henri et Catherine. L’identité de la mère d’Henri reste ouverte. Marie Friedrich, qui aurait épousé Veit en 1674, s’accorde mieux avec cette chronologie qu’Agnès Sins, do
-2 CONC nt les noces sont situées en 1683. Aucun parent n’est nommé à la sépulture.
+1 NOTE Henri Bircker et Catherine Buchholzer figurent dans le mariage de Jean Jacques à Siewiller le 25 janvier 1729. La marque du père du marié forme une boucle. Le registre de Siewiller donne à Henri environ 64 ans à sa mort, le 13 janvi
+2 CONC er 1742. On l’enterre le 15. Une naissance vers 1678 s’accorde mieux avec le mariage de Marie Friedrich et Vitus Bürger en 1674 qu’avec les noces proposées pour Veit et Agnès Sins en 1683. Sa sépulture ne donne aucun parent. I
+2 CONC l faut retrouver son baptême pour trancher.
 1 SOUR @SEP1500@
 1 SOUR @SEP3000@
 1 SOUR @SEP3001@
@@ -18887,6 +18888,8 @@
 1 SOUR @STYS83@
 1 SOUR @STYS84@
 1 SOUR @SBIR93@
+1 SOUR @SBIR62@
+1 SOUR @SSBK4@
 0 @I1501@ INDI
 1 NAME Catherine /BUCHHOLTZER/
 2 GIVN Catherine
@@ -18901,11 +18904,13 @@
 2 SOUR @SEP1501@
 1 FAMS @F750@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Éric Pfeiffer la cite comme mère de Jean Jacques Bircker. Le relevé du mariage de 1729 concorde avec le prénom de Catherine. La recherche sur le nom Buchholtzer retrouve des arbres.
+1 NOTE Le mariage du 25 janvier 1729 à Siewiller donne pour mère de Jean Jacques une Catherine dont le nom se lit Buchholzer. La graphie Buchholtzer vient de l’arbre. Le lien avec le Jean Jacques qui épouse Marie Catherine Baumgarten en 17
+2 CONC 41 reste à vérifier.
 1 SOUR @SEP1501@
 1 SOUR @STYS54@
 1 SOUR @STYS83@
 1 SOUR @STYS85@
+1 SOUR @SBIR62@
 0 @I1502@ INDI
 1 NAME Jean Martin /BAUMGARTEN/
 2 GIVN Jean Martin
@@ -23460,10 +23465,9 @@
 2 STAT challenged
 1 FAMS @F1500@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Éric Pfeiffer lui attribue la mairie de Siewiller de 1684 à 1690 et le titre de maître des grandes œuvres. La naissance proposée à See en 1645 reste introuvable. D’autres arbres donnent 1647 ou environ 1655. Le prénom de Veit fi
-2 CONC gure avec celui d’Agnès dans un relevé de baptême du Bas-Rhin en 1684. L’union antérieure avec Marie Friedrich et la parenté avec Elias Pircher restent à vérifier. Le Centre généalogique de l’Alsace Bossue ne signale aucun
-2 CONC e occurrence à Bouquenom dans sa réponse. La graphie Burcker invite à vérifier également les variantes à Siewiller.
-1 SOUR @SBIRCG@
+1 NOTE Éric Pfeiffer lui attribue la mairie de Siewiller de 1684 à 1690 et le titre de maître des grandes œuvres. La naissance proposée à See en 1645 reste introuvable. D’autres arbres donnent 1647 ou environ 1655. À Bouquenom, le 20 m
+2 CONC ai 1674, le mari de Marie Friedrich se lit Vitus Bürger. L’acte le dit tyrolien. Le nom de la juridiction paraît être Landeck. Or en 1674 See relevait de Laudegg, ou Laudeck. Une seule lettre change la piste. La lecture du nom et l
+2 CONC e lieu de naissance restent à vérifier. Il reste à établir que ce Vitus est bien Veit Bircker, cité avec Agnès dans un relevé de baptême de 1684. Sa filiation avec Elias Pircher demeure une hypothèse.
 1 SOUR @SEP3000@
 1 SOUR @SEP6000@
 1 SOUR @SEP6001@
@@ -23478,6 +23482,9 @@
 1 SOUR @STYS77@
 1 SOUR @STYS8@
 1 SOUR @STYS14@
+1 SOUR @SSBK4@
+1 SOUR @SSBK6@
+1 SOUR @SSBK7@
 0 @I3001@ INDI
 1 NAME Agnès /SINS/
 2 GIVN Agnès
@@ -79273,13 +79280,15 @@
 2 SOUR @STYS58@
 2 SOUR @STYS82@
 1 FAMS @F964304@
-1 NOTE Donnée comme originaire de Siewiller, elle aurait épousé Veit à Bockenheim le 20 mai 1674. Le mariage et la maternité d’Henri sont deux questions distinctes.
+1 NOTE Le 20 mai 1674 à Bouquenom, Maria Friedrich, de Siewiller, épouse un Tyrolien dont le nom se lit Vitus Bürger. Le témoin Henri Friedrich porte le même nom qu’elle. Son lien avec lui, l’identité de Vitus avec Veit Bircker et l
+2 CONC a maternité d’Henri Bircker restent à établir.
 1 SOUR @STYS52@
 1 SOUR @STYS53@
 1 SOUR @STYS54@
 1 SOUR @STYS58@
 1 SOUR @STYS59@
 1 SOUR @STYS82@
+1 SOUR @SSBK4@
 0 @I965937@ INDI
 1 NAME Matheus /BIRCKER/
 2 GIVN Matheus
@@ -79312,23 +79321,34 @@
 2 SOUR @STYS83@
 2 SOUR @STYS87@
 2 SOUR @STYS88@
+1 ASSO @I974917@
+2 RELA Témoin possible
+2 SOUR @SBIR62@
+2 SOUR @SBIR73@
 1 FAMS @F964309@
-1 NOTE En 1729 le relevé du mariage avec Anne Marguerite Wagner répond aux prénoms de parents Henri et Catherine. L’identité de la mère et le rapprochement avec l’époux de Marie Catherine Baumgarten restent à vérifier.
+1 NOTE Le 25 janvier 1729 à Siewiller, Jean Jacques, fils d’Henri Bircker et de Catherine Buchholzer, épouse Marguerite Wagner. Il signe à gauche. Son père laisse une marque en boucle. On cherche encore si Jean Jacques se remarie en 174
+2 CONC 1 avec Marie Catherine Baumgarten.
 1 SOUR @STYS83@
 1 SOUR @STYS84@
 1 SOUR @STYS55@
 1 SOUR @STYS85@
 1 SOUR @STYS87@
+1 SOUR @SBIR62@
 0 @I965939@ INDI
 1 NAME Anne Marguerite /WAGNER/
 2 GIVN Anne Marguerite
 2 SURN WAGNER
 1 SEX F
+1 FAMC @F974614@
 1 FAMS @F964309@
-1 NOTE Un relevé du Bas-Rhin mentionne son mariage avec Jean Jacques Bircker en 1729. La précision du 25 janvier à Siewiller vient d’un arbre.
+1 NOTE Fille de Jean Georges Wagner et d’Anne Marie Bleichner. Au mariage du 25 janvier 1729, on croit lire Maria Margaretha Wagnerin. La forme Anne Marguerite, fréquente dans les relevés, reste ici un nom de recherche. Pour trancher, il fa
+2 CONC udrait confronter le baptême et les actes de ses enfants. Une petite croix figure à la place de sa signature.
 1 SOUR @STYS84@
 1 SOUR @STYS83@
 1 SOUR @STYS55@
+1 SOUR @SBIR62@
+1 SOUR @SBIR75@
+1 SOUR @SBIR76@
 0 @I965940@ INDI
 1 NAME Agatha
 2 GIVN Agatha
@@ -94969,6 +94989,113 @@
 1 NOTE Né à quatre heures du matin au 16 passage de Ménilmontant. Son frère Julien est né à la même adresse deux ans plus tôt. Un mariage avec Gabrielle Émilie Thomas est porté en marge.
 1 SOUR @SJVR8@
 1 SOUR @SJVR3@
+0 @I974914@ INDI
+1 NAME Jean Georges /WAGNER/
+2 GIVN Jean Georges
+2 SURN WAGNER
+1 SEX M
+1 FAMS @F974614@
+1 NOTE Père de la mariée à Siewiller le 25 janvier 1729. Dans le bas de la page, une croix est désignée comme la marque du père de l’épouse.
+1 SOUR @SBIR62@
+1 SOUR @SBIR75@
+0 @I974915@ INDI
+1 NAME Anne Marie /BLEICHNER/
+2 GIVN Anne Marie
+2 SURN BLEICHNER
+1 SEX F
+1 FAMS @F974614@
+1 NOTE Nommée auprès de Jean Georges Wagner au mariage de leur fille en 1729. La parenté avec les Bleichner du mariage de 1748 reste à établir.
+1 SOUR @SBIR62@
+1 SOUR @SBIR75@
+0 @I974916@ INDI
+1 NAME Marie Marguerite /BIRCKER/
+2 GIVN Marie Marguerite
+2 SURN BIRCKER
+1 SEX F
+1 FAMC @F974615@
+1 FAMS @F974617@
+1 NOTE Au bas de son mariage à Siewiller, le 20 février 1748, sa marque se lit M M B. Une dispense au quatrième degré des deux côtés est datée du 29 janvier. Son lien avec les Bircker de la branche d’Yvette reste à établir.
+1 SOUR @SBIR73@
+1 SOUR @SBIR78@
+1 SOUR @SBIR74@
+0 @I974917@ INDI
+1 NAME Mathias /BIRCKER/
+2 GIVN Mathias
+2 SURN BIRCKER
+1 SEX M
+1 ASSO @I965938@
+2 RELA Marié de 1729 possible
+2 SOUR @SBIR62@
+2 SOUR @SBIR73@
+1 ASSO @I974922@
+2 RELA Signature à comparer
+2 SOUR @SBIR73@
+2 SOUR @SBIR66@
+1 FAMS @F974615@
+1 NOTE Père de Marie Marguerite au mariage de 1748. Sa marque ressemble à celle de Mathias Bircker, témoin en 1729. On ignore si les deux marques viennent de la même main.
+1 SOUR @SBIR73@
+1 SOUR @SBIR78@
+1 SOUR @SBIR62@
+0 @I974918@ INDI
+1 NAME Marguerite /UNTEREINER/
+2 GIVN Marguerite
+2 SURN UNTEREINER
+1 SEX F
+1 FAMS @F974615@
+1 NOTE Nommée avec Mathias Bircker au mariage de leur fille Marie Marguerite, le 20 février 1748 à Siewiller.
+1 SOUR @SBIR73@
+1 SOUR @SBIR78@
+0 @I974919@ INDI
+1 NAME Jean /BLEICHNER/
+2 GIVN Jean
+2 SURN BLEICHNER
+1 SEX M
+1 FAMC @F974616@
+1 FAMS @F974617@
+1 NOTE À Siewiller en 1748, Jean et son père portent le même nom. Sous la dispense, deux mentions permettent de distinguer la signature du marié de celle du père.
+1 SOUR @SBIR73@
+1 SOUR @SBIR79@
+1 SOUR @SBIR74@
+0 @I974920@ INDI
+1 NAME Jean /BLEICHNER/
+2 GIVN Jean
+2 SURN BLEICHNER
+1 SEX M
+1 FAMS @F974616@
+1 NOTE Le père de Jean accompagne son fils à son mariage le 20 février 1748. Sous le nom du fils on lit la mention latine pater sponsi auprès de celui du père.
+1 SOUR @SBIR73@
+1 SOUR @SBIR79@
+0 @I974921@ INDI
+1 NAME Marie Odile /JUNG/
+2 GIVN Marie Odile
+2 SURN JUNG
+1 SEX F
+1 FAMS @F974616@
+1 NOTE Le mariage de son fils Jean donne en latin les prénoms Maria Ottilia.
+1 SOUR @SBIR73@
+1 SOUR @SBIR79@
+0 @I974922@ INDI
+1 NAME Jean Mathias /BIRCKER/
+2 GIVN Jean Mathias
+2 SURN BIRCKER
+1 SEX M
+1 ASSO @I974917@
+2 RELA Marque à comparer
+2 SOUR @SBIR73@
+2 SOUR @SBIR66@
+1 FAMS @F974618@
+1 NOTE Il signe son mariage en lettres à Siewiller le 28 janvier 1738. L’acte le dit fils de feu Philippe. Le prénom Mathias seul ne permet pas de reconnaître en lui le témoin de 1729 ou le père de 1748.
+1 SOUR @SBIR66@
+1 SOUR @SBIR77@
+0 @I974923@ INDI
+1 NAME Jeanne /MULLER/
+2 GIVN Jeanne
+2 SURN MULLER
+1 SEX F
+1 FAMS @F974618@
+1 NOTE À son mariage le 28 janvier 1738, le prêtre la nomme Johanna et mentionne la paroisse de Schalbach. Une croix accompagne la mention de la mariée.
+1 SOUR @SBIR66@
+1 SOUR @SBIR77@
 0 @I940026@ INDI
 1 NAME Thomas /ANDRES/
 2 GIVN Thomas
@@ -105315,19 +105442,23 @@
 2 SOUR @STYS52@
 2 SOUR @STYS53@
 2 SOUR @STYS59@
-2 NOTE Mariage à confirmer à Bouquenom. Attribution de Marie Friedrich et date proposées par des arbres.
+2 SOUR @SSBK4@
+2 NOTE Le 20 mai 1674, le registre donne Marie Friedrich et un Tyrolien dont le nom se lit Vitus Bürger. Le rapprochement de ce dernier avec Veit Bircker reste hypothétique.
 1 SOUR @STYS52@
 1 SOUR @STYS53@
 1 SOUR @STYS59@
+1 SOUR @SSBK4@
 0 @F964309@ FAM
 1 HUSB @I965938@
 1 WIFE @I965939@
 1 MARR
-2 DATE 1729
-2 PLAC Bas-Rhin
+2 DATE 25 JAN 1729
+2 PLAC Siewiller, Bas-Rhin, France
+2 SOUR @SBIR62@
 2 SOUR @STYS83@
 2 SOUR @STYS84@
-2 NOTE Année et département selon le relevé de mariage. Le jour et la paroisse restent à vérifier.
+2 NOTE Date, lieu et parents des époux lus dans le registre. Maria Margaretha semble écrit pour la mariée, également appelée Anne Marguerite dans les relevés.
+1 SOUR @SBIR62@
 1 SOUR @STYS83@
 1 SOUR @STYS84@
 0 @F964310@ FAM
@@ -108020,6 +108151,47 @@
 1 CHIL @I974910@
 1 SOUR @SHLG24@
 1 SOUR @SHLG26@
+0 @F974614@ FAM
+1 HUSB @I974914@
+1 WIFE @I974915@
+1 CHIL @I965939@
+1 SOUR @SBIR62@
+1 SOUR @SBIR75@
+0 @F974615@ FAM
+1 HUSB @I974917@
+1 WIFE @I974918@
+1 CHIL @I974916@
+1 SOUR @SBIR73@
+1 SOUR @SBIR78@
+0 @F974616@ FAM
+1 HUSB @I974920@
+1 WIFE @I974921@
+1 CHIL @I974919@
+1 SOUR @SBIR73@
+1 SOUR @SBIR79@
+0 @F974617@ FAM
+1 HUSB @I974919@
+1 WIFE @I974916@
+1 MARR
+2 DATE 20 FEB 1748
+2 PLAC Siewiller, Bas-Rhin, France
+2 SOUR @SBIR73@
+2 SOUR @SBIR78@
+2 SOUR @SBIR79@
+2 NOTE Dispense de consanguinité du 29 janvier 1748 au quatrième degré égal. L’acte de mariage ne donne pas le nom de l’ancêtre commun.
+1 SOUR @SBIR73@
+1 SOUR @SBIR78@
+1 SOUR @SBIR79@
+0 @F974618@ FAM
+1 HUSB @I974922@
+1 WIFE @I974923@
+1 MARR
+2 DATE 28 JAN 1738
+2 PLAC Siewiller, Bas-Rhin, France
+2 SOUR @SBIR66@
+2 SOUR @SBIR77@
+1 SOUR @SBIR66@
+1 SOUR @SBIR77@
 0 @F940036@ FAM
 1 HUSB @I940036@
 1 WIFE @I197@
@@ -112907,6 +113079,7 @@
 1 SOUR @STYS87@
 1 SOUR @STYS88@
 1 SOUR @STYS63@
+1 SOUR @SBIR62@
 1 SOUR @SEP751@
 1 SOUR @SEP1502@
 1 SOUR @SEP1503@
@@ -114516,6 +114689,8 @@
 1 SOUR @STYS83@
 1 SOUR @STYS84@
 1 SOUR @SBIR93@
+1 SOUR @SBIR62@
+1 SOUR @SSBK4@
 1 SOUR @SEP1501@
 1 SOUR @STYS85@
 0 @F751@ FAM
@@ -116088,7 +116263,6 @@
 2 SOUR @SEP3000@
 2 SOUR @SEP3001@
 2 NOTE Éric Pfeiffer propose cette union environ cinq ans après la naissance estimée d’Henri. Marie Friedrich pourrait être sa mère.
-1 SOUR @SBIRCG@
 1 SOUR @SEP3000@
 1 SOUR @SEP6000@
 1 SOUR @SEP6001@
@@ -116103,6 +116277,9 @@
 1 SOUR @STYS77@
 1 SOUR @STYS8@
 1 SOUR @STYS14@
+1 SOUR @SSBK4@
+1 SOUR @SSBK6@
+1 SOUR @SSBK7@
 1 SOUR @SEP3001@
 1 SOUR @SEP6002@
 1 SOUR @SEP6003@
@@ -139550,8 +139727,6 @@
 1 TITL Bernd Gauer • Die Einwohner von Schwarzenholz vor 1906, M–Z, p. 684, foyer 1405, Jacob Mohr et Anna Catharina Weis, d’après un relevé
 0 @SVKA1908@ SOUR
 1 TITL Völklingen • Orientation du service de l’état civil vers les archives municipales et accusé de réception du 27 décembre 2026, recherche Walter en 1908
-0 @SBIRCG@ SOUR
-1 TITL Centre généalogique de l’Alsace Bossue • Réponse de décembre 2026 au sujet de Veit Bircker ou Burcker et de Bouquenom
 0 @SOBIP27@ SOUR
 1 TITL Archives diplomatiques • Formulaire de demande, reprise des démarches en janvier 2027
 1 NOTE https://demarche.numerique.gouv.fr/commencer/contacter-les-archives-diplomatiques
@@ -145295,4 +145470,43 @@
 0 @SBIR93@ SOUR
 1 TITL Archives d’Alsace • Siewiller, 3 E 467 /1, vue 93 sur 108, Henri Bircker, mort le 13 et inhumé le 15 janvier 1742
 1 NOTE https://archives67.alsace.eu/ark:/78665/2091272/dao/0/93
+0 @SSBK4@ SOUR
+1 TITL Archives d’Alsace, site de Strasbourg • Bouquenom, 3 E 434 /2/1, vue 88 sur 147, à gauche, deuxième acte. Mariage de Vitus et Maria le 20 mai 1674
+1 NOTE https://archives67.alsace.eu/ark:/78665/1895630/dao/0/88
+0 @SSBK5@ SOUR
+1 TITL Archives d’Alsace • Réutilisation des documents, Licence Ouverte Etalab
+1 NOTE https://archives.alsace.eu/informations-pratiques/pendant-ma-visite/reproduire-et-reutiliser-des-documents/
+0 @SBIR62@ SOUR
+1 TITL Archives d’Alsace, site de Strasbourg • Siewiller, 3 E 467 /1, vue 62 sur 108, 25 janvier 1729, Jean Jacques Bircker et Marguerite Wagner, parents et marques
+1 NOTE https://archives67.alsace.eu/ark:/78665/2091272/dao/0/62
+0 @SBIR66@ SOUR
+1 TITL Archives d’Alsace, site de Strasbourg • Siewiller, 3 E 467 /1, vue 66 sur 108, 28 janvier 1738, Jean Mathias Bircker et Jeanne Muller, signature du marié
+1 NOTE https://archives67.alsace.eu/ark:/78665/2091272/dao/0/66
+0 @SBIR73@ SOUR
+1 TITL Archives d’Alsace, site de Strasbourg • Siewiller, 3 E 467 /1, vue 73 sur 108, 20 février 1748, Jean Bleichner et Marie Marguerite Bircker, dispense du 29 janvier et marques
+1 NOTE https://archives67.alsace.eu/ark:/78665/2091272/dao/0/73
+0 @SBIR74@ SOUR
+1 TITL Archives d’Alsace • Les dispenses de consanguinité, p. 1, calcul des degrés et contenu possible du dossier
+1 NOTE https://archives.alsace.eu/media/qudmqkow/dispenses-de-consanguinit%C3%A9.pdf#page=1
+0 @SBIR75@ SOUR
+1 TITL Généalogie OTT • Famille Bircker et Wagner, Siewiller, 25 janvier 1729, prénom Anne Marguerite à confronter à l’acte
+1 NOTE https://genealogie.ott.fr/genatoile/pag160.html
+0 @SBIR76@ SOUR
+1 TITL Filae • Variantes du prénom de Marguerite Wagner avec Jean Jacques Bircker, recherche limitée à 1729
+1 NOTE https://www.filae.com/search?ln=Wagner&pln=Bircker&pfn=Jean+Jacques&sy=1729&ey=1729&yf=5
+0 @SBIR77@ SOUR
+1 TITL Filae • Relevé du Bas-Rhin, Jean Mathias Bircker et Muller, recherche limitée à 1738
+1 NOTE https://www.filae.com/search?ln=Bircker&pln=Muller&sy=1738&ey=1738&yf=5
+0 @SBIR78@ SOUR
+1 TITL Filae • Relevé du Bas-Rhin, recherche en 1748 de Marie Marguerite Bircker avec Mathias et Untereiner pour parents
+1 NOTE https://www.filae.com/search?ln=Bircker&fn=Marie+Marguerite&ffn=Mathias&mln=Untereiner&sy=1748&ey=1748&yf=5
+0 @SBIR79@ SOUR
+1 TITL Filae • Relevé du Bas-Rhin, recherche en 1748 de Jean Bleichner, conjoint Bircker, père Jean et mère Jung
+1 NOTE https://www.filae.com/search?ln=Bleichner&fn=Jean&ffn=Jean&mln=Jung&pln=Bircker&sy=1748&ey=1748&yf=5
+0 @SSBK6@ SOUR
+1 TITL Tiroler Landesarchiv • Tiroler Geschichtsquellen 34, notices Landeck et Laudegg, passage sur la commune de See et le changement de juridiction en 1770
+1 NOTE https://www.tirol.gv.at/fileadmin/themen/kunst-kultur/landesarchiv/downloads/TGQ34_OCR_Gesamt_homepage.pdf#page=135
+0 @SSBK7@ SOUR
+1 TITL Geschichte Tirol • See, histoire locale et ancienne appartenance à la juridiction de Laudeck
+1 NOTE https://www.geschichte-tirol.com/posts/see/
 0 TRLR

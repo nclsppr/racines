@@ -373,7 +373,8 @@ function heritagePage(){
  <h1 id="h-title">La médaille de papier de Willy Pieper</h1>
  <p>En 1931, un apprenti ferblantier de Merlebach remporte le bronze. Quatre jours après le palmarès, le journal prévient qu’aucune médaille ne sera distribuée.</p>
  <div class="h-tools"><button class="btn" data-tour>Lire l’histoire ${ic('down')}</button><button data-heritage-copy>Partager</button><button data-act="print">Imprimer</button><span role="status" id="h-status"></span></div>
- <div role="navigation" class="h-picks h-digital" aria-label="Cinquante-quatre histoires à découvrir">
+ <div role="navigation" class="h-picks h-digital" aria-label="Cinquante-cinq histoires à découvrir">
+ <a href="#heritage-bouquenom"><span>1674</span>Un Tyrolien et deux marques · piste côté Yvette ${ic('arrow')}</a>
  <a href="#heritage-eugenie"><span>1915</span>Les quatre témoins d’Eugénie · piste côté Willy ${ic('arrow')}</a>
  <a href="#heritage-fontaine"><span>1880</span>Sept enfants, puis un mot pour le grand-père · piste côté Liliane ${ic('arrow')}</a>
  <a href="#heritage-elisabeth"><span>1874</span>Trois mariages en 272 jours · piste côté Lucien ${ic('arrow')}</a>
@@ -456,6 +457,22 @@ function heritagePage(){
  <p class="h-digital">Suzanne Michel, l’arrière-grand-mère de Willy du côté des Pieper, était couturière à Sarrelouis. Son père Antoine était cordonnier. Et Christian, le père présumé de son mari Joachim Pieper&nbsp;? Les généalogistes en font un autre cordonnier, à Lenzen sur l’Elbe. On espérait le reconnaître à son métier. Puis on a ouvert un livre de 1804 et lu, au milieu d’une longue liste, ${heritagePassage('christianpieper','«&nbsp;45 Schuster&nbsp;»')}. Quarante-cinq cordonniers pour 2&#8239;095 habitants.</p>
  ${heritageProof('La couturière et les cordonniers de Lenzen','SAL1 P1 P2 PLZ1 PLZ2 PLZ15 PLZ13 PLZ14')}
  ${heritageProof('Le palmarès, le rectificatif et les artisans','PP1 PPM20 PPM21 PPM22 PPM23 PPM24 PPM19 PPM1 PPM18 PPM32 PPM33 PPM2 PPM30 PPM31 PPM7 PPM25 PPM26 PPM27 PPM28')}
+ <h3 class="h-digital" id="heritage-bouquenom" tabindex="-1">Le Tyrol en un mot, Mathias en trois traits</h3>
+ <p class="h-digital">Sur une piste encore incertaine du côté d’Yvette Breyer, on cherchait un homme appelé Veit Bircker. Le 20 mai 1674, à Bouquenom, Marie Friedrich de Siewiller épouse un homme dont le nom se lit <strong>Vitus Bürger</strong>. Repérez son prénom à droite, puis revenez vers la gauche à la ligne suivante. Le curé a écrit <em lang="la">tyrolensis</em>. Le marié vient du Tyrol.</p>
+ <figure class="h-digital h-bouquenom">
+  <a href="${e(S.SBK4.url)}" target="_blank" rel="noopener noreferrer">${img('vitus1674','Le 20 mai 1674, Vitus Bürger est dit tyrolensis. Viennent ensuite le nom de la juridiction, difficile à lire, puis celui de Maria Friedrich.','width="1010" height="329" loading="lazy"')}</a>
+  <figcaption>${heritageLink('SBK4','Mariage du 20 mai 1674 à Bouquenom')}, détail. Archives d’Alsace, site de Strasbourg, 3 E 434 /2/1, vue 88 sur 147. Consulté le 31 décembre 2026. ${heritageLink('SBK5','Licence Ouverte')}.</figcaption>
+ </figure>
+ <p class="h-digital">Un peu plus loin, le curé passe du latin à l’allemand. On croit lire <em lang="de">Gericht Landeck</em>, la juridiction de Landeck. Or le village de See, où l’on cherchait Veit, dépendait alors de ${heritageLink('SBK7','Laudeck')}. Relisez les deux noms. Un <em>n</em> ou un <em>u</em>, et ${heritagePassage('bouquenom','on change de juridiction')}.</p>
+ <p class="h-digital">Il faudra encore <strong>96 ans</strong>, jusqu’en 1770, pour que la justice de See passe à ${heritageLink('SBK6','Landeck')}. Le prêtre ne nomme aucun village pour Vitus. Pour savoir si Marie et lui sont les parents d’${heritagePassage('merehenri','Henri Bircker')}, on cherche le baptême d’Henri, vers 1678.</p>
+ <p class="h-digital">À Siewiller, on retrouve Henri au ${heritageLink('BIR62','mariage de son fils Jean Jacques en 1729')}. Au bas de la page, sur six personnes en plus du curé, deux écrivent leur nom. Les quatre autres laissent une marque. Celle d’Henri fait une boucle. Tout à droite, près du nom de Mathias Bircker, un témoin, on voit deux traits debout et un troisième en travers.</p>
+ <figure class="h-digital h-marques">
+  <div><a href="${e(S.BIR62.url)}" target="_blank" rel="noopener noreferrer"><span>1729</span><svg viewBox="0 0 124 86" role="img" aria-label="Deux traits verticaux inégaux traversés par un trait presque horizontal"><path d="M46 9 Q45 44 46 78 M74 18 Q75 43 78 63 M12 35 Q51 38 93 37 Q101 37 105 42"/></svg>Le témoin</a>
+  <a href="${e(S.BIR73.url)}" target="_blank" rel="noopener noreferrer"><span>1748</span><svg viewBox="0 0 124 86" role="img" aria-label="Deux traits verticaux inégaux, le dernier plus court, traversés par un trait incliné"><path d="M48 7 Q48 48 47 79 M73 22 L77 74 M13 30 Q18 34 36 33 Q69 34 108 41"/></svg>Le père de la mariée</a></div>
+  <figcaption>Schémas d’après les deux actes de Siewiller. Chaque dessin mène à sa page du registre. ${heritagePassage('marquesbircker','Comparer les deux marques')}.</figcaption>
+ </figure>
+ <p class="h-digital">Dix-neuf ans plus tard, le même dessin apparaît aux ${heritageLink('BIR73','noces de Marie Marguerite Bircker')}, à droite de ses trois grandes lettres, <strong>M M B</strong>. C’est la marque de son père. Lui aussi s’appelle Mathias. Est-ce la même main&nbsp;? Un ${heritagePassage('jeanmathias','troisième acte')}, entre les deux, empêche de conclure trop vite.</p>
+ <p class="h-digital">Le 29 janvier 1748, vingt-deux jours avant les noces, Marie Marguerite et Jean Bleichner ont obtenu une ${heritageLink('BIR74','dispense de parenté')}. En remontant ${heritagePassage('dispensebircker','quatre générations de chaque côté')}, leurs deux arbres se rejoignent. Le nom de l’ancêtre commun manque sur cette page.</p>
  <h3 class="h-digital" id="heritage-hiver" tabindex="-1">Dix heures entre deux familles</h3>
  <p class="h-digital">Chez les ancêtres possibles de Lucien, deux parents meurent à dix heures d’intervalle. Pour comprendre ce qui les relie, il faut avancer de neuf ans dans les registres.</p>
  <p class="h-digital">Le 5 février 1814, à onze heures du soir, ${heritageLink('SC32','Élisabeth Schmitt')} meurt. Sa fille Louise Walter a vingt-huit ans. Elle a déjà perdu ${heritageLink('SC31','son père Jean Adam')} le 30 juin précédent.</p>

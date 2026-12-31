@@ -200,12 +200,12 @@ function comingBlock(){
 }
 // For readers who come back, newest first: a day, a title, one line, then the story, the person or the page it opens. Add each publication at the top and keep six.
 const news=[
+ ['31 décembre 2026', 'Le Tyrol écrit dans le registre', 'Landeck ou Laudeck ? Une lettre dans le mariage de 1674 change la piste du côté d’Yvette.', 'bouquenom'],
+ ['31 décembre 2026', 'La marque de Mathias', 'Un témoin en 1729, un père en 1748. Trois traits semblables et une dispense de parenté à Siewiller.', 'marquesbircker'],
  ['31 décembre 2026', 'Quatre femmes signent avec Eugénie', 'À Paris en 1915, une marchande de vin, une blanchisseuse, une cartonnière et une passementière sont témoins au même mariage. Cinq ans plus tard, deux traits sous un nom nous mettent sur la piste du marié.', 'quatretemoins'],
  ['31 décembre 2026', 'Les deux Catherine Caboret', 'Un mot en bas de page donne le jour de naissance de Joseph Garnier. Sa marraine porte le même nom que sa mère.', 'baptemejoseph'],
  ['31 décembre 2026','Le père est à la page suivante','Sur une piste de Liliane, une page de 1870 se termine trop tôt. Dix ans et sept enfants plus loin, un mot anglais donne la réponse.','tournerlapage'],
- ['31 décembre 2026','La ligne de Joseph s’arrête là','Une blessure et trois campagnes pour son voisin. Pour Joseph, dix-huit ans de services. Sur 81 décorés de la garde mobile, deux seulement ont une notice sans nombre de campagnes.','medaillejoseph'],
- ['31 décembre 2026','Des jumeaux à Moncourt ?','Pour Marie Sophie Henriette et Émile Auguste Kissel, les relevés donnent la même année de naissance. Pour lui, on a même le jour.','moncourt1906'],
- ['31 décembre 2026','Trois mariages en 272 jours','En moins de neuf mois, Élisabeth, Pierre puis Anne se marient. Deux Leidinger épousent des Schmitt. Les registres permettent de distinguer les deux familles.','troisnoces']
+ ['31 décembre 2026','La ligne de Joseph s’arrête là','Une blessure et trois campagnes pour son voisin. Pour Joseph, dix-huit ans de services. Sur 81 décorés de la garde mobile, deux seulement ont une notice sans nombre de campagnes.','medaillejoseph']
 ];
 const newsPages={search:'data-act="search"',questions:'data-archive="3"',dossiers:'data-kin="1"',lucien:'data-act="story"'};
 const newsAction=to=>newsPages[to]?newsPages[to]:typeof to==='number'?`data-id="${to}"`:(([file,i])=>`data-dossier="${file}" data-section="${i}"`)(passagesDirects[to]);

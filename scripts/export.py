@@ -1545,7 +1545,7 @@ relative_birth_refs[969358]=['BAW4','BAW17']
 for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     refs=sources.split()
     person(i,g,s,sex,private=(960025<=i<=960038 or i>=960075 and i!=960160 and not 960443<=i<=960456 and not 960460<=i<=960477 and not 960480<=i<=960526 and not 965081<=i<=965595 and not 965609<=i<=965678 and not 965710<=i<=965761 and not 969300<=i<=969689 and not 969700<=i<=969773 and not 965812<=i<=965948 and not 971500<=i<=971683
-            and i not in (974909,974910,974911,974902,974903,974855,974840,974841,974843,974844,974845,974846,974847,974829,974830,974831,974834,974835,974827,974823,974824,974825,974826,974798,974799,974786,974787,974788,974789,974783,974784,974740,974741,960319,967051,967052,974015,974016,974281,974407,974450,974451,974452,974464,974466,974471,974473,974475,974517,974519,974529,974530,974542,974543,974544,974545,974546,974575,974595,974598,974599,974600,974601,974603) and not 970118<=i<=970162 and not birth) and not death)
+            and i not in (974914,974915,974916,974917,974918,974919,974920,974921,974922,974923,974909,974910,974911,974902,974903,974855,974840,974841,974843,974844,974845,974846,974847,974829,974830,974831,974834,974835,974827,974823,974824,974825,974826,974798,974799,974786,974787,974788,974789,974783,974784,974740,974741,960319,967051,967052,974015,974016,974281,974407,974450,974451,974452,974464,974466,974471,974473,974475,974517,974519,974529,974530,974542,974543,974544,974545,974546,974575,974595,974598,974599,974600,974601,974603) and not 970118<=i<=970162 and not birth) and not death)
     if i in (974591,974554):
         event('EVEN','BET 1940 AND 1944','Comté de Cook, Illinois (États-Unis)',['MFX1','MFX2','MFX3','MFX4','MFX7'])
         text_line(2,'TYPE','Enregistrement aux États-Unis')
@@ -2654,9 +2654,10 @@ for f,dad,mum,when,where,ref in parentes.unions:
         text_line(2,'NOTE','Mariage à confirmer sur le registre. Date proposée d’après l’index de l’état civil belge.')
     if 970047<=f<=970065:
         text_line(1,'NOTE','Parenté proposée d’après les index belges. Contrôler les actes originaux.')
-    if f==964304:text_line(2,'NOTE','Mariage à confirmer à Bouquenom. Attribution de Marie Friedrich et date proposées par des arbres.')
+    if f==964304:text_line(2,'NOTE','Le 20 mai 1674, le registre donne Marie Friedrich et un Tyrolien dont le nom se lit Vitus Bürger. Le rapprochement de ce dernier avec Veit Bircker reste hypothétique.')
     if f==964305:text_line(2,'NOTE','Mariage à confirmer pour le Sebastian baptisé en 1670. La mère du marié est nommée Maria.')
-    if f==964309:text_line(2,'NOTE','Année et département selon le relevé de mariage. Le jour et la paroisse restent à vérifier.')
+    if f==974617:text_line(2,'NOTE','Dispense de consanguinité du 29 janvier 1748 au quatrième degré égal. L’acte de mariage ne donne pas le nom de l’ancêtre commun.')
+    if f==964309:text_line(2,'NOTE','Date, lieu et parents des époux lus dans le registre. Maria Margaretha semble écrit pour la mariée, également appelée Anne Marguerite dans les relevés.')
     if f==964278:text_line(1,'NOTE','Le père de ces enfants pourrait être le veuf de 1631. Sa première épouse n’est pas nommée au remariage.')
     if 964279<=f<=964297 and when:text_line(2,'NOTE','Mariage à confirmer sur le registre. Date donnée par les livres de familles de Rudolf Klein.')
     if f in (964276,964277):text_line(2,'NOTE','Mariage d’après les relevés familiaux. La date reste à vérifier dans le registre.')

@@ -2224,3 +2224,12 @@ figure.h-francis{clear:both;margin:1.55em auto;max-width:620px}
 .h-panoyaux a{display:block;font:600 16px/1.45 Barlow,Arial,sans-serif}
 .h-panoyaux a+a{margin-top:1.1em}
 .h-panoyaux img{display:block;width:100%;height:auto;margin-top:.35em}
+
+.heritage .h-bouquenom,.heritage .h-marques{margin:1.55em 0;clear:both;max-width:100%}
+.h-bouquenom>a{display:block;overflow:hidden}
+.h-bouquenom img{display:block;width:102%;max-width:none;height:auto}
+.h-marques>div{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-block:1px solid currentColor;padding:.85em 0}
+.h-marques div a{display:flex;flex-direction:column;align-items:center;text-align:center;padding:0 .4em;font:600 16px/1.35 Barlow,Arial,sans-serif}
+.h-marques div a+a{border-left:1px solid currentColor}
+.h-marques a span{font-variant-numeric:tabular-nums;letter-spacing:.08em}
+.h-marques svg{display:block;width:min(105px,85%);height:auto;margin:.45em auto;fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round}

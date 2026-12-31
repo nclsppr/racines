@@ -2660,14 +2660,14 @@ see_events={
 
 # Deux filiations concurrentes pour Henri et deux mariages possibles de Jean Jacques.
 people.extend([
- (965936,None,False,'Marie','FRIEDRICH','F',None,None,'','TYS52 TYS53 TYS54 TYS58 TYS59 TYS82','Donnée comme originaire de Siewiller, elle aurait épousé Veit à Bockenheim le 20 mai 1674. Le mariage et la maternité d’Henri sont deux questions distinctes.'),
+ (965936,None,False,'Marie','FRIEDRICH','F',None,None,'','TYS52 TYS53 TYS54 TYS58 TYS59 TYS82 SBK4', 'Le 20 mai 1674 à Bouquenom, Maria Friedrich, de Siewiller, épouse un Tyrolien dont le nom se lit Vitus Bürger. Le témoin Henri Friedrich porte le même nom qu’elle. Son lien avec lui, l’identité de Vitus avec Veit Bircker et la maternité d’Henri Bircker restent à établir.'),
  (965937,1500,True,'Matheus','BIRCKER','M',None,None,'','TYS76 TYS77 TYS78 TYS56 TYS57','Les relevés de 1684 donnent Matheus ou Mathaeus, fils de Veit ou Veil et d’Agnès. L’arbre OTT-MASSON situe son baptême à Weyer le 13 avril. La commune et le nom de famille d’Agnès sont à vérifier. Il ne faut pas le confondre avec le charpentier adulte à cette époque.'),
- (965938,750,True,'Jean Jacques','BIRCKER','M',None,None,'','TYS83 TYS84 TYS55 TYS85 TYS87','En 1729 le relevé du mariage avec Anne Marguerite Wagner répond aux prénoms de parents Henri et Catherine. L’identité de la mère et le rapprochement avec l’époux de Marie Catherine Baumgarten restent à vérifier.'),
- (965939,None,False,'Anne Marguerite','WAGNER','F',None,None,'','TYS84 TYS83 TYS55','Un relevé du Bas-Rhin mentionne son mariage avec Jean Jacques Bircker en 1729. La précision du 25 janvier à Siewiller vient d’un arbre.'),
+ (965938,750,True,'Jean Jacques','BIRCKER','M',None,None,'','TYS83 TYS84 TYS55 TYS85 TYS87 BIR62', 'Le 25 janvier 1729 à Siewiller, Jean Jacques, fils d’Henri Bircker et de Catherine Buchholzer, épouse Marguerite Wagner. Il signe à gauche. Son père laisse une marque en boucle. On cherche encore si Jean Jacques se remarie en 1741 avec Marie Catherine Baumgarten.'),
+ (965939,974614,False,'Anne Marguerite','WAGNER','F',None,None,'','TYS84 TYS83 TYS55 BIR62 BIR75 BIR76', 'Fille de Jean Georges Wagner et d’Anne Marie Bleichner. Au mariage du 25 janvier 1729, on croit lire Maria Margaretha Wagnerin. La forme Anne Marguerite, fréquente dans les relevés, reste ici un nom de recherche. Pour trancher, il faudrait confronter le baptême et les actes de ses enfants. Une petite croix figure à la place de sa signature.'),
 ])
 unions.extend([
- (964304,3000,965936,'20 MAY 1674','Bouquenom, Sarre-Union (Bas-Rhin)','TYS52 TYS53 TYS59'),
- (964309,965938,965939,'1729','Bas-Rhin','TYS83 TYS84')
+ (964304,3000,965936,'20 MAY 1674','Bouquenom, Sarre-Union (Bas-Rhin)','TYS52 TYS53 TYS59 SBK4'),
+ (964309,965938,965939,'25 JAN 1729','Siewiller (Bas-Rhin)','BIR62 TYS83 TYS84')
 ])
 relations.extend([
  (1500,965936,'Mère possible','Fils possible','TYS54 TYS58 TYS82'),
@@ -3777,4 +3777,30 @@ people.extend([
 unions.extend([
  (974612, 974910, 974909, '11 MAR 1823', 'Badonvilliers (Meuse)', 'HLG25 HLG24 HLG26'),
  (974613, 974911, 974912, None, None, 'HLG24 HLG26'),
+])
+
+people.extend([
+ (974914, None, False, 'Jean Georges', 'WAGNER', 'M', None, None, '', 'BIR62 BIR75', 'Père de la mariée à Siewiller le 25 janvier 1729. Dans le bas de la page, une croix est désignée comme la marque du père de l’épouse.'),
+ (974915, None, False, 'Anne Marie', 'BLEICHNER', 'F', None, None, '', 'BIR62 BIR75', 'Nommée auprès de Jean Georges Wagner au mariage de leur fille en 1729. La parenté avec les Bleichner du mariage de 1748 reste à établir.'),
+ (974916, 974615, False, 'Marie Marguerite', 'BIRCKER', 'F', None, None, '', 'BIR73 BIR78 BIR74', 'Au bas de son mariage à Siewiller, le 20 février 1748, sa marque se lit M M B. Une dispense au quatrième degré des deux côtés est datée du 29 janvier. Son lien avec les Bircker de la branche d’Yvette reste à établir.'),
+ (974917, None, False, 'Mathias', 'BIRCKER', 'M', None, None, '', 'BIR73 BIR78 BIR62', 'Père de Marie Marguerite au mariage de 1748. Sa marque ressemble à celle de Mathias Bircker, témoin en 1729. On ignore si les deux marques viennent de la même main.'),
+ (974918, None, False, 'Marguerite', 'UNTEREINER', 'F', None, None, '', 'BIR73 BIR78', 'Nommée avec Mathias Bircker au mariage de leur fille Marie Marguerite, le 20 février 1748 à Siewiller.'),
+ (974919, 974616, False, 'Jean', 'BLEICHNER', 'M', None, None, '', 'BIR73 BIR79 BIR74', 'À Siewiller en 1748, Jean et son père portent le même nom. Sous la dispense, deux mentions permettent de distinguer la signature du marié de celle du père.'),
+ (974920, None, False, 'Jean', 'BLEICHNER', 'M', None, None, '', 'BIR73 BIR79', 'Le père de Jean accompagne son fils à son mariage le 20 février 1748. Sous le nom du fils on lit la mention latine pater sponsi auprès de celui du père.'),
+ (974921, None, False, 'Marie Odile', 'JUNG', 'F', None, None, '', 'BIR73 BIR79', 'Le mariage de son fils Jean donne en latin les prénoms Maria Ottilia.'),
+ (974922, None, False, 'Jean Mathias', 'BIRCKER', 'M', None, None, '', 'BIR66 BIR77', 'Il signe son mariage en lettres à Siewiller le 28 janvier 1738. L’acte le dit fils de feu Philippe. Le prénom Mathias seul ne permet pas de reconnaître en lui le témoin de 1729 ou le père de 1748.'),
+ (974923, None, False, 'Jeanne', 'MULLER', 'F', None, None, '', 'BIR66 BIR77', 'À son mariage le 28 janvier 1738, le prêtre la nomme Johanna et mentionne la paroisse de Schalbach. Une croix accompagne la mention de la mariée.'),
+])
+
+unions.extend([
+ (974614, 974914, 974915, None, None, 'BIR62 BIR75'),
+ (974615, 974917, 974918, None, None, 'BIR73 BIR78'),
+ (974616, 974920, 974921, None, None, 'BIR73 BIR79'),
+ (974617, 974919, 974916, '20 FEB 1748', 'Siewiller (Bas-Rhin)', 'BIR73 BIR78 BIR79'),
+ (974618, 974922, 974923, '28 JAN 1738', 'Siewiller (Bas-Rhin)', 'BIR66 BIR77'),
+])
+
+relations.extend([
+ (965938, 974917, 'Témoin possible', 'Marié de 1729 possible', 'BIR62 BIR73'),
+ (974917, 974922, 'Signature à comparer', 'Marque à comparer', 'BIR73 BIR66'),
 ])

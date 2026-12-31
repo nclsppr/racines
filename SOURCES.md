@@ -6906,7 +6906,6 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | SM18822 | [Standesamt Saarwellingen • Registre B, mariage de Jacob Mohr et Anna Weiß, n° 4 de 1882, p. 2 · témoins, déclaration et certification](https://racines.pieper.fr/assets/actes/saarwellingen-1882-4-2.jpg) | 3 |
 | SM1405 | Bernd Gauer • Die Einwohner von Schwarzenholz vor 1906, M–Z, p. 684, foyer 1405, Jacob Mohr et Anna Catharina Weis, d’après un relevé | 6 |
 | VKA1908 | Völklingen • Orientation du service de l’état civil vers les archives municipales et accusé de réception du 27 décembre 2026, recherche Walter en 1908 | 1 |
-| BIRCG | Centre généalogique de l’Alsace Bossue • Réponse de décembre 2026 au sujet de Veit Bircker ou Burcker et de Bouquenom | 1 |
 | OBIP27 | [Archives diplomatiques • Formulaire de demande, reprise des démarches en janvier 2027](https://demarche.numerique.gouv.fr/commencer/contacter-les-archives-diplomatiques) | 0 |
 | EM1855 | [GEDBAS • Elisabeth Mohr, épouse Martin, morte en 1855 à Schwarzenholz](https://gedbas.genealogy.net/person/show/1370106152) | 1 |
 | AM1845 | [GEDBAS • Anna Maria Leinenbach, 1845–1848](https://gedbas.genealogy.net/person/show/1370105207) | 1 |
@@ -8812,6 +8811,19 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | JVR8 | [Archives de Paris • V4E 4022, XIᵉ, n° 4140, vue 30 en haut à gauche, naissance de Jean Paul Alphonse Jouve le 8 septembre 1880](https://archives.paris.fr/_recherche-images/show/376112/image/253233/29/full/3260,/0/default.jpg) | 0 |
 | HLG26 | [AD Meuse • Badonvilliers, 2 E 26 (4), vue 176, page de gauche, mariage du 11 mars 1823, Aury et Garnier](https://archives.meuse.fr/ark:/52669/4l31q8hr7cx5/2179b73d-90ca-4021-a2c1-b73b12b5c2d2) | 0 |
 | BIR93 | [Archives d’Alsace • Siewiller, 3 E 467 /1, vue 93 sur 108, Henri Bircker, mort le 13 et inhumé le 15 janvier 1742](https://archives67.alsace.eu/ark:/78665/2091272/dao/0/93) | 1 |
+| SBK4 | [Archives d’Alsace, site de Strasbourg • Bouquenom, 3 E 434 /2/1, vue 88 sur 147, à gauche, deuxième acte. Mariage de Vitus et Maria le 20 mai 1674](https://archives67.alsace.eu/ark:/78665/1895630/dao/0/88) | 2 |
+| SBK5 | [Archives d’Alsace • Réutilisation des documents, Licence Ouverte Etalab](https://archives.alsace.eu/informations-pratiques/pendant-ma-visite/reproduire-et-reutiliser-des-documents/) | 0 |
+| BIR62 | [Archives d’Alsace, site de Strasbourg • Siewiller, 3 E 467 /1, vue 62 sur 108, 25 janvier 1729, Jean Jacques Bircker et Marguerite Wagner, parents et marques](https://archives67.alsace.eu/ark:/78665/2091272/dao/0/62) | 3 |
+| BIR66 | [Archives d’Alsace, site de Strasbourg • Siewiller, 3 E 467 /1, vue 66 sur 108, 28 janvier 1738, Jean Mathias Bircker et Jeanne Muller, signature du marié](https://archives67.alsace.eu/ark:/78665/2091272/dao/0/66) | 0 |
+| BIR73 | [Archives d’Alsace, site de Strasbourg • Siewiller, 3 E 467 /1, vue 73 sur 108, 20 février 1748, Jean Bleichner et Marie Marguerite Bircker, dispense du 29 janvier et marques](https://archives67.alsace.eu/ark:/78665/2091272/dao/0/73) | 0 |
+| BIR74 | [Archives d’Alsace • Les dispenses de consanguinité, p. 1, calcul des degrés et contenu possible du dossier](https://archives.alsace.eu/media/qudmqkow/dispenses-de-consanguinit%C3%A9.pdf#page=1) | 0 |
+| BIR75 | [Généalogie OTT • Famille Bircker et Wagner, Siewiller, 25 janvier 1729, prénom Anne Marguerite à confronter à l’acte](https://genealogie.ott.fr/genatoile/pag160.html) | 0 |
+| BIR76 | [Filae • Variantes du prénom de Marguerite Wagner avec Jean Jacques Bircker, recherche limitée à 1729](https://www.filae.com/search?ln=Wagner&pln=Bircker&pfn=Jean+Jacques&sy=1729&ey=1729&yf=5) | 0 |
+| BIR77 | [Filae • Relevé du Bas-Rhin, Jean Mathias Bircker et Muller, recherche limitée à 1738](https://www.filae.com/search?ln=Bircker&pln=Muller&sy=1738&ey=1738&yf=5) | 0 |
+| BIR78 | [Filae • Relevé du Bas-Rhin, recherche en 1748 de Marie Marguerite Bircker avec Mathias et Untereiner pour parents](https://www.filae.com/search?ln=Bircker&fn=Marie+Marguerite&ffn=Mathias&mln=Untereiner&sy=1748&ey=1748&yf=5) | 0 |
+| BIR79 | [Filae • Relevé du Bas-Rhin, recherche en 1748 de Jean Bleichner, conjoint Bircker, père Jean et mère Jung](https://www.filae.com/search?ln=Bleichner&fn=Jean&ffn=Jean&mln=Jung&pln=Bircker&sy=1748&ey=1748&yf=5) | 0 |
+| SBK6 | [Tiroler Landesarchiv • Tiroler Geschichtsquellen 34, notices Landeck et Laudegg, passage sur la commune de See et le changement de juridiction en 1770](https://www.tirol.gv.at/fileadmin/themen/kunst-kultur/landesarchiv/downloads/TGQ34_OCR_Gesamt_homepage.pdf#page=135) | 1 |
+| SBK7 | [Geschichte Tirol • See, histoire locale et ancienne appartenance à la juridiction de Laudeck](https://www.geschichte-tirol.com/posts/see/) | 1 |
 
 ## Pistes annexes
 
