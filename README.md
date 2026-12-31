@@ -4,6 +4,8 @@ Arbre généalogique de la famille de Gérard et Chantal Pieper.
 
 ## À lire
 
+**31 décembre 2026 · [Le garçon de Williamsville est-il le soldat de Cold Harbor ?](https://racines.pieper.fr/recits/willy#heritage-coldharbor)** Dans la branche de Liliane, une piste mène d’un baptême attribué à un futur saint au registre militaire de Sheldon. Le nom de la mère résiste. À lire aussi, [l’adresse des deux beaux-frères](https://racines.pieper.fr/recits/crouvoisier#relaisparis) et [les treize lignes du père Béringer](archives/Oblats-3671.md).
+
 **31 décembre 2026 · [Bill et son chien parachutiste](https://racines.pieper.fr/recits/willy#heritage-prince)** Un marin de Malden, un berger allemand qui se calme au son de sa voix et douze plongeurs avant les premiers astronautes américains. Le lien avec Lucien reste à confirmer.
 
 **31 décembre 2026 · [Deux Marguerite, une signature](https://racines.pieper.fr/#heritage-bernard)** Dans le registre de 1889, les mots qui expliquent pourquoi la mère ne signe pas sont juste au-dessus du prénom de la fille. [Les cinq naissances à Paris](https://racines.pieper.fr/recits/muller#enfantshector) et [l’épouse de Jakob à l’arrivée de l’Europa](https://racines.pieper.fr/recits/sarrelouis#europapieper) ouvrent deux pistes côté Willy.
@@ -232,7 +234,7 @@ Le fichier `data.js` réunit les ascendants, sources, positions géographiques e
 
 ## Exports et sauvegarde
 
-- [Index des 8242 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
+- [Index des 8279 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
 - [GEDCOM de travail](exports/Racines-Pieper.ged) avec 4512 fiches, dont 1429 dans l’ascendance et 3083 parmi les proches, réparties sur 1678 familles
 - [Documents de famille](archives/fonds/Famille/README.md), [23 tirages photographiques](archives/fonds/Famille/Photographies.md) et [extraits des deux actes](archives/fonds/Famille/Filiation.pdf)
 - [Fonds de recherche en clair](archives/fonds/README.md) et [inventaire des 886 fichiers](archives/fonds/Inventaire.csv)

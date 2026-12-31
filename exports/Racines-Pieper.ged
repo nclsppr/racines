@@ -34240,6 +34240,7 @@
 2 SOUR @SCF33@
 2 SOUR @SBER25@
 2 SOUR @SBER26@
+2 SOUR @SBER28@
 1 OCCU Prêtre oblat de Marie Immaculée
 2 SOUR @SBER6@
 2 SOUR @SBER25@
@@ -34247,9 +34248,15 @@
 1 ORDN
 2 DATE 1926
 2 SOUR @SBER25@
+1 BURI
+2 PLAC Neunkirch, Friesenheim, Bas-Rhin, France
+2 SOUR @SBER28@
+2 NOTE Emplacement 2-073 du cimetière de Neunkirch.
 1 FAMC @F960014@
-1 NOTE L’acte donne Lorenz, né à 19 h 30 et déclaré le 15 octobre. La mention marginale confirme le décès à Strasbourg. Lorent, acte de décès n° 4112. La liste de 1925 donne Metz et 1900. Le n° 3671 identifie dans le nécrologe l
-2 CONC e père Laurentius Béringer, né en 1899, ordonné en 1926, mort le 4 décembre 1978 à Strasbourg. L’année de naissance, le jour et le lieu du décès concordent avec l’état civil. Le voyage en Pologne reste probable.
+1 NOTE L’acte donne Lorenz, né à 19 h 30 et déclaré le 15 octobre. La mention marginale confirme le décès à Strasbourg. Lorent, acte de décès n° 4112. La transcription de la liste de 1925 semble décaler les colonnes d’une ligne
+2 CONC . La mention Metz et 1900 reste à contrôler sur l’image. Le n° 3671 identifie dans le nécrologe le père Laurentius Béringer, né en 1899, ordonné en 1926, mort le 4 décembre 1978 à Strasbourg. L’année de naissance, le jou
+2 CONC r et le lieu du décès concordent avec l’état civil. Le voyage en Pologne reste probable. Le cimetière de Neunkirch signale Laurent Beringer, 1899–1978, à l’emplacement 2-073. Le père Béringer qui prêche à Einsiedeln en ao
+2 CONC ût 1934 dirige la revue Immaculata de Strasbourg. Il s’agit probablement de Laurent. Vérifier la direction de la revue cette année-là.
 1 SOUR @SCF54@
 1 SOUR @SBER6@
 1 SOUR @SCF41@
@@ -34259,6 +34266,14 @@
 1 SOUR @SBER16@
 1 SOUR @SBER25@
 1 SOUR @SBER26@
+1 SOUR @SBER27@
+1 SOUR @SBER28@
+1 SOUR @SBER29@
+1 SOUR @SBER30@
+1 SOUR @SBER31@
+1 SOUR @SBER32@
+1 SOUR @SBER33@
+1 SOUR @SBER34@
 0 @I960068@ INDI
 1 NAME Théodore /BERINGER/
 2 GIVN Théodore
@@ -34840,13 +34855,24 @@
 2 SOUR @SCPR15@
 2 SOUR @SPTD2@
 2 SOUR @SPTD3@
+2 SOUR @SCPR44@
+2 SOUR @SSAD44A@
+2 SOUR @SSAD44B@
+2 SOUR @SSAD44C@
+2 SOUR @SSAD44D@
 1 FAMS @F964040@
 1 NOTE Lors de la publication des bans à Metz et Nancy en janvier 1925, elle habite au 8 rue du Grand-Verger. Alphonse, gendarme à Metz, vivait auparavant à Juvelize. Le mariage est inscrit en marge de la naissance de son époux Alphonse Edm
-2 CONC ond.
+2 CONC ond. Une homonyme est née à Nancy le 16 novembre 1900 et morte à Metz le 11 décembre 1985, acte n° 2250. L’année et le département concordent avec un arbre qui cite son mari. Vérifier la naissance dans le mariage du 14 févrie
+2 CONC r 1925, Nancy, 3 E 328, avant de rattacher ces dates.
 1 SOUR @SCJ5@
 1 SOUR @SCPR15@
 1 SOUR @SPTD2@
 1 SOUR @SPTD3@
+1 SOUR @SCPR44@
+1 SOUR @SSAD44A@
+1 SOUR @SSAD44B@
+1 SOUR @SSAD44C@
+1 SOUR @SSAD44D@
 0 @I960132@ INDI
 1 RESN privacy
 1 NAME André Gérard Hubert Charles /CROUVOISIER/
@@ -45222,6 +45248,9 @@
 2 SOUR @SCJC5@
 2 SOUR @SCJC6@
 2 SOUR @SCF4@
+2 SOUR @SPCH3@
+2 SOUR @SPCH6@
+2 SOUR @SPCH2@
 1 DEAT
 2 DATE 13 APR 1973
 2 PLAC Houdan (Yvelines)
@@ -45231,6 +45260,9 @@
 2 SOUR @SCJC5@
 2 SOUR @SCJC6@
 2 SOUR @SCF4@
+2 SOUR @SPCH3@
+2 SOUR @SPCH6@
+2 SOUR @SPCH2@
 1 OCCU Domestique à Paris en 1925
 2 SOUR @SAPC2@
 2 SOUR @SAPC4@
@@ -45238,16 +45270,28 @@
 2 SOUR @SCJC5@
 2 SOUR @SCJC6@
 2 SOUR @SCF4@
+2 SOUR @SPCH3@
+2 SOUR @SPCH6@
+2 SOUR @SPCH2@
+1 CENS
+2 DATE 1926
+2 PLAC Paris 14ᵉ
+2 SOUR @SPCH3@
+2 ADDR Passage Dareau
 1 FAMC @F964144@
 1 FAMS @F964150@
 1 NOTE Victor déclare le 13 avril 1900 que son épouse Appoline Demange a donné naissance à Constance la veille. À 25 ans, Constance réside rue du Vieux-Colombier. Son mariage suit celui d’Eugénie de cinq minutes. En marge, le jugemen
-2 CONC t de divorce du tribunal civil de la Seine en juin 1936 est suivi de sa transcription le 4 février 1937. Elle meurt le lendemain de ses 73 ans, acte n° 31.
+2 CONC t de divorce du tribunal civil de la Seine en juin 1936 est suivi de sa transcription le 4 février 1937. Elle meurt le lendemain de ses 73 ans, acte n° 31. En 1926, à Paris, passage Dareau, elle figure sous le nom de Chambourg. On li
+2 CONC t 00 et Moselle. Le domicile de François est ensuite enregistré à Montrouge en janvier 1927, à la même adresse que celle des Pougetoux en 1926.
 1 SOUR @SAPC2@
 1 SOUR @SAPC4@
 1 SOUR @SDGC58@
 1 SOUR @SCJC5@
 1 SOUR @SCJC6@
 1 SOUR @SCF4@
+1 SOUR @SPCH3@
+1 SOUR @SPCH6@
+1 SOUR @SPCH2@
 0 @I965473@ INDI
 1 NAME Victor Marie Stanislas /CROUVOISIER/
 2 GIVN Victor Marie Stanislas
@@ -45484,6 +45528,8 @@
 2 SOUR @SPOU98@
 2 SOUR @SPOU99@
 2 SOUR @SPOU100@
+2 SOUR @SPCH1@
+2 SOUR @SPCH2@
 1 DEAT
 2 DATE 20 APR 1974
 2 PLAC Paris 14ᵉ
@@ -45499,6 +45545,8 @@
 2 SOUR @SPOU98@
 2 SOUR @SPOU99@
 2 SOUR @SPOU100@
+2 SOUR @SPCH1@
+2 SOUR @SPCH2@
 1 OCCU Domestique en 1925, concierge en 1931
 2 SOUR @SAPC2@
 2 SOUR @SPOU31@
@@ -45523,7 +45571,7 @@
 1 NOTE Née à Juvelize, acte n° 2, elle travaille à Paris et réside rue de Rennes. Victor et Apolline, journaliers à Juvelize, signent à son mariage. En 1931, Eugénie est concierge au 43, rue de la Tombe-Issoire. En 1936, le couple y ré
 2 CONC side encore. La case de sa profession est vide. L’acte de décès n° 1504 la dit épouse de Michel Pougetoux. Elle résidait à Fontenay-aux-Roses et meurt à Paris à 12 h 20. En 1926, à Montrouge, la liste donne à Eugénie une nai
 2 CONC ssance en Corrèze en 1902. Son acte de naissance, son mariage et deux recensements parisiens concordent pour la Moselle en 1901. Leur fils Jean est présent sur les trois listes. Sa naissance à Paris en 1926 pourrait être celle de Jea
-2 CONC n Raymond le 3 mars. Vérifier les parents dans l’acte du VIᵉ.
+2 CONC n Raymond le 3 mars. Vérifier les parents dans l’acte du VIᵉ. L’adresse du ménage à Montrouge figure sur la fiche de Michel dès 1923. En janvier 1927, le même numéro apparaît dans le dossier du mari de sa sœur Constance.
 1 SOUR @SAPC2@
 1 SOUR @SAPC3@
 1 SOUR @SAPC7@
@@ -45536,6 +45584,8 @@
 1 SOUR @SPOU98@
 1 SOUR @SPOU99@
 1 SOUR @SPOU100@
+1 SOUR @SPCH1@
+1 SOUR @SPCH2@
 0 @I965483@ INDI
 1 NAME Michel /POUGETOUX/
 2 GIVN Michel
@@ -45545,14 +45595,7 @@
 2 DATE 16 MAR 1898
 2 PLAC Saint-Exupéry-les-Roches (Corrèze)
 2 SOUR @SAPC2@
-2 SOUR @SAPC3@
-2 SOUR @SAPC5@
-2 SOUR @SDGC55_37@
-2 SOUR @SPOU31@
-2 SOUR @SPOU36@
-2 SOUR @SGEN37M@
-2 SOUR @SPOU96@
-2 SOUR @SPOU97@
+2 SOUR @SPCH1@
 1 DEAT
 2 DATE 28 AUG 1978
 2 PLAC Clamart
@@ -45565,9 +45608,28 @@
 2 SOUR @SGEN37M@
 2 SOUR @SPOU96@
 2 SOUR @SPOU97@
+2 SOUR @SPCH1@
+2 SOUR @SPCH2@
+2 SOUR @SPCH5@
 1 OCCU Employé d’autobus en 1925, machiniste en 1926
 2 SOUR @SAPC2@
 2 SOUR @SPOU96@
+1 OCCU Receveur
+2 SOUR @SPCH1@
+1 RESI
+2 DATE 13 SEP 1923
+2 PLAC Montrouge (Hauts-de-Seine)
+2 SOUR @SPCH1@
+2 ADDR 30, avenue de la République
+1 RESI
+2 DATE 27 SEP 1926
+2 PLAC Paris 14ᵉ
+2 SOUR @SPCH1@
+2 ADDR 43, rue de la Tombe-Issoire
+1 EVEN
+2 DATE 29 AUG 1939
+2 SOUR @SPCH1@
+2 TYPE Arrivée au corps
 1 CENS
 2 DATE 1926
 2 PLAC Montrouge (Hauts-de-Seine)
@@ -45592,7 +45654,8 @@
 1 FAMS @F964149@
 1 NOTE Il vit à Montrouge à son mariage. En 1931 et en 1936, il habite avec Eugénie au 43, rue de la Tombe-Issoire à Paris. Même nom, même adresse et même secteur d’activité pour le témoin de Marie Amélie, sa nièce par alliance, e
 2 CONC n 1937. Identification très probable. Ses parents, Jean Baptiste Pougetoux et Marie Coudert, sont cultivateurs à Saint-Exupéry. L’acte de mariage et le fichier des décès donnent le seul prénom Michel et le 16 mars 1898. Décès n
-2 CONC ° 707. Machiniste à Montrouge en 1926, au 30 avenue de la République. Pour lire le foyer entier, il faut tourner la page. Eugénie et Jean, leur fils né en 1926, occupent les deux lignes suivantes.
+2 CONC ° 707. Machiniste à Montrouge en 1926, au 30 avenue de la République. Pour lire le foyer entier, il faut tourner la page. Eugénie et Jean, leur fils né en 1926, occupent les deux lignes suivantes. Tulle, classe 1918, matricule 1562
+2 CONC . La fiche de cet ancien cultivateur devenu receveur indique le 30, avenue de la République à Montrouge le 13 septembre 1923, puis le 43, rue de la Tombe-Issoire à Paris le 27 septembre 1926. Il rejoint son corps le 29 août 1939.
 1 SOUR @SAPC2@
 1 SOUR @SAPC3@
 1 SOUR @SAPC5@
@@ -45602,6 +45665,9 @@
 1 SOUR @SGEN37M@
 1 SOUR @SPOU96@
 1 SOUR @SPOU97@
+1 SOUR @SPCH1@
+1 SOUR @SPCH2@
+1 SOUR @SPCH5@
 0 @I965484@ INDI
 1 NAME François /CHAMBOURG/
 2 GIVN François
@@ -45611,20 +45677,53 @@
 2 DATE 12 FEB 1901
 2 PLAC Chamboulive (Corrèze)
 2 SOUR @SAPC2@
-2 SOUR @SAPC4@
+2 SOUR @SPCH2@
 1 DEAT
 2 DATE 27 APR 1973
 2 PLAC Paris 14ᵉ
 2 SOUR @SAPC2@
 2 SOUR @SAPC4@
+2 SOUR @SPCH1@
+2 SOUR @SPCH2@
+2 SOUR @SPCH3@
+2 SOUR @SPCH4@
+2 SOUR @SPCH5@
 1 OCCU Employé de tramways en 1925, forain en 1973
 2 SOUR @SAPC2@
 2 SOUR @SAPC4@
+2 SOUR @SPCH1@
+2 SOUR @SPCH2@
+2 SOUR @SPCH3@
+2 SOUR @SPCH4@
+2 SOUR @SPCH5@
+1 CENS
+2 DATE 1926
+2 PLAC Paris 14ᵉ
+2 SOUR @SPCH3@
+2 ADDR Passage Dareau
+1 OCCU Receveur de la STCRP
+2 SOUR @SPCH2@
+1 RESI
+2 DATE JAN 1927
+2 PLAC Montrouge (Hauts-de-Seine)
+2 SOUR @SPCH2@
+2 ADDR 30, avenue de la République
+1 EVEN
+2 DATE 2 SEP 1939
+2 SOUR @SPCH2@
+2 TYPE Arrivée au corps
 1 FAMC @F964157@
 1 FAMS @F964150@
-1 NOTE Fils de Pierre Chambourg et de Catherine Colin, cultivateurs à Seilhac en 1925. Le 27 avril 1973 à 14 h, François meurt à Paris, quatorze jours après son ancienne épouse Constance. L’acte de décès n° 1798 le dit divorcé.
+1 NOTE Fils de Pierre Chambourg et de Catherine Colin, cultivateurs à Seilhac en 1925. Le 27 avril 1973 à 14 h, François meurt à Paris, quatorze jours après son ancienne épouse Constance. L’acte de décès n° 1798 le dit divorcé. Tull
+2 CONC e, classe 1921, matricule 600. Receveur de la STCRP. En 1926, la mention 01 désigne son année de naissance. Les 61 ans de l’index sont une erreur de lecture. En janvier 1927, le 30, avenue de la République à Montrouge figure sur s
+2 CONC a fiche. Il rejoint son corps le 2 septembre 1939.
 1 SOUR @SAPC2@
 1 SOUR @SAPC4@
+1 SOUR @SPCH1@
+1 SOUR @SPCH2@
+1 SOUR @SPCH3@
+1 SOUR @SPCH4@
+1 SOUR @SPCH5@
 0 @I965485@ INDI
 1 NAME Marie Lucie /CROUVOISIER/
 2 GIVN Marie Lucie
@@ -65146,14 +65245,16 @@
 2 PLAC Riedseltz, Bas-Rhin, France
 2 SOUR @SSMR1@
 1 DEAT
-2 DATE 30 JUL 1883
+2 DATE JUL 1883
 2 PLAC Sheldon, État de New York
 2 SOUR @SSMR1@
 2 SOUR @SSHB7@
+2 SOUR @SSHB15@
 1 FAMS @F968507@
 1 NOTE Fils de Nicolas Brauner et de Madelaine Heintz. Un Nicolas Brauner figure sur le manifeste du Franklin à New York le 12 mai 1835. Le village d’origine manque et l’âge du petit Ferdinand pose question. Le recensement paroissial de S
 2 CONC heldon donne le 4 décembre 1803 pour Nicolaus. L’annotation sur l’émigration paraît datée du 28 mai 1835. Sa signification reste à établir. Le foyer 469 du recensement fédéral de Sheldon en 1850 réunit probablement ce coupl
-2 CONC e et six de ses enfants. Le nom ressemble à Brown et les âges des parents posent question.
+2 CONC e et six de ses enfants. Le nom ressemble à Brown et les âges des parents posent question. Le 30 juillet 1883 donné par Ott-Masson reste à vérifier. L’index de New York donne le 29 à Sheldon pour Nicholas Browner, n° 12509. Un f
+2 CONC ils porte le même prénom. Contrôler l’âge et la parenté sur l’acte.
 1 SOUR @SSMR1@
 1 SOUR @SSMR2@
 1 SOUR @SFB35A@
@@ -65162,6 +65263,7 @@
 1 SOUR @SSHB2@
 1 SOUR @SSHB7@
 1 SOUR @SSHB12@
+1 SOUR @SSHB15@
 0 @I968419@ INDI
 1 NAME Ferdinand /BRAUNER/
 2 GIVN Ferdinand
@@ -65226,13 +65328,15 @@
 1 FAMC @F968507@
 1 NOTE Il porte le prénom de son frère mort dix mois plus tôt. Le 12 mai 1835, il aurait neuf mois révolus. Le Ferdinand du Franklin est donné pour six mois. Identification incertaine. Le 17 juillet 1834 de Sheldon et du relevé Ott-Masso
 2 CONC n diffère du 19 juillet relevé par Smith. Cette date lui donnerait aussi neuf mois révolus sur le bateau. Un Ferdinand de 16 ans figure entre la seconde Magdalene et le garçon de 14 ans au foyer 469, à Sheldon en 1850. Le lieu de na
-2 CONC issance paraît reprendre Germany.
+2 CONC issance paraît reprendre Germany. Un Ferdinand Browner et un Martin Browner figurent sur une même page de la liste de Sheldon. Les âges paraissent différents. Aucun engagement de Ferdinand ne se déduit de cette liste.
 1 SOUR @SSMR1@
 1 SOUR @SSMR2@
 1 SOUR @SFB35B@
 1 SOUR @SSHB2@
 1 SOUR @SSHB7@
 1 SOUR @SSHB12@
+1 SOUR @SSHB24@
+1 SOUR @SSHB25@
 0 @I968423@ INDI
 1 NAME Martin /BRAUNER/
 2 GIVN Martin
@@ -65243,7 +65347,9 @@
 2 SOUR @SSHB2@
 1 FAMC @F968507@
 1 NOTE Quatrième ligne du foyer 49. On lit le nom de Neumann et Williamsville. Le 23 mai proposé par Ott-Masson précéderait l’arrivée du prêtre. Il faut distinguer naissance et baptême. Le garçon de 14 ans du foyer 469 à Sheldon en 1
-2 CONC 850 pourrait être Martin. Le prénom est difficile à lire. La colonne 11 indique qu’il est allé à l’école dans l’année.
+2 CONC 850 pourrait être Martin. Le prénom est difficile à lire. La colonne 11 indique qu’il est allé à l’école dans l’année. Le soldat Martin Browner de Sheldon est probablement ce garçon. Il est né à Williamsville en juin 183
+2 CONC 6 selon le registre militaire, fils de Nicholas et de Mary, nom de famille incertain. Écart avec la date du relevé et le prénom de Madeleine. Le soldat est mort de ses blessures le 13 août 1864 à Annapolis. Tant que les parents ne s
+2 CONC ont pas établis, ce décès reste une hypothèse pour Martin Brauner. Sheldon lui attribue 70 jours de captivité. Le nom manque dans la liste des prisonniers établie par Hudnut.
 1 SOUR @SSHB1@
 1 SOUR @SSHB2@
 1 SOUR @SSHB5@
@@ -65251,6 +65357,15 @@
 1 SOUR @SSHB8@
 1 SOUR @SSHB12@
 1 SOUR @SSHB13@
+1 SOUR @SSHB18@
+1 SOUR @SSHB19@
+1 SOUR @SSHB20@
+1 SOUR @SSHB24@
+1 SOUR @SSHB25@
+1 SOUR @SSHB26@
+1 SOUR @SHUD13@
+1 SOUR @SHUD20@
+1 SOUR @SHUD21@
 0 @I968424@ INDI
 1 NAME Élisabeth /BRAUNER/
 2 GIVN Élisabeth
@@ -65261,7 +65376,8 @@
 2 SOUR @SSHB2@
 1 FAMC @F968507@
 1 NOTE Elisabetha, cinquième ligne du foyer 49. Les signes de répétition semblent renvoyer à Neumann et à Williamsville comme pour Martin. Le relevé propose le 4 mars. Baptême à rechercher. Une Elizabeth de 12 ans figure au foyer 469
-2 CONC , à Sheldon en 1850. La colonne 11 indique qu’elle est allée à l’école dans l’année. Le rapprochement est probable.
+2 CONC , à Sheldon en 1850. La colonne 11 indique qu’elle est allée à l’école dans l’année. Le rapprochement est probable. Ott-Masson donne John Fontaine pour époux. Une Elizabeth Fontaine meurt à Sheldon le 24 mai 1930, jour indiq
+2 CONC ué par cet arbre, n° 33922. Le nom de jeune fille manque à l’index. Vérifier la filiation sur l’acte avant d’inscrire mariage et décès.
 1 SOUR @SSHB1@
 1 SOUR @SSHB2@
 1 SOUR @SSHB5@
@@ -65269,6 +65385,8 @@
 1 SOUR @SSHB8@
 1 SOUR @SSHB12@
 1 SOUR @SSHB13@
+1 SOUR @SSHB16@
+1 SOUR @SSHB17@
 0 @I968425@ INDI
 1 NAME Marie Françoise /BRAUNER/
 2 GIVN Marie Françoise
@@ -65296,11 +65414,12 @@
 2 SOUR @SSHB2@
 1 FAMC @F968507@
 1 NOTE Nicolaus, septième ligne du foyer 49. Le signe de répétition paraît reprendre Sheldon. À distinguer de son père et de son grand-père du même prénom. Un Nicholas de 6 ans termine la liste du foyer 469, à Sheldon en 1850. Les qua
-2 CONC tre plus jeunes semblent nés dans l’État de New York.
+2 CONC tre plus jeunes semblent nés dans l’État de New York. Homonymie à contrôler dans le décès n° 12509 à Sheldon en 1883, attribué provisoirement à la génération de son père.
 1 SOUR @SSHB1@
 1 SOUR @SSHB2@
 1 SOUR @SSHB10@
 1 SOUR @SSHB12@
+1 SOUR @SSHB15@
 0 @I969004@ INDI
 1 NAME Anton /WALTER/
 2 GIVN Anton
@@ -90494,7 +90613,8 @@
 2 SOUR @SCF4@
 2 NOTE Acte de décès n° 1074.
 1 FAMC @F14@
-1 NOTE Inscrit Alfons Edmund. Son acte de naissance mentionne son mariage avec Suzanne Marie Adam le 14 février 1925 à Nancy.
+1 NOTE Inscrit Alfons Edmund. Son acte de naissance mentionne son mariage avec Suzanne Marie Adam le 14 février 1925 à Nancy. Le journal de langue allemande de Metz le dit Fussgendarm, gendarme à pied, à la publication des bans du 20 janvie
+2 CONC r.
 1 SOUR @SCJ5@
 1 SOUR @SCF4@
 1 FAMS @F964040@
@@ -90502,6 +90622,7 @@
 2 DATE 20 JAN 1925
 2 PLAC Metz
 2 SOUR @SCPR15@
+2 SOUR @SCPR44@
 2 SOUR @SPTD2@
 2 SOUR @SPTD3@
 1 EVEN
@@ -90514,6 +90635,7 @@
 1 NOTE Le tableau de concours de 1936 pour la Médaille militaire le nomme en toutes lettres. En janvier 1937, la brigade de Metz fête un gendarme Crouvoisier, très probablement Alphonse Edmond.
 1 SOUR @SJCR4@
 1 SOUR @SCPR15@
+1 SOUR @SCPR44@
 1 SOUR @SCIN1984@
 1 SOUR @SAPC23@
 1 SOUR @SAPC24@
@@ -92655,6 +92777,7 @@
 2 DATE 20 JAN 1925
 2 PLAC Metz
 2 SOUR @SCPR15@
+2 SOUR @SCPR44@
 1 MARB
 2 DATE 20 JAN 1925
 2 PLAC Nancy
@@ -92665,10 +92788,12 @@
 2 PLAC Nancy
 2 SOUR @SCJ5@
 2 SOUR @SCPR15@
+2 SOUR @SCPR44@
 2 SOUR @SPTD2@
 2 SOUR @SPTD3@
 1 SOUR @SCJ5@
 1 SOUR @SCPR15@
+1 SOUR @SCPR44@
 1 SOUR @SPTD2@
 1 SOUR @SPTD3@
 0 @F964038@ FAM
@@ -137962,4 +138087,115 @@
 0 @SMLD115@ SOUR
 1 TITL National Archives • Thomas Richardson, 5 août 2021, For Wounds Received in Action, The History of the Purple Heart Medal, reproduction de la planche de 1943
 1 NOTE https://prologue.blogs.archives.gov/2021/08/05/for-wounds-received-in-action-the-history-of-the-purple-heart-medal/
+0 @SPCH1@ SOUR
+1 TITL AD19 • Recrutement de Tulle, classe 1918, R/1622, vue 92, n° 1562, Michel Pougetoux, profession, services et domiciles
+1 NOTE https://www.archives.correze.fr/ark:/69090/xf583bwl2t7k/1d49a226-bd80-48bf-a6fc-9f68c9821834
+0 @SPCH2@ SOUR
+1 TITL AD19 • Recrutement de Tulle, classe 1921, R/1632, vue 122, n° 600, François Chambourg, profession, services et domiciles
+1 NOTE https://www.archives.correze.fr/ark:/69090/xpwdsnfl6027/46137b36-4a15-4f49-a8f6-20277a87e209
+0 @SPCH3@ SOUR
+1 TITL Archives de Paris • XIVᵉ, Parc de Montsouris, 1926, D2M8 269, vue 94, p. 187, à droite, lignes 17–18, François et Constance Chambourg, passage Dareau
+1 NOTE https://archives.paris.fr/_recherche-images/show/20864/image/20794/93/full/full/0/default.jpg
+0 @SPCH4@ SOUR
+1 TITL FranceArchives • Transcription automatique du recensement de 1926 à Paris, D2M8 269, 94-2, ligne 17, François Chambourg, âge à rectifier sur l’image
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/0fe3427d3c565de13474c8a8f1493b10c169df89
+0 @SPCH5@ SOUR
+1 TITL Archives historiques du groupe RATP • Dossiers des agents des anciennes compagnies, dont la Société des transports en commun de la région parisienne, 1921–1941
+1 NOTE https://ratp.histolab.fr/index.php/genealogie
+0 @SPCH6@ SOUR
+1 TITL FranceArchives • Constance Chambourg, épouse, recensement de 1926, D2M8 269, Parc de Montsouris, ligne 18
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/4cef2b3db67f11996cbf3f7843c7f4e1fed48fc9
+0 @SDNE8@ SOUR
+1 TITL Le Lorrain • 17 juillet 1934, p. 6, BMM Metz P REV 34, adjudication de Donnelay, lots 15, 51, 63 et 85
+1 NOTE https://kiosque.limedia.fr/ark:/79345/dj6x8dt00j0056sd/p6
+0 @SCPR44@ SOUR
+1 TITL Metzer freies Journal • 29 janvier 1925, supplément du n° 24, p. 1, col. 5, Zivilstand der Stadt Metz, bans du 20 janvier, Crouvoisier et Adam
+1 NOTE https://kiosque.limedia.fr/ark:/79345/d0jdmhc96rm4814b/p1
+0 @SBER27@ SOUR
+1 TITL Missions des Oblats de Marie Immaculée • 1934, t. 68, n° 251–252, p. 340, Alsace et Lorraine, le directeur d’Immaculata à Einsiedeln, 27–30 août
+1 NOTE https://www.omiworld.org/wp-content/uploads/Missions-1934-tome-68-no-251-252.pdf#page=173
+0 @SBER28@ SOUR
+1 TITL Commune de Friesenheim • Cimetière de Neunkirch, emplacement 2-073, Laurent Beringer, 1899–1978
+1 NOTE https://www.webcimetiere.fr/67/Friesenheim/recherche/detail/189385%21%21%21
+0 @SBER29@ SOUR
+1 TITL Friesenheim • Le pèlerinage de Neunkirch, confié aux Oblats de Marie Immaculée en 1913
+1 NOTE https://friesenheim.fr/decouvrir-friesenheim/
+0 @SBER30@ SOUR
+1 TITL Abbaye d’Einsiedeln • Chronologie du pèlerinage, fondation en 934 et millénaire en 1934
+1 NOTE https://www.kloster-einsiedeln.ch/kloster/geschichte/geschichte-der-wallfahrt
+0 @SBER31@ SOUR
+1 TITL Archives de l’abbaye d’Einsiedeln • KAE A.KB-06.2, programmes et comptes rendus du millénaire en 1934, inventaire
+1 NOTE https://archiv.kloster-einsiedeln.ch/objects/31445
+0 @SBER32@ SOUR
+1 TITL Bibliothèque nationale de France • Immaculata, Strasbourg, français et allemand, JO-82575
+1 NOTE https://catalogue.bnf.fr/ark:/12148/cb327887936
+0 @SBER33@ SOUR
+1 TITL Racines • Comparaison des années pour les n° 3661 à 3674 dans la transcription du tableau des vœux et le nécrologe des Oblats
+1 NOTE https://github.com/nclsppr/racines/blob/main/archives/Oblats-3671.md
+0 @SBER34@ SOUR
+1 TITL Eugène de Mazenod • Lettre de Stresa à sa mère, 7 juillet 1839, le détour par le Saint-Gothard et Notre-Dame des Ermites, PDF p. 33
+1 NOTE https://www.omiworld.org/wp-content/uploads/1839-Calme%E2%80%A6-puis-tempete.pdf#page=33
+0 @SSHB15@ SOUR
+1 TITL État de New York • Death Index 1883, vue 41, colonne gauche, Nicholas Browner, Sheldon, 29 juillet, n° 12509
+1 NOTE https://archive.org/details/New_York_State_Death_Index_1883/page/n41/mode/1up
+0 @SSHB16@ SOUR
+1 TITL État de New York • Death Index 1930, vue 384, colonne gauche, Elizabeth Fontaine, Sheldon, 24 mai, n° 33922
+1 NOTE https://archive.org/details/New_York_State_Death_Index_1930/page/n384/mode/1up
+0 @SSHB17@ SOUR
+1 TITL Généalogie Ott-Masson • Élisabeth Brauner n° 108041 et John Fontaine, famille de Sheldon
+1 NOTE https://genealogie.ott-masson.fr/ged4web/ff_2e5.htm
+0 @SSHB18@ SOUR
+1 TITL Sheldon, comté de Wyoming • Registre des soldats, 1865, NYG&B, 809-012, vue 6, 9ᵉ entrée, Martin Browner, naissance et engagement
+1 NOTE https://www.newyorkfamilyhistory.org/online-records/town-sheldon/809-012/6
+0 @SSHB19@ SOUR
+1 TITL Sheldon, comté de Wyoming • Même registre, 809-012, vue 7, suite de la 9ᵉ entrée, parents, métier, blessure, captivité et sépulture
+1 NOTE https://www.newyorkfamilyhistory.org/online-records/town-sheldon/809-012/7
+0 @SSHB20@ SOUR
+1 TITL État de New York • Rapport de l’Adjutant-General, 8th Artillery, p. 458, compagnie M, Browner Martin, de Sheldon à Annapolis
+1 NOTE https://museum.dmna.ny.gov/application/files/4915/4834/3833/8thArtCW_Roster.pdf#page=51
+0 @SSHB21@ SOUR
+1 TITL Library of Congress • Edwin Forbes, Behind the breastworks at Cold Harbor awaiting an attack, juin 1864, Morgan collection, dessin n° 234, LC-DIG-ppmsca-20706
+1 NOTE https://www.loc.gov/item/2004661447/
+0 @SSAD44A@ SOUR
+1 TITL Filae • Arbre Genealogie_1440201, Suzanne Marie Adam, année 1900 en Meurthe-et-Moselle, recherche avec Alphonse Crouvoisier
+1 NOTE https://www.filae.com/search?ln=Adam&fn=Suzanne&pln=Crouvoisier&pfn=Alphonse
+0 @SSAD44B@ SOUR
+1 TITL Insee via MatchID • Fichier des décès de 1985, ligne 228216, Suzanne Marie Adam, née le 16 novembre 1900 à Nancy, décédée à Metz le 11 décembre 1985, n° 2250
+1 NOTE https://deces.matchid.io/id/XXyQAbAJ2YWt
+0 @SSAD44C@ SOUR
+1 TITL Archives municipales de Nancy • Inventaire des mariages, 3 E 328, du 2 janvier au 28 avril 1925
+1 NOTE https://recherche-archives.nancy.fr/document/FRAC54395_3E
+0 @SSAD44D@ SOUR
+1 TITL Archives municipales de Nancy • Inventaire des naissances, 2 E 278, du 21 août au 19 décembre 1900
+1 NOTE https://recherche-archives.nancy.fr/document/FRAC54395_2E
+0 @SSHB22@ SOUR
+1 TITL Library of Congress • Edwin Forbes, Cold Harbor Tavern, June 3, 1864, Morgan collection, dessin n° 233a, LC-DIG-ppmsca-20704
+1 NOTE https://www.loc.gov/resource/ppmsca.20704/
+0 @SSHB23@ SOUR
+1 TITL New York State Military Museum • 8th Artillery Regiment, douze compagnies engagées à Cold Harbor, pertes du régiment
+1 NOTE https://museum.dmna.ny.gov/unit-history/artillery/8th-artillery-regiment
+0 @SSHB24@ SOUR
+1 TITL Sheldon • Recensement des hommes soumis aux obligations militaires, 67ᵉ régiment, NYG&B, 809-011, couverture, date de dépôt à confirmer
+1 NOTE https://www.newyorkfamilyhistory.org/online-records/town-sheldon/809-011/1
+0 @SSHB25@ SOUR
+1 TITL Sheldon • Même liste, NYG&B, 809-011, vue 7, lignes 3 et 5, Ferdinand et Martin Browner
+1 NOTE https://www.newyorkfamilyhistory.org/online-records/town-sheldon/809-011/7
+0 @SSHB26@ SOUR
+1 TITL Interment.net • Relevé du cimetière national d’Annapolis, section C, tombe 964, Martin Brownie, 14 août 1864, identification incertaine
+1 NOTE https://www.interment.net/data/us/md/anne_arundel/annapolis/surnames-a-e.htm
+0 @SHUD10@ SOUR
+1 TITL James M. Hudnut • Casualties by Battles and by Names in the Eighth New York Heavy Artillery, 1913, Cold Harbor, p. 10, le nouveau calcul face au bilan de 505
+1 NOTE https://archive.org/details/casualtiesbybatt00hudn/page/n28/mode/1up
+0 @SHUD13@ SOUR
+1 TITL James M. Hudnut • Casualties by Battles and by Names in the Eighth New York Heavy Artillery, 1913, Cold Harbor, p. 13, Martin Browner entre William H. Brown et James C. Bump
+1 NOTE https://archive.org/details/casualtiesbybatt00hudn/page/n34/mode/1up
+0 @SHUD20@ SOUR
+1 TITL James M. Hudnut • Casualties by Battles and by Names in the Eighth New York Heavy Artillery, 1913, Cold Harbor, p. 20, liste des prisonniers, d’Anthony à Kidder
+1 NOTE https://archive.org/details/casualtiesbybatt00hudn/page/n48/mode/1up
+0 @SHUD21@ SOUR
+1 TITL James M. Hudnut • Casualties by Battles and by Names in the Eighth New York Heavy Artillery, 1913, Cold Harbor, p. 21, fin de la liste, récapitulatif et onze doubles comptes
+1 NOTE https://archive.org/details/casualtiesbybatt00hudn/page/n50/mode/1up
+0 @SHUD0@ SOUR
+1 TITL James M. Hudnut • Sources du décompte de 1913, utilisation des états militaires de New York
+1 NOTE https://archive.org/details/casualtiesbybatt00hudn/page/n14/mode/1up
 0 TRLR

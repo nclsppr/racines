@@ -291,7 +291,7 @@ crouvoisier = [
     (900101, 'Marie Hermine Germaine', 'F', '1 MAR 1898', 'CJ4', '31 JAN 1974', 'Dieuze', 8,
      'Inscrite Maria Hermina. Mariage avec Adrien Humbert le 19 juin 1920 à Juvelize, n° 1. La mention marginale est datée du 25 août 1922. Le fichier des décès ajoute le prénom Germaine.'),
     (900102, 'Alphonse Edmond', 'M', '19 JUN 1900', 'CJ5', '21 JUN 1984', 'Nancy', 1074,
-     'Inscrit Alfons Edmund. Son acte de naissance mentionne son mariage avec Suzanne Marie Adam le 14 février 1925 à Nancy.'),
+     'Inscrit Alfons Edmund. Son acte de naissance mentionne son mariage avec Suzanne Marie Adam le 14 février 1925 à Nancy. Le journal de langue allemande de Metz le dit Fussgendarm, gendarme à pied, à la publication des bans du 20 janvier.'),
     (900103, 'Virginie Marguerite', 'F', '17 APR 1902', 'CJ6', '6 FEB 1989', 'Dieuze', 14,
      'Son père déclare sa naissance le 18 avril 1902.'),
 ]
@@ -1443,11 +1443,13 @@ relative_death_refs.update({
 relative_death_refs[974576]=['AVE13']
 relative_birth_refs[968417]=relative_birth_refs[968418]=['SMR1']
 relative_death_refs[968417]=['SHB3','SHB4']
-relative_death_refs[968418]=['SMR1','SHB7']
+relative_death_refs[968418]=['SMR1','SHB7','SHB15']
 for child in (968420,968421,968422):relative_birth_refs[child]=['SMR1']
 for child in range(968423,968427):relative_birth_refs[child]=['SHB2']
+relative_birth_refs[965483]=['APC2','PCH1']
+relative_birth_refs[965484]=['APC2','PCH2']
 relative_birth_refs[960067]=['CF54']
-relative_death_refs[960067]=['CF54','CF33','BER25','BER26']
+relative_death_refs[960067]=['CF54','CF33','BER25','BER26','BER28']
 relative_birth_refs.update({974701:['MEL1','MZ25'],974702:['MZ46','MEL5'],974704:['MEL2'],974705:['MEL2'],974706:['MEL11','MEL14']})
 relative_death_refs.update({974701:['MEL1'],974702:['MEL5','MEL6'],974703:['MEL8'],974704:['MEL8'],974705:['MEL8'],974706:['MEL12']})
 relative_birth_refs[969358]=['BAW4','BAW17']
@@ -1838,6 +1840,23 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     if i in (965469,965470,965471):
         event('RESI','1 APR 1937','Paris 19ᵉ',['GEN37M'])
         text_line(2,'ADDR','148, avenue Jean-Jaurès')
+    if i in (965472,965484):
+        event('CENS','1926','Paris 14ᵉ',['PCH3'])
+        text_line(2,'ADDR','Passage Dareau')
+    if i==965484:
+        occupation('Receveur de la STCRP',['PCH2'])
+        event('RESI','JAN 1927','Montrouge (Hauts-de-Seine)',['PCH2'])
+        text_line(2,'ADDR','30, avenue de la République')
+        event('EVEN','2 SEP 1939','',['PCH2'])
+        text_line(2,'TYPE','Arrivée au corps')
+    if i==965483:
+        occupation('Receveur',['PCH1'])
+        event('RESI','13 SEP 1923','Montrouge (Hauts-de-Seine)',['PCH1'])
+        text_line(2,'ADDR','30, avenue de la République')
+        event('RESI','27 SEP 1926','Paris 14ᵉ',['PCH1'])
+        text_line(2,'ADDR','43, rue de la Tombe-Issoire')
+        event('EVEN','29 AUG 1939','',['PCH1'])
+        text_line(2,'TYPE','Arrivée au corps')
     if i in (965482,965483):
         event('CENS','1926','Montrouge (Hauts-de-Seine)',['POU96','POU97'])
         text_line(2,'ADDR','30, avenue de la République')
@@ -1861,7 +1880,10 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
         event('EVEN','30 JUN 1867','',['MEL13','MEL14'])
         text_line(2,'TYPE','Commandeur de la Légion d’honneur')
     if i==968417:event('BURI','21 AUG 1867','Cimetière Sainte-Cécile, Sheldon, État de New York',['SHB3','SHB4'])
-    if i==960067:event('ORDN','1926','',['BER25'])
+    if i==960067:
+        event('ORDN','1926','',['BER25'])
+        event('BURI','','Neunkirch, Friesenheim (Bas-Rhin)',['BER28'])
+        text_line(2,'NOTE','Emplacement 2-073 du cimetière de Neunkirch.')
     if i==965861:event('BURI','11 DEC 1838',parentes.VO,['SF13'])
     if i==965863:event('BURI','19 MAR 1776',parentes.VO,['SRX6'])
     if i==965871:event('BAPM','25 JUN 1772','Malstatt (Sarre)',['SRX8'])
@@ -2033,14 +2055,14 @@ for i,given,sex,birth,source,death,town,number,note in crouvoisier:
     extra_unions(i)
     if i==900101:cite(['CJ8','CIN1974'])
     if i==900102:
-        occupation('Gendarme à pied',['CPR15','PTD2','PTD3'],'20 JAN 1925','Metz')
+        occupation('Gendarme à pied',['CPR15','CPR44','PTD2','PTD3'],'20 JAN 1925','Metz')
         raw('1 EVEN')
         raw('2 TYPE Médaille militaire')
         raw('2 DATE 10 DEC 1936')
         text_line(2,'NOTE','Date du décret. Le Journal officiel du 17 décembre donne les deux prénoms, dix-sept ans de services et une campagne.')
         cite(['JCR16','JCR4','APC24'],2)
         text_line(1,'NOTE','Le tableau de concours de 1936 pour la Médaille militaire le nomme en toutes lettres. En janvier 1937, la brigade de Metz fête un gendarme Crouvoisier, très probablement Alphonse Edmond.')
-        cite(['JCR4','CPR15','CIN1984','APC23','APC24','APC25','APC26'])
+        cite(['JCR4','CPR15','CPR44','CIN1984','APC23','APC24','APC25','APC26'])
 
 # The margin repeats the father's name. The text names the child Joseph.
 assert aschild[63] == 63 and 63 in links[126,127]
@@ -2306,7 +2328,7 @@ for f,dad,mum,when,where,ref in parentes.unions:
         text_line(2,'PLAC',place(parentes.VO))
         cite(['SFK83'],2)
     if f==964040:
-        event('MARB','20 JAN 1925','Metz',['CPR15'])
+        event('MARB','20 JAN 1925','Metz',['CPR15','CPR44'])
         event('MARB','20 JAN 1925','Nancy',['PTD2','PTD3'])
     if f==964165:event('MARB','17 JAN 1898','Toul',['VPT7'])
     if f==964167:event('MARB','24 APR 1925','Nancy',['PTD8'])
@@ -2690,6 +2712,10 @@ assert '2 DATE 12 JAN 1844' in records['@F966101@']
 assert {'1 ORDN','2 DATE 1926','2 SOUR @SBER25@'} <= set(records['@I960067@'])
 assert {'1 BURI','2 DATE 21 AUG 1867','2 DATE 19 AUG 1867','2 SOUR @SSHB3@'} <= set(records['@I968417@'])
 assert all('1 BAPM' not in records[f'@I{i}@'] for i in range(968423,968427))
+assert all('1 DEAT' not in records[f'@I{i}@'] for i in (968423,968424,965080))
+assert '2 DATE JUL 1883' in records['@I968418@']
+assert '2 DATE JAN 1927' in records['@I965484@']
+assert all('2 SOUR @SPCH3@' in records[f'@I{i}@'] for i in (965472,965484))
 assert '1 BURI' in records['@I2779@'] and '1 DEAT' not in records['@I2779@']
 assert '2 SURN WUSSLER' in records['@I27@']
 assert '2 STAT challenged' in records['@I13@']

@@ -2029,3 +2029,18 @@ main :focus:not(:focus-visible){outline:none}
 
 .h-pourpre{max-width:390px;margin:26px auto}
 .h-pourpre img{display:block;width:100%;height:auto}
+
+/* Cold Harbor. Le livre de Hudnut est conservé entier, trois lignes sont visibles dans le récit. */
+.heritage .h-cold,.heritage .h-browner{margin:1.55em 0;break-inside:avoid}
+.h-cold img{display:block;width:100%;height:auto}
+.h-browner>a{display:block;position:relative;overflow:hidden;aspect-ratio:1100/120;cursor:zoom-in}
+.heritage .h-browner img{position:absolute;width:178.54545%;max-width:none;left:-26.72727%;height:auto;top:-750%}
+.h-hudnut-bar{display:grid;height:15px;gap:2px;margin:1.3em 0 .4em}
+.h-hudnut dl{margin:0 0 1.1em}
+.h-hudnut dl div{display:flex;align-items:baseline;gap:10px;padding:8px 0;border-bottom:1px solid #aa927c66}
+.h-hudnut dt{flex:1;display:grid;align-items:baseline;grid-template-columns:10px auto;gap:10px;font-size:16px;line-height:1.35}
+.h-hudnut dd{margin:0;font:600 19px/1.3 Georgia,serif;font-variant-numeric:tabular-nums}
+.h-hudnut dt:before{content:"";width:10px;height:10px}
+.h-hudnut-bar i:first-child,.h-hudnut dl div:first-child dt:before{background:#904736}
+.h-hudnut-bar i:nth-child(2),.h-hudnut dl div:nth-child(2) dt:before{background:#486762}
+.h-hudnut-bar i:last-child,.h-hudnut dl div:last-child dt:before{background:#c59748}

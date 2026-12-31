@@ -109,3 +109,6 @@ images.provins1918="assets/provins-1918.jpg";
 images.broadwayNoms="assets/malden-noms.jpg";
 images.broadwayAtelier="assets/malden-cravates.jpg";
 images.purpleHeart1943="assets/purple-heart-1943.jpg";
+images.browner="assets/hudnut-1913.jpg";
+images.coldHarbor="assets/cold-harbor-1864.jpg";
+images.coldCamp="assets/forbes-cold-harbor.jpg";

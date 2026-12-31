@@ -183,6 +183,12 @@ const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,eva
     for(const k of ['MLD89','MLD90','MLD99','MLD102','MLD103','MLD105','MLD108','MLD109','MLD111'])assert(article.includes(e(S[k].url)));
     assert(article.includes(images.purpleHeart1943)&&article.includes(e(S.MLD114.url)));
     assert(article.includes(images.broadwayNoms)&&article.includes(images.broadwayAtelier));
+    for(const id of ['heritage-coldharbor','heritage-relais'])assert(article.includes('id="'+id+'"')&&article.includes('href="#'+id+'"'));
+    for(const photo of ['browner','coldHarbor','coldCamp'])assert(images[photo]&&article.includes(images[photo]));
+    const bilan=bilanHudnut();
+    assert(bilan.includes('219fr 255fr 17fr')&&bilan.includes('491 hommes')&&bilan.includes('475'));
+    assert.deepEqual(passagesDirects.coldharbor,['hubsch',16]);
+    assert.deepEqual(passagesDirects.relaisparis,['crouvoisier',85]);
     const provins=registreProvins();
     assert.deepEqual([...provins.matchAll(/data-acte="(\\d+)"/g)].map(m=>+m[1]),[253,254,255,256,257,254,253,255,256,257]);
     assert(provins.includes('32 heures')&&provins.includes('27 heures'));
@@ -555,7 +561,11 @@ for(const [alias,keys] of Object.entries({
   clerget:['MEL9','MEL10','MEL8','MEL12'],chancourtois:['MEL8','MEL11','MEL12','MEL14','MEL16','MEL17','MEL18'],adelepyrenees:['MEL19','MEL20','MEL21'],
   sheldon:['SHB1','SHB2','SHB3','SHB4','SMR1','FB35A'],
   neumann:['SHB2','SHB5','SHB6','SHB7','SHB8','SHB9','SHB10','SHB11'],
-  oblat:['CF54','BER15','BER25','BER26','BER16'],
+  coldharbor:['SHB18','SHB19','SHB20','HUD13','HUD20','HUD21','SHB26'],
+  deuxbrowner:['SHB2','SHB7','SHB25'],fontainesheldon:['SHB15','SHB16','SHB17'],
+  relaisparis:['PCH1','PCH2','PCH3','APC2','POU96'],deuxreceveurs:['PCH1','PCH2','PCH5'],
+  einsiedeln:['BER27','BER30','BER32','BER34'],
+  oblat:['BER33','BER28','CF54','BER15','BER25','BER26','BER16'],
   louismercerie:['PLU8'],franklin:['FB35A','FB35B','SMR1','SMR2','SMR3','SMR4']
 })){
   const [book,index]=passagesDirects[alias];
