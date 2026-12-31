@@ -564,6 +564,7 @@ birth_refs[33]=death_refs[33]=['PLM1','PLM2','PLM3','PLM4','PLM5']
 marriage_refs[16]=joachim
 marriage_refs[736]=['WYP5','EP1472','EP1473']
 marriage_refs[739]=['WYP14','WYP16','EP1478','EP1479']
+death_refs[2957]=['WYP23','WYP31','WYP24']
 marriage_refs[1478]=['WYP15','EP2956','EP2957']
 
 # Les jours de naissance, de baptême et de déclaration sont distingués dans les registres.
@@ -1458,7 +1459,7 @@ relative_birth_refs[968417]=relative_birth_refs[968418]=['SMR1']
 relative_death_refs[968417]=['SHB3','SHB4']
 relative_death_refs[968418]=['SMR1','SHB7','SHB15']
 for child in (968420,968421,968422):relative_birth_refs[child]=['SMR1']
-for child in range(968423,968427):relative_birth_refs[child]=['SHB2']
+for child in range(968423,968426):relative_birth_refs[child]=['SHB2']
 relative_birth_refs[965483]=['APC2','PCH1']
 relative_birth_refs[965484]=['APC2','PCH2']
 relative_birth_refs[960067]=['CF54']
@@ -1564,6 +1565,14 @@ relative_death_refs[974939]=['HLG28']
 relative_death_refs[974940]=['VS73']
 relative_birth_refs[974941]=['JVR29', 'JVR30']
 relative_death_refs[974941]=['JVR29', 'JVR30']
+relative_birth_refs[960293]=['CIN1996']
+relative_birth_refs[974954]=['WYP25']
+relative_birth_refs[974956]=['WYP26']
+relative_birth_refs[974957]=['WYP27']
+relative_death_refs[960293]=['CIN1996']
+relative_death_refs[974942]=['BIR66']
+relative_death_refs[974943]=['BIR66']
+relative_birth_refs[968426]=['SHB27']
 relative_birth_refs[974882]=['VNT10','MLD21']
 relative_death_refs[974882]=['MLD21','VNT10']
 relative_birth_refs[974828]=['SHB18']
@@ -2197,6 +2206,10 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
         event('RESI','16 JUN 1934','Sainte-Marie-aux-Chênes',['MZMPARIS'])
         text_line(2,'NOTE','Domicile déclaré au mariage à Paris.')
     if i in parentes.baptisms_voelklingen:event('BAPM',parentes.baptisms_voelklingen[i],parentes.VO,refs)
+    if i==968426:event('BAPM','3 OCT 1844','',['SHB27'])
+    if i in parentes.baptismes_schirmann:
+        day,town,ref=parentes.baptismes_schirmann[i]
+        event('BAPM',day,town,[ref])
     if i in parentes.see_events:
         day,town,ref=parentes.see_events[i]
         event('BAPM',day,town,ref.split())
@@ -3144,7 +3157,7 @@ assert sum(line.startswith('1 CHIL ') for line in records['@F966115@'])==13
 assert '2 DATE 12 JAN 1844' in records['@F966101@']
 assert {'1 ORDN','2 DATE 1926','2 SOUR @SBER25@'} <= set(records['@I960067@'])
 assert {'1 BURI','2 DATE 21 AUG 1867','2 DATE 19 AUG 1867','2 SOUR @SSHB3@'} <= set(records['@I968417@'])
-assert all('1 BAPM' not in records[f'@I{i}@'] for i in range(968423,968427))
+assert all('1 BAPM' not in records[f'@I{i}@'] for i in range(968423,968426))
 assert all('1 DEAT' not in records[f'@I{i}@'] for i in (968423,968424,965080))
 assert '2 DATE JUL 1883' in records['@I968418@']
 assert '2 DATE JAN 1927' in records['@I965484@']
@@ -3430,6 +3443,14 @@ assert {'2 DATE 12 APR 1918','2 TYPE Adoption par la Nation','1 FAMC @F974622@'}
 assert {'1 ASSO @I974940@','2 RELA Frère probable'}<=set(records['@I901007@'])
 assert {'2 DATE 21 DEC 1959','1 HUSB @I974941@','1 WIFE @I974935@','2 SOUR @SJVR15@','2 SOUR @SJVR29@'}<=set(records['@F974625@'])
 assert {'2 DATE 2 SEP 1922','2 DATE 18 FEB 1990'}<=set(records['@I974941@'])
+assert '1 BIRT' not in records['@I1478@']
+assert {'2 DATE FEB 1704','2 SOUR @SWYP23@'}<=set(records['@I2957@'])
+assert {'1 MARR','2 DATE 4 NOV 1704','2 SOUR @SWYP24@'}<=set(records['@F974629@'])
+assert {'1 BAPM','2 DATE 8 DEC 1695','2 SOUR @SWYP21@'}<=set(records['@I974948@'])
+assert '1 BIRT' not in records['@I974948@']
+assert {'2 DATE 11 APR 1711','2 DATE 12 APR 1711','2 SOUR @SWYP27@'}<=set(records['@I974957@'])
+assert {'2 DATE 3 MAR 1921','2 DATE 15 AUG 1996','2 SOUR @SCIN1996@'}<=set(records['@I960293@'])
+assert {'2 DATE 15 SEP 1844','1 BAPM','2 DATE 3 OCT 1844','2 SOUR @SSHB27@'}<=set(records['@I968426@'])
 assert '2 DATE 21 OCT 1998' in records['@I974932@']
 assert '1 DEAT' not in records['@I974933@']
 assert '2 DATE 30 JUN 1831' in records['@I969776@']

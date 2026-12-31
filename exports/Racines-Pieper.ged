@@ -18610,10 +18610,6 @@
 2 GIVN Jean Georges
 2 SURN SCHIRMANN
 1 SEX M
-1 BIRT
-2 DATE 28 SEP 1691
-2 PLAC Veckersviller
-2 SOUR @SEP1478@
 1 DEAT
 2 DATE 29 JAN 1757
 2 PLAC Veckersviller
@@ -18621,9 +18617,10 @@
 1 FAMC @F1478@
 2 STAT challenged
 1 FAMS @F739@
-1 NOTE Le père de Catherine signe au mariage en 1750. En janvier 1757, son acte de sépulture le dit veuf de Marguerite Pfeiffer puis de Christine de Hilbesheim. En mars, le curé enterre un autre Georges, mari de Suzanne Muller. La naissanc
-2 CONC e de 1691 donnée par l’arbre reste à contrôler. En 1711, George Schirman est dit fils de Fridrich et d’Elisabeth Thibault. Le mariage relevé le 14 octobre 1684 est inscrit à Weyer. Le prénom double du mari et la graphie du no
-2 CONC m de la mariée demandent un contrôle.
+1 NOTE En avril 1711, George Schirman, fils de Fridrich et Élisabeth Thibault, épouse Marguerite, veuve de Grégoire Onderainer. Il signe aux noces de sa fille Catherine en 1750. En janvier 1757, le registre le dit veuf de Marguerite Pfeiffe
+2 CONC r puis de Christine de Hilbesheim. En mars, le curé enterre un autre Georges, mari de Suzanne Muller. Éric Pfeiffer lui attribue le 28 septembre 1691. Le baptême de Weyer laisse le garçon sans prénom. William Gann y voit plutôt l
+2 CONC e futur époux d’Anne Barbe Gall. Les quelque 75 ans relevés à la sépulture de George placeraient sa naissance vers 1682, avant les noces supposées des parents. Aucun des quatre baptêmes de garçons examinés ne suffit à l’iden
+2 CONC tifier.
 1 SOUR @SVEC20@
 1 SOUR @SVEC21@
 1 SOUR @SVEC25@
@@ -18634,6 +18631,14 @@
 1 SOUR @SEP2957@
 1 SOUR @SWYP14@
 1 SOUR @SWYP15@
+1 SOUR @SWYP17@
+1 SOUR @SWYP18@
+1 SOUR @SWYP19@
+1 SOUR @SWYP20@
+1 SOUR @SWYP23@
+1 SOUR @SWYP24@
+1 SOUR @SWYP33@
+1 SOUR @SWYP34@
 0 @I1479@ INDI
 1 NAME Anne Marguerite /PFEIFFER/
 2 GIVN Anne Marguerite
@@ -18644,6 +18649,10 @@
 2 PLAC Veckersviller
 2 SOUR @SEP1479@
 2 SOUR @SVEC28@
+1 ASSO @I974949@
+2 RELA Marraine possible
+2 SOUR @SWYP22@
+2 SOUR @SWYP14@
 1 FAMS @F960471@
 1 BURI
 2 DATE 18 JAN 1733
@@ -23212,16 +23221,28 @@
 2 DATE 1660
 2 PLAC Veckersviller
 2 SOUR @SEP2956@
-1 DEAT
-2 DATE 30 OCT 1730
-2 PLAC Veckersviller
-2 SOUR @SEP2956@
+1 FAMS @F974629@
 1 FAMS @F1478@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Fridrich dans le mariage de son fils en 1711. Le 14 octobre 1684, le registre de Weyer nomme un Georg Friderich Scheuerman, fils d’Oswalt, bourgeois de Phalsbourg. Leur identité reste à confirmer.
+1 NOTE En 1704, Fridrich Schirman, veuf d’Élisabeth Thibault, épouse Bastienne Kindich. Le mariage de George en 1711 redonne les noms du premier couple. Le double prénom Georg Friderich apparaît en 1684, 1686 et 1688. La graphie Thewin la
+2 CONC isse subsister un doute sur le mariage de 1684. Deux années circulent pour le décès de Frédéric à Veckersviller, le 30 octobre 1730 chez Éric Pfeiffer et le 30 octobre 1734 chez William Gann. Il reste à relire la sépulture.
 1 SOUR @SEP2956@
 1 SOUR @SWYP14@
 1 SOUR @SWYP15@
+1 SOUR @SWYP17@
+1 SOUR @SWYP18@
+1 SOUR @SWYP19@
+1 SOUR @SWYP20@
+1 SOUR @SWYP21@
+1 SOUR @SWYP22@
+1 SOUR @SWYP23@
+1 SOUR @SWYP24@
+1 SOUR @SWYP25@
+1 SOUR @SWYP26@
+1 SOUR @SWYP27@
+1 SOUR @SWYP28@
+1 SOUR @SWYP29@
+1 SOUR @SWYP32@
 0 @I2957@ INDI
 1 NAME Élisabeth /THIEBAUT/
 2 GIVN Élisabeth
@@ -23232,15 +23253,27 @@
 2 PLAC Schalbach
 2 SOUR @SEP2957@
 1 DEAT
-2 DATE BEF 1730
+2 DATE FEB 1704
 2 PLAC Veckersviller
-2 SOUR @SEP2957@
+2 SOUR @SWYP23@
+2 SOUR @SWYP31@
+2 SOUR @SWYP24@
 1 FAMS @F1478@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Élisabeth Thibault au mariage de George en 1711. À Weyer, en 1684, le nom de la mariée se lit plutôt Thewin. Son père se prénomme Oswalt. Il faudrait une autre pièce pour rapprocher les deux noms.
+1 NOTE Le registre de Schalbach donne Élisabeth Thiebault en février 1704. William Gann lit le 24 au début de la ligne, très pâle. Son mari est dit veuf d’Élisabeth Thibault le 4 novembre. C’est aussi le nom de la mère de George à s
+2 CONC on mariage de 1711. À Weyer, en 1684, le nom de la mariée ressemble à Thewin. Le lien avec cette fille d’Oswalt reste à vérifier.
 1 SOUR @SEP2957@
 1 SOUR @SWYP14@
 1 SOUR @SWYP15@
+1 SOUR @SWYP17@
+1 SOUR @SWYP18@
+1 SOUR @SWYP19@
+1 SOUR @SWYP20@
+1 SOUR @SWYP21@
+1 SOUR @SWYP22@
+1 SOUR @SWYP23@
+1 SOUR @SWYP24@
+1 SOUR @SWYP31@
 0 @I2962@ INDI
 1 NAME Jean Theobald /MASSERAN/
 2 GIVN Jean Theobald
@@ -35711,13 +35744,20 @@
 2 SURN CAVALLINI
 1 SEX M
 1 BIRT
-2 DATE 1921
-2 PLAC Italie
-2 SOUR @SCAV3@
+2 DATE 3 MAR 1921
+2 PLAC Modène, Italie
+2 SOUR @SCIN1996@
+1 DEAT
+2 DATE 15 AUG 1996
+2 PLAC Pont-à-Mousson, Meurthe-et-Moselle, France
+2 SOUR @SCIN1996@
 1 FAMC @F964006@
 2 STAT challenged
-1 NOTE Dans l’arbre de Caroline Maury, la recherche avec Egisto pour prénom du père retrouve Albert, né en Italie en 1921 et mort en Meurthe-et-Moselle. La filiation demande confirmation.
+1 NOTE Le fichier des décès ne contient en 1996 qu’un Albert Cavallini sous ce prénom seul. Né à Modène le 3 mars 1921, il meurt à Pont-à-Mousson le 15 août 1996, acte n° 155. L’année, l’Italie et le département du décès con
+2 CONC cordent avec l’arbre de Caroline Maury. Il reste à vérifier dans l’acte si son père est bien Egisto.
 1 SOUR @SCAV3@
+1 SOUR @SCIN1996@
+1 SOUR @SCAV21@
 0 @I960294@ INDI
 1 NAME Iris Jeanne Marie /CAVALLINI/
 2 GIVN Iris Jeanne Marie
@@ -65651,7 +65691,7 @@
 1 NOTE Son mariage la dit fille de Michel Hübsch et d’Ève Kolb. Si ce sont bien l’oncle et la tante du tisserand Michel, elle est sa cousine germaine. À distinguer de Madeleine, née en 1805, qui épouse Jacques Kolb. À Sheldon, le foye
 2 CONC r 49 donne Magdalena Hibsch et la date du 23 avril 1803. La sépulture de Magdalena, épouse de Nicolas Brauner, la dit morte le 19 août à 64 ans. La pierre donne l’année 1867. Inhumée le 21 à Sainte-Cécile de Sheldon. Le lieu d
 2 CONC u décès reste inconnu. La Magdalene du foyer 469 à Sheldon pourrait être la même femme, avec une graphie du nom proche de Brown. Les âges des parents concordent mal. Foyer probable du 27 juillet 1860 à Sheldon, habitation 632. Un
-2 CONC e Magdalen de 57 ans figure à la ligne 30.
+2 CONC e Magdalen de 57 ans figure à la ligne 30. Le prénom Magdalena et une forme de son nom de naissance se lisent au baptême de son cadet Nicolas le 3 octobre 1844.
 1 SOUR @SSMR1@
 1 SOUR @SSHB1@
 1 SOUR @SSHB2@
@@ -65661,6 +65701,7 @@
 1 SOUR @SANN16@
 1 SOUR @SANN17@
 1 SOUR @SANN8@
+1 SOUR @SSHB27@
 0 @I968418@ INDI
 1 NAME Nicolas /BRAUNER/
 2 GIVN Nicolas
@@ -65692,7 +65733,8 @@
 2 CONC heldon donne le 4 décembre 1803 pour Nicolaus. L’annotation sur l’émigration paraît datée du 28 mai 1835. Sa signification reste à établir. Le foyer 469 du recensement fédéral de Sheldon en 1850 réunit probablement ce coupl
 2 CONC e et six de ses enfants. Le nom ressemble à Brown et les âges des parents posent question. Le 30 juillet 1883 donné par Ott-Masson reste à vérifier. L’index de New York donne le 29 à Sheldon pour Nicholas Browner, n° 12509. Un f
 2 CONC ils porte le même prénom. Contrôler l’âge et la parenté sur l’acte. Foyer probable du 27 juillet 1860 à Sheldon, habitation 632. Nicholas, 57 ans, est cultivateur à la ligne 29. En 1870, un Nicholas Brauner de 67 ans, né en F
-2 CONC rance, ferme la liste du ménage Fountain. En 1880, à 77 ans, Nicholas Browner est expressément désigné comme père d’Elizabeth. L’année 1803 reste approximative à la lecture des seuls âges.
+2 CONC rance, ferme la liste du ménage Fountain. En 1880, à 77 ans, Nicholas Browner est expressément désigné comme père d’Elizabeth. L’année 1803 reste approximative à la lecture des seuls âges. Le 3 octobre 1844, le registre donn
+2 CONC e son prénom Nicolaus à son fils. Les parents sont dits de Sheldon.
 1 SOUR @SSMR1@
 1 SOUR @SSMR2@
 1 SOUR @SFB35A@
@@ -65708,6 +65750,7 @@
 1 SOUR @SFNY1@
 1 SOUR @SFNY2@
 1 SOUR @SFNY6@
+1 SOUR @SSHB27@
 0 @I968419@ INDI
 1 NAME Ferdinand /BRAUNER/
 2 GIVN Ferdinand
@@ -65886,7 +65929,7 @@
 1 FAMC @F968507@
 1 NOTE Maria Francisca, sixième ligne du foyer 49, avec la mention de Sheldon. Le jour et le mois restent à contrôler. La paroisse Sainte-Cécile ne sera fondée qu’en 1848. Frances, 10 ans, au foyer 469, à Sheldon en 1850, est probableme
 2 CONC nt la même enfant. La colonne 11 indique qu’elle est allée à l’école dans l’année. Foyer probable du 27 juillet 1860 à Sheldon, habitation 632. Le prénom de la ligne 33 est pâle. La jeune femme a 20 ans et le signe de rép
-2 CONC étition semble reprendre le travail domestique rémunéré d’Elizabeth.
+2 CONC étition semble reprendre le travail domestique rémunéré d’Elizabeth. Le nom après la date ressemble à Bax ou Pax. Un Alexander Pax est alors curé à Buffalo. C’est une piste pour retrouver le baptême.
 1 SOUR @SSHB1@
 1 SOUR @SSHB2@
 1 SOUR @SSHB7@
@@ -65896,18 +65939,22 @@
 1 SOUR @SANN16@
 1 SOUR @SANN17@
 1 SOUR @SANN8@
+1 SOUR @SSHB28@
 0 @I968426@ INDI
 1 NAME Nicolas /BRAUNER/
 2 GIVN Nicolas
 2 SURN BRAUNER
 1 SEX M
 1 BIRT
-2 DATE ABT 1844
-2 SOUR @SSHB2@
+2 DATE 15 SEP 1844
+2 SOUR @SSHB27@
+1 BAPM
+2 DATE 3 OCT 1844
+2 SOUR @SSHB27@
 1 FAMC @F968507@
-1 NOTE Nicolaus, septième ligne du foyer 49. Le signe de répétition paraît reprendre Sheldon. À distinguer de son père et de son grand-père du même prénom. Un Nicholas de 6 ans termine la liste du foyer 469, à Sheldon en 1850. Les qua
-2 CONC tre plus jeunes semblent nés dans l’État de New York. Homonymie à contrôler dans le décès n° 12509 à Sheldon en 1883, attribué provisoirement à la génération de son père. Foyer probable du 27 juillet 1860 à Sheldon, habit
-2 CONC ation 632. À la ligne 34, le cadet porte la seule marque d’instruction dans l’année sur les six personnes. Son âge semble être 17 ans, un an de plus que prévu.
+1 NOTE Le registre distingue le 15 septembre 1844, naissance, du 3 octobre, baptême. Son père Nicolaus et sa mère Magdalena sont de Sheldon. La septième ligne de la famille 49 semble donner le 15 octobre, date qui emprunterait le jour à l
+2 CONC a naissance et le mois au baptême. Le garçon de la maison 469 en 1850 a six ans selon le recenseur. Nicolas en avait encore cinq. En juillet 1860, la dernière ligne du foyer 632 paraît donner 17 ans. Nicolas en avait 15. Il faut auss
+2 CONC i le distinguer de son père et de son grand-père homonymes pour le décès de juillet 1883.
 1 SOUR @SSHB1@
 1 SOUR @SSHB2@
 1 SOUR @SSHB10@
@@ -65916,6 +65963,8 @@
 1 SOUR @SANN16@
 1 SOUR @SANN17@
 1 SOUR @SANN8@
+1 SOUR @SSHB27@
+1 SOUR @SSHB8@
 0 @I969004@ INDI
 1 NAME Anton /WALTER/
 2 GIVN Anton
@@ -95169,6 +95218,9 @@
 2 SURN BLEICHNER
 1 SEX M
 1 FAMC @F974616@
+1 ASSO @I974947@
+2 RELA Neveu
+2 SOUR @SBIR73@
 1 FAMS @F974617@
 1 NOTE À Siewiller en 1748, Jean et son père portent le même nom. Sous la dispense, deux mentions permettent de distinguer la signature du marié de celle du père.
 1 SOUR @SBIR73@
@@ -95179,6 +95231,9 @@
 2 GIVN Jean
 2 SURN BLEICHNER
 1 SEX M
+1 ASSO @I974947@
+2 RELA Frère
+2 SOUR @SBIR73@
 1 FAMS @F974616@
 1 NOTE Le père de Jean accompagne son fils à son mariage le 20 février 1748. Sous le nom du fils on lit la mention latine pater sponsi auprès de celui du père.
 1 SOUR @SBIR73@
@@ -95197,23 +95252,33 @@
 2 GIVN Jean Mathias
 2 SURN BIRCKER
 1 SEX M
+1 FAMC @F974626@
 1 ASSO @I974917@
 2 RELA Marque à comparer
 2 SOUR @SBIR73@
 2 SOUR @SBIR66@
+1 ASSO @I974946@
+2 RELA Marié de 1738
+2 SOUR @SBIR66@
 1 FAMS @F974618@
-1 NOTE Il signe son mariage en lettres à Siewiller le 28 janvier 1738. L’acte le dit fils de feu Philippe. Le prénom Mathias seul ne permet pas de reconnaître en lui le témoin de 1729 ou le père de 1748.
+1 NOTE Fils de Philippe Bircker et de Madeleine, probablement Sinz, tous deux morts avant la noce du 28 janvier 1738. Jean Mathias signe. Un Ecker figure à la place du père de l’époux. Reste à préciser son lien avec la famille. Le mari
+2 CONC é n’est identifié ni au témoin de 1729 ni au père de 1748.
 1 SOUR @SBIR66@
 1 SOUR @SBIR77@
+1 SOUR @SBIR80@
+1 SOUR @SBIR83@
 0 @I974923@ INDI
 1 NAME Jeanne /MULLER/
 2 GIVN Jeanne
 2 SURN MULLER
 1 SEX F
+1 FAMC @F974627@
 1 FAMS @F974618@
-1 NOTE À son mariage le 28 janvier 1738, le prêtre la nomme Johanna et mentionne la paroisse de Schalbach. Une croix accompagne la mention de la mariée.
+1 NOTE À son mariage le 28 janvier 1738, le prêtre la nomme Johanna et mentionne la paroisse de Schalbach. Une croix accompagne la mention de la mariée. Ses parents sont Michel Muller et Marguerite, dont le nom se lit probablement Walter, d
+2 CONC e Schalbach. Le père de Jeanne laisse aussi une marque dans son propre cadre.
 1 SOUR @SBIR66@
 1 SOUR @SBIR77@
+1 SOUR @SBIR81@
 0 @I974924@ INDI
 1 NAME Georg /SCHMITT/
 2 GIVN Georg
@@ -95571,6 +95636,224 @@
 1 SOUR @SJVR29@
 1 SOUR @SJVR15@
 1 SOUR @SJVR30@
+0 @I974942@ INDI
+1 NAME Philippe /BIRCKER/
+2 GIVN Philippe
+2 SURN BIRCKER
+1 SEX M
+1 DEAT
+2 DATE BEF 28 JAN 1738
+2 SOUR @SBIR66@
+1 FAMS @F974626@
+1 NOTE Le 28 janvier 1738 à Siewiller, le prêtre le dit déjà décédé au mariage de son fils Jean Mathias.
+1 SOUR @SBIR66@
+1 SOUR @SBIR80@
+0 @I974943@ INDI
+1 NAME Madeleine /SINZ/
+2 GIVN Madeleine
+2 SURN SINZ
+1 SEX F
+1 DEAT
+2 DATE BEF 28 JAN 1738
+2 SOUR @SBIR66@
+1 FAMS @F974626@
+1 NOTE La mère de Jean Mathias est déjà morte en 1738. Son nom paraît se lire Sintz, Sinz dans le relevé. On cherche si elle a aussi épousé un Ecker. Le profil qui la fait mourir en 1725 demande vérification.
+1 SOUR @SBIR66@
+1 SOUR @SBIR80@
+1 SOUR @SBIR83@
+1 SOUR @STYS60@
+0 @I974944@ INDI
+1 RESN privacy
+1 NAME Michel /MULLER/
+2 GIVN Michel
+2 SURN MULLER
+1 SEX M
+1 FAMS @F974627@
+1 NOTE De Schalbach. En 1738, le curé inscrit sa marque près de celle de sa fille Jeanne et précise qu’il est le père de la mariée.
+1 SOUR @SBIR66@
+1 SOUR @SBIR81@
+0 @I974945@ INDI
+1 RESN privacy
+1 NAME Marguerite /WALTHER/
+2 GIVN Marguerite
+2 SURN WALTHER
+1 SEX F
+1 FAMS @F974627@
+1 NOTE Mère de Jeanne Muller. Le nom de la mère s’étend sur deux lignes au mariage de 1738. On lit probablement Walter, Walther dans le relevé.
+1 SOUR @SBIR66@
+1 SOUR @SBIR81@
+0 @I974946@ INDI
+1 RESN privacy
+1 NAME Jean Mathias /ECKER/
+2 GIVN Jean Mathias
+2 SURN ECKER
+1 SEX M
+1 ASSO @I974922@
+2 RELA À la place du père
+2 SOUR @SBIR66@
+1 NOTE Lors des noces de 1738, un Ecker tient la place du père de Jean Mathias Bircker. Le début de son nom est en partie dans la reliure et sa marque recouvre les prénoms. La lecture Jean Mathias reste probable.
+1 SOUR @SBIR66@
+1 SOUR @SBIR82@
+1 SOUR @SBIR83@
+0 @I974947@ INDI
+1 RESN privacy
+1 NAME Jean Jacques /BLEICHNER/
+2 GIVN Jean Jacques
+2 SURN BLEICHNER
+1 SEX M
+1 ASSO @I974920@
+2 RELA Frère
+2 SOUR @SBIR73@
+1 ASSO @I974919@
+2 RELA Oncle paternel
+2 SOUR @SBIR73@
+1 NOTE À Siewiller en 1748, Hans Jacob signe sous les deux Jean. Le prêtre l’appelle « frater patris sponsi », frère du père du marié.
+1 SOUR @SBIR73@
+0 @I974948@ INDI
+1 RESN privacy
+1 NAME Anne Marie /SCHIRMANN/
+2 GIVN Anne Marie
+2 SURN SCHIRMANN
+1 SEX F
+1 BAPM
+2 DATE 8 DEC 1695
+2 PLAC Weyer, Bas-Rhin, France
+2 SOUR @SWYP21@
+1 FAMC @F1478@
+2 STAT challenged
+1 NOTE Le 8 décembre 1695, le prêtre écrit Anna Maria pour l’enfant puis pour sa marraine, Anna Maria Untereiner. Le nom de famille de sa mère ne figure pas dans cet acte.
+1 SOUR @SWYP21@
+1 SOUR @SWYP17@
+1 SOUR @SWYP14@
+0 @I974949@ INDI
+1 RESN privacy
+1 NAME Brigitte /SCHIRMANN/
+2 GIVN Brigitte
+2 SURN SCHIRMANN
+1 SEX F
+1 BAPM
+2 DATE 9 JUL 1697
+2 PLAC Weyer, Bas-Rhin, France
+2 SOUR @SWYP22@
+1 FAMC @F1478@
+2 STAT challenged
+1 ASSO @I1479@
+2 RELA Filleule possible
+2 SOUR @SWYP22@
+2 SOUR @SWYP14@
+1 NOTE Fille de Frédéric et d’Élisabeth de Veckersviller. La marraine, Marguerite Pfeiffer, porte le même nom que la future épouse de George. Rien ne dit encore si les deux mentions désignent la même femme.
+1 SOUR @SWYP22@
+1 SOUR @SWYP14@
+0 @I974950@ INDI
+1 RESN privacy
+1 NAME Bastienne /KINDICH/
+2 GIVN Bastienne
+2 SURN KINDICH
+1 SEX F
+1 FAMC @F974628@
+1 FAMS @F974629@
+1 NOTE En 1704, à son mariage avec Fridrich, l’acte nomme sa mère Charlotte, veuve. Marie Ève et Étienne sont aussi dits enfants de ce couple à leurs mariages. On lit Kundig à la sépulture d’une Sebastiana le 1ᵉʳ juin 1733. Son é
+2 CONC poux n’y est pas nommé.
+1 SOUR @SWYP24@
+1 SOUR @SWYP25@
+1 SOUR @SWYP26@
+1 SOUR @SWYP27@
+1 SOUR @SWYP28@
+1 SOUR @SWYP29@
+1 SOUR @SWYP30@
+1 SOUR @SWYP35@
+0 @I974951@ INDI
+1 RESN privacy
+1 NAME Charlotte /RATIN/
+2 GIVN Charlotte
+2 SURN RATIN
+1 SEX F
+1 FAMS @F974628@
+1 NOTE Le 4 novembre 1704, sa fille Bastienne épouse le veuf d’Élisabeth Thibault. Le prêtre inscrit le nom de Charlotte avec la mention de son veuvage.
+1 SOUR @SWYP24@
+0 @I974952@ INDI
+1 RESN privacy
+1 NAME Marie Ève /SCHIRMANN/
+2 GIVN Marie Ève
+2 SURN SCHIRMANN
+1 SEX F
+1 FAMC @F974629@
+1 FAMS @F974630@
+1 NOTE Elle épouse Conrad Mih en 1726. Sous l’acte, la croix de la mariée et celle de Frédéric, son père, ont chacune leur cadre. Sa mère est appelée Sebastiana Kindig.
+1 SOUR @SWYP28@
+1 SOUR @SWYP24@
+0 @I974953@ INDI
+1 RESN privacy
+1 NAME Conrad /MIH/
+2 GIVN Conrad
+2 SURN MIH
+1 SEX M
+1 FAMS @F974630@
+1 NOTE Le 4 juin 1726 à Veckersviller, il épouse Marie Ève. L’acte le dit fils de feu Jean Mih et d’Ursule Manegold, de la paroisse de Rahling.
+1 SOUR @SWYP28@
+0 @I974954@ INDI
+1 NAME Étienne /SCHIRMANN/
+2 GIVN Étienne
+2 SURN SCHIRMANN
+1 SEX M
+1 BIRT
+2 DATE 6 NOV 1706
+2 PLAC Veckersviller
+2 SOUR @SWYP25@
+1 BAPM
+2 DATE 7 NOV 1706
+2 PLAC Schalbach
+2 SOUR @SWYP25@
+1 FAMC @F974629@
+1 FAMS @F974631@
+1 NOTE Baptisé le lendemain de sa naissance, il porte le prénom du parrain. À son mariage avec Christine Gall en 1733, ses parents sont encore nommés, Frédéric et Sébastienne.
+1 SOUR @SWYP25@
+1 SOUR @SWYP29@
+1 SOUR @SWYP24@
+0 @I974955@ INDI
+1 RESN privacy
+1 NAME Christine /GALL/
+2 GIVN Christine
+2 SURN GALL
+1 SEX F
+1 FAMS @F974631@
+1 NOTE Lors de sa bénédiction nuptiale à Veckersviller, le 14 avril 1733, le curé inscrit Christina Gall. Une croix accompagne la mention de la mariée.
+1 SOUR @SWYP29@
+0 @I974956@ INDI
+1 NAME George Jacques /SCHIRMANN/
+2 GIVN George Jacques
+2 SURN SCHIRMANN
+1 SEX M
+1 BIRT
+2 DATE 23 JUL 1708
+2 PLAC Veckersviller
+2 SOUR @SWYP26@
+1 BAPM
+2 DATE 24 JUL 1708
+2 PLAC Schalbach
+2 SOUR @SWYP26@
+1 FAMC @F974629@
+1 NOTE Né la veille de son baptême du 24 juillet 1708. L’acte cite un George de Siewiller comme parrain et une Marie Madeleine comme marraine.
+1 SOUR @SWYP26@
+1 SOUR @SWYP24@
+0 @I974957@ INDI
+1 NAME Anne Marie /SCHIRMANN/
+2 GIVN Anne Marie
+2 SURN SCHIRMANN
+1 SEX F
+1 BIRT
+2 DATE 11 APR 1711
+2 PLAC Veckersviller
+2 SOUR @SWYP27@
+1 BAPM
+2 DATE 12 APR 1711
+2 PLAC Schalbach
+2 SOUR @SWYP27@
+1 FAMC @F974629@
+1 NOTE Baptisée le 12 avril 1711, fille de Fridrich et de Bastienne Kindich. Le prêtre donne aussi les prénoms Anne Marie à la marraine. Le même mois, George, fils de Fridrich et d’Élisabeth Thibault, se marie.
+1 SOUR @SWYP27@
+1 SOUR @SWYP24@
+1 SOUR @SWYP14@
 0 @I940026@ INDI
 1 NAME Thomas /ANDRES/
 2 GIVN Thomas
@@ -108780,6 +109063,60 @@
 2 SOUR @SJVR29@
 1 SOUR @SJVR15@
 1 SOUR @SJVR29@
+0 @F974626@ FAM
+1 HUSB @I974942@
+1 WIFE @I974943@
+1 CHIL @I974922@
+1 SOUR @SBIR66@
+1 SOUR @SBIR80@
+0 @F974627@ FAM
+1 HUSB @I974944@
+1 WIFE @I974945@
+1 CHIL @I974923@
+1 SOUR @SBIR66@
+1 SOUR @SBIR81@
+0 @F974628@ FAM
+1 WIFE @I974951@
+1 CHIL @I974950@
+1 SOUR @SWYP24@
+0 @F974629@ FAM
+1 HUSB @I2956@
+1 WIFE @I974950@
+1 CHIL @I974952@
+1 CHIL @I974954@
+1 CHIL @I974956@
+1 CHIL @I974957@
+1 MARR
+2 DATE 4 NOV 1704
+2 PLAC Veckersviller
+2 SOUR @SWYP24@
+2 SOUR @SWYP25@
+2 SOUR @SWYP26@
+2 SOUR @SWYP27@
+2 SOUR @SWYP28@
+2 SOUR @SWYP29@
+1 SOUR @SWYP24@
+1 SOUR @SWYP25@
+1 SOUR @SWYP26@
+1 SOUR @SWYP27@
+1 SOUR @SWYP28@
+1 SOUR @SWYP29@
+0 @F974630@ FAM
+1 HUSB @I974953@
+1 WIFE @I974952@
+1 MARR
+2 DATE 4 JUN 1726
+2 PLAC Veckersviller
+2 SOUR @SWYP28@
+1 SOUR @SWYP28@
+0 @F974631@ FAM
+1 HUSB @I974954@
+1 WIFE @I974955@
+1 MARR
+2 DATE 14 APR 1733
+2 PLAC Veckersviller
+2 SOUR @SWYP29@
+1 SOUR @SWYP29@
 0 @F940036@ FAM
 1 HUSB @I940036@
 1 WIFE @I197@
@@ -115187,6 +115524,14 @@
 1 SOUR @SEP2957@
 1 SOUR @SWYP14@
 1 SOUR @SWYP15@
+1 SOUR @SWYP17@
+1 SOUR @SWYP18@
+1 SOUR @SWYP19@
+1 SOUR @SWYP20@
+1 SOUR @SWYP23@
+1 SOUR @SWYP24@
+1 SOUR @SWYP33@
+1 SOUR @SWYP34@
 1 SOUR @SEP2944@
 1 SOUR @SEP2945@
 1 SOUR @SVEC28@
@@ -116755,6 +117100,8 @@
 0 @F1478@ FAM
 1 HUSB @I2956@
 1 WIFE @I2957@
+1 CHIL @I974948@
+1 CHIL @I974949@
 1 CHIL @I1478@
 1 MARR
 2 DATE 14 OCT 1684
@@ -116765,7 +117112,22 @@
 1 SOUR @SEP2956@
 1 SOUR @SWYP14@
 1 SOUR @SWYP15@
+1 SOUR @SWYP17@
+1 SOUR @SWYP18@
+1 SOUR @SWYP19@
+1 SOUR @SWYP20@
+1 SOUR @SWYP21@
+1 SOUR @SWYP22@
+1 SOUR @SWYP23@
+1 SOUR @SWYP24@
+1 SOUR @SWYP25@
+1 SOUR @SWYP26@
+1 SOUR @SWYP27@
+1 SOUR @SWYP28@
+1 SOUR @SWYP29@
+1 SOUR @SWYP32@
 1 SOUR @SEP2957@
+1 SOUR @SWYP31@
 0 @F1481@ FAM
 1 HUSB @I2962@
 1 WIFE @I2963@
@@ -140726,7 +141088,8 @@
 1 TITL Guéblange-lès-Dieuze • Identification de la conseillère de 1953 par un témoin du village, décembre 2026
 1 NOTE https://github.com/nclsppr/racines/blob/main/archives/Dieuze-et-Auberive.md#le-scrutin
 0 @SCIN1996@ SOUR
-1 TITL Insee • Décès de 1996, ligne 154435, Appoline Deprez, naissance à Guéblange-lès-Dieuze et décès à Dieuze, n° 21 · Ligne 488135, Anne Cécile Beringer, Riedseltz le 20 janvier 1906, Haguenau le 27 septembre 1996, acte n° 606
+1 TITL Insee • Décès de 1996, ligne 154435, Appoline Deprez, naissance à Guéblange-lès-Dieuze et décès à Dieuze, n° 21 · Ligne 488135, Anne Cécile Beringer, Riedseltz le 20 janvier 1906, Haguenau le 27 septembre 1996, acte n° 60
+2 CONC 6 · Ligne 430669, Albert Cavallini, Modène le 3 mars 1921, Pont-à-Mousson le 15 août 1996, acte n° 155
 1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-185847/deces-1996.txt
 0 @SFFI52M@ SOUR
 1 TITL SHD • GR 19 P 52/7, ORA, maquis Max et Vivay, vue 2 sur 12, 16 lignes dont Geneviève Aubertin à la 3ᵉ et Louis à la 4ᵉ. À la 11ᵉ, services homologués d’Eugène Crouvoisier, né le 17 octobre 1911
@@ -146353,4 +146716,88 @@
 0 @SJVR30@ SOUR
 1 TITL Insee via MatchID • René Désiré Duprey, né à Paris le 2 septembre 1922, décès à Trégrom le 18 février 1990, n° 3, fichier de 1990, ligne 146 402
 1 NOTE https://deces.matchid.io/id/OsjcTtdMmOI5
+0 @SWYP17@ SOUR
+1 TITL Archives d’Alsace • Weyer, 3 E 528/1, vue 9, garçon né le 20 octobre 1686, baptisé le 27, Claude et Anna Maria · extrait du registre reproduit par Wm. L. Gann
+1 NOTE https://houseofgann.com/genealogy/showmedia.php?mediaID=547&medialinkID=579
+0 @SWYP18@ SOUR
+1 TITL Archives d’Alsace • Weyer, 3 E 528/1, vue 13, 1ᵉʳ août 1688, fils de Georgius Fridericus et Elisabetha · extrait du registre reproduit par Wm. L. Gann
+1 NOTE https://houseofgann.com/genealogy/showmedia.php?mediaID=552&medialinkID=584
+0 @SWYP19@ SOUR
+1 TITL Archives d’Alsace • Weyer, 3 E 528/1, vue 15, 26 septembre 1689, un fils, parrain Joannes Adam Scheuerman · extrait du registre reproduit par Wm. L. Gann
+1 NOTE https://houseofgann.com/genealogy/showmedia.php?mediaID=546&medialinkID=578
+0 @SWYP20@ SOUR
+1 TITL Archives d’Alsace • Weyer, 3 E 528/1, vue 18, 28 septembre 1691, un fils de Fridericus et Anna Elisabetha, prénom absent · extrait du registre reproduit par Wm. L. Gann
+1 NOTE https://houseofgann.com/genealogy/showmedia.php?mediaID=545&medialinkID=577
+0 @SWYP21@ SOUR
+1 TITL Archives d’Alsace • Weyer, 3 E 528/1, vue 26, 8 décembre 1695, baptême d’Anna Maria, marraine Anna Maria Untereiner · extrait du registre reproduit par Wm. L. Gann
+1 NOTE https://houseofgann.com/genealogy/showmedia.php?mediaID=542&medialinkID=574
+0 @SWYP22@ SOUR
+1 TITL Archives d’Alsace • Weyer, 3 E 528/1, vue 34, 9 juillet 1697, baptême de Brigitta, Amand Sins et Margaretha Pfeifferin · extrait du registre reproduit par Wm. L. Gann
+1 NOTE https://houseofgann.com/genealogy/showmedia.php?mediaID=541&medialinkID=573
+0 @SWYP23@ SOUR
+1 TITL Archives de la Moselle • Schalbach, film 1331653, repère 26, février 1704, décès et sépulture d’Élisabeth Thiebault, jour pâli · extrait du registre reproduit par Wm. L. Gann
+1 NOTE https://houseofgann.com/genealogy/showmedia.php?mediaID=1416&medialinkID=1449
+0 @SWYP24@ SOUR
+1 TITL Archives de la Moselle • Schalbach, film 1331653, repère 27, 4 novembre 1704, Fridrich Schirman, veuf d’Élisabeth Thibault, et Bastienne Kindich · extrait du registre reproduit par Wm. L. Gann
+1 NOTE https://houseofgann.com/genealogy/showmedia.php?mediaID=1418&medialinkID=1451
+0 @SWYP25@ SOUR
+1 TITL Archives de la Moselle • Schalbach, film 1331653, repère 15, 7 novembre 1706, baptême d’Étienne, né la veille · extrait du registre reproduit par Wm. L. Gann
+1 NOTE https://houseofgann.com/genealogy/showmedia.php?mediaID=1399&medialinkID=1432
+0 @SWYP26@ SOUR
+1 TITL Archives de la Moselle • Schalbach, film 1331653, repère 18, 24 juillet 1708, baptême de George Jacques, né la veille · extrait du registre reproduit par Wm. L. Gann
+1 NOTE https://houseofgann.com/genealogy/showmedia.php?mediaID=1401&medialinkID=1434
+0 @SWYP27@ SOUR
+1 TITL Archives de la Moselle • Schalbach, film 1331653, repère 21, 12 avril 1711, baptême d’Anne Marie, née la veille · extrait du registre reproduit par Wm. L. Gann
+1 NOTE https://houseofgann.com/genealogy/showmedia.php?mediaID=1406&medialinkID=1439
+0 @SWYP28@ SOUR
+1 TITL Archives de la Moselle • Veckersviller, 9 NUM /706ED/GG1, 4 juin 1726, mariage de Marie Ève Schirman et Conrad Mih, marques de la mariée et de son père · extrait du registre reproduit par Wm. L. Gann
+1 NOTE https://houseofgann.com/genealogy/showmedia.php?mediaID=397&medialinkID=428
+0 @SWYP29@ SOUR
+1 TITL Archives de la Moselle • Veckersviller, 9 NUM /706ED/GG1, vue 64, 14 avril 1733, mariage d’Étienne Schirman et de Christine Gall · extrait du registre reproduit par Wm. L. Gann
+1 NOTE https://houseofgann.com/genealogy/showmedia.php?mediaID=423&medialinkID=454
+0 @SWYP30@ SOUR
+1 TITL Archives de la Moselle • Veckersviller, 9 NUM /706ED/GG1, vue 64, 1ᵉʳ juin 1733, sépulture de Sebastiana Kundig · extrait du registre reproduit par Wm. L. Gann
+1 NOTE https://houseofgann.com/genealogy/showmedia.php?mediaID=384&medialinkID=395
+0 @SWYP31@ SOUR
+1 TITL Wm. L. Gann • Élisabeth Thiebault, lecture du 24 février 1704, marge effacée
+1 NOTE https://houseofgann.com/genealogy/getperson.php?personID=I2674&tree=WLGann
+0 @SWYP32@ SOUR
+1 TITL Wm. L. Gann • Georg Friderich Schirmann, deux mariages et décès attribué au 30 octobre 1734
+1 NOTE https://houseofgann.com/genealogy/getperson.php?personID=I2667&tree=WLGann
+0 @SWYP33@ SOUR
+1 TITL Wm. L. Gann • Jean Georges Schirmann, lecture de l’âge approximatif à la sépulture de 1757
+1 NOTE https://houseofgann.com/genealogy/getperson.php?personID=I2676&tree=WLGann
+0 @SWYP34@ SOUR
+1 TITL Wm. L. Gann • Johannes Schirmann, attribution du baptême de 1691 au mari d’Anne Barbe Gall
+1 NOTE https://houseofgann.com/genealogy/getperson.php?personID=I2679&tree=WLGann
+0 @SWYP35@ SOUR
+1 TITL Wm. L. Gann • Sebastienne Kindich, variantes du nom et rapprochement avec la sépulture de 1733
+1 NOTE https://houseofgann.com/genealogy/getperson.php?personID=I2668&tree=WLGann
+0 @SBIR80@ SOUR
+1 TITL Filae • Relevé du Bas-Rhin, mariage de 1738, parents du marié, Philippe Bircker et Madeleine Sinz
+1 NOTE https://www.filae.com/search?ln=Bircker&ffn=Philippe&mln=Sinz&mfn=Madeleine&pln=Muller&pfn=Jeanne&sy=1738&ey=1738&yf=5
+0 @SBIR81@ SOUR
+1 TITL Filae • Relevé du Bas-Rhin, mariage de 1738, Jeanne Muller, Michel et Marguerite Walther
+1 NOTE https://www.filae.com/search?ln=Muller&fn=Jeanne&ffn=Michel&mln=Walther&mfn=Marguerite&pln=Bircker&pfn=Jean+Mathias&sy=1738&ey=1738&yf=5
+0 @SBIR82@ SOUR
+1 TITL Généalogie OTT-MASSON • Famille 105, Jean Untereiner et Anne Madeleine Ecker, fille de Jean Mathieu Ecker et de Madeleine Sins, 6 mai 1732
+1 NOTE https://genealogie.ott-masson.fr/genatoile/pag325.html#105
+0 @SBIR83@ SOUR
+1 TITL Filae • Relevé du Bas-Rhin, mariage Ecker et Untereiner en 1732, Anne Marie, père Mathias, mère Madeleine Sinz
+1 NOTE https://www.filae.com/search?ln=Ecker&pln=Untereiner&sy=1732&ey=1732&yf=5&mln=Sinz&mfn=Madeleine&ffn=Mathias&pfn=Jean
+0 @SSBK8@ SOUR
+1 TITL Tiroler Landesarchiv • Tiroler Geschichtsquellen 47, p. 185, Landgericht Laudegg (Ried), 2.4.1.26.1, registres de 1581 à 1933, index à partir de 1729
+1 NOTE https://www.tirol.gv.at/fileadmin/themen/kunst-kultur/landesarchiv/downloads/TGQ47.pdf#page=185
+0 @SSBK9@ SOUR
+1 TITL Tiroler Landesarchiv • Besitzgeschichte, actes de partage et de succession dans les Verfachbücher
+1 NOTE https://www.tirol.gv.at/kunst-kultur/landesarchiv/forschungstipps/besitzgeschichte/
+0 @SCAV21@ SOUR
+1 TITL Filae • Arbre de Caroline Maury, Albert Cavallini, père Egisto et année 1996, naissance italienne en 1921
+1 NOTE https://www.filae.com/search?ln=Cavallini&fn=Albert&ffn=Egisto&sy=1996&ey=1996&yf=0
+0 @SSHB27@ SOUR
+1 TITL Williamsville, missions catholiques • Baptêmes de Nicolaus et d’Antonius Brauner, 3 octobre et 5 mai 1844, relevé sur photographies
+1 NOTE https://github.com/nclsppr/racines/blob/main/archives/Sheldon-1850.md#le-bapt%C3%AAme-de-nicolas
+0 @SSHB28@ SOUR
+1 TITL Saint Louis Roman Catholic Church, Buffalo • Liste des curés, Alexander Pax de 1836 à 1843
+1 NOTE https://stlouisrcchurch.org/about-us/our-history/
 0 TRLR

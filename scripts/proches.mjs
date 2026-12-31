@@ -1037,6 +1037,19 @@ assert.deepEqual(parentsOf(974842),[974938,974939]);
 assert.equal(relatives[974909].born,'18 avril 1801');
 assert.equal(relatives[974913].died,'7 juin 1916');
 assert.equal(relatives[974934].died,'2 octobre 1950');
+assert.equal(relatives[968426].born,'15 septembre 1844');
+assert.equal(relatives[968426].baptism,'3 octobre 1844');
+assert.deepEqual(parentsOf(974922),[974942,974943]);
+assert.deepEqual(parentsOf(974923),[974944,974945]);
+for(const id of [974948,974949]){
+ assert.deepEqual(parentsOf(id),[2956,2957]);
+ assert(relatives[id].baptism&&!relatives[id].born);
+}
+for(const id of [974952,974954,974956,974957])assert.deepEqual(parentsOf(id),[2956,974950]);
+assert.equal(relatives[974957].baptism,'12 avril 1711');
+assert.equal(relatives[960293].born,'3 mars 1921');
+assert(!P[1478].birth&&!P[1478].born);
+assert.equal(P[2957].death,'FEB 1704');
 assert.deepEqual(parentsOf(974913),[974907,974908]);
 assert.deepEqual(parentsOf(965939),[974914,974915]);
 assert(kinship.get(965938).get(974917).possible);

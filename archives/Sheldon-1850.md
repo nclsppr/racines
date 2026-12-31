@@ -32,6 +32,21 @@ La [paroisse Saints-Pierre-et-Paul](https://www.ssppchurch.com/parish-history) s
 
 Le nom et la localité font penser au prêtre qui sera [canonisé en 1977](https://www.vatican.va/content/paul-vi/en/homilies/1977/documents/hf_p-vi_hom_19770619.html). Pour établir s’il a personnellement baptisé ces enfants, chercher les deux actes à Williamsville, avec les dates de naissance, de baptême et la signature du célébrant. Voir le [film 358 de la bibliothèque de Buffalo, Grosvenor Room](https://www.buffalolib.org/sites/default/files/special-collections/guides/ChurchRecordsbyLocation.pdf#page=23) et le [film 1292807, premier article](https://www.smithancestry.com/places/wmsville/names.htm) où se mêlent baptêmes et mariages dès 1836. Le relevé en ligne est sélectif. La paroisse [Sainte-Cécile de Sheldon](https://www.wgpfoundation.org/historic-markers/st-cecilias/) ne sera fondée qu’en 1848.
 
+## Le baptême de Nicolas
+
+**Registres de la mission de Williamsville, 1844.** Deux entrées en latin, identifiées par le nom de l’enfant, les parents et la date du baptême. Relevé sur extraits photographiques. Les en-têtes et les numéros de page ne sont pas visibles. Le [catalogue de la bibliothèque de Buffalo, p. 23](https://www.buffalolib.org/sites/default/files/special-collections/guides/ChurchRecordsbyLocation.pdf#page=23) décrit les registres de Saints-Pierre-et-Paul, film 358. Le [relevé de Brian J. Smith](https://www.smithancestry.com/places/wmsville/names.htm) indique aussi le film 1292807, premier article. Ces deux références sont des pistes pour retrouver les pages entières.
+
+| Enfant | Naissance | Baptême | Parents | Lieu associé à la famille |
+| --- | --- | --- | --- | --- |
+| Antonius Brauner | 20 avril 1844 | 5 mai 1844 | Martin Brauner et Catharina Stephan | Williamsville |
+| Nicolaus Brauner | 15 septembre 1844 | 3 octobre 1844 | Nicolaus Brauner et Magdalena, nom lu Hübschen ou Hibschen | Sheldon |
+
+Au début du second acte, « Die 15 Septembris 1844 natus et 3 Octobris […] baptizatus ». Le père et l’enfant portent le même prénom. Les prénoms du parrain et de la marraine se lisent Conradus et Anna Maria. La signature ressemble à Noethen sur les deux actes. L’expression « ex Scheldon » rattache le foyer à Sheldon sans situer avec certitude le lieu précis du baptême.
+
+À la septième ligne de la liste de 1850, la date paraît être le **15 8bre 1844**, soit le 15 octobre. La mention voisine ressemble à la signature de 1844. L’année, les parents, le lieu et le prénom concordent. La date de la liste semble mêler le jour de la naissance et le mois du baptême. L’acte qui distingue les deux jours a été retenu. Le lien du couple de Williamsville avec celui de Sheldon reste inconnu.
+
+Dans le [recensement fédéral du 24 juillet 1850](https://archive.org/details/populationschedu0616unix/page/n64/mode/1up), le plus jeune de la famille 469 a six ans sur le papier. Nicolas n’en avait encore que cinq. À la [ligne 34 du 27 juillet 1860](https://archive.org/details/populationschedu884unit/page/n228/mode/1up), l’âge paraît être dix-sept ans. Nicolas avait alors quinze ans. L’ordre des quatre plus jeunes enfants concorde entre les deux recensements. Les écarts d’âge invitent à garder les rapprochements au conditionnel.
+
 ## La sépulture
 
 Registre de Sainte-Cécile, entrée **Magdalena Brauner**. La notice latine nomme l’époux Nicolas. Le prêtre écrit avoir inhumé Magdalena le 21 août et précise qu’elle est morte le 19 du même mois, à 64 ans. Cet âge concorde avec le printemps 1803. Le fragment ne porte pas l’année.

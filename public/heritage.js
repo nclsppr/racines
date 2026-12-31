@@ -69,6 +69,18 @@ function registreTogus(){
   <figcaption>${heritageLink('TGS3','Registre des soldats du Maine, 1929, p. 247')}, troisième notice à gauche. James W. Hanson, vol. 1, State Library of Pennsylvania, via Internet Archive. Domaine public aux États-Unis.</figcaption>
  </figure>`;
 }
+function baptemesWeyer(){
+ const actes=[
+  ['WYP17','27 oct. 1686',''],['WYP18','1ᵉʳ août 1688',''],
+  ['WYP19','26 sept. 1689',''],['WYP20','28 sept. 1691',''],
+  ['WYP21','8 déc. 1695','Anna Maria'],['WYP22','9 juil. 1697','Brigitta']
+ ];
+ const nommes=actes.filter(([, ,nom])=>nom).length;
+ return `<figure class="h-digital h-weyer">
+  <ol>${actes.map(([ref,jour,nom])=>`<li>${heritageLink(ref,`<span>${jour}</span>${nom?`<strong>${nom}</strong>`:'Un fils'}`)}</li>`).join('')}</ol>
+  <figcaption>${nommes} prénoms d’enfants sur ${actes.length} baptêmes retrouvés. Chaque date ouvre l’extrait du registre de Weyer. Archives d’Alsace, 3 E 528/1, vues 9, 13, 15, 18, 26 et 34, reproduites par William Gann.</figcaption>
+ </figure>`;
+}
 const heritagePassage=(key,label)=>{
  const [book,i]=passagesDirects[key];
  return `<button class="h-link" data-dossier="${book}" data-section="${i}">${label}</button>`;
@@ -378,6 +390,7 @@ function heritagePage(){
  <a href="#heritage-dentellemoncourt"><span>1914</span>Les cartes que Marie Eugénie a gardées · piste côté Liliane ${ic('arrow')}</a>
  <a href="#heritage-toul"><span>1904</span>Le chauffeur né un 29 février · piste côté Liliane ${ic('arrow')}</a>
  <a href="#heritage-lampes"><span>1925</span>Les trente-deux lampes de Reumaux · piste côté Lucien ${ic('arrow')}</a>
+ <a href="#heritage-weyer"><span>1695</span>Les prénoms d’Anna Maria et de Brigitte · piste côté Yvette ${ic('arrow')}</a>
  <a href="#heritage-bouquenom"><span>1674</span>Un Tyrolien et deux marques · piste côté Yvette ${ic('arrow')}</a>
  <a href="#heritage-eugenie"><span>1915</span>Les quatre témoins d’Eugénie · piste côté Willy ${ic('arrow')}</a>
  <a href="#heritage-fontaine"><span>1880</span>Sept enfants, puis un mot pour le grand-père · piste côté Liliane ${ic('arrow')}</a>
@@ -461,6 +474,13 @@ function heritagePage(){
  <p class="h-digital">Suzanne Michel, l’arrière-grand-mère de Willy du côté des Pieper, était couturière à Sarrelouis. Son père Antoine était cordonnier. Et Christian, le père présumé de son mari Joachim Pieper&nbsp;? Les généalogistes en font un autre cordonnier, à Lenzen sur l’Elbe. On espérait le reconnaître à son métier. Puis on a ouvert un livre de 1804 et lu, au milieu d’une longue liste, ${heritagePassage('christianpieper','«&nbsp;45 Schuster&nbsp;»')}. Quarante-cinq cordonniers pour 2&#8239;095 habitants.</p>
  ${heritageProof('La couturière et les cordonniers de Lenzen','SAL1 P1 P2 PLZ1 PLZ2 PLZ15 PLZ13 PLZ14')}
  ${heritageProof('Le palmarès, le rectificatif et les artisans','PP1 PPM20 PPM21 PPM22 PPM23 PPM24 PPM19 PPM1 PPM18 PPM32 PPM33 PPM2 PPM30 PPM31 PPM7 PPM25 PPM26 PPM27 PPM28')}
+ <h3 class="h-digital" id="heritage-weyer" tabindex="-1">Le prénom écrit deux fois</h3>
+ <p class="h-digital">Le 8 décembre 1695, à Weyer, le prêtre écrit deux fois «&nbsp;Anna Maria&nbsp;». La première, ${heritageLink('WYP21','tout en haut de l’acte')}, c’est la petite fille qu’il vient de baptiser. La seconde, trois lignes plus bas, c’est sa marraine, Anna Maria Untereiner. Neuf ans plus tôt, une femme du même nom avait déjà tenu un petit garçon de cette maison sur les fonts.</p>
+ <p class="h-digital">On était venu chercher ici le prénom de George Schirman, un ancêtre probable d’Yvette. Regardez ce que le curé a laissé aux enfants de Frédéric et d’Élisabeth de Veckersviller.</p>
+ ${baptemesWeyer()}
+ <p class="h-digital">Les deux filles, Anna Maria et Brigitte, ont gardé leur prénom. Pour chacun des quatre garçons, on lit simplement «&nbsp;filius&nbsp;», un fils. C’est même ${heritageLink('WYP20','la date du quatrième baptême')} qu’on avait donnée à George dans notre arbre. ${heritagePassage('filsdeweyer','Un autre Jean pourrait la revendiquer.')} Le registre ne permet pas de trancher.</p>
+ <p class="h-digital">Brigitte nous laisse tout de même un indice. Le 9 juillet 1697, sa marraine s’appelle ${heritageLink('WYP22','Marguerite Pfeiffer')}. Elle est célibataire. Quatorze ans plus tard, George épouse ${heritageLink('WYP14','une veuve de ce nom')}. Et si sa future femme avait déjà tenu sa petite sœur dans ses bras&nbsp;? ${heritagePassage('deuxmarraines','Suivre Marguerite d’une noce à l’autre.')}</p>
+ <p class="h-digital">Entre-temps, ${heritagePassage('deuxnocesfrederic','Élisabeth est morte et Frédéric s’est remarié')}. Sa seconde épouse, Bastienne, vient d’avoir une fille. À quelques jours des noces de George, le prêtre ouvre son registre pour ${heritageLink('WYP27','le baptême du 12 avril 1711')}. Encore une fois, la petite et la marraine s’appellent toutes les deux Anne Marie.</p>
  <h3 class="h-digital" id="heritage-bouquenom" tabindex="-1">Le Tyrol en un mot, Mathias en trois traits</h3>
  <p class="h-digital">Sur une piste encore incertaine du côté d’Yvette Breyer, on cherchait un homme appelé Veit Bircker. Le 20 mai 1674, à Bouquenom, Marie Friedrich de Siewiller épouse un homme dont le nom se lit <strong>Vitus Bürger</strong>. Repérez son prénom à droite, puis revenez vers la gauche à la ligne suivante. Le curé a écrit <em lang="la">tyrolensis</em>. Le marié vient du Tyrol.</p>
  <figure class="h-digital h-bouquenom">
@@ -1108,6 +1128,7 @@ function heritagePage(){
  </figure>
  <p class="h-digital">Le 12 juillet 1836, un prêtre de vingt-cinq ans arrive à Buffalo. Il s’appelle Jean Népomucène Neumann. On lui confie une quarantaine de familles autour de ${heritageLink('SHB5','Williamsville')}. Pour les premiers offices, l’église a des murs, un autel provisoire et quelques bancs de fortune. Elle attend encore son toit et son plancher. Le ${heritageLink('SHB6','19 juin 1977')}, Paul VI le canonisera.</p>
  <p class="h-digital">A-t-il baptisé les deux enfants&nbsp;? Un détail nous retient. ${heritageLink('SHB7','Un relevé familial')} fait naître Martin le 23 mai, un peu plus de sept semaines avant l’arrivée de Neumann. Il a pu être baptisé plus tard. Il reste à chercher, dans le ${heritageLink('SHB8','registre de Williamsville')}, ${heritagePassage('neumann','la signature au bas des deux actes')}.</p>
+ <p class="h-digital">Pour le petit dernier, on a retrouvé ${heritageLink('SHB27','les deux dates sur la même ligne')}. Nicolas naît le 15 septembre 1844. Dix-huit jours plus tard, le 3 octobre, on le baptise. En dressant la liste de Sheldon, quelqu’un semble avoir fabriqué une troisième date, le 15 octobre. ${heritagePassage('nicolassheldon','Le jour de la naissance et le mois du baptême réunis sur le papier.')}</p>
  <h3 class="h-digital">Trois traits dans la colonne de l’école</h3>
  <p class="h-digital">Toujours à Sheldon, le 24 juillet 1850, le recenseur fédéral s’arrête à la ${heritagePassage('ecolesheldon','maison 469')}. On y retrouve probablement les Brauner sous un nom qui ressemble à Brown. Regardez tout à droite.</p>
  <div class="h-digital">${ecoleSheldon()}</div>
