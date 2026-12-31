@@ -33441,7 +33441,8 @@
 1 NOTE Eugen Hubert à Juvelize, n° 7. À Haguenau, son acte de décès n° 465 le dit fils de Jean-Baptiste Crouvoisier et de Félicie Robert, comme Joseph. Il le dit aussi « médaillé militaire » et « gendarme retraité ». De 1931 à 19
 2 CONC 35, les annonces des naissances d’Odette, André et Liliane Marie Adrienne le situent au 2 bis, rue Gaudrée à Metz. Le prénom Hubert, le grade de sous-officier et l’âge concordent avec la liste du train n° 55. Il meurt chez lu
 2 CONC i à vingt heures. Sa veuve, Anne Cécile Beringer, est encore domiciliée à cette adresse en 1996. Le tableau de concours de 1947 le nomme au huitième rang de la liste de la 6ᵉ légion « ter » de gendarmerie. Le décret du 11 juil
-2 CONC let 1947 lui confère la Médaille militaire. Le Journal officiel des 18 et 19 août le nomme entre Preud’homme et Zerr avec 21 ans de services et une campagne. La date de remise reste inconnue.
+2 CONC let 1947 lui confère la Médaille militaire. Le Journal officiel des 18 et 19 août le nomme entre Preud’homme et Zerr avec 21 ans de services et une campagne. La date de remise reste inconnue. Le décret de 1949 concerne un adjudant-
+2 CONC chef prénommé Eugène, avec seulement dix-neuf ans de services. À distinguer de la concession de 1947 au gendarme Eugène Hubert.
 1 SOUR @SHAG76@
 1 SOUR @SCJ1@
 1 SOUR @SCJ2@
@@ -33467,6 +33468,8 @@
 1 SOUR @SJCR15@
 1 SOUR @SJCR17@
 1 SOUR @SJCR18@
+1 SOUR @SEJO2@
+1 SOUR @SEJO4@
 0 @I960041@ INDI
 1 NAME Anne Cécile /BERINGER/
 2 GIVN Anne Cécile
@@ -34848,6 +34851,11 @@
 2 SOUR @SCIN1995@
 2 SOUR @SL3@
 2 SOUR @SL4@
+2 SOUR @SEJO1@
+2 SOUR @SEJO2@
+2 SOUR @SEJO3@
+2 SOUR @SEJO4@
+2 SOUR @SJCR18@
 1 EVEN
 2 DATE FROM 30 AUG 1944 TO 13 SEP 1944
 2 PLAC Haute-Marne
@@ -34861,7 +34869,8 @@
 2 STAT challenged
 1 NOTE Naissance n° 7. Le dossier GR 16 P 151738 et la liste du maquis Max et Vivay donnent le 17 octobre 1911. Du 30 août au 13 septembre 1944, ses services sont homologués. Au n° 1633 bis du registre d’Auberive, on croit lire Courvoisie
 2 CONC r Eugène. La période va du 28 août au 30 septembre. La date de naissance manque. L. Fontaine identifie l’adjudant à l’homme de Juvelize. Le sergent-chef Eugène Hubert né en 1905 est un autre homme. Décès n° 1289. Le lien ave
-2 CONC c Joseph reste à confirmer.
+2 CONC c Joseph reste à confirmer. En 1949, un adjudant-chef Eugène Crouvoisier reçoit la Médaille militaire après dix-neuf ans de services. Il pourrait s’agir de cet Eugène, mais le décret ne donne ni lieu ni date de naissance. Vérif
+2 CONC ier son état signalétique et des services.
 1 SOUR @SCJ9@
 1 SOUR @SDEF2@
 1 SOUR @SFFI52M@
@@ -34871,6 +34880,11 @@
 1 SOUR @SCIN1995@
 1 SOUR @SL3@
 1 SOUR @SL4@
+1 SOUR @SEJO1@
+1 SOUR @SEJO2@
+1 SOUR @SEJO3@
+1 SOUR @SEJO4@
+1 SOUR @SJCR18@
 0 @I965078@ INDI
 1 NAME Adèle /CROUVOISIER/
 2 GIVN Adèle
@@ -44885,6 +44899,9 @@
 2 SOUR @SGHC42@
 2 SOUR @SFTD2@
 2 SOUR @SCIV29P@
+2 SOUR @SKJD4@
+2 SOUR @SKJD7@
+2 SOUR @SKJD11@
 1 DEAT
 2 DATE 25 DEC 1933
 2 PLAC Donnelay
@@ -44892,25 +44909,53 @@
 2 SOUR @SGHC42@
 2 SOUR @SFTD2@
 2 SOUR @SCIV29P@
+2 SOUR @SKJD4@
+2 SOUR @SKJD7@
+2 SOUR @SKJD11@
 1 FAMC @F28@
 2 STAT challenged
 1 FAMS @F964143@
+1 NOTE Le relevé du mariage donne 1888 et la graphie Kissel. La date complète reste celle de l’arbre.
 1 SOUR @SCJC1@
 1 SOUR @SGHC42@
 1 SOUR @SFTD2@
 1 SOUR @SCIV29P@
+1 SOUR @SKJD4@
+1 SOUR @SKJD7@
+1 SOUR @SKJD11@
 0 @I965463@ INDI
 1 NAME Marie Louise /GISSEL/
 2 GIVN Marie Louise
 2 SURN GISSEL
 1 SEX F
+1 BIRT
+2 DATE 1862
+2 PLAC Leintrey, Meurthe-et-Moselle, France
+2 SOUR @SKJD1@
+2 SOUR @SKJD2@
+2 SOUR @SKJD3@
+2 SOUR @SGHC42_36@
+1 FAMC @F974588@
+2 STAT challenged
 1 FAMS @F964143@
-1 NOTE Au mariage de Paul Victor en 1928, puis à son décès en 1977, le nom de sa mère s’écrit Gissel. L’arbre hthomas donne Kissel et une naissance à Leintrey en 1862. Vérifier la naissance et le mariage de Donnelay avant de reteni
-2 CONC r cette origine.
+1 NOTE Au mariage de Paul Victor en 1928, puis à son décès en 1977, le nom de sa mère s’écrit Gissel. Les relevés donnent Kissel au mariage de François en 1888 et pour trois naissances à Donnelay. Les noms de Jean Michel Kissel et d
+2 CONC ’Adélaïde André reviennent à Leintrey et au mariage. Origine et filiation probables. Vérifier les originaux de 1862 et de 1888. Le relevé du décès ne suffit pas à en fixer la date.
 1 SOUR @SCIV29P@
 1 SOUR @SCIV29G@
 1 SOUR @SGHC42@
 1 SOUR @SGHC42_36@
+1 SOUR @SKJD1@
+1 SOUR @SKJD2@
+1 SOUR @SKJD3@
+1 SOUR @SKJD4@
+1 SOUR @SKJD5@
+1 SOUR @SKJD6@
+1 SOUR @SKJD7@
+1 SOUR @SKJD8@
+1 SOUR @SKJD9@
+1 SOUR @SKJD10@
+1 SOUR @SKJD11@
+1 SOUR @SKJD12@
 0 @I965464@ INDI
 1 NAME Marie-Adélaïde Victoire /CROUVOISIER/
 2 GIVN Marie-Adélaïde Victoire
@@ -44919,12 +44964,22 @@
 1 BIRT
 2 DATE 28 MAR 1889
 2 PLAC Donnelay
-2 SOUR @SGHC42@
+2 SOUR @SKJD8@
 2 SOUR @SGHC42_38@
 1 FAMC @F964143@
 2 STAT challenged
+1 ASSO @I974834@
+2 RELA Identité possible
+2 SOUR @SKJD8@
+2 SOUR @SKJD16@
+2 SOUR @SKJD17@
+2 SOUR @SKJD21@
+1 NOTE Le prénom usuel Sophie ne vient que d’un arbre. On ne peut identifier avec certitude la mère de Léa sur cette seule indication.
 1 SOUR @SGHC42@
 1 SOUR @SGHC42_38@
+1 SOUR @SKJD7@
+1 SOUR @SKJD8@
+1 SOUR @SKJD21@
 0 @I965465@ INDI
 1 NAME Camille /CROUVOISIER/
 2 GIVN Camille
@@ -44933,13 +44988,19 @@
 1 BIRT
 2 DATE 12 AUG 1893
 2 PLAC Donnelay
-2 SOUR @SGHC42@
+2 SOUR @SKJD9@
 2 SOUR @SGHC42_39@
 1 FAMC @F964143@
 2 STAT challenged
-1 NOTE Le relevé lui attribue pour époux Émile Coiffier.
+1 FAMS @F974589@
+1 NOTE Le relevé lui attribue pour époux Émile Coiffier. Les relevés de la naissance de Fernand Firmin en 1914 appuient ce rapprochement. Date du mariage inconnue.
 1 SOUR @SGHC42@
 1 SOUR @SGHC42_39@
+1 SOUR @SKJD7@
+1 SOUR @SKJD9@
+1 SOUR @SKJD13@
+1 SOUR @SKJD14@
+1 SOUR @SKJD15@
 0 @I965466@ INDI
 1 NAME Paul Victor /CROUVOISIER/
 2 GIVN Paul Victor
@@ -44950,6 +45011,7 @@
 2 PLAC Donnelay
 2 SOUR @SCIV29P@
 2 SOUR @SCIN1977@
+2 SOUR @SKJD10@
 1 DEAT
 2 DATE 10 MAR 1977
 2 PLAC Vandœuvre-lès-Nancy
@@ -44965,11 +45027,13 @@
 2 SOUR @SJCR12@
 2 SOUR @SJCR13@
 2 SOUR @SLIH6@
+2 SOUR @SKJD7@
+2 SOUR @SKJD10@
 1 FAMC @F964143@
 1 FAMS @F964312@
 1 NOTE L’acte de décès n° 308 le dit fils de François Crouvoisier et de Marie Louise Gissel, époux d’Appoline Deprez et domicilié à Guéblange-lès-Dieuze. Mariage n° 4 dans ce village. Charles François, né en 1897, est son voisi
 2 CONC n de ligne dans le fichier de 1977. Candidat probable pour le tireur Paul Crouvoisier de Guéblange en juillet 1932. Son second prénom manque au classement provisoire. L’index des militaires de Sarrebourg signale un Paul pour la class
-2 CONC e 1919, année correspondant à sa naissance. Vérifier la vue 682 avant de l’identifier.
+2 CONC e 1919, année correspondant à sa naissance. Vérifier la vue 682 avant de l’identifier. Le relevé de sa naissance ressort sous la graphie maternelle Kissel, ses actes de mariage et de décès donnent Gissel.
 1 SOUR @SCIV29P@
 1 SOUR @SCIV29G@
 1 SOUR @SGHC42@
@@ -44979,6 +45043,8 @@
 1 SOUR @SJCR12@
 1 SOUR @SJCR13@
 1 SOUR @SLIH6@
+1 SOUR @SKJD7@
+1 SOUR @SKJD10@
 0 @I965949@ INDI
 1 NAME Appoline /DEPREZ/
 2 GIVN Appoline
@@ -65500,13 +65566,17 @@
 1 FAMS @F968507@
 1 NOTE Son mariage la dit fille de Michel Hübsch et d’Ève Kolb. Si ce sont bien l’oncle et la tante du tisserand Michel, elle est sa cousine germaine. À distinguer de Madeleine, née en 1805, qui épouse Jacques Kolb. À Sheldon, le foye
 2 CONC r 49 donne Magdalena Hibsch et la date du 23 avril 1803. La sépulture de Magdalena, épouse de Nicolas Brauner, la dit morte le 19 août à 64 ans. La pierre donne l’année 1867. Inhumée le 21 à Sainte-Cécile de Sheldon. Le lieu d
-2 CONC u décès reste inconnu. La Magdalene du foyer 469 à Sheldon pourrait être la même femme, avec une graphie du nom proche de Brown. Les âges des parents concordent mal.
+2 CONC u décès reste inconnu. La Magdalene du foyer 469 à Sheldon pourrait être la même femme, avec une graphie du nom proche de Brown. Les âges des parents concordent mal. Foyer probable du 27 juillet 1860 à Sheldon, habitation 632. Un
+2 CONC e Magdalen de 57 ans figure à la ligne 30.
 1 SOUR @SSMR1@
 1 SOUR @SSHB1@
 1 SOUR @SSHB2@
 1 SOUR @SSHB3@
 1 SOUR @SSHB4@
 1 SOUR @SSHB12@
+1 SOUR @SANN16@
+1 SOUR @SANN17@
+1 SOUR @SANN8@
 0 @I968418@ INDI
 1 NAME Nicolas /BRAUNER/
 2 GIVN Nicolas
@@ -65526,7 +65596,7 @@
 1 NOTE Fils de Nicolas Brauner et de Madelaine Heintz. Un Nicolas Brauner figure sur le manifeste du Franklin à New York le 12 mai 1835. Le village d’origine manque et l’âge du petit Ferdinand pose question. Le recensement paroissial de S
 2 CONC heldon donne le 4 décembre 1803 pour Nicolaus. L’annotation sur l’émigration paraît datée du 28 mai 1835. Sa signification reste à établir. Le foyer 469 du recensement fédéral de Sheldon en 1850 réunit probablement ce coupl
 2 CONC e et six de ses enfants. Le nom ressemble à Brown et les âges des parents posent question. Le 30 juillet 1883 donné par Ott-Masson reste à vérifier. L’index de New York donne le 29 à Sheldon pour Nicholas Browner, n° 12509. Un f
-2 CONC ils porte le même prénom. Contrôler l’âge et la parenté sur l’acte.
+2 CONC ils porte le même prénom. Contrôler l’âge et la parenté sur l’acte. Foyer probable du 27 juillet 1860 à Sheldon, habitation 632. Nicholas, 57 ans, est cultivateur à la ligne 29.
 1 SOUR @SSMR1@
 1 SOUR @SSMR2@
 1 SOUR @SFB35A@
@@ -65536,6 +65606,9 @@
 1 SOUR @SSHB7@
 1 SOUR @SSHB12@
 1 SOUR @SSHB15@
+1 SOUR @SANN16@
+1 SOUR @SANN17@
+1 SOUR @SANN8@
 0 @I968419@ INDI
 1 NAME Ferdinand /BRAUNER/
 2 GIVN Ferdinand
@@ -65618,10 +65691,20 @@
 2 DATE ABT 1836
 2 SOUR @SSHB2@
 1 FAMC @F968507@
+1 ASSO @I974828@
+2 RELA Identité possible
+2 SOUR @SSHB2@
+2 SOUR @SSHB12@
+2 SOUR @SSHB18@
+2 SOUR @SSHB19@
+2 SOUR @SSHB20@
+2 SOUR @SANN8@
 1 NOTE Quatrième ligne du foyer 49. On lit le nom de Neumann et Williamsville. Le 23 mai proposé par Ott-Masson précéderait l’arrivée du prêtre. Il faut distinguer naissance et baptême. Le garçon de 14 ans du foyer 469 à Sheldon en 1
 2 CONC 850 pourrait être Martin. Le prénom est difficile à lire. La colonne 11 indique qu’il est allé à l’école dans l’année. Le soldat Martin Browner de Sheldon est probablement ce garçon. Il est né à Williamsville en juin 183
 2 CONC 6 selon le registre militaire, fils de Nicholas et de Mary, nom de famille incertain. Écart avec la date du relevé et le prénom de Madeleine. Le soldat est mort de ses blessures le 13 août 1864 à Annapolis. Tant que les parents ne s
-2 CONC ont pas établis, ce décès reste une hypothèse pour Martin Brauner. Sheldon lui attribue 70 jours de captivité. Le nom manque dans la liste des prisonniers établie par Hudnut.
+2 CONC ont pas établis, ce décès reste une hypothèse pour Martin Brauner. Sheldon lui attribue 70 jours de captivité. Le nom manque dans la liste des prisonniers établie par Hudnut. La pierre C 964 mentionne la compagnie M du 8ᵉ régime
+2 CONC nt d’artillerie de New York, où servait le soldat Browner. La parenté du soldat avec ce foyer reste à établir, indépendamment de la tombe. Foyer probable du 27 juillet 1860 à Sheldon, habitation 632. Son prénom, pâle en 1850, s
+2 CONC e lit bien à la ligne 31. Martin a 24 ans et les initiales F. L. indiquent probablement un travail agricole.
 1 SOUR @SSHB1@
 1 SOUR @SSHB2@
 1 SOUR @SSHB5@
@@ -65638,6 +65721,13 @@
 1 SOUR @SHUD13@
 1 SOUR @SHUD20@
 1 SOUR @SHUD21@
+1 SOUR @SANN1@
+1 SOUR @SANN2@
+1 SOUR @SANN3@
+1 SOUR @SANN5@
+1 SOUR @SANN8@
+1 SOUR @SANN16@
+1 SOUR @SANN17@
 0 @I968424@ INDI
 1 NAME Élisabeth /BRAUNER/
 2 GIVN Élisabeth
@@ -65649,7 +65739,8 @@
 1 FAMC @F968507@
 1 NOTE Elisabetha, cinquième ligne du foyer 49. Les signes de répétition semblent renvoyer à Neumann et à Williamsville comme pour Martin. Le relevé propose le 4 mars. Baptême à rechercher. Une Elizabeth de 12 ans figure au foyer 469
 2 CONC , à Sheldon en 1850. La colonne 11 indique qu’elle est allée à l’école dans l’année. Le rapprochement est probable. Ott-Masson donne John Fontaine pour époux. Une Elizabeth Fontaine meurt à Sheldon le 24 mai 1930, jour indiq
-2 CONC ué par cet arbre, n° 33922. Le nom de jeune fille manque à l’index. Vérifier la filiation sur l’acte avant d’inscrire mariage et décès.
+2 CONC ué par cet arbre, n° 33922. Le nom de jeune fille manque à l’index. Vérifier la filiation sur l’acte avant d’inscrire mariage et décès. Foyer probable du 27 juillet 1860 à Sheldon, habitation 632. À la ligne 32, Elizabet
+2 CONC h a 22 ans. Domestic indique un travail domestique rémunéré.
 1 SOUR @SSHB1@
 1 SOUR @SSHB2@
 1 SOUR @SSHB5@
@@ -65659,6 +65750,9 @@
 1 SOUR @SSHB13@
 1 SOUR @SSHB16@
 1 SOUR @SSHB17@
+1 SOUR @SANN16@
+1 SOUR @SANN17@
+1 SOUR @SANN8@
 0 @I968425@ INDI
 1 NAME Marie Françoise /BRAUNER/
 2 GIVN Marie Françoise
@@ -65669,13 +65763,17 @@
 2 SOUR @SSHB2@
 1 FAMC @F968507@
 1 NOTE Maria Francisca, sixième ligne du foyer 49, avec la mention de Sheldon. Le jour et le mois restent à contrôler. La paroisse Sainte-Cécile ne sera fondée qu’en 1848. Frances, 10 ans, au foyer 469, à Sheldon en 1850, est probableme
-2 CONC nt la même enfant. La colonne 11 indique qu’elle est allée à l’école dans l’année.
+2 CONC nt la même enfant. La colonne 11 indique qu’elle est allée à l’école dans l’année. Foyer probable du 27 juillet 1860 à Sheldon, habitation 632. Le prénom de la ligne 33 est pâle. La jeune femme a 20 ans et le signe de rép
+2 CONC étition semble reprendre le travail domestique rémunéré d’Elizabeth.
 1 SOUR @SSHB1@
 1 SOUR @SSHB2@
 1 SOUR @SSHB7@
 1 SOUR @SSHB10@
 1 SOUR @SSHB12@
 1 SOUR @SSHB13@
+1 SOUR @SANN16@
+1 SOUR @SANN17@
+1 SOUR @SANN8@
 0 @I968426@ INDI
 1 NAME Nicolas /BRAUNER/
 2 GIVN Nicolas
@@ -65686,12 +65784,16 @@
 2 SOUR @SSHB2@
 1 FAMC @F968507@
 1 NOTE Nicolaus, septième ligne du foyer 49. Le signe de répétition paraît reprendre Sheldon. À distinguer de son père et de son grand-père du même prénom. Un Nicholas de 6 ans termine la liste du foyer 469, à Sheldon en 1850. Les qua
-2 CONC tre plus jeunes semblent nés dans l’État de New York. Homonymie à contrôler dans le décès n° 12509 à Sheldon en 1883, attribué provisoirement à la génération de son père.
+2 CONC tre plus jeunes semblent nés dans l’État de New York. Homonymie à contrôler dans le décès n° 12509 à Sheldon en 1883, attribué provisoirement à la génération de son père. Foyer probable du 27 juillet 1860 à Sheldon, habit
+2 CONC ation 632. À la ligne 34, le cadet porte la seule marque d’instruction dans l’année sur les six personnes. Son âge semble être 17 ans, un an de plus que prévu.
 1 SOUR @SSHB1@
 1 SOUR @SSHB2@
 1 SOUR @SSHB10@
 1 SOUR @SSHB12@
 1 SOUR @SSHB15@
+1 SOUR @SANN16@
+1 SOUR @SANN17@
+1 SOUR @SANN8@
 0 @I969004@ INDI
 1 NAME Anton /WALTER/
 2 GIVN Anton
@@ -74705,13 +74807,20 @@
 2 GIVN Joseph Alois
 2 SURN SUHM
 1 SEX M
+1 OCCU Journalier à Oberdorf
+2 DATE FROM 1823 TO 1825
+2 SOUR @SSFA4@
+2 SOUR @SSFA5@
 1 FAMC @F969433@
 1 FAMS @F969436@
-1 NOTE Le 4 novembre 1822, Martin Suhm est témoin à son mariage. Le témoin de Benedict en 1824 est un Joseph Suhm d’Oberdorf.
+1 NOTE Le 4 novembre 1822, Martin Suhm est témoin à son mariage. Le témoin de Benedict en 1824 est un Joseph Suhm d’Oberdorf. Le père de Joseph et d’Euphrosina est journalier à Oberdorf.
 1 SOUR @SSHT8@
 1 SOUR @SSHT9@
 1 SOUR @SKLS10@
 1 SOUR @SKLS11@
+1 SOUR @SSFA4@
+1 SOUR @SSFA5@
+1 SOUR @SSFA1@
 0 @I969766@ INDI
 1 NAME Theres /GEIGER/
 2 GIVN Theres
@@ -74723,12 +74832,23 @@
 1 SOUR @SSHT9@
 1 SOUR @SSHT10@
 0 @I969767@ INDI
-1 NAME M. Franziska
+1 NAME M. Franziska /FAIST/
 2 GIVN M. Franziska
+2 SURN FAIST
 1 SEX F
+1 FAMC @F969438@
 1 FAMS @F969436@
-1 NOTE Mariée à Joseph Alois Suhm. Nom de famille à déchiffrer sur la page 11.
+1 NOTE Fille de Joseph Faist et de A. Maria Schwarz, de Hüttersbach, au mariage de 1822. Les deux baptêmes de 1823 et 1825 confirment la lecture du nom, également écrit Faißt. Bernhard en 1827, Valentin en 1829 et Peter en 1831 resten
+2 CONC t à contrôler. La mère de Michael en 1822 paraît être Franziska Gissler.
 1 SOUR @SSHT8@
+1 SOUR @SSFA1@
+1 SOUR @SSFA2@
+1 SOUR @SSFA3@
+1 SOUR @SSFA4@
+1 SOUR @SSFA5@
+1 SOUR @SSFA6@
+1 SOUR @SSFA7@
+1 SOUR @SSFA8@
 0 @I969768@ INDI
 1 NAME Jakob /GEIGER/
 2 GIVN Jakob
@@ -74747,6 +74867,66 @@
 1 NOTE Mère de Theres Geiger. Aucune parenté établie avec les autres Lehmann du récit.
 1 SOUR @SSHT9@
 1 SOUR @SSHT10@
+0 @I969770@ INDI
+1 NAME Joseph /FAIST/
+2 GIVN Joseph
+2 SURN FAIST
+1 SEX M
+1 FAMS @F969438@
+1 NOTE Père de Franziska à Hüttersbach. Un Joseph Faißt du même lieu est présent au baptême de Joseph Suhm. Il reste à identifier le père de la marraine de 1825.
+1 SOUR @SSHT8@
+1 SOUR @SSFA1@
+1 SOUR @SSFA3@
+1 SOUR @SSFA4@
+1 SOUR @SSFA5@
+0 @I969771@ INDI
+1 NAME A. Maria /SCHWARZ/
+2 GIVN A. Maria
+2 SURN SCHWARZ
+1 SEX F
+1 FAMS @F969438@
+1 NOTE Mère de Franziska Faist dans le mariage du 4 novembre 1822 à Gengenbach. Première initiale laissée telle quelle.
+1 SOUR @SSHT8@
+1 SOUR @SSFA1@
+1 SOUR @SSFA2@
+0 @I969772@ INDI
+1 NAME Joseph /SUHM/
+2 GIVN Joseph
+2 SURN SUHM
+1 SEX M
+1 BIRT
+2 DATE 14 DEC 1823
+2 PLAC Oberdorf, Bade, Allemagne
+2 SOUR @SSFA4@
+1 BAPM
+2 DATE 15 DEC 1823
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SSFA4@
+1 FAMC @F969436@
+1 NOTE Baptisé le 15 décembre à Gengenbach, n° 150. Joseph Faißt de Hüttersbach figure dans l’acte.
+1 SOUR @SSFA4@
+1 SOUR @SSFA6@
+1 SOUR @SSHT8@
+0 @I969773@ INDI
+1 NAME Euphrosina /SUHM/
+2 GIVN Euphrosina
+2 SURN SUHM
+1 SEX F
+1 BIRT
+2 DATE 18 MAY 1825
+2 PLAC Oberdorf, Bade, Allemagne
+2 SOUR @SSFA5@
+2 SOUR @SWSGQ18@
+1 BAPM
+2 DATE 19 MAY 1825
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SSFA5@
+1 FAMC @F969436@
+1 NOTE Née à deux heures de l’après-midi. Au baptême, le lendemain, la marraine Euphrosina Faißt est dite fille de Joseph à Hüttersbach. Vérifier si elle est la sœur de Franziska.
+1 SOUR @SSFA5@
+1 SOUR @SWSGQ18@
+1 SOUR @SSFA6@
+1 SOUR @SSHT8@
 0 @I965812@ INDI
 1 NAME Pierre /MANCK/
 2 GIVN Pierre
@@ -92691,6 +92871,197 @@
 1 FAMS @F974587@
 1 NOTE Époux de Madeleine Charlotte Kreuz. Elle est déjà veuve le 20 décembre 2011.
 1 SOUR @SRKX1@
+0 @I974828@ INDI
+1 NAME Martin /BROWNER/
+2 GIVN Martin
+2 SURN BROWNER
+1 SEX M
+1 BIRT
+2 DATE JUN 1836
+2 PLAC Williamsville (New York, États-Unis)
+2 SOUR @SSHB18@
+1 DEAT
+2 DATE 13 AUG 1864
+2 PLAC Annapolis (Maryland, États-Unis)
+2 SOUR @SSHB19@
+2 SOUR @SSHB20@
+1 EVEN
+2 DATE 2 JAN 1864
+2 PLAC Sheldon (New York, États-Unis)
+2 SOUR @SSHB18@
+2 SOUR @SSHB20@
+2 TYPE Engagement pour trois ans dans la compagnie M
+1 EVEN
+2 DATE 3 JUN 1864
+2 PLAC Cold Harbor (Virginie, États-Unis)
+2 SOUR @SSHB19@
+2 SOUR @SSHB20@
+2 TYPE Blessure
+1 BURI
+2 PLAC Annapolis (Maryland, États-Unis)
+2 SOUR @SSHB19@
+2 NOTE Le greffier donne la ville. La tombe C 964 reste probable.
+1 OCCU Cultivateur, soldat de la compagnie M du 8ᵉ régiment d’artillerie de New York
+2 DATE 1864
+2 SOUR @SSHB18@
+2 SOUR @SSHB19@
+2 SOUR @SSHB20@
+1 ASSO @I968423@
+2 RELA Identité possible
+2 SOUR @SSHB2@
+2 SOUR @SSHB12@
+2 SOUR @SSHB18@
+2 SOUR @SSHB19@
+2 SOUR @SSHB20@
+2 SOUR @SANN8@
+1 NOTE Le registre de Sheldon donne Nicholas et Mary, une naissance en juin 1836 et un décès le 13 août 1864. Les états de New York concordent sur le décès. La stèle au nom de Martin Brownie, section C, tombe 964, donne la même unité m
+2 CONC ais le 14 août. Identification très probable. Le rapprochement avec le fils de Madelaine Hübsch et les 70 jours de captivité demandent deux vérifications distinctes. Le prénom et le métier sont compatibles avec ceux du jeune homm
+2 CONC e recensé à Sheldon en 1860.
+1 SOUR @SSHB18@
+1 SOUR @SSHB19@
+1 SOUR @SSHB20@
+1 SOUR @SHUD13@
+1 SOUR @SHUD20@
+1 SOUR @SHUD21@
+1 SOUR @SANN1@
+1 SOUR @SANN2@
+1 SOUR @SANN3@
+1 SOUR @SANN5@
+1 SOUR @SANN6@
+1 SOUR @SANN7@
+1 SOUR @SANN8@
+1 SOUR @SANN16@
+0 @I974829@ INDI
+1 NAME Jean Michel /KISSEL/
+2 GIVN Jean Michel
+2 SURN KISSEL
+1 SEX M
+1 FAMS @F974588@
+1 NOTE Père probable de Marie Louise, au vu des relevés de Leintrey en 1862 et de Donnelay en 1888.
+1 SOUR @SKJD1@
+1 SOUR @SKJD2@
+1 SOUR @SKJD4@
+1 SOUR @SKJD6@
+0 @I974830@ INDI
+1 NAME Adélaïde /ANDRÉ/
+2 GIVN Adélaïde
+2 SURN ANDRÉ
+1 SEX F
+1 FAMS @F974588@
+1 NOTE Mère probable de Marie Louise, au vu des relevés de Leintrey en 1862 et de Donnelay en 1888.
+1 SOUR @SKJD1@
+1 SOUR @SKJD3@
+1 SOUR @SKJD4@
+1 SOUR @SKJD5@
+0 @I974831@ INDI
+1 NAME Émile /COIFFIER/
+2 GIVN Émile
+2 SURN COIFFIER
+1 SEX M
+1 FAMS @F974589@
+1 NOTE Le prénom du père de Fernand est compatible avec celui du mari de Camille dans l’arbre. Vérifier la naissance de 1914.
+1 SOUR @SKJD13@
+1 SOUR @SKJD14@
+1 SOUR @SKJD15@
+1 SOUR @SGHC42_39@
+0 @I974832@ INDI
+1 NAME Fernand Firmin /COIFFIER/
+2 GIVN Fernand Firmin
+2 SURN COIFFIER
+1 SEX M
+1 BIRT
+2 DATE 3 FEB 1914
+2 PLAC Donnelay
+2 SOUR @SBREI1994@
+2 SOUR @SKJD13@
+1 DEAT
+2 DATE 7 NOV 1994
+2 PLAC Dieuze
+2 SOUR @SBREI1994@
+1 FAMC @F974589@
+2 STAT challenged
+1 NOTE Décès n° 66. Les mentions de l’enfant, de la mère et du père renvoient à une même naissance. Filiation probable.
+1 SOUR @SBREI1994@
+1 SOUR @SKJD13@
+1 SOUR @SKJD14@
+1 SOUR @SKJD15@
+0 @I974833@ INDI
+1 NAME Léa /CROUVOISIER/
+2 GIVN Léa
+2 SURN CROUVOISIER
+1 SEX F
+1 BIRT
+2 DATE 5 FEB 1914
+2 PLAC Donnelay
+2 SOUR @SCIN1999@
+2 SOUR @SKJD18@
+1 DEAT
+2 DATE 23 NOV 1998
+2 PLAC Dieuze
+2 SOUR @SCIN1999@
+1 FAMC @F974590@
+2 STAT challenged
+1 NOTE Décès n° 61 enregistré dans le fichier de 1999. À distinguer d’Apolline Léa, née à Juvelize le 9 juillet 1914.
+1 SOUR @SCIN1999@
+1 SOUR @SKJD16@
+1 SOUR @SKJD17@
+1 SOUR @SKJD18@
+1 SOUR @SLEA40@
+0 @I974834@ INDI
+1 NAME Sophie /CROUVOISIER/
+2 GIVN Sophie
+2 SURN CROUVOISIER
+1 SEX F
+1 ASSO @I965464@
+2 RELA Identité possible
+2 SOUR @SKJD8@
+2 SOUR @SKJD16@
+2 SOUR @SKJD17@
+2 SOUR @SKJD21@
+1 FAMS @F974590@
+1 NOTE Mère possible de trois filles à Donnelay. Un arbre appelle Marie Adélaïde Victoire « dite Sophie ». Vérifier le nom complet et l’âge de la mère dans les actes avant de réunir ces deux identités.
+1 SOUR @SKJD16@
+1 SOUR @SKJD17@
+1 SOUR @SKJD18@
+1 SOUR @SKJD19@
+1 SOUR @SKJD20@
+1 SOUR @SKJD21@
+0 @I974835@ INDI
+1 NAME Sophie Louise /CROUVOISIER/
+2 GIVN Sophie Louise
+2 SURN CROUVOISIER
+1 SEX F
+1 BIRT
+2 DATE 1916
+2 PLAC Donnelay
+2 SOUR @SKJD19@
+1 FAMC @F974590@
+2 STAT challenged
+1 NOTE Le relevé donne une naissance en 1916. Une entrée de décès semble concerner cette même enfant, sans date visible.
+1 SOUR @SKJD16@
+1 SOUR @SKJD17@
+1 SOUR @SKJD19@
+0 @I974836@ INDI
+1 NAME Yvonne Marguerite /CROUVOISIER/
+2 GIVN Yvonne Marguerite
+2 SURN CROUVOISIER
+1 SEX F
+1 BIRT
+2 DATE 25 JAN 1924
+2 PLAC Donnelay
+2 SOUR @SPPI00@
+2 SOUR @SKJD20@
+1 DEAT
+2 DATE 25 FEB 2000
+2 PLAC Dieuze
+2 SOUR @SPPI00@
+1 FAMC @F974590@
+2 STAT challenged
+1 NOTE Décès n° 14. Le relevé de mariage fait ressortir une mère prénommée Sophie. Filiation à vérifier.
+1 SOUR @SPPI00@
+1 SOUR @SKJD16@
+1 SOUR @SKJD17@
+1 SOUR @SKJD20@
 0 @I940026@ INDI
 1 NAME Thomas /ANDRES/
 2 GIVN Thomas
@@ -96941,9 +97312,17 @@
 2 PLAC Donnelay
 2 SOUR @SGHC42@
 2 SOUR @SGHC42_36@
+2 SOUR @SKJD4@
+2 SOUR @SKJD5@
+2 SOUR @SKJD6@
+2 SOUR @SKJD7@
 2 NOTE Mariage à confirmer pour la date et le lieu. Le décès identifie les époux ou les parents.
 1 SOUR @SGHC42@
 1 SOUR @SGHC42_36@
+1 SOUR @SKJD4@
+1 SOUR @SKJD5@
+1 SOUR @SKJD6@
+1 SOUR @SKJD7@
 0 @F964144@ FAM
 1 HUSB @I965467@
 1 WIFE @I965468@
@@ -102317,17 +102696,33 @@
 0 @F969436@ FAM
 1 HUSB @I969765@
 1 WIFE @I969767@
+1 CHIL @I969772@
+1 CHIL @I969773@
 1 MARR
 2 DATE 4 NOV 1822
 2 PLAC Gengenbach, Bade, Allemagne
 2 SOUR @SSHT8@
+2 SOUR @SSFA1@
+2 SOUR @SSFA2@
+2 SOUR @SSFA3@
 1 SOUR @SSHT8@
+1 SOUR @SSFA1@
+1 SOUR @SSFA2@
+1 SOUR @SSFA3@
 0 @F969437@ FAM
 1 HUSB @I969768@
 1 WIFE @I969769@
 1 CHIL @I969766@
 1 SOUR @SSHT9@
 1 SOUR @SSHT10@
+0 @F969438@ FAM
+1 HUSB @I969770@
+1 WIFE @I969771@
+1 CHIL @I969767@
+1 SOUR @SSHT8@
+1 SOUR @SSFA1@
+1 SOUR @SSFA2@
+1 SOUR @SSFA3@
 0 @F964276@ FAM
 1 HUSB @I965815@
 1 WIFE @I965818@
@@ -105333,6 +105728,34 @@
 2 SOUR @SRKX1@
 2 NOTE Jour et lieu à vérifier. Le décès n° 89 de Sarralbe nomme les parents de Madeleine et la dit veuve de Pierre Louis Consolini.
 1 SOUR @SRKX1@
+0 @F974588@ FAM
+1 HUSB @I974829@
+1 WIFE @I974830@
+1 CHIL @I965463@
+1 SOUR @SKJD1@
+1 SOUR @SKJD2@
+1 SOUR @SKJD3@
+1 SOUR @SKJD4@
+1 SOUR @SKJD5@
+1 SOUR @SKJD6@
+0 @F974589@ FAM
+1 HUSB @I974831@
+1 WIFE @I965465@
+1 CHIL @I974832@
+1 SOUR @SKJD13@
+1 SOUR @SKJD14@
+1 SOUR @SKJD15@
+1 SOUR @SGHC42_39@
+0 @F974590@ FAM
+1 WIFE @I974834@
+1 CHIL @I974833@
+1 CHIL @I974835@
+1 CHIL @I974836@
+1 SOUR @SKJD16@
+1 SOUR @SKJD17@
+1 SOUR @SKJD18@
+1 SOUR @SKJD19@
+1 SOUR @SKJD20@
 0 @F940036@ FAM
 1 HUSB @I940036@
 1 WIFE @I197@
@@ -122174,7 +122597,7 @@
 1 TITL Limédia • Metzer freies Journal, 19 septembre 1935, p. 6 · bans de Jacques Schneider, mineur de Merlebach, et Catherine Breyer, de Freyming
 1 NOTE https://kiosque.limedia.fr/ark:/79345/dj9m66c5qwx4224n/p6
 0 @SBREI1994@ SOUR
-1 TITL Insee • Fichier des personnes décédées en 1994, Philippe Breyer, né en 1915, Boulay-Moselle n° 83
+1 TITL Insee • Fichier des personnes décédées en 1994, Philippe Breyer, né en 1915, Boulay-Moselle n° 83 • Fernand Firmin Coiffier, Dieuze, n° 66, ligne 503 204
 1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-185711/deces-1994.txt
 0 @SBREI2000@ SOUR
 1 TITL Insee • Fichier des personnes décédées en 2000, Catherine Breyer, née en 1909, Freyming-Merlebach n° 164
@@ -132403,7 +132826,7 @@
 1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1624, naissance de Joseph Suhm le 3 mai 1825, p. 15 n° 62 à droite
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482256-449
 0 @SWSGQ18@ SOUR
-1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1624, table des naissances de 1825, Suhm Josef, n° 62
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1624, table des naissances de 1825, Suhm Josef, n° 62 • Euphrosina Suhm, n° 66
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482256-466
 0 @SWSGQ19@ SOUR
 1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1624, naissance de Magdalena Suhm le 17 juillet 1826, p. 27 n° 105, à droite
@@ -141937,4 +142360,158 @@
 0 @SRKX1@ SOUR
 1 TITL Sarralbe • Décès de Madeleine Charlotte Kreuz, n° 89 du 21 décembre 2011. Relevé de la filiation et du nom de son époux défunt
 1 NOTE https://github.com/nclsppr/racines/blob/main/archives/Sarralbe-Kreuz.md
+0 @SANN1@ SOUR
+1 TITL U.S. Department of Veterans Affairs • Veterans Legacy Memorial. Martin Brownie, soldat d’artillerie, Annapolis National Cemetery, 14 août 1864
+1 NOTE https://www.vlm.cem.va.gov/MARTINBROWNIE/39EF56F
+0 @SANN2@ SOUR
+1 TITL Veterans Legacy Memorial • Annapolis, photographie du recto. Martin Brownie, PVT, Co M, 8 NY ART. 14 août 1864
+1 NOTE https://www.vlm.cem.va.gov/h/801-C-0-0-964_F.jpg
+0 @SANN3@ SOUR
+1 TITL Veterans Legacy Memorial • Annapolis, photographie du revers de la même pierre. Section C, emplacement 964
+1 NOTE https://www.vlm.cem.va.gov/h/801-C-0-0-964_R.jpg
+0 @SANN4@ SOUR
+1 TITL Genesee County History Department • Collection CW 7. Photocopies des affiches de régiments, index de Jim Carr
+1 NOTE https://www.geneseeny.gov/Department-Content/History/Military-Records
+0 @SANN5@ SOUR
+1 TITL Jim Carr • Genesee County Civil War Regimental Posters Index, 2001, vues 137 à 143, 8th NY Artillery, compagnie M. À la vue 138, deux Brown puis Martin Browner
+1 NOTE https://www.geneseeny.gov/files/sharedassets/county/v/1/history/military-records/genesee-county-civil-war-regimental-posters-index.pdf#page=138
+0 @SANN6@ SOUR
+1 TITL Archives nationales américaines • RG 249, § 249.5.4. Camp Parole, Maryland. Listes de prisonniers libérés sur parole, décès et registres de l’hôpital, 1862 à 1865. Présence de Martin à rechercher
+1 NOTE https://www.archives.gov/research/guide-fed-records/groups/249.html
+0 @SANN7@ SOUR
+1 TITL Archives nationales américaines • RG 393, § 393.13.5. Listes d’arrivées et de départs des camps de libérés sur parole, dont celui près d’Annapolis, 1863 à 1865
+1 NOTE https://www.archives.gov/research/guide-fed-records/groups/393.html
+0 @SANN8@ SOUR
+1 TITL Racines • Lecture du nom sur la stèle et décompte des 151 lignes de la compagnie M. Références et limites
+1 NOTE https://github.com/nclsppr/racines/blob/main/archives/Annapolis.md
+0 @SANN9@ SOUR
+1 TITL État de New York • Adjutant-General, 8th Artillery, p. 454. Edward W. Brown, caporal, mort le 23 octobre 1864 à Annapolis
+1 NOTE https://museum.dmna.ny.gov/application/files/4915/4834/3833/8thArtCW_Roster.pdf#page=47
+0 @SANN10@ SOUR
+1 TITL État de New York • Adjutant-General, 8th Artillery, p. 455. Florentine Brown, transféré au 10ᵉ régiment d’infanterie en juin 1865
+1 NOTE https://museum.dmna.ny.gov/application/files/4915/4834/3833/8thArtCW_Roster.pdf#page=48
+0 @SANN11@ SOUR
+1 TITL État de New York • Adjutant-General, 8th Artillery, p. 688. Martin Osborn, promu caporal le 1er juillet et tué le 25 août 1864
+1 NOTE https://museum.dmna.ny.gov/application/files/4915/4834/3833/8thArtCW_Roster.pdf#page=281
+0 @SANN12@ SOUR
+1 TITL État de New York • Adjutant-General, 8th Artillery, p. 783. Henry Tuller, musicien à quinze ans le 9 mars 1864
+1 NOTE https://museum.dmna.ny.gov/application/files/4915/4834/3833/8thArtCW_Roster.pdf#page=376
+0 @SANN13@ SOUR
+1 TITL État de New York • Adjutant-General, 8th Artillery, p. 512. Michael Dennison, mort à Washington le 4 juin 1864
+1 NOTE https://museum.dmna.ny.gov/application/files/4915/4834/3833/8thArtCW_Roster.pdf#page=105
+0 @SANN14@ SOUR
+1 TITL État de New York • Adjutant-General, 8th Artillery, p. 598. Milton W. Hurlburt, transféré en juin 1865
+1 NOTE https://museum.dmna.ny.gov/application/files/4915/4834/3833/8thArtCW_Roster.pdf#page=191
+0 @SANN15@ SOUR
+1 TITL État de New York • Adjutant-General, 8th Artillery, p. 614. Michael Kibler, autre graphie Kipler, blessé le 3 juin 1864, réformé le 24 septembre
+1 NOTE https://museum.dmna.ny.gov/application/files/4915/4834/3833/8thArtCW_Roster.pdf#page=207
+0 @SANN16@ SOUR
+1 TITL NARA • Recensement fédéral de 1860, M653, bobine 884, Wyoming County, Sheldon, 27 juillet. Vue 228, habitation 632, lignes 29 à 34
+1 NOTE https://archive.org/download/populationschedu884unit/page/n228.jpg
+0 @SANN17@ SOUR
+1 TITL U.S. Census Bureau • Instructions aux recenseurs, 1860. Rubriques 10 et 16, travail domestique rémunéré et instruction dans l’année
+1 NOTE https://www.census.gov/programs-surveys/decennial-census/technical-documentation/questionnaires/1860/1860-instructions.html
+0 @SEJO1@ SOUR
+1 TITL Journal officiel de la République française • 9 septembre 1949, n° 213, p. 9113 col. 3, tableau de concours de la Médaille militaire, armée active · RetroNews, BnF
+1 NOTE https://www.retronews.fr/journal/journal-officiel-de-la-republique-francaise/09-septembre-1949/13/71cfa3a1-7ba3-4e24-9f83-c762ca685819
+0 @SEJO2@ SOUR
+1 TITL Journal officiel de la République française • 9 septembre 1949, p. 9124, col. 1. Agents des corps de troupe, Eugène Crouvoisier n° 30 sur 72 · RetroNews, BnF
+1 NOTE https://www.retronews.fr/journal/journal-officiel-de-la-republique-francaise/09-septembre-1949/24/71cfa3a1-7ba3-4e24-9f83-c762ca685819
+0 @SEJO3@ SOUR
+1 TITL Journal officiel de la République française • 9 octobre 1949, n° 239, p. 10134 col. 1, décret du 3 octobre accordant la Médaille militaire · RetroNews, BnF
+1 NOTE https://www.retronews.fr/journal/journal-officiel-de-la-republique-francaise/09-octobre-1949/10/bae425f0-14e8-44a0-a83b-249ff076e9fb
+0 @SEJO4@ SOUR
+1 TITL Journal officiel de la République française • 9 octobre 1949, p. 10144, col. 2 et 3. Adjudant-chef Eugène Crouvoisier, 19 ans de services et deux campagnes · RetroNews, BnF
+1 NOTE https://www.retronews.fr/journal/journal-officiel-de-la-republique-francaise/09-octobre-1949/20/bae425f0-14e8-44a0-a83b-249ff076e9fb
+0 @SKJD1@ SOUR
+1 TITL Filae • Leintrey, 1862. Marie Louise Kissel, état civil et baptêmes, parents Kissel et André. Relevé filtré, original à vérifier
+1 NOTE https://www.filae.com/search?ln=Kissel&fn=Marie+Louise&ffn=Jean+Michel&mln=Andre&mfn=Adelaide&sy=1862&ey=1862&yf=5&lon=6.73778&lat=48.62361&gid=3003760&fc=PPL&di=2994111&ri=11071622&pn=Leintrey%2C+Meurthe-et-Moselle%2C+Grand+Est%2C+Fran
+2 CONC ce&pf=1
+0 @SKJD2@ SOUR
+1 TITL Filae • Leintrey, 1862. Jean Michel Kissel, père. Relevé filtré, original à vérifier
+1 NOTE https://www.filae.com/search?ln=Kissel&fn=Jean+Michel&pln=Andre&pfn=Adelaide&sy=1862&ey=1862&yf=5&lon=6.73778&lat=48.62361&gid=3003760&fc=PPL&di=2994111&ri=11071622&pn=Leintrey%2C+Meurthe-et-Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SKJD3@ SOUR
+1 TITL Filae • Leintrey, 1862. Adélaïde André, mère. Relevé filtré, original à vérifier
+1 NOTE https://www.filae.com/search?ln=Andre&fn=Adelaide&pln=Kissel&pfn=Jean+Michel&sy=1862&ey=1862&yf=5&lon=6.73778&lat=48.62361&gid=3003760&fc=PPL&di=2994111&ri=11071622&pn=Leintrey%2C+Meurthe-et-Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SKJD4@ SOUR
+1 TITL Filae • Donnelay, 1888. Mariage de Marie Louise Kissel, née en 1862, recherche avec François Crouvoisier et les deux parents. Relevé filtré, original à vérifier
+1 NOTE https://www.filae.com/search?ln=Kissel&fn=Marie+Louise&ffn=Jean+Michel&mln=Andre&mfn=Adelaide&pln=Crouvoisier&pfn=Francois&sy=1888&ey=1888&yf=5&lon=6.68138&lat=48.75218&gid=3021083&fc=PPL&di=2991627&ri=11071622&pn=Donnelay%2C+Moselle%2C
+2 CONC +Grand+Est%2C+France&pf=1
+0 @SKJD5@ SOUR
+1 TITL Filae • Donnelay, 1888. Adélaïde André, mère au mariage. Relevé filtré, original à vérifier
+1 NOTE https://www.filae.com/search?ln=Andre&fn=Adelaide&pln=Kissel&pfn=Jean+Michel&sy=1888&ey=1888&yf=5&lon=6.68138&lat=48.75218&gid=3021083&fc=PPL&di=2991627&ri=11071622&pn=Donnelay%2C+Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SKJD6@ SOUR
+1 TITL Filae • Donnelay, 1888. Jean Michel Kissel, père au mariage. Relevé filtré, original à vérifier
+1 NOTE https://www.filae.com/search?ln=Kissel&fn=Jean+Michel&pln=Andre&pfn=Adelaide&sy=1888&ey=1888&yf=5&lon=6.68138&lat=48.75218&gid=3021083&fc=PPL&di=2991627&ri=11071622&pn=Donnelay%2C+Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SKJD7@ SOUR
+1 TITL Filae • Donnelay, 1889 à 1899. Marie Louise Kissel, trois mentions de mère avec François Crouvoisier. Relevé filtré, original à vérifier
+1 NOTE https://www.filae.com/search?ln=Kissel&fn=Marie+Louise&pln=Crouvoisier&pfn=Francois&sy=1889&ey=1899&yf=5&lon=6.68138&lat=48.75218&gid=3021083&fc=PPL&di=2991627&ri=11071622&pn=Donnelay%2C+Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SKJD8@ SOUR
+1 TITL Filae • Donnelay, 1889. Marie Adélaïde Victoire Crouvoisier, parents Crouvoisier et Kissel. Relevé filtré, original à vérifier
+1 NOTE https://www.filae.com/search?ln=Crouvoisier&fn=Marie+Adelaide+Victoire&ffn=Francois&mln=Kissel&mfn=Marie+Louise&lon=6.68138&lat=48.75218&gid=3021083&fc=PPL&di=2991627&ri=11071622&pn=Donnelay%2C+Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SKJD9@ SOUR
+1 TITL Filae • Donnelay, 1893. Camille Crouvoisier, mêmes parents recherchés. Relevé filtré, original à vérifier
+1 NOTE https://www.filae.com/search?ln=Crouvoisier&fn=Camille&ffn=Francois&mln=Kissel&mfn=Marie+Louise&lon=6.68138&lat=48.75218&gid=3021083&fc=PPL&di=2991627&ri=11071622&pn=Donnelay%2C+Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SKJD10@ SOUR
+1 TITL Filae • Donnelay, 1899. Paul Victor Crouvoisier, mêmes parents recherchés. Relevé filtré, original à vérifier
+1 NOTE https://www.filae.com/search?ln=Crouvoisier&fn=Paul+Victor&ffn=Francois&mln=Kissel&mfn=Marie+Louise&lon=6.68138&lat=48.75218&gid=3021083&fc=PPL&di=2991627&ri=11071622&pn=Donnelay%2C+Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SKJD11@ SOUR
+1 TITL Filae • Donnelay, 1933. Mention de Marie Louise Kissel dans un décès, filtre sur François Crouvoisier. Relevé filtré, original à vérifier
+1 NOTE https://www.filae.com/search?ln=Kissel&fn=Marie+Louise&pln=Crouvoisier&pfn=Francois&sy=1933&ey=1933&yf=5&lon=6.68138&lat=48.75218&gid=3021083&fc=PPL&di=2991627&ri=11071622&pn=Donnelay%2C+Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SKJD12@ SOUR
+1 TITL Filae • Donnelay, 1934 à 1970. Décès de Marie Louise Kissel, recherche par conjoint et parents. Relevé filtré, original à vérifier
+1 NOTE https://www.filae.com/search?ln=Kissel&fn=Marie+Louise&pln=Crouvoisier&pfn=Francois&ffn=Jean+Michel&mln=Andre&mfn=Adelaide&lon=6.68138&lat=48.75218&gid=3021083&fc=PPL&di=2991627&ri=11071622&pn=Donnelay%2C+Moselle%2C+Grand+Est%2C+France&
+2 CONC pf=1&sy=1934&ey=1970&yf=5
+0 @SKJD13@ SOUR
+1 TITL Filae • Donnelay, 1914. Naissance de Fernand Firmin Coiffier. Relevé filtré, original à vérifier
+1 NOTE https://www.filae.com/search?ln=Coiffier&fn=Fernand+Firmin&ffn=Emile&mln=Crouvoisier&mfn=Camille&sy=1914&ey=1914&yf=5&lon=6.68138&lat=48.75218&gid=3021083&fc=PPL&di=2991627&ri=11071622&pn=Donnelay%2C+Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SKJD14@ SOUR
+1 TITL Filae • Donnelay, 1914. Camille Crouvoisier, mère à la naissance de Fernand. Relevé filtré, original à vérifier
+1 NOTE https://www.filae.com/search?ln=Crouvoisier&fn=Camille&pln=Coiffier&pfn=Emile&sy=1914&ey=1914&yf=5&lon=6.68138&lat=48.75218&gid=3021083&fc=PPL&di=2991627&ri=11071622&pn=Donnelay%2C+Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SKJD15@ SOUR
+1 TITL Filae • Donnelay, 1914. Émile Coiffier, père à la naissance de Fernand. Relevé filtré, original à vérifier
+1 NOTE https://www.filae.com/search?ln=Coiffier&fn=Emile&pln=Crouvoisier&pfn=Camille&sy=1914&ey=1914&yf=5
+0 @SKJD16@ SOUR
+1 TITL Filae • Donnelay, recherche de filles ayant une mère nommée Sophie Crouvoisier. Relevé filtré, original à vérifier
+1 NOTE https://www.filae.com/search?ln=Crouvoisier&mln=Crouvoisier&mfn=Sophie&lon=6.68138&lat=48.75218&gid=3021083&fc=PPL&di=2991627&ri=11071622&pn=Donnelay%2C+Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SKJD17@ SOUR
+1 TITL Filae • Donnelay. Sophie Crouvoisier dans les mentions de mère. Relevé filtré, original à vérifier
+1 NOTE https://www.filae.com/search?ln=Crouvoisier&fn=Sophie&lon=6.68138&lat=48.75218&gid=3021083&fc=PPL&di=2991627&ri=11071622&pn=Donnelay%2C+Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SKJD18@ SOUR
+1 TITL Filae • Donnelay, 1914. Léa Crouvoisier, recherche avec la mère Sophie. Relevé filtré, original à vérifier
+1 NOTE https://www.filae.com/search?ln=Crouvoisier&fn=Lea&mln=Crouvoisier&mfn=Sophie&sy=1914&ey=1914&yf=5&lon=6.68138&lat=48.75218&gid=3021083&fc=PPL&di=2991627&ri=11071622&pn=Donnelay%2C+Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SKJD19@ SOUR
+1 TITL Filae • Donnelay, 1916. Sophie Louise Crouvoisier, recherche avec la mère Sophie. Relevé filtré, original à vérifier
+1 NOTE https://www.filae.com/search?ln=Crouvoisier&fn=Sophie+Louise&mln=Crouvoisier&mfn=Sophie&sy=1916&ey=1916&yf=5&lon=6.68138&lat=48.75218&gid=3021083&fc=PPL&di=2991627&ri=11071622&pn=Donnelay%2C+Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SKJD20@ SOUR
+1 TITL Filae • Donnelay, 1924. Yvonne Marguerite Crouvoisier, recherche avec la mère Sophie. Relevé filtré, original à vérifier
+1 NOTE https://www.filae.com/search?ln=Crouvoisier&fn=Yvonne&mln=Crouvoisier&mfn=Sophie&sy=1924&ey=1924&yf=5&lon=6.68138&lat=48.75218&gid=3021083&fc=PPL&di=2991627&ri=11071622&pn=Donnelay%2C+Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SKJD21@ SOUR
+1 TITL Filae • Arbre de Constance Pierron. Marie Adélaïde Victoire Crouvoisier, 1889, dite Sophie. Indice à vérifier. Relevé filtré, original à vérifier
+1 NOTE https://www.filae.com/search?ln=Crouvoisier&fn=Adelaide+Victoire
+0 @SSFA1@ SOUR
+1 TITL Filae • Gengenbach, mariage de Franziska Faist avec Joseph Suhm en 1822, recherche par parents. Relevé filtré, original à vérifier
+1 NOTE https://www.filae.com/search?ln=Faist&pln=Suhm&fn=Franziska&ffn=Joseph&mln=Schwarz&mfn=Maria&sy=1822&ey=1822&yf=0&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach%2C+District+de+Fribourg%2C+Bade-Wurtemberg
+2 CONC %2C+Allemagne&pf=1
+0 @SSFA2@ SOUR
+1 TITL Filae • Gengenbach, mariage de 1822, rôle de Maria Schwarz. Relevé filtré, original à vérifier
+1 NOTE https://www.filae.com/search?ln=Schwarz&pln=Faist&fn=Maria&pfn=Joseph&sy=1822&ey=1822&yf=0&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach%2C+District+de+Fribourg%2C+Bade-Wurtemberg%2C+Allemagne&pf=1
+0 @SSFA3@ SOUR
+1 TITL Filae • Gengenbach, mariage de 1822, rôle de Joseph Faist. Relevé filtré, original à vérifier
+1 NOTE https://www.filae.com/search?ln=Faist&pln=Schwarz&sy=1822&ey=1822&yf=0&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach%2C+District+de+Fribourg%2C+Bade-Wurtemberg%2C+Allemagne&pf=1
+0 @SSFA6@ SOUR
+1 TITL Filae • Gengenbach, Suhm et Faist, recherche par parents entre 1822 et 1834. Relevé filtré, original à vérifier
+1 NOTE https://www.filae.com/search?ln=Suhm&mln=Faist&ffn=Joseph&mfn=Franziska&sy=1822&ey=1834&yf=0&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach%2C+District+de+Fribourg%2C+Bade-Wurtemberg%2C+Allemagne&pf=1
+0 @SSFA7@ SOUR
+1 TITL Filae • Gengenbach, Suhm et Faisst, Valentin en 1829. Relevé filtré, original à vérifier
+1 NOTE https://www.filae.com/search?ln=Suhm&mln=Faisst&ffn=Joseph&mfn=Franziska&sy=1822&ey=1834&yf=0&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach%2C+District+de+Fribourg%2C+Bade-Wurtemberg%2C+Allemagne&pf=1
+0 @SSFA8@ SOUR
+1 TITL Filae • Gengenbach, autre couple Suhm et Gissler, Michael en 1822. Relevé filtré, original à vérifier
+1 NOTE https://www.filae.com/search?ln=Suhm&mln=Gissler&ffn=Joseph&mfn=Franziska&sy=1822&ey=1834&yf=0&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach%2C+District+de+Fribourg%2C+Bade-Wurtemberg%2C+Allemagne&pf=1
+0 @SSFA4@ SOUR
+1 TITL Landesarchiv Baden-Württemberg • Staatsarchiv Freiburg, L 10 n° 1624, Gengenbach, p. 61, n° 150. Joseph Suhm né à Oberdorf le 14 décembre 1823, baptisé le 15
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482256-406
+0 @SSFA5@ SOUR
+1 TITL Landesarchiv Baden-Württemberg • Staatsarchiv Freiburg, L 10 n° 1624, Gengenbach, p. 16, n° 66. Euphrosina Suhm née à Oberdorf le 18 mai 1825, baptisée le 19
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482256-450
 0 TRLR

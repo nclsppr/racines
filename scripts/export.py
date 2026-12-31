@@ -1466,6 +1466,11 @@ relative_birth_refs.update({968201:['CHAL2'],974785:['CHAL4'],974598:['PMTV25'],
 relative_death_refs.update({968215:['CHAL1'],968217:['CHAL1'],968006:['ROS73','ROS64','ROS65'],974598:['PMTV31'],974599:['PMTV27','PMTV28'],974764:['PMTV31'],974787:['PMTV25','PMTV26'],974792:['PMTV29','PFD11'],974751:['BVA1','MLD92']})
 relative_birth_refs.update({974793:['PMTV37'],974794:['PMTV38'],974795:['PMTV39','PMTV42'],974796:['PMTV40'],974797:['PMTV42']})
 relative_death_refs.update({974794:['PMTV41'],974796:['PMTV40']})
+relative_birth_refs.update({965463:['KJD1','KJD2','KJD3','GHC42_36'],965464:['KJD8','GHC42_38'],965465:['KJD9','GHC42_39'],974832:['BREI1994','KJD13'],974833:['CIN1999','KJD18'],974835:['KJD19'],974836:['PPI00','KJD20']})
+relative_birth_refs[965466].append('KJD10')
+relative_death_refs.update({974832:['BREI1994'],974833:['CIN1999'],974836:['PPI00']})
+relative_birth_refs[974828]=['SHB18']
+relative_death_refs[974828]=['SHB19','SHB20']
 relative_birth_refs.update({974822:['TGS2','TGS3'],960368:['RMK4','RMI4','SAL32'],968001:['RMK4','RMI1','ROS1'],968002:['RMK1','ROS63','ROS65'],968006:['RMK1','ROS64','ROS65','RMI9']})
 relative_death_refs.update({974822:['TGS1','TGS2'],960368:['RMK3']})
 relative_birth_refs.update({974800:['BFL13'],974801:['BFL14']})
@@ -1477,8 +1482,8 @@ relative_death_refs.update({974773:['TEIL4','TEIL6'],974807:['TEIL1'],974808:['T
 relative_birth_refs[969358]=['BAW4','BAW17']
 for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     refs=sources.split()
-    person(i,g,s,sex,private=(960025<=i<=960038 or i>=960075 and i!=960160 and not 960443<=i<=960456 and not 960460<=i<=960477 and not 960480<=i<=960526 and not 965081<=i<=965595 and not 965609<=i<=965678 and not 965710<=i<=965761 and not 969300<=i<=969689 and not 969700<=i<=969769 and not 965812<=i<=965948 and not 971500<=i<=971683
-            and i not in (974827,974823,974824,974825,974826,974798,974799,974786,974787,974788,974789,974783,974784,974740,974741,960319,967051,967052,974015,974016,974281,974407,974450,974451,974452,974464,974466,974471,974473,974475,974517,974519,974529,974530,974542,974543,974544,974545,974546,974575,974595,974598,974599,974600,974601,974603) and not 970118<=i<=970162 and not birth) and not death)
+    person(i,g,s,sex,private=(960025<=i<=960038 or i>=960075 and i!=960160 and not 960443<=i<=960456 and not 960460<=i<=960477 and not 960480<=i<=960526 and not 965081<=i<=965595 and not 965609<=i<=965678 and not 965710<=i<=965761 and not 969300<=i<=969689 and not 969700<=i<=969773 and not 965812<=i<=965948 and not 971500<=i<=971683
+            and i not in (974829,974830,974831,974834,974835,974827,974823,974824,974825,974826,974798,974799,974786,974787,974788,974789,974783,974784,974740,974741,960319,967051,967052,974015,974016,974281,974407,974450,974451,974452,974464,974466,974471,974473,974475,974517,974519,974529,974530,974542,974543,974544,974545,974546,974575,974595,974598,974599,974600,974601,974603) and not 970118<=i<=970162 and not birth) and not death)
     if i in (974591,974554):
         event('EVEN','BET 1940 AND 1944','Comté de Cook, Illinois (États-Unis)',['MFX1','MFX2','MFX3','MFX4','MFX7'])
         text_line(2,'TYPE','Enregistrement aux États-Unis')
@@ -1734,6 +1739,13 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     if i==974752:
         event('EVEN','FROM 12 JAN 1953 TO 16 MAR 1978','',['BVA1'])
         text_line(2,'TYPE','Service actif dans la marine américaine')
+    if i==974828:
+        event('EVEN','2 JAN 1864','Sheldon (New York, États-Unis)',['SHB18','SHB20'])
+        text_line(2,'TYPE','Engagement pour trois ans dans la compagnie M')
+        event('EVEN','3 JUN 1864','Cold Harbor (Virginie, États-Unis)',['SHB19','SHB20'])
+        text_line(2,'TYPE','Blessure')
+        event('BURI',None,'Annapolis (Maryland, États-Unis)',['SHB19'])
+        text_line(2,'NOTE','Le greffier donne la ville. La tombe C 964 reste probable.')
     if i==974822:
         event('RESI','1918','Lewiston (Maine, États-Unis)',['TGS3'])
         event('EVEN','28 MAY 1918','Auburn (Maine, États-Unis)',['TGS3'])
@@ -1800,6 +1812,8 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
         occupation(job,['PMTV42'],'12 AUG 1916','Paris 20ᵉ')
     elif i==974797:occupation(job,['PMTV42'],'12 AUG 1916','Paris 20ᵉ')
     elif i in (974786,974788,974789):occupation(job,['PMTV25'],'5 NOV 1849','Luméville-en-Ornois (Meuse)')
+    elif i==969765:occupation(job,['SFA4','SFA5'],'FROM 1823 TO 1825')
+    elif i==974828:occupation(job,['SHB18','SHB19','SHB20'],'1864')
     elif i==974822:occupation(job,['TGS2','TGS3'],'1918')
     elif i==968006:occupation(job,['ROS73'])
     elif i==968205:occupation(job,['CHAL4'],'9 DEC 1736','Châlons-en-Champagne (Marne)')
@@ -2845,6 +2859,8 @@ assert {'2 DATE 4 MAR 1885','2 SOUR @SBFL13@','1 FAMC @F974577@'}<=set(records['
 assert {'2 DATE 22 JUN 1886','2 SOUR @SBFL14@','1 FAMC @F974577@'}<=set(records['@I974801@'])
 assert {'1 ASSO @I974801@','1 ASSO @I974266@','2 DATE 22 JUN 1886','2 DATE 1 JUL 1955','2 DATE 28 MAY 1918','2 DATE 4 DEC 1918','1 BURI'}<=set(records['@I974822@'])
 assert not any(v.startswith('1 FAMC') for v in records['@I974822@'])
+assert {'1 ASSO @I968423@','2 DATE 13 AUG 1864','2 DATE 3 JUN 1864','2 DATE 2 JAN 1864','1 BURI'}<=set(records['@I974828@'])
+assert '1 DEAT' not in records['@I968423@'] and not any(v.startswith('1 FAMC') for v in records['@I974828@'])
 assert {'2 DATE 1 FEB 1903','2 SOUR @SRAX1@'} <= set(records['@I960361@'])
 assert {'2 DATE 20 DEC 2011','2 SOUR @SRKX1@'} <= set(records['@I974484@'])
 assert {'1 HUSB @I974827@','1 WIFE @I974484@','1 MARR Y'} <= set(records['@F974587@'])

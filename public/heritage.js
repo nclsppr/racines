@@ -17,6 +17,14 @@ const bilanHudnut=()=>{
  </details>`;
 };
 const heritageProof=(title,keys)=>`<details class="h-proof"><summary>${title}</summary>${keys.split(' ').map(ref).join('')}</details>`;
+function preuveMartin(){
+ return `<figure class="h-digital h-martin">
+ <a href="${e(S.SHB20.url)}" target="_blank" rel="noopener noreferrer">${img('martinM','Browner, Martin, 27 ans. Compagnie M, blessé à Cold Harbor le 3 juin, mort à Annapolis le 13 août 1864.','width="943" height="182" loading="lazy"')}</a>
+ <figcaption>${heritageLink('SHB20','État de New York, 8ᵉ régiment d’artillerie, p. 458')}. Le M paraît tout à droite de la deuxième ligne.</figcaption>
+ <div><small>Sur la pierre d’Annapolis</small><p lang="en">Martin Brownie<br>PVT<br><strong>Co M</strong><br>8 NY ART<br>Aug 14 1864</p>
+ ${heritageLink('ANN2','Voir la stèle')} · ${heritageLink('ANN3','Voir le revers')}</div>
+ </figure>`;
+}
 function registreTogus(){
  return `<figure class="h-digital h-francis">
   <a href="${e(S.TGS3.url)}" target="_blank" rel="noopener noreferrer"><img src="${e(images.francisMaine)}" width="785" height="340" loading="lazy" alt="Francis J. Bruhmuller, né à Ausable, Michigan, le 22 juin 1886. La dernière ligne le nomme Frank J. Bruhmuller."/></a>
@@ -326,6 +334,7 @@ function heritagePage(){
  <p>En 1931, un apprenti ferblantier de Merlebach remporte le bronze. Quatre jours après le palmarès, le journal prévient qu’aucune médaille ne sera distribuée.</p>
  <div class="h-tools"><button class="btn" data-tour>Lire l’histoire ${ic('down')}</button><button data-heritage-copy>Partager</button><button data-act="print">Imprimer</button><span role="status" id="h-status"></span></div>
  <div role="navigation" class="h-picks h-digital" aria-label="Cinquante et une histoires à découvrir">
+ <a href="#heritage-coldharbor"><span>1864</span>La lettre M sur la tombe de Martin · piste côté Liliane ${ic('arrow')}</a>
  <a href="#heritage-rombas"><span>1906</span>Les signatures de Rombas · piste côté Willy ${ic('arrow')}</a>
  <a href="#heritage-togus"><span>1886</span>La date gravée à Togus · piste côté Lucien ${ic('arrow')}</a>
  <a href="#heritage-maykemper"><span>1926</span>La voiture qui repliait ses ailes · piste côté Yvette ${ic('arrow')}</a>
@@ -335,7 +344,6 @@ function heritagePage(){
  <a href="#heritage-donnelay"><span>2022</span>Les deux centenaires de Donnelay · piste côté Liliane ${ic('arrow')}</a>
  <a href="#heritage-westernland"><span>1886</span>Les deux vagues du Westernland · piste côté Lucien ${ic('arrow')}</a>
  <a href="#heritage-gobelets"><span>1784</span>Deux verres gravés, un mariage entre les deux · piste côté Willy ${ic('arrow')}</a>
- <a href="#heritage-coldharbor"><span>1864</span>Martin, de l’école à la guerre de Sécession&nbsp;? · piste côté Liliane ${ic('arrow')}</a>
  <a href="#heritage-relais"><span>1927</span>Deux sœurs, deux noces, une adresse · côté Liliane ${ic('arrow')}</a>
  <a href="#heritage-prince"><span>1967</span>Bill et son chien parachutiste · piste côté Lucien ${ic('arrow')}</a>
  <a href="#heritage-cravates"><span>1920</span>Qui repassait les cravates à Malden ? · piste côté Lucien ${ic('arrow')}</a>
@@ -956,14 +964,19 @@ function heritagePage(){
  <p class="h-digital">Toujours à Sheldon, le 24 juillet 1850, le recenseur fédéral s’arrête à la ${heritagePassage('ecolesheldon','maison 469')}. On y retrouve probablement les Brauner sous un nom qui ressemble à Brown. Regardez tout à droite.</p>
  <div class="h-digital">${ecoleSheldon()}</div>
  <p class="h-digital">Trois petits traits, un par ligne. La ${heritageLink('SHB13','consigne du recenseur')} en donne le sens. Sur les six jeunes du foyer, trois sont allés à l’école dans l’année. Un garçon de quatorze ans, sans doute Martin, puis Elizabeth et Frances, douze et dix ans. Si c’est bien la même famille, Frances est la petite Maria Francisca de la page paroissiale.</p>
- <h3 class="h-digital" id="heritage-coldharbor" tabindex="-1">Martin Brauner, quatorze ans après la classe</h3>
- <p class="h-digital">Sur une branche probable de Liliane, le fils de Nicolas Brauner et de Madelaine Hübsch est peut-être devenu soldat pendant la guerre de Sécession. Pour le retrouver, ouvrez le registre militaire de Sheldon, dans l’État de New York. Chaque ligne court sur deux pages. Sur ${heritageLink('SHB18','la page de gauche')}, descendez jusqu’au neuvième nom. <strong>Martin Browner</strong>. À la place de son domicile, le greffier a écrit un seul mot, <i lang="en">Deceased</i>. Décédé.</p>
+ <p class="h-digital">Dix ans passent. Sur la ${heritageLink('ANN16','feuille de 1860')}, seul le petit dernier, Nicholas, porte la marque de l’école. Cette fois, regardez la colonne des métiers. À côté du nom d’Elizabeth, le recenseur a écrit <i lang="en">Domestic</i>. Pour la jeune femme de vingt ans juste en dessous, probablement Frances, il semble répéter le mot. Dans les ${heritageLink('ANN17','instructions du recenseur')}, une précision tient en deux mots, <i lang="en">at wages</i>. ${heritagePassage('domestiques','Elizabeth gagnait un salaire')}. Au-dessus d’elle, le prénom de Martin est enfin lisible.</p>
+ <h3 class="h-digital" id="heritage-coldharbor" tabindex="-1">La lettre M sur la tombe de Martin</h3>
+ <p class="h-digital">À Annapolis, dans le Maryland, une pierre porte peut-être le nom du fils de Madelaine Hübsch, sur une branche encore incertaine de Liliane. En la lisant, on aurait deux bonnes raisons de passer son chemin. Dans les registres de New York, le soldat s’appelle <strong>Browner</strong> et il est mort le 13 août 1864. Sur la pierre, c’est <strong>Brownie</strong>, le 14.</p>
+ ${preuveMartin()}
+ <p class="h-digital">Regardez la troisième ligne. Ce petit <i>M</i> nous ramène à sa compagnie, dans le bon régiment et dans la ville où le greffier dit qu’on l’a enterré. Sur les ${heritageLink('ANN5','151 lignes de l’index de la compagnie')}, deux seulement donnent le prénom Martin en toutes lettres. ${heritageLink('ANN11','L’autre Martin')} est mort le 25 août. Il était caporal. Celui de la tombe 964 est simple soldat.</p>
+ <p class="h-digital">C’est très probablement la tombe du soldat de Sheldon. Pourquoi ce jour d’écart&nbsp;? Le ${heritageLink('ANN1','cimetière')} donne bien le 14 comme date de décès. ${heritagePassage('annapolis','Comparer la pierre aux listes de la compagnie')}</p>
+ <p class="h-digital">Comment remonter du soldat à sa famille&nbsp;? Pour commencer, ouvrez le registre militaire de Sheldon, dans l’État de New York. Chaque ligne court sur deux pages. Sur ${heritageLink('SHB18','la page de gauche')}, descendez jusqu’au neuvième nom. <strong>Martin Browner</strong>. À la place de son domicile, le greffier a écrit un seul mot, <i lang="en">Deceased</i>. Décédé.</p>
  <p class="h-digital">Suivez la ligne du doigt ${heritageLink('SHB19','sur la page de droite')}. Le soldat était cultivateur et célibataire. Son père s’appelait Nicholas. Le greffier termine par l’adresse où écrire à ses parents, à Strykersville.</p>
  <figure class="h-digital h-cold">
   <a href="${e(S.SHB22.url)}" target="_blank" rel="noopener noreferrer">${img('coldHarbor','Deux cavaliers, des soldats à pied et des chariots devant la taverne de Cold Harbor.','width="1024" height="760" loading="lazy"')}</a>
   <figcaption>Cold Harbor, Virginie, <strong>3 juin 1864</strong>. Edwin Forbes dessine la taverne le jour où Martin est blessé. Le dessin montre les lieux. Aucun des hommes n’est identifié comme Martin. ${heritageLink('SHB22','Library of Congress, dessin 233a')}.</figcaption>
  </figure>
- <p class="h-digital">Le 2 janvier 1864, à vingt-sept ans, Martin Browner s’engage pour trois ans dans le 8ᵉ régiment d’artillerie de New York. Le 3 juin, il est blessé à Cold Harbor. Soixante et onze jours plus tard, il meurt à Annapolis, dans le Maryland. Dans le livre du régiment, son nom tient sur une demi-ligne.</p>
+ <p class="h-digital">Le 2 janvier 1864, à vingt-sept ans, Martin Browner s’engage pour trois ans dans le 8ᵉ régiment d’artillerie de New York. Le 3 juin, il est blessé à Cold Harbor. D’après les états de New York, il meurt à Annapolis le 13 août, soixante et onze jours plus tard. Dans le livre du régiment, son nom tient sur une demi-ligne.</p>
  <figure class="h-digital h-browner">
   <a href="${e(S.HUD13.url)}" target="_blank" rel="noopener noreferrer" aria-label="Voir la page entière du livre de James Hudnut">${img('browner','Browner, Martin, compagnie M, mort le 13 août.','width="1964" height="2878" loading="lazy"')}</a>
   <figcaption>Entre William Brown et James Bump, Martin Browner. ${heritageLink('HUD13','James M. Hudnut, 1913, p. 13')}, d’après les ${heritageLink('SHB20','états militaires de New York')}.</figcaption>
@@ -1053,6 +1066,7 @@ function heritagePage(){
  <p class="h-digital">Quinze ans plus tard, c’est en Silésie que l’on retrouve Jules Joseph. Sur ${heritageLink('GLZ1','son acte de décès')}, le même village revient deux fois. Wallisfurth, le domicile de Jules, puis celui de ${heritagePassage('julesthionville','sa femme Madeleine')}.</p>
  <p class="h-digital">À Falck, en 1937, ${heritageLink('CJF1','une tombola pour assurer les sportifs')} semble nous ramener au même homme. Le président du club s’appelle Crouvoisier, il travaille aux douanes. Mais en novembre, ${heritageLink('CJF2','le journal ajoute une lettre')} après le nom du premier président. Un <strong>A</strong>. À Donnelay, à quatre ans d’écart, sont nés <em>deux</em> futurs douaniers Crouvoisier. Le deuxième s’appelait ${heritagePassage('tombolafalck','André Jules')}. Sa parenté avec Liliane et son passage à Falck restent à prouver.</p>
  <p class="h-digital">À Juvelize est aussi né un autre ${heritagePassage('maquislasalle','Eugène Crouvoisier')}, en 1911. Sa parenté avec Joseph reste à établir. Pour le retrouver parmi les résistants, cherchez la onzième ligne de la liste du maquis Max et Vivay. À droite de son nom, la période reconnue s’achève le 13 septembre 1944. Remontez la colonne, puis redescendez-la. Sur cette seule page, neuf autres lignes finissent le même jour.</p>
+ <p class="h-digital">Le ${heritageLink('EJO4','9 octobre 1949')}, en haut de la troisième colonne, on découvre la Médaille militaire accordée le 3 octobre à un Eugène Crouvoisier. L’adjudant-chef a dix-neuf ans de services, deux de moins que le gendarme décoré deux ans plus tôt. Est-ce l’homme du maquis&nbsp;? Il manque encore son état de services. ${heritagePassage('eugene1949','De Jeunesse à Bourgoin, retrouver la ligne d’Eugène')}</p>
  <h3 class="h-digital" id="heritage-bisping" tabindex="-1">La signature de Louise</h3>
  <p class="h-digital">À la page 124 du registre de Bisping, une piste du côté de Liliane commence par une rature. Nous sommes le 6 septembre 1740. Le curé écrit trois fois le même prénom. Christophe vient de naître. Christophe, le père, est manœuvre. Et voici ${heritagePassage('bisping','le troisième Christophe')}, le parrain, qui signe au bas de l’acte. Au-dessus du mot rayé, on lit le nom du nouveau-né. Caps.</p>
  <p class="h-digital">À côté de lui signe Louise Caps. Trois jours plus tard, sur la même page, une autre marraine fait une marque. Le curé dessine une boucle autour, pour qu’on sache à qui elle appartient.</p>

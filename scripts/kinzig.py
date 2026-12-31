@@ -1100,14 +1100,24 @@ events.update({969762:[('BAPM','27 SEP 1829',G,['SHT1'])],969763:[('BAPM','11 FE
 # Trois mariages donnent le même couple de parents à Oberdorf. Les témoins homonymes ne sont pas assimilés aux époux.
 people.extend([
     (969764,969433,False,'Benedict','SUHM','M',None,None,'','SHT9 SHT8 KLS10 KLS11','Frère de Joseph Alois et de Valentin. Le témoin et le parrain homonymes pourraient être cet oncle.'),
-    (969765,969433,False,'Joseph Alois','SUHM','M',None,None,'','SHT8 SHT9 KLS10 KLS11','Le 4 novembre 1822, Martin Suhm est témoin à son mariage. Le témoin de Benedict en 1824 est un Joseph Suhm d’Oberdorf.'),
+    (969765,969433,False,'Joseph Alois','SUHM','M',None,None,'Journalier à Oberdorf','SHT8 SHT9 KLS10 KLS11 SFA4 SFA5 SFA1','Le 4 novembre 1822, Martin Suhm est témoin à son mariage. Le témoin de Benedict en 1824 est un Joseph Suhm d’Oberdorf. Le père de Joseph et d’Euphrosina est journalier à Oberdorf.'),
     (969766,969437,False,'Theres','GEIGER','F',None,None,'','SHT9 SHT10','À son mariage, la famille Geiger est d’Ohlsbach. Le relevé aide à lire le nom de sa mère.'),
-    (969767,None,False,'M. Franziska','','F',None,None,'','SHT8','Mariée à Joseph Alois Suhm. Nom de famille à déchiffrer sur la page 11.'),
+    (969767,969438,False,'M. Franziska','FAIST','F',None,None,'','SHT8 SFA1 SFA2 SFA3 SFA4 SFA5 SFA6 SFA7 SFA8','Fille de Joseph Faist et de A. Maria Schwarz, de Hüttersbach, au mariage de 1822. Les deux baptêmes de 1823 et 1825 confirment la lecture du nom, également écrit Faißt. Bernhard en 1827, Valentin en 1829 et Peter en 1831 restent à contrôler. La mère de Michael en 1822 paraît être Franziska Gissler.'),
     (969768,None,False,'Jakob','GEIGER','M',None,None,'','SHT9 SHT10','Père de Theres, mariée à Gengenbach en 1824.'),
     (969769,None,False,'Theres','LEHMANN','F',None,None,'','SHT9 SHT10','Mère de Theres Geiger. Aucune parenté établie avec les autres Lehmann du récit.')
 ])
 unions.extend([
     (969435,969764,969766,'25 NOV 1824',G,'SHT9 SHT10'),
-    (969436,969765,969767,'4 NOV 1822',G,'SHT8'),
+    (969436,969765,969767,'4 NOV 1822',G,'SHT8 SFA1 SFA2 SFA3'),
     (969437,969768,969769,None,None,'SHT9 SHT10')
 ])
+
+people.extend([
+    (969770,None,False,'Joseph','FAIST','M',None,None,'','SHT8 SFA1 SFA3 SFA4 SFA5','Père de Franziska à Hüttersbach. Un Joseph Faißt du même lieu est présent au baptême de Joseph Suhm. Il reste à identifier le père de la marraine de 1825.'),
+    (969771,None,False,'A. Maria','SCHWARZ','F',None,None,'','SHT8 SFA1 SFA2','Mère de Franziska Faist dans le mariage du 4 novembre 1822 à Gengenbach. Première initiale laissée telle quelle.'),
+    (969772,969436,False,'Joseph','SUHM','M',('14 DEC 1823','Oberdorf, Bade, Allemagne'),None,'','SFA4 SFA6 SHT8','Baptisé le 15 décembre à Gengenbach, n° 150. Joseph Faißt de Hüttersbach figure dans l’acte.'),
+    (969773,969436,False,'Euphrosina','SUHM','F',('18 MAY 1825','Oberdorf, Bade, Allemagne'),None,'','SFA5 WSGQ18 SFA6 SHT8','Née à deux heures de l’après-midi. Au baptême, le lendemain, la marraine Euphrosina Faißt est dite fille de Joseph à Hüttersbach. Vérifier si elle est la sœur de Franziska.')
+])
+unions.append((969438,969770,969771,None,None,'SHT8 SFA1 SFA2 SFA3'))
+birth_refs.update({969772:['SFA4'],969773:['SFA5','WSGQ18']})
+events.update({969772:[('BAPM','15 DEC 1823',G,['SFA4'])],969773:[('BAPM','19 MAY 1825',G,['SFA5'])]})

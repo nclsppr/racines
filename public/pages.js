@@ -200,12 +200,12 @@ function comingBlock(){
 }
 // For readers who come back, newest first: a day, a title, one line, then the story, the person or the page it opens. Add each publication at the top and keep six.
 const news=[
- ['31 décembre 2026','Les signatures de Rombas','En 1906, Maria et Lucien signent l’un sous l’autre. En 1995, le Journal officiel réunit leurs noms sur deux lignes. Gertrude Pieper est bien la grand-mère de Maria. Son acte de décès donne le prénom de sa propre mère, Nanette.','signaturesrombas'],
- ['31 décembre 2026','La date gravée à Togus','Le soldat du Maine et Jacob, fils de Katharina Leidinger, sont nés le même jour. Le registre militaire donne une autre origine.','frankjacob'],
- ['31 décembre 2026','Les frères de Valentin','Sur la piste de Rose Walter, les mariages de 1822 et 1824 donnent deux frères à Valentin Suhm. Les témoins de ses noces portent leurs prénoms.','freressuhm'],
- ['31 décembre 2026','Les deux noms de Maria','Sur une piste d’Yvette, la fille de l’horloger de Sarreguemines et son mari terminent une liste lue devant la Chambre des représentants américaine. Le numéro de Maria nous ramène à sa signature de 1918.','merkercongres'],
- ['31 décembre 2026','Elle signe Victoire','Une piste côté Willy. Au mariage du sabotier, la mère et la fille signent. Un demi-siècle plus tard, deux chiffres ont changé de place à l’écluse n° 11.','victoiresalme'],
- ['31 décembre 2026','Laquelle des deux Paula ?','À Sarralbe, un acte donne les prénoms des deux parents de Madeleine Kreuz. On sait désormais laquelle des deux sœurs était sa mère.','paulakreuz']
+ ['31 décembre 2026','La lettre M sur la tombe de Martin','Sur une piste de Liliane, le nom change et la date aussi. À Annapolis, la compagnie gravée dans la pierre nous ramène au soldat de Sheldon.','annapolis'],
+ ['31 décembre 2026','Le salaire d’Elizabeth','À Sheldon, en 1860, un mot du recenseur nous apprend que la sœur probable de Martin gagnait sa vie. Le petit dernier de la maison était encore à l’école.','domestiques'],
+ ['31 décembre 2026','Deux jours à Donnelay','Fernand est né le mardi et Léa le jeudi. Pour savoir si leurs mères étaient sœurs, il nous manque la preuve d’un surnom.','deuxfevrier'],
+ ['31 décembre 2026','Deux Eugène, deux décrets','Deux ans après le gendarme, un adjudant-chef Crouvoisier reçoit la Médaille militaire. Son lien avec la famille reste à établir.','eugene1949'],
+ ['31 décembre 2026','Le prénom de la marraine','Sur la piste de Rose Walter, deux baptêmes éclairent le nom de Franziska. En 1825, la petite Euphrosina porte le prénom de sa marraine.','euphrosina'],
+ ['31 décembre 2026','Les signatures de Rombas','En 1906, Maria et Lucien signent l’un sous l’autre. En 1995, le Journal officiel réunit leurs noms sur deux lignes. Gertrude Pieper est bien la grand-mère de Maria. Son acte de décès donne le prénom de sa propre mère, Nanette.','signaturesrombas']
 ];
 const newsPages={search:'data-act="search"',questions:'data-archive="3"',dossiers:'data-kin="1"',lucien:'data-act="story"'};
 const newsAction=to=>newsPages[to]?newsPages[to]:typeof to==='number'?`data-id="${to}"`:(([file,i])=>`data-dossier="${file}" data-section="${i}"`)(passagesDirects[to]);

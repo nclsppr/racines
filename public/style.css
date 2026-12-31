@@ -2152,3 +2152,9 @@ figure.h-francis{clear:both;margin:1.55em auto;max-width:620px}
 .h-francis>a{background:#fffcf6;padding:2%;box-sizing:border-box;cursor:zoom-in;border:1px solid #b5905366}
 .h-francis figcaption{font:400 16px/1.38 Barlow,Arial,sans-serif;margin-top:.7em}
 .h-francis figcaption a{color:inherit;text-decoration:underline;text-underline-offset:.16em}
+
+.heritage .h-martin{margin:1.55em 0;break-inside:avoid}
+.heritage .h-martin img{display:block;width:100%;height:auto}
+.h-martin>div{text-align:center;background:var(--paper,#f4f0e5);padding:1.15em .5em;margin-top:1em;border-block:1px solid currentColor;font-size:.86em}
+.h-martin>div p{font:1.3em/1.5 Georgia,serif;text-align:center;letter-spacing:.07em;margin:.55em 0;text-transform:uppercase}
+.h-martin>div strong{box-shadow:inset 0 -.36em #dba64666}
