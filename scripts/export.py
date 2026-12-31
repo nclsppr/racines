@@ -1562,6 +1562,8 @@ relative_death_refs[974936]=['JVR9']
 relative_death_refs[974937]=['JVR9']
 relative_death_refs[974939]=['HLG28']
 relative_death_refs[974940]=['VS73']
+relative_birth_refs[974941]=['JVR29', 'JVR30']
+relative_death_refs[974941]=['JVR29', 'JVR30']
 relative_birth_refs[974882]=['VNT10','MLD21']
 relative_death_refs[974882]=['MLD21','VNT10']
 relative_birth_refs[974828]=['SHB18']
@@ -3426,6 +3428,8 @@ assert {'2 DATE 7 JUN 1916','1 BURI','2 SOUR @SJVR18@'}<=set(records['@I974913@'
 assert records['@I974913@'].count('1 DEAT')==1
 assert {'2 DATE 12 APR 1918','2 TYPE Adoption par la Nation','1 FAMC @F974622@'}<=set(records['@I974935@'])
 assert {'1 ASSO @I974940@','2 RELA Frère probable'}<=set(records['@I901007@'])
+assert {'2 DATE 21 DEC 1959','1 HUSB @I974941@','1 WIFE @I974935@','2 SOUR @SJVR15@','2 SOUR @SJVR29@'}<=set(records['@F974625@'])
+assert {'2 DATE 2 SEP 1922','2 DATE 18 FEB 1990'}<=set(records['@I974941@'])
 assert '2 DATE 21 OCT 1998' in records['@I974932@']
 assert '1 DEAT' not in records['@I974933@']
 assert '2 DATE 30 JUN 1831' in records['@I969776@']

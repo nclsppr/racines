@@ -95449,14 +95449,17 @@
 2 SOUR @SJVR15@
 2 TYPE Adoption par la Nation
 1 FAMC @F974622@
+1 FAMS @F974625@
 1 NOTE Née à onze heures du matin au 53 rue des Panoyaux. Elle a huit ans quand son père meurt devant Verdun. L’adoption par la Nation du 12 avril 1918 est portée en marge de la naissance. À vingt-trois ans on la trouve comptable au 56
-2 CONC , avec sa mère. Son décès est inscrit à Lannion sous le n° 92.
+2 CONC , avec sa mère. Son décès est inscrit à Lannion sous le n° 92. À cinquante et un ans, elle épouse René Désiré Duprey dans le 20ᵉ arrondissement de Paris. Les deux actes de naissance donnent le même jour de mariage, le 21 dé
+2 CONC cembre 1959.
 1 SOUR @SJVR15@
 1 SOUR @SJVR17@
 1 SOUR @SJVR19@
 1 SOUR @SJVR20@
 1 SOUR @SJVR21@
 1 SOUR @SJVR25@
+1 SOUR @SJVR29@
 0 @I974936@ INDI
 1 NAME Édouard Armand Antoine /THOMAS/
 2 GIVN Édouard Armand Antoine
@@ -95547,6 +95550,27 @@
 1 SOUR @SPJB1@
 1 SOUR @SPPM39@
 1 SOUR @SPPI21A@
+0 @I974941@ INDI
+1 NAME René Désiré /DUPREY/
+2 GIVN René Désiré
+2 SURN DUPREY
+1 SEX M
+1 BIRT
+2 DATE 2 SEP 1922
+2 PLAC Paris 6ᵉ
+2 SOUR @SJVR29@
+2 SOUR @SJVR30@
+1 DEAT
+2 DATE 18 FEB 1990
+2 PLAC Trégrom (Côtes-d’Armor)
+2 SOUR @SJVR29@
+2 SOUR @SJVR30@
+1 FAMS @F974625@
+1 NOTE Déclaré le 3 septembre, il est né la veille à deux heures et demie du matin. En marge, on lit le mariage à Paris avec Jeanne Henriette Jouve, le 21 décembre 1959. La date de décès et la commune concordent avec le fichier de l’I
+2 CONC nsee.
+1 SOUR @SJVR29@
+1 SOUR @SJVR15@
+1 SOUR @SJVR30@
 0 @I940026@ INDI
 1 NAME Thomas /ANDRES/
 2 GIVN Thomas
@@ -108746,6 +108770,16 @@
 1 SOUR @SHLG30@
 1 SOUR @SHLG28@
 1 SOUR @SHLG29@
+0 @F974625@ FAM
+1 HUSB @I974941@
+1 WIFE @I974935@
+1 MARR
+2 DATE 21 DEC 1959
+2 PLAC Paris 20ᵉ
+2 SOUR @SJVR15@
+2 SOUR @SJVR29@
+1 SOUR @SJVR15@
+1 SOUR @SJVR29@
 0 @F940036@ FAM
 1 HUSB @I940036@
 1 WIFE @I197@
@@ -146313,4 +146347,10 @@
 0 @SPJB10@ SOUR
 1 TITL Insee • Fichier des décès de 1979, ligne 290 236, Marie Louise Babilon, née à Lembach le 20 février 1903, morte à Creutzwald le 30 août 1979, n° 101
 1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-183455/deces-1979.txt
+0 @SJVR29@ SOUR
+1 TITL Archives de Paris • VIᵉ, 6N 303, deuxième partie, vue 23, n° 2330 du 3 septembre 1922. René Désiré Duprey, naissance le 2, mariage en 1959 et décès en 1990 en marge
+1 NOTE https://archives.paris.fr/_recherche-images/show/451270/image/328391/22/full/3090,/0/default.jpg
+0 @SJVR30@ SOUR
+1 TITL Insee via MatchID • René Désiré Duprey, né à Paris le 2 septembre 1922, décès à Trégrom le 18 février 1990, n° 3, fichier de 1990, ligne 146 402
+1 NOTE https://deces.matchid.io/id/OsjcTtdMmOI5
 0 TRLR

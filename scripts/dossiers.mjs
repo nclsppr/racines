@@ -225,6 +225,7 @@ const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,eva
     assert.deepEqual(ancres.slice(0,3),['heritage-panoyaux','heritage-dentellemoncourt','heritage-toul']);
     for(const k of ['panoyaux1926','panoyaux1931','panoyaux1936','plaqueJouve'])assert(images[k]&&article.includes(images[k]));
     for(const k of ['JVR9','JVR10','JVR13','JVR14','JVR15','JVR18','JVR19','JVR20','JVR21','JVR22','JVR23','JVR24','JVR27','JVR28','HLG28'])assert(article.includes(e(S[k].url)),k);
+    for(const k of ['JVR29','JVR30','JVR25'])assert(article.includes(e(S[k].url)),k);
     assert.deepEqual(passagesDirects.plaquefumin,['muller',65]);
     assert.deepEqual(passagesDirects.vingthuitgerminal,['muller',70]);
     assert.equal((carteMoncourt().match(/<circle /g)||[]).length,55);
@@ -726,7 +727,7 @@ for(const [alias,keys] of Object.entries({
   ruepanoyaux:['JVR15', 'JVR9', 'JVR1', 'JVR18', 'JVR19', 'JVR20', 'JVR21', 'JVR14', 'JVR10'],
   deuxtranscriptions:['JVR16', 'JVR17', 'JVR18', 'JVR8', 'JVR9'],
   plaquefumin:['JVR13', 'JVR28', 'JVR26', 'JVR27', 'JVR17', 'JVR9', 'JVR8', 'JGA4'],
-  jeanneadoptee:['JVR15', 'JVR17', 'JVR19', 'JVR20', 'JVR21', 'JVR25'],
+  jeanneadoptee:['JVR15', 'JVR17', 'JVR19', 'JVR20', 'JVR21', 'JVR25', 'JVR29', 'JVR30'],
   remouleursduris:['JVR12', 'JVR9', 'JVR3', 'JVR8', 'JVR13'],
   decadidemange:['HLG28', 'HLG29', 'HLG27', 'HLG23', 'HLG20', 'HLG30'],
   troismarieanne:['HLG30', 'HLG28', 'HLG29', 'HLG31', 'HLG26'],

@@ -3841,7 +3841,7 @@ relations.extend([
 
 people.extend([
  (974934, 974623, False, 'Gabrielle Émilie', 'THOMAS', 'F', ('27 APR 1883', 'Paris 11ᵉ'), ('2 OCT 1950', 'Paris 20ᵉ'), 'Blanchisseuse puis employée des PTT', 'JVR10 JVR11 JVR9 JVR15 JVR1 JVR17 JVR18 JVR19 JVR20 JVR21 JVR14', 'Le 30 avril est le jour de la déclaration. Le 2 mars 1907, elle épouse Jean Paul Alphonse Jouve. Très probablement la blanchisseuse Émilie Jouve qui signe aux noces de Julien en 1915. La rectification de 1918 et trois recensements la relient au 56 rue des Panoyaux. Elle y meurt à soixante-sept ans.'),
- (974935, 974622, False, 'Jeanne Henriette', 'JOUVE', 'F', ('12 JAN 1908', 'Paris 20ᵉ'), ('14 FEB 2002', 'Lannion (Côtes-d’Armor)'), 'Comptable', 'JVR15 JVR17 JVR19 JVR20 JVR21 JVR25', 'Née à onze heures du matin au 53 rue des Panoyaux. Elle a huit ans quand son père meurt devant Verdun. L’adoption par la Nation du 12 avril 1918 est portée en marge de la naissance. À vingt-trois ans on la trouve comptable au 56, avec sa mère. Son décès est inscrit à Lannion sous le n° 92.'),
+ (974935, 974622, False, 'Jeanne Henriette', 'JOUVE', 'F', ('12 JAN 1908', 'Paris 20ᵉ'), ('14 FEB 2002', 'Lannion (Côtes-d’Armor)'), 'Comptable', 'JVR15 JVR17 JVR19 JVR20 JVR21 JVR25 JVR29', 'Née à onze heures du matin au 53 rue des Panoyaux. Elle a huit ans quand son père meurt devant Verdun. L’adoption par la Nation du 12 avril 1918 est portée en marge de la naissance. À vingt-trois ans on la trouve comptable au 56, avec sa mère. Son décès est inscrit à Lannion sous le n° 92. À cinquante et un ans, elle épouse René Désiré Duprey dans le 20ᵉ arrondissement de Paris. Les deux actes de naissance donnent le même jour de mariage, le 21 décembre 1959.'),
  (974936, None, False, 'Édouard Armand Antoine', 'THOMAS', 'M', None, ('BEF 2 MAR 1907', ''), 'Tourneur en cuivre', 'JVR10 JVR9 JVR14', 'En avril 1883, à trente-quatre ans, il déclare la naissance de sa fille Gabrielle Émilie.'),
  (974937, None, False, 'Gabrielle', 'ROBINEAU', 'F', None, ('BEF 2 MAR 1907', 'Paris 20ᵉ'), '', 'JVR10 JVR9 JVR14', 'Elle a vingt-deux ans à la naissance de sa fille. Le mariage de 1907 mentionne son décès dans le 20ᵉ.'),
  (974938, None, False, 'Éloy', 'PEZET', 'M', None, None, 'Propriétaire', 'HLG30 HLG28 HLG29', 'Au mariage de sa fille en décembre 1799 à Demange-aux-Eaux, il signe au bas de l’acte.'),
@@ -3857,4 +3857,12 @@ unions.extend([
 
 relations.extend([
  (901007, 974940, 'Frère probable', 'Sœur probable', 'PJB4 PJB5 PJB1 VS73 PPM39'),
+])
+
+people.extend([
+ (974941, None, False, 'René Désiré', 'DUPREY', 'M', ('2 SEP 1922', 'Paris 6ᵉ'), ('18 FEB 1990', 'Trégrom (Côtes-d’Armor)'), '', 'JVR29 JVR15 JVR30', 'Déclaré le 3 septembre, il est né la veille à deux heures et demie du matin. En marge, on lit le mariage à Paris avec Jeanne Henriette Jouve, le 21 décembre 1959. La date de décès et la commune concordent avec le fichier de l’Insee.'),
+])
+
+unions.extend([
+ (974625, 974941, 974935, '21 DEC 1959', 'Paris 20ᵉ', 'JVR15 JVR29'),
 ])
