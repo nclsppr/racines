@@ -439,6 +439,7 @@
 1 SOUR @SLMP5@
 1 SOUR @SFOS1@
 1 SOUR @SLY4@
+1 SOUR @SFOS2@
 1 SOUR @SLY61@
 1 SOUR @SLV1@
 1 SOUR @SPI1@
@@ -530,6 +531,7 @@
 1 SOUR @SFAM4@
 1 SOUR @SFOS1@
 1 SOUR @SLY4@
+1 SOUR @SFOS2@
 1 SOUR @SLY61@
 1 SOUR @SLV1@
 1 SOUR @SCF69@
@@ -30890,15 +30892,19 @@
 1 BIRT
 2 DATE 2 MAY 1959
 2 PLAC Freyming
+2 SOUR @SFOS2@
 2 SOUR @SLY61@
 1 DEAT
 2 DATE 26 NOV 2019
 2 PLAC Fos-sur-Mer, Bouches-du-Rhône, France
+2 SOUR @SFOS2@
 2 SOUR @SLY61@
 2 SOUR @SLY5@
 1 FAMC @F3@
 1 FAMS @F930001@
-1 NOTE Patrick est le frère de Chantal et l’oncle maternel de Nicolas. Son neveu était à ses obsèques à Fos-sur-Mer. L’avis cite M. et Mme Lucien Leydinger comme parents.
+1 NOTE Patrick est le frère de Chantal et l’oncle maternel de Nicolas. Son neveu était à ses obsèques à Fos-sur-Mer. L’acte n° 113 écrit Jean-Pierre avec un trait d’union et nomme ses deux parents. Le lieu de naissance y est désig
+2 CONC né sous le nom actuel de Freyming-Merlebach.
+1 SOUR @SFOS2@
 1 SOUR @SFOS1@
 1 SOUR @SFAM2@
 1 SOUR @SLY4@
@@ -44785,15 +44791,30 @@
 1 BIRT
 2 DATE 4 MAY 1894
 2 PLAC Donnelay
+2 SOUR @SSTD1@
 2 SOUR @SCIN1974@
 2 SOUR @SGHC41_41@
 1 DEAT
 2 DATE 28 JAN 1974
 2 PLAC Saint-Dizier
+2 SOUR @SSTD1@
 2 SOUR @SCIN1974@
+1 OCCU Retraité des Douanes
+2 SOUR @SGHC41@
+2 SOUR @SCF4@
+2 SOUR @SGHC41_41@
+2 SOUR @SCIN1974@
+2 SOUR @SLIH1@
+2 SOUR @SLIH2@
+2 SOUR @SLIH3@
+2 SOUR @SLIH5@
+2 SOUR @SSTD1@
+2 SOUR @SCJF1@
+2 SOUR @SCJF2@
 1 FAMC @F964142@
 2 STAT challenged
-1 NOTE Décès n° 50. Le prénom Jules et la classe de 1914 justifient le contrôle de la vue 663 à Sarrebourg. Il n’avait que vingt ans lors des combats de Lihons. Un autre Jules de Donnelay avait vingt-quatre ans.
+1 NOTE Le décès n° 50, dressé le 29 janvier 1974, nomme ses parents Louis Crouvoisier et Marie Chamant. L’initiale A. du président de l’A. S. Falck en novembre 1937 est compatible, mais on ignore les affectations d’André Jules. Le p
+2 CONC rénom Jules et la classe de 1914 justifient le contrôle de la vue 663 à Sarrebourg. Il n’avait que vingt ans lors des combats de Lihons. Un autre Jules de Donnelay avait vingt-quatre ans.
 1 SOUR @SGHC41@
 1 SOUR @SCF4@
 1 SOUR @SGHC41_41@
@@ -44802,6 +44823,9 @@
 1 SOUR @SLIH2@
 1 SOUR @SLIH3@
 1 SOUR @SLIH5@
+1 SOUR @SSTD1@
+1 SOUR @SCJF1@
+1 SOUR @SCJF2@
 0 @I965460@ INDI
 1 NAME Louis Nicolas /CROUVOISIER/
 2 GIVN Louis Nicolas
@@ -105054,6 +105078,7 @@
 1 MARR Y
 2 SOUR @SL9@
 1 NOTE Le livret confirme les parents de Chantal. Nicolas nomme aussi Patrick, Emmanuel, Christiane et Murielle dans la fratrie. L’avis de Patrick cite son frère et ses sœurs.
+1 SOUR @SFOS2@
 1 SOUR @SFOS1@
 1 SOUR @SFAM2@
 1 SOUR @SLY4@
@@ -141433,4 +141458,9 @@
 0 @SMFF18@ SOUR
 1 TITL Flight, 18 juin 1925, p. 372. Le petit moteur britannique Blackburne Tomtit en course est celui du Mohamed de Darmstadt
 1 NOTE https://archive.org/details/Flight_International_Magazine_1925-06-18-pdf/page/n7/mode/1up
+0 @SSTD1@ SOUR
+1 TITL Saint-Dizier, décès n° 50 de 1974, dressé le 29 janvier. André Jules Crouvoisier, retraité des Douanes. Acte consulté, relevé partiel
+1 NOTE https://github.com/nclsppr/racines/blob/main/archives/Donnelay.md#deux-douaniers
+0 @SFOS2@ SOUR
+1 TITL Fos-sur-Mer, état civil, décès de 2019, acte n° 113, Patrick Jean-Pierre Leydinger. Copie intégrale consultée. Les deux parents y sont nommés.
 0 TRLR

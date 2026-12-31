@@ -85,6 +85,7 @@ const kinSections={
  deuxclaire:[974781, 974782, 974780, 965477, 974783, 974784],
  train34:[974781, 974782],
  deuxcentenaires:[965461, 974782, 965454, 965475, 965477, 974780],
+ tombolafalck:[965459,965453],
  lihons:[965453, 965459],
  paulcrovisier:[965477, 965466, 14],
  charlesdonnelay:[965477,974780],

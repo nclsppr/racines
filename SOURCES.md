@@ -8557,6 +8557,8 @@ Les [documents familiaux](archives/fonds/Famille/README.md), les extraits d’ac
 | MFF16 | [Flight, 4 juin 1925, p. 344. Le matin du 31 mai, la pluie, les parasols et le premier appareil de la classe A, un Udet Kolibri](https://archive.org/details/Flight_International_Magazine_1925-06-04-pdf/page/n11/mode/1up) | 0 |
 | MFF17 | [Flight, 11 juin 1925, p. 354. Compte rendu technique, les appareils Bahnbedarf annoncés restent introuvables](https://archive.org/details/Flight_International_Magazine_1925-06-11-pdf/page/n5/mode/1up) | 0 |
 | MFF18 | [Flight, 18 juin 1925, p. 372. Le petit moteur britannique Blackburne Tomtit en course est celui du Mohamed de Darmstadt](https://archive.org/details/Flight_International_Magazine_1925-06-18-pdf/page/n7/mode/1up) | 0 |
+| STD1 | [Saint-Dizier, décès n° 50 de 1974, dressé le 29 janvier. André Jules Crouvoisier, retraité des Douanes. Acte consulté, relevé partiel](https://github.com/nclsppr/racines/blob/main/archives/Donnelay.md#deux-douaniers) | 0 |
+| FOS2 | Fos-sur-Mer, état civil, décès de 2019, acte n° 113, Patrick Jean-Pierre Leydinger. Copie intégrale consultée. Les deux parents y sont nommés. | 2 |
 
 ## Pistes annexes
 

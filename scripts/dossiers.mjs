@@ -102,6 +102,8 @@ const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,eva
     assert(suitePieper[66]&&pieperVoyages(66).includes('Keuth'));
     assert(suitePieper[65]&&pieperVoyages(65).includes('433 pas-'));
     assert(received.get(3)==='PSG1'&&!openRequests.some(r=>r[0]===3));
+    assert(received.get(13)==='FOS2'&&!openRequests.some(r=>r[0]===13));
+    assert(dossiers.chantal.sections[0][2].includes('FOS2'));
     assert.equal(openRequests.length,requests.length-received.size);
     for(const [i,src] of received)assert(!openRequests.some(r=>r[0]===i)&&S[src]);
     assert.equal(asks.filter(a=>a.on).map(a=>a.id).join(','),'7,12');
@@ -558,7 +560,7 @@ for(const [alias,keys] of Object.entries({
   deuxclaire:['RHO1', 'RHO2', 'RHO3', 'RHO6', 'RHO8', 'RHO9', 'RHO10', 'DNE6', 'CIN1982', 'CIN2022', 'CIN1977', 'DNE4', 'DNE5'],
   train34:['RHO13', 'RHO14', 'RHO15', 'RHO16', 'RHO17', 'RHO18', 'CRE02', 'RHO2', 'RHO3', 'RHO4', 'CIN1982', 'CIN2022'],
   deuxcentenaires:['RHO4', 'RHO5', 'RHO6', 'RHO7', 'RHO9', 'RHO10', 'RHO19', 'EG8', 'CIN2022', 'DNE6', 'FTD2', 'GHC41', 'GHC41_43', 'GHC44', 'GHC44_37', 'CJC1', 'CF4', 'CIN1974', 'CIN1977', 'CIN1999', 'PPI00', 'PPI90'],
-  lihons:['LIH1', 'LIH2', 'LIH3', 'LIH4', 'LIH5', 'LIH11', 'LIH12', 'LIH13', 'LIH14', 'LIH15', 'GHC40_39', 'GHC41_41', 'CIN1974', 'GLZ1'],
+  lihons:['LIH1', 'LIH2', 'LIH3', 'LIH4', 'LIH5', 'LIH11', 'LIH12', 'LIH13', 'LIH14', 'LIH15', 'GHC40_39', 'GHC41_41', 'CIN1974', 'GLZ1', 'STD1'],
   paulcrovisier:['LIH9', 'LIH10', 'LIH6', 'LIH7', 'LIH8', 'ICR1', 'ICR2', 'ICR3', 'CIN1977', 'CIV29P', 'GHC44_37'],
   encrechalons:['CHAL4', 'CHAL5', 'CHAL1', 'CHAL2'],
   signatureschalons:['CHAL2', 'CHAL3', 'CHAL1', 'CHAL4', 'CHAL5', 'GOU1', 'GOU22', 'GOU23', 'GOB1', 'GOU33'],
@@ -820,7 +822,7 @@ for(const [anchor,refs] of Object.entries({
   quatrestoll:['CJT1','CJT2','CJT3','KTC20','KTC21','CF63'],
   leacourteau:['GEN36','LEA40','APC1','GEN37M','LIV16','PPI00'],
   genin:['GEN36','POU31','POU36','APC1','APC12','GEN37T','GEN37M','GEN37X','EG10'],
-  maquislasalle:['FFI52A','FFI52M','DEF2','FFI52G','FFI52S'], apolline1953:['CJA1','CJA2','CIV29G','CIV29P','CIN1996','CF4'], tombolafalck:['CJF1','CJF2','EVD1'], noeldieuze:['GRM8','GRM9'], polodieuze:['GRM11','GRM10','CPR9']
+  maquislasalle:['FFI52A','FFI52M','DEF2','FFI52G','FFI52S'], apolline1953:['CJA1','CJA2','CIV29G','CIV29P','CIN1996','CF4'], tombolafalck:['CJF1','CJF2','EVD1','STD1','GLZ1'], noeldieuze:['GRM8','GRM9'], polodieuze:['GRM11','GRM10','CPR9']
 })){
   const [book,i]=passagesDirects[anchor];
   assert.equal(book,'crouvoisier');

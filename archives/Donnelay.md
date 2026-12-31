@@ -50,3 +50,11 @@ Dans l’[index du train 34](https://en.geneanet.org/archival-registers/view/218
 Un contrôle du village est possible. L’index place Camille, Marie puis Justine Bientz à la suite. Une Justine Marie Marguerite Bientz, née à Donnelay le 20 octobre 1922, est morte à Sarrebourg le 14 mars 2002, n° 92, fichier de 2002 ligne 147 590. Le [relevé de naissance](https://www.filae.com/search?ln=Bientz&fn=Justine&ffn=Camille&mfn=Marie&sy=1922&ey=1922&yf=5) répond aux prénoms de Camille et Marie. C’est un indice du passage d’habitants de Donnelay dans ce convoi.
 
 Le [récit de Roger Lefevre sur le village voisin de Ley](https://www.journal-ipns.org/les-articles/les-articles/1738-lexode-des-lorrains-de-ley-a-peyrat-le-chateau-de-1940-a-1945-raconte-par-lun-deux) comporte une note sur les trois communes d’accueil de Donnelay. L’auteur raconte son propre trajet. La note ne donne pas celui des Claire. Il reste à comparer les âges et les foyers sur la liste originale ou dans les archives d’accueil de Haute-Vienne.
+
+## Deux douaniers
+
+Le registre de Saint-Dizier, décès de 1974, n° 50, acte dressé le 29 janvier, nomme **André Jules Crouvoisier**, retraité des Douanes, né à Donnelay le 4 mai 1894 et mort le 28 janvier à Saint-Dizier. Ses parents sont Louis Crouvoisier et Marie Chamant. La copie intégrale a été consultée. Seuls ces éléments utiles à l’identification sont repris ici.
+
+Le [fichier des décès de 1974](https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-183125/deces-1974.txt) donne les mêmes dates et le même numéro. Il ne donne ni l’emploi ni les parents. À Glatz, le [registre de 1943](https://skanoteka.genealodzy.pl/index.php?op=pg&id=5932&sy=5865&kt=1&plik=086-087.jpg) désigne un autre ancien douanier de Donnelay, **Jules Joseph**, né en 1890.
+
+Le métier seul ne permet donc pas d’attribuer [la tombola de Falck](https://racines.pieper.fr/recits/crouvoisier#tombolafalck), [la médaille à Thionville](https://racines.pieper.fr/recits/crouvoisier#evade1928) ou [la captivité de 1914](https://racines.pieper.fr/recits/crouvoisier#lihons). Aucune de ces pistes ne doit être confondue avec celle de Joseph Jean-Baptiste, le gendarme de Dieuze.

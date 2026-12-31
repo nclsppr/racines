@@ -1042,12 +1042,12 @@ for n in sorted(ppl):
 # Les liens à un seul parent n’attribuent pas de filiation au conjoint.
 # Une hypothèse de parenté n'attribue pas automatiquement les deux parents.
 person(930001,'Patrick Jean Pierre','LEYDINGER','M',private=False)
-event('BIRT','2 MAY 1959','Freyming',['LY61'])
-event('DEAT','26 NOV 2019','Fos-sur-Mer (Bouches-du-Rhône)',['LY61','LY5'])
+event('BIRT','2 MAY 1959','Freyming',['FOS2','LY61'])
+event('DEAT','26 NOV 2019','Fos-sur-Mer (Bouches-du-Rhône)',['FOS2','LY61','LY5'])
 raw('1 FAMC @F3@')
 raw('1 FAMS @F930001@')
-text_line(1,'NOTE','Patrick est le frère de Chantal et l’oncle maternel de Nicolas. Son neveu était à ses obsèques à Fos-sur-Mer. L’avis cite M. et Mme Lucien Leydinger comme parents.')
-cite(['FOS1','FAM2','LY4','LY5','LY61','LV1'])
+text_line(1,'NOTE','Patrick est le frère de Chantal et l’oncle maternel de Nicolas. Son neveu était à ses obsèques à Fos-sur-Mer. L’acte n° 113 écrit Jean-Pierre avec un trait d’union et nomme ses deux parents. Le lieu de naissance y est désigné sous le nom actuel de Freyming-Merlebach.')
+cite(['FOS2','FOS1','FAM2','LY4','LY5','LY61','LV1'])
 person(930002,'Kalidja',sex='F')
 raw('1 FAMS @F930001@')
 cite(['LY4'])
@@ -1460,8 +1460,8 @@ relative_birth_refs[960067]=['CF54']
 relative_death_refs[960067]=['CF54','CF33','BER25','BER26','BER28']
 relative_birth_refs.update({974701:['MEL1','MZ25'],974702:['MZ46','MEL5'],974704:['MEL2'],974705:['MEL2'],974706:['MEL11','MEL14']})
 relative_death_refs.update({974701:['MEL1'],974702:['MEL5','MEL6'],974703:['MEL8'],974704:['MEL8'],974705:['MEL8'],974706:['MEL12']})
-relative_birth_refs.update({965461:['EG8','RHO7'],965459:['CIN1974','GHC41_41'],965477:['GHC44_37','DNE3'],974780:['CIN1977'],974781:['CIN1982','RHO8'],974782:['CIN2022','RHO10']})
-relative_death_refs.update({965461:['EG8'],965459:['CIN1974'],974780:['CIN1977','RHO1'],974781:['CIN1982','RHO2'],974782:['CIN2022','RHO3','DNE6','RHO6']})
+relative_birth_refs.update({965461:['EG8','RHO7'],965459:['STD1','CIN1974','GHC41_41'],965477:['GHC44_37','DNE3'],974780:['CIN1977'],974781:['CIN1982','RHO8'],974782:['CIN2022','RHO10']})
+relative_death_refs.update({965461:['EG8'],965459:['STD1','CIN1974'],974780:['CIN1977','RHO1'],974781:['CIN1982','RHO2'],974782:['CIN2022','RHO3','DNE6','RHO6']})
 relative_birth_refs.update({968201:['CHAL2'],974785:['CHAL4'],974598:['PMTV25'],974599:['PMTV22','PMTV25'],974764:['PMTV18','PMTV31'],974790:['PMTV32','PMTV31'],974791:['PMTV32'],974792:['PMTV29'],974751:['BVA1','MLD92','MLD93'],974752:['MLD98','BVA1']})
 relative_death_refs.update({968215:['CHAL1'],968217:['CHAL1'],968006:['ROS73','ROS64','ROS65'],974598:['PMTV31'],974599:['PMTV27','PMTV28'],974764:['PMTV31'],974787:['PMTV25','PMTV26'],974792:['PMTV29','PFD11'],974751:['BVA1','MLD92']})
 relative_birth_refs.update({974793:['PMTV37'],974794:['PMTV38'],974795:['PMTV39','PMTV42'],974796:['PMTV40'],974797:['PMTV42']})
@@ -2671,7 +2671,7 @@ for (dad,mum),kids in links.items():
         cite(['CIV28I','CIV28A','CIV28E','FI1','MH3','LY46','LY49','MH14','MH10','LMP3','LMP5'])
     if key==3:
         text_line(1,'NOTE','Le livret confirme les parents de Chantal. Nicolas nomme aussi Patrick, Emmanuel, Christiane et Murielle dans la fratrie. L’avis de Patrick cite son frère et ses sœurs.')
-        cite(['FOS1','FAM2','LY4','LY61','LV1'])
+        cite(['FOS2','FOS1','FAM2','LY4','LY61','LV1'])
     if key==10:
         text_line(1,'NOTE','Le registre de Saint-Jean de Hamborn nomme les parents de Guillaume au baptême du 9 septembre 1897. Sa date de naissance concorde avec le dossier français de naturalisation.')
         cite(['DU4','AN1','BR4','BR5','FI21','FI22','FI23','BR29','NL1','MGS0'])
