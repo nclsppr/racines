@@ -69,7 +69,8 @@ function settleOn(target){
  let moved=false;const stop=()=>moved=true,kinds=['wheel','touchmove','keydown'];
  for(const kind of kinds)addEventListener(kind,stop,{passive:true,once:true});
  target.tabIndex=-1;target.focus({preventScroll:true});
- const align=()=>{if(!moved&&target.isConnected)target.scrollIntoView({block:'start'})};
+ // Images from a previous chapter may finish decoding after the next link opens.
+ const align=()=>{if(!moved&&target.isConnected&&shown===target.id)target.scrollIntoView({block:'start'})};
  align();
  Promise.all([document.fonts.ready,...Array.from(document.querySelectorAll('#page img'),image=>{
   if(!(image.compareDocumentPosition(target)&Node.DOCUMENT_POSITION_FOLLOWING))return;
