@@ -340,7 +340,10 @@ const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,eva
     for(const src of ['LY27','ANNL1','LF1'])assert(article.includes(e(S[src].url)));
     for(const src of ['ANN1','ANN2','ANN3','ANN5','ANN16','ANN17'])assert(article.includes(e(S[src].url)));
     assert.equal(new Set(ancres).size,66);
-    for(const id of ancres)assert(article.includes('id="'+id+'"'),id);
+    for(const id of ancres){
+      assert(article.includes('id="'+id+'"'),id);
+      assert(routes.includes("'"+id+"'"),'Lien direct manquant dans route.js pour '+id);
+    }
     assert(article.includes('id="heritage-victoire"')&&article.includes('href="#heritage-victoire"'));
     for(const k of ['PMTV25','PMTV26','PMTV27','PMTV32','PMTV31','PMTV35','CHAL2'])assert(article.includes(e(S[k].url)));
     assert(images.tenon1908&&article.includes(images.tenon1908));
