@@ -1,7 +1,7 @@
 """Rameau de Beauraing, d’après les notices Demoulin et Mormont et les index de l’état civil belge. Voir les codes BE, BEX et BEN dans SOURCES.md."""
 
 people=[
- (970001, 970036, True, 'Henri Jean Joseph', 'DEFESCHE', 'M', ('28 NOV 1847', 'Beauraing, Belgique'), ('11 JAN 1926', 'Beauraing, Belgique'), '', 'BEX5 BEX6 BEX7 BEX12 BE1 BE34 MV27', 'Le relevé de Beauraing distingue la graphie Defeche pour son père et Defesche pour lui. Deux généalogies le donnent époux d’Élisabeth Leidinger.'),
+ (970001, 970036, True, 'Henri Jean Joseph', 'DEFESCHE', 'M', ('NOV 1847', 'Beauraing, Belgique'), ('11 JAN 1926', 'Beauraing, Belgique'), 'Ouvrier en faïencerie', 'BEX5 BEX6 BEX7 BEX12 BE1 BE34 MV27 BEX13 BEX14 BEX15', 'Le relevé de Beauraing distingue la graphie Defeche pour son père et Defesche pour lui. Son mariage avec Élisabeth Leidinger est établi par l’acte n° 78 du 23 décembre 1873. À Sarreguemines, en 1873, il signe « Defesche Henri » et le registre donne Heinrich Johann Joseph. Il est ouvrier en faïencerie. Le mariage indique le 29 novembre 1847, le relevé belge le 28. Chercher à Beauraing les dates de naissance et de déclaration.'),
  (970003, 970001, True, 'Ernest Léon Henri', 'DEFESCHE', 'M', ('26 MAY 1874', 'Beauraing, Belgique'), ('18 MAY 1953', 'Beauraing, Belgique'), '', 'BEX9 BEX10 BEX11 BE1 BE2', 'Le relevé du couple formé avec Laure Blin à Beauraing réunit dix enfants. Il meurt huit jours avant son 79ᵉ anniversaire.'),
  (970004, 970001, True, 'Victor Joseph', 'DEFESCHE', 'M', ('15 APR 1882', 'Beauraing, Belgique'), None, '', 'BEX6 BEX7 BEX12 BEX8 BE1 BE3 BEX2', 'Le couple figure le 19 novembre à Beauraing et à Baronville, puis le 29 à Baronville. Les trois entrées nomment les quatre parents. Le 29 concorde avec le relevé familial.'),
  (970005, 970001, True, 'Marie Hélène', 'DEFESCHE', 'F', ('23 MAR 1886', 'Beauraing, Belgique'), ('4 MAR 1905', 'Beauraing, Belgique'), '', 'BEX5 BE1', 'Hélène dans l’index du décès. Les prénoms de ses parents et le jour concordent avec la fiche familiale. L’âge de 19 ans dans l’index est arrondi si la naissance du 23 mars est exacte.'),
@@ -95,8 +95,8 @@ people=[
  (970093, 970035, True, 'Bastien', 'DEPRETZ', 'M', None, None, '', 'BE33', ''),
  (970094, 970035, True, 'Léa', 'DEPRETZ', 'F', None, None, '', 'BE33', ''),
  (970095, 970035, True, 'Nora', 'DEPRETZ', 'F', None, None, '', 'BE33', ''),
- (970096, 970037, True, 'François Joseph', 'DEFECHE', 'M', ('21 MAR 1812', 'Beauraing, Belgique'), ('4 APR 1876', 'Beauraing, Belgique'), '', 'BE34 BE35', ''),
- (970097, 970038, True, 'Marie Joseph', 'NICAISE', 'F', ('3 SEP 1821', 'Beauraing, Belgique'), ('17 MAR 1889', 'Beauraing, Belgique'), '', 'BE34 BE36', ''),
+ (970096, 970037, True, 'François Joseph', 'DEFECHE', 'M', ('21 MAR 1812', 'Beauraing, Belgique'), ('4 APR 1876', 'Beauraing, Belgique'), 'Charron', 'BE34 BE35 BEX13', 'Au mariage de son fils, François Joseph est nommé Franz Joseph Defesche, charron à Beauraing. Son consentement et celui de Marie Joseph Nicaise ont été reçus devant notaire.'),
+ (970097, 970038, True, 'Marie Joseph', 'NICAISE', 'F', ('3 SEP 1821', 'Beauraing, Belgique'), ('17 MAR 1889', 'Beauraing, Belgique'), '', 'BE34 BE36 BEX13', 'En 1873, au mariage de son fils Henri, Marie Joseph Nicaise est dite domiciliée à Beauraing avec François Joseph. Les deux parents y ont fait enregistrer leur consentement le 20 novembre.'),
  (970098, None, False, 'Jacques Joseph', 'DEFECHE', 'M', ('24 MAR 1773', 'Hotton, Belgique'), ('10 MAY 1853', 'Beauraing, Belgique'), '', 'BE35', ''),
  (970099, None, False, 'Marie Victoire', 'GILLET', 'F', ('10 DEC 1784', 'Beauraing, Belgique'), ('25 MAR 1831', 'Beauraing, Belgique'), '', 'BE35', ''),
  (970100, None, False, 'Jean Pierre', 'NICAISE', 'M', None, None, '', 'BE36', ''),
@@ -165,7 +165,7 @@ people=[
 ]
 
 unions=[
- (970001, 970001, 960019, '23 DEC 1873', 'Sarreguemines', 'BE1 MV27'),
+ (970001, 970001, 960019, '23 DEC 1873', 'Sarreguemines (Moselle)', 'BEX13 BEX14 BEX15 BE1 MV27'),
  (970002, 970003, 970007, '11 FEB 1898', 'Beauraing, Belgique', 'BE2'),
  (970003, 970004, 970018, '29 NOV 1905', 'Baronville, Belgique', 'BE3 BEX2 BEX6 BEX7 BEX12'),
  (970005, 970023, 970010, '12 DEC 1925', 'Beauraing, Belgique', 'BE5'),

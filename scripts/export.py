@@ -128,7 +128,7 @@ birth_refs[357]=['RW3','RW15']
 death_refs.update({197:['SC28','SC29'],394:['SC26','SC27'],395:['SC26','SC27'],1421:['RW28'],1423:['RW27'],1422:['HB1422','RW22']})
 marriage_refs.update({178:['RW10','RW11','RW15'],356:['RW12','RW13'],361:['WX42','WX43'],725:['WX49','WX50','WX51','WX52'],363:['WX20','WX37','WX38']})
 birth_refs.update({97:['GA1'],199:['SC30']})
-death_refs.update({24:['LY26','MV1'],96:['LF10','MV24'],97:['GA2'],193:['LF9','MV33'],195:['LY31'],398:['SC31'],399:['SC32'],392:['SC33'],394:['SC34','SC35']})
+death_refs.update({24:['LY26','MV1'],96:['LF10','MV24'],97:['GA2','BEX13'],193:['LF9','MV33'],195:['LY31'],398:['SC31'],399:['SC32'],392:['SC33'],394:['SC34','SC35']})
 for n in (50,51,102,103,204,205,206,207,412,413,415):
     birth_refs[n]=death_refs[n]=[k for k in ppl[n]['sources'] if k.startswith(('SW','MV'))]
 marriage_refs.update({25:['MV3','MV4'],51:['SW2','SW3','SW8','SW9'],102:['RSRT544','SW10','SW11','TWE2'],103:['SW6','SW7'],206:['SW12','SW13','SW14']})
@@ -701,7 +701,9 @@ for n in sorted(ppl):
         occupation('Ouvrier aux forges',['LF2'],'5 NOV 1876','Stiring-Wendel')
         occupation('Charpentier',['LY26'],'6 JUN 1879','Stiring-Wendel')
         occupation('Charpentier',['LY53'],'6 APR 1882','Stiring-Wendel')
-    if n==96:occupation('Charpentier',['LF7'],'12 MAY 1856','Falck')
+    if n==96:
+        occupation('Charpentier',['LF7'],'12 MAY 1856','Falck')
+        occupation('Charpentier',['BEX13'],'23 DEC 1873','Falck')
     if n==192:occupation('Charpentier',['LF9'],'13 MAR 1860','Falck')
     if n==194:occupation('Tisserand',['GA1'],'19 MAR 1820','Falck')
     if n==101:event('RESI','3 JUN 1858','Schwarzenholz (Sarre)',['SM1858'])
@@ -1208,6 +1210,13 @@ relative_death_refs={965039:['THAL522'],965232:['SFW2','SF3760'],966049:['EG10',
 for i,records in {960320:['SAL29','SAL21'],960362:['SAL31','SAL29'],960361:['SAL28','PLG2','PLG3'],
                   960364:['SAL30'],960369:['SAL35']}.items():
     relative_birth_refs[i]=relative_death_refs[i]=records
+# L’acte 78 identifie les mariés et leurs parents. Pour Henri, le jour varie selon la source.
+relative_birth_refs.update({
+    960019:['BEX4','BEX13'],970001:['BEX13','BE1'],970096:['BE34','BE35'],970097:['BE34','BE36']
+})
+relative_death_refs.update({
+    960019:['BE1','MV27'],970001:['BE1'],970096:['BE34'],970097:['BE36','BE34']
+})
 relative_birth_refs[960024]=['MV32']
 relative_death_refs.update({960364:['PLG4'],960369:['PLG5']})
 # Relevés de Thionville. Pour l’épouse de Jacques Michel, garder les versions de février et de mai.
@@ -1418,6 +1427,8 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     person(i,g,s,sex,private=(960025<=i<=960038 or i>=960075 and i!=960160 and not 960443<=i<=960456 and not 960460<=i<=960477 and not 960480<=i<=960526 and not 965081<=i<=965595 and not 965609<=i<=965678 and not 965710<=i<=965761 and not 969300<=i<=969689 and not 969700<=i<=969751 and not 965812<=i<=965948 and not 971500<=i<=971683
             and i not in (960319,967051,967052,974015,974016,974281,974407,974450,974451,974452,974464,974466,974471,974473,974475,974517,974519,974529,974530,974542,974543,974544,974545,974546,974575) and not 970118<=i<=970162 and not birth) and not death)
     if i in (902137,902107,902113):event('RESI','14 FEB 1885','6 rue des Amandiers, Paris 20ᵉ',['PMT8'])
+    if i in (960019,970001):event('RESI','23 DEC 1873','Sarreguemines (Moselle)',['BEX13'])
+    if i in (970096,970097):event('RESI','23 DEC 1873','Beauraing, Belgique',['BEX13'])
     if i in (902107,902113):event('RESI','31 JAN 1891','41 rue des Amandiers, Paris 20ᵉ',['PMT4'])
     if i in (902135,974583):
         event('RESI','20 APR 1889','21 rue Duris, Paris 20ᵉ',['PMT9'])
@@ -1633,6 +1644,8 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     elif i==974583:
         occupation('Découpeur',['PMT15','PMT11','PMT12','PMT13'],'','Paris 20ᵉ')
         occupation('Journalier',['PMT9'],'20 APR 1889','Paris 20ᵉ')
+    elif i in (960019,970001):occupation(job,['BEX13'],'23 DEC 1873','Sarreguemines (Moselle)')
+    elif i==970096:occupation(job,['BEX13'],'23 DEC 1873','Beauraing, Belgique')
     elif i==974511:occupation(job,['AVS15'],'29 JUL 1893','Sarreguemines (Moselle)')
     elif i==974551:
         occupation(job,['AVS15'],'29 JUL 1893','Sarreguemines (Moselle)')
@@ -2749,6 +2762,9 @@ for a,b,first,second,ref in parentes.relations:
         row=records[f'@I{source}@']
         assert row[row.index(f'1 ASSO @I{dest}@')+1]=='2 RELA '+role
 assert not any(item.startswith(('1 WIFE','1 MARR')) for item in records['@F960013@'])
+assert '2 DATE 23 DEC 1873' in records['@F970001@'] and '2 SOUR @SBEX13@' in records['@F970001@']
+assert '2 DATE NOV 1847' in records['@I970001@'] and '1 WIFE @I960019@' in records['@F970001@']
+assert '2 DATE 27 SEP 1851' in records['@I960019@'] and '1 OCCU Ouvrière d’usine' in records['@I960019@']
 for fid,expected in [(970001,4),(970002,10),(970003,3),(970017,5)]:
     assert sum(x.startswith('1 CHIL ') for x in records[f'@F{fid}@'])==expected
 # Les liens locaux prouvés et les rapprochements d’index ne portent pas le même statut.

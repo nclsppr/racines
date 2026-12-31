@@ -200,12 +200,12 @@ function comingBlock(){
 }
 // For readers who come back, newest first: a day, a title, one line, then the story, the person or the page it opens. Add each publication at the top and keep six.
 const news=[
+ ['31 décembre 2026','Le père d’Élisabeth est à la page suivante','Sur une branche probable de Lucien, la table des mariages envoie au mauvais couple. Au n° 78, une ouvrière de vingt-deux ans signe juste au-dessus de son père.','deuxleidinger'],
  ['31 décembre 2026','Les quatre prénoms de la mariée','Sur une branche possible d’Yvette, cherchez la signature de la mariée à côté de celle de Charles. L’officier a écrit Paula. Quel prénom a-t-elle choisi pour signer ?','paulinebund'],
  ['31 décembre 2026','Deux Marguerite, une signature','Sur une piste de la famille de Willy, la mère déclare ne pas savoir signer. Juste en dessous, sa fille écrit son prénom. Voici la page du mariage, en 1889 à Paris.','nocehector'],
  ['31 décembre 2026','Trois frères, trois Médailles militaires','Le décret d’Eugène Crouvoisier est daté de la veille de la publication des candidatures. Entre Preud’homme et Zerr, une ligne donne ses vingt et un ans de services.','tableaueugene'],
  ['31 décembre 2026','À treize ans, le neveu de Célina a déjà un patron','En 1901 à Bar-le-Duc, le métier de Marc tient à peine sur deux lignes. Un seul nom, dans la dernière colonne, nous conduit au 24 rue Voltaire.','greffemarc'],
- ['31 décembre 2026','Les six invaincues de Malden','Dans un album de 1931, une équipe de basket a gagné tous ses matchs. Janet serait la fille d’August, l’inventeur de la possible branche américaine de Lucien.','janetbasket'],
- ['31 décembre 2026','Deux Serafine nées Walter','Sur la piste de Rose, l’une remercie ses proches pour ses 80 ans, l’autre figure dans les décès du même mois. Le journal permet de les distinguer.','deuxserafine'],
+ ['31 décembre 2026','Deux Serafine nées Walter','Sur la piste de Rose, un anniversaire à Heiligenreute permet de retrouver la date de naissance probable de la seconde Serafine. En mars 1955, la première fête ses 81 ans à Gengenbach.','deuxserafine'],
 ];
 const newsPages={search:'data-act="search"',questions:'data-archive="3"',dossiers:'data-kin="1"',lucien:'data-act="story"'};
 const newsAction=to=>newsPages[to]?newsPages[to]:typeof to==='number'?`data-id="${to}"`:(([file,i])=>`data-dossier="${file}" data-section="${i}"`)(passagesDirects[to]);

@@ -78,6 +78,12 @@ const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,eva
     }
     assert(article.includes('href="#heritage-paula"')&&article.includes('id="heritage-paula"'));
     for(const k of ['AVM4','AVS24','AVS25','AVS27','AVS33','AVS36','MLE18','ROS57'])assert(article.includes(e(S[k].url)));
+    for(const k of ['BEX13','BEX15','BEX16','GA2','VWS9','VWS11'])assert(article.includes(e(S[k].url)));
+    assert.deepEqual(noces1873.map(n=>n[3]),[75,76,77,78,79]);
+    assert.deepEqual(noces1873.filter(n=>n[2]!==n[3]).map(n=>n.slice(2,4)),[[76,77],[77,78]]);
+    const comparison=tables1873();
+    assert.equal((comparison.match(/class="ecart"/g)||[]).length,2);
+    for(const row of noces1873)for(const source of row.slice(4))assert(comparison.includes(e(S[source].url)));
     assert.equal(verdun1935.length,10);
     assert.equal(new Set(verdun1935.map(([nom])=>nom)).size,9);
     assert.deepEqual(verdun1935.map(([nom,ville],i)=>ville==='Merlebach'?i+1:null).filter(Boolean),[1,2,3,5,8]);
@@ -434,9 +440,11 @@ for(const [alias,keys] of Object.entries({
   jeannefriche:['JRF13'],deuxfoyersjeanne:['JRF14','JRF15'],embermenil:['MNC13'],augustinejustine:['MNC16'],
   enfantsbarbier:['MNC19','MNC20'],troisprenomsbarbier:['VS80'],deuxdecrets:['BCN3','BCN4'],moncourt1871:['BCN1','BCN2'],vandeleville:['BCN14'],troismariecamus:['BCN18'],
   pereswussler:['MWU1','MWU2'],deuxannamaria:['MWU3'],dixseptans:['HSF10','WHK68'],onclejakob:['MWU1','BLB37'],
-  ecolehatley:['MLD72','MLD73','MLD74','MLD78'],soeursparker:['MLD49','MLD76','MLD72','MLD77'],
+  ecolehatley:['MLD72','MLD73','MLD74','MLD78'],soeursparker:['MLD49','MLD76','MLD72','MLD77','MLD79','MLD80','MLD81'],
   janetbasket:['MLD56','MLD57','MLD58','MLD20'],semainehoffman:['MLD65','MLD66','MLD67','MLD69','MLD20'],deuxjoe:['MLD59','MLD60','MLD61','MLD62','MLD63','MLD64'],
-  deuxserafine:['VWS2','VWS3','VWS4','VWS5','VWS6','VWS7','VWL8'],
+  deuxserafine:['VWS2','VWS3','VWS4','VWS5','VWS6','VWS7','VWL8','VWS8','VWS9','VWS10','VWS11'],
+  magdalenaruf:['RWM4','RWM5','RWM6'],deuxleidinger:['BEX13','BEX4','GA2','BE1'],
+  registredefesche:['BEX13','BEX14','BEX15','BEX16','BEX17','BEX18','BEX19','BEX20','BEX21','BEX22','BEX23'],
   tramwayken:['MLD43','MLD44','MLD45','MLD46','MLD55'],deuxateliers:['MLD19','MLD20','MLD43','MLD47'],ruedejakob:['RUG26','MO1','RUE286','RUE287'],
   lignequinze:['MLD32','MLD41','MLD42'],frontierescure:['MLD32','MLD1','MLD15'],ethelparker:['MLD11','MLD36'],deuxusines:['MLD23','MLD35'],
   portelance:['SHZMAN','SWG30035'],nocesrollar:['KBT155','KBT405'],dixjoursweis:['SWG8848','SWG19491'],palmareswendel:['EMV39','EMV3'],

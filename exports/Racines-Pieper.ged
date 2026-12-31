@@ -4472,6 +4472,10 @@
 2 PLAC Falck
 2 SOUR @SLF7@
 1 OCCU Charpentier
+2 DATE 23 DEC 1873
+2 PLAC Falck
+2 SOUR @SBEX13@
+1 OCCU Charpentier
 2 DATE 1848
 2 PLAC Falck
 2 SOUR @SLY30@
@@ -4481,7 +4485,8 @@
 1 FAMS @F48@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
 1 NOTE Charpentier à Falck. Le registre de naissance donne le 3 novembre 1819. Les mariages de 1848 et 1856 indiquent tous deux le 4 décembre. Veuf de Marguerite Gaudron, il épouse Catherine Decker le 12 mai 1856. Son décès du 7 octobre 18
-2 CONC 83 nomme Catherine et ses deux parents, Pierre Leidinger et Élisabeth Nessler.
+2 CONC 83 nomme Catherine et ses deux parents, Pierre Leidinger et Élisabeth Nessler. En décembre 1873, à Sarreguemines, il donne en personne son consentement au mariage de sa fille Élisabeth. Son nom se lit aussi sous la signature des mari
+2 CONC és.
 1 SOUR @SLY32@
 1 SOUR @SLY30@
 1 SOUR @SGA2@
@@ -4496,6 +4501,7 @@
 1 SOUR @SLY29@
 1 SOUR @SLY27@
 1 SOUR @SLY36@
+1 SOUR @SBEX13@
 0 @I97@ INDI
 1 NAME Marguerite /GAUDRON/
 2 GIVN Marguerite
@@ -4509,6 +4515,7 @@
 2 DATE 22 JAN 1854
 2 PLAC Falck
 2 SOUR @SGA2@
+2 SOUR @SBEX13@
 1 OCCU Repasseuse
 2 DATE 1848
 2 PLAC Falck
@@ -4518,7 +4525,8 @@
 1 FAMS @F48@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
 1 NOTE Marguerite naît le 18 mars 1820 à onze heures du soir. Son père la déclare le 19 à quatre heures de l’après-midi. Son mariage indique le 28 mars. Repasseuse en 1848, elle meurt le 22 janvier 1854 à trois heures de l’après-mid
-2 CONC i, dix-sept jours après la naissance de sa fille Anne. Son époux Pierre et un voisin déclarent le décès.
+2 CONC i, dix-sept jours après la naissance de sa fille Anne. Son époux Pierre et un voisin déclarent le décès. À Sarreguemines en 1873, l’officier lit son acte de décès lors du mariage de sa fille Élisabeth. Le texte rappelle le 2
+2 CONC 2 janvier 1854 à Falck.
 1 SOUR @SFK1@
 1 SOUR @SFK2@
 1 SOUR @SGA1@
@@ -4531,6 +4539,7 @@
 1 SOUR @SMV25@
 1 SOUR @SLY29@
 1 SOUR @SLY53@
+1 SOUR @SBEX13@
 0 @I98@ INDI
 1 NAME Charles /SCHMITT/
 2 GIVN Charles
@@ -32827,34 +32836,29 @@
 2 GIVN Élisabeth
 2 SURN LEIDINGER
 1 SEX F
+1 RESI
+2 DATE 23 DEC 1873
+2 PLAC Sarreguemines (Moselle)
+2 SOUR @SBEX13@
 1 BIRT
 2 DATE 27 SEP 1851
 2 PLAC Falck
 2 SOUR @SBEX4@
-2 SOUR @SBEX5@
-2 SOUR @SBEX6@
-2 SOUR @SBEX7@
-2 SOUR @SBEX12@
-2 SOUR @SMV24@
-2 SOUR @SMV27@
-2 SOUR @SBE1@
-2 SOUR @SBEX3@
+2 SOUR @SBEX13@
 1 DEAT
 2 DATE 25 DEC 1913
 2 PLAC Beauraing, Belgique
-2 SOUR @SBEX4@
-2 SOUR @SBEX5@
-2 SOUR @SBEX6@
-2 SOUR @SBEX7@
-2 SOUR @SBEX12@
-2 SOUR @SMV24@
-2 SOUR @SMV27@
 2 SOUR @SBE1@
-2 SOUR @SBEX3@
+2 SOUR @SMV27@
+1 OCCU Ouvrière d’usine
+2 DATE 23 DEC 1873
+2 PLAC Sarreguemines (Moselle)
+2 SOUR @SBEX13@
 1 FAMC @F48@
 1 FAMS @F970001@
-1 NOTE Née à une heure du matin le 27, déclarée le 28 septembre. Sa filiation est inscrite dans le registre de Falck. Le nom de la mère de Victor et Hélène est indexé Lindinger en Belgique. Le mariage est situé le 23 décembre 187
-2 CONC 3 à Sarreguemines et le décès le 25 décembre 1913 à Beauraing.
+1 NOTE Née à une heure du matin le 27, déclarée le 28 septembre. Sa filiation est inscrite dans le registre de Falck. Le nom de la mère de Victor et Hélène est indexé Lindinger en Belgique. Le relevé belge situe son décès à Beaurain
+2 CONC g le 25 décembre 1913. À 22 ans, elle habite Sarreguemines et travaille en usine. Elle signe « Leidinger Elisabeth ». Le mariage n° 78 confirme son lieu et son jour de naissance et nomme son père Pierre, charpentier à Falck, et s
+2 CONC a mère défunte Marguerite Gaudron.
 1 SOUR @SBEX4@
 1 SOUR @SBEX5@
 1 SOUR @SBEX6@
@@ -32864,6 +32868,10 @@
 1 SOUR @SMV27@
 1 SOUR @SBE1@
 1 SOUR @SBEX3@
+1 SOUR @SBEX13@
+1 SOUR @SBEX14@
+1 SOUR @SBEX15@
+1 SOUR @SGA2@
 0 @I960020@ INDI
 1 NAME Anne /LEIDINGER/
 2 GIVN Anne
@@ -54287,30 +54295,28 @@
 2 GIVN Henri Jean Joseph
 2 SURN DEFESCHE
 1 SEX M
+1 RESI
+2 DATE 23 DEC 1873
+2 PLAC Sarreguemines (Moselle)
+2 SOUR @SBEX13@
 1 BIRT
-2 DATE 28 NOV 1847
+2 DATE NOV 1847
 2 PLAC Beauraing, Belgique
-2 SOUR @SBEX5@
-2 SOUR @SBEX6@
-2 SOUR @SBEX7@
-2 SOUR @SBEX12@
+2 SOUR @SBEX13@
 2 SOUR @SBE1@
-2 SOUR @SBE34@
-2 SOUR @SMV27@
 1 DEAT
 2 DATE 11 JAN 1926
 2 PLAC Beauraing, Belgique
-2 SOUR @SBEX5@
-2 SOUR @SBEX6@
-2 SOUR @SBEX7@
-2 SOUR @SBEX12@
 2 SOUR @SBE1@
-2 SOUR @SBE34@
-2 SOUR @SMV27@
+1 OCCU Ouvrier en faïencerie
+2 DATE 23 DEC 1873
+2 PLAC Sarreguemines (Moselle)
+2 SOUR @SBEX13@
 1 FAMC @F970036@
 2 STAT challenged
 1 FAMS @F970001@
-1 NOTE Le relevé de Beauraing distingue la graphie Defeche pour son père et Defesche pour lui. Deux généalogies le donnent époux d’Élisabeth Leidinger.
+1 NOTE Le relevé de Beauraing distingue la graphie Defeche pour son père et Defesche pour lui. Son mariage avec Élisabeth Leidinger est établi par l’acte n° 78 du 23 décembre 1873. À Sarreguemines, en 1873, il signe « Defesche Henr
+2 CONC i » et le registre donne Heinrich Johann Joseph. Il est ouvrier en faïencerie. Le mariage indique le 29 novembre 1847, le relevé belge le 28. Chercher à Beauraing les dates de naissance et de déclaration.
 1 SOUR @SBEX5@
 1 SOUR @SBEX6@
 1 SOUR @SBEX7@
@@ -54318,6 +54324,9 @@
 1 SOUR @SBE1@
 1 SOUR @SBE34@
 1 SOUR @SMV27@
+1 SOUR @SBEX13@
+1 SOUR @SBEX14@
+1 SOUR @SBEX15@
 0 @I970003@ INDI
 1 NAME Ernest Léon Henri /DEFESCHE/
 2 GIVN Ernest Léon Henri
@@ -55610,6 +55619,10 @@
 2 GIVN François Joseph
 2 SURN DEFECHE
 1 SEX M
+1 RESI
+2 DATE 23 DEC 1873
+2 PLAC Beauraing, Belgique
+2 SOUR @SBEX13@
 1 BIRT
 2 DATE 21 MAR 1812
 2 PLAC Beauraing, Belgique
@@ -55619,17 +55632,26 @@
 2 DATE 4 APR 1876
 2 PLAC Beauraing, Belgique
 2 SOUR @SBE34@
-2 SOUR @SBE35@
+1 OCCU Charron
+2 DATE 23 DEC 1873
+2 PLAC Beauraing, Belgique
+2 SOUR @SBEX13@
 1 FAMC @F970037@
 2 STAT challenged
 1 FAMS @F970036@
+1 NOTE Au mariage de son fils, François Joseph est nommé Franz Joseph Defesche, charron à Beauraing. Son consentement et celui de Marie Joseph Nicaise ont été reçus devant notaire.
 1 SOUR @SBE34@
 1 SOUR @SBE35@
+1 SOUR @SBEX13@
 0 @I970097@ INDI
 1 NAME Marie Joseph /NICAISE/
 2 GIVN Marie Joseph
 2 SURN NICAISE
 1 SEX F
+1 RESI
+2 DATE 23 DEC 1873
+2 PLAC Beauraing, Belgique
+2 SOUR @SBEX13@
 1 BIRT
 2 DATE 3 SEP 1821
 2 PLAC Beauraing, Belgique
@@ -55638,13 +55660,15 @@
 1 DEAT
 2 DATE 17 MAR 1889
 2 PLAC Beauraing, Belgique
-2 SOUR @SBE34@
 2 SOUR @SBE36@
+2 SOUR @SBE34@
 1 FAMC @F970038@
 2 STAT challenged
 1 FAMS @F970036@
+1 NOTE En 1873, au mariage de son fils Henri, Marie Joseph Nicaise est dite domiciliée à Beauraing avec François Joseph. Les deux parents y ont fait enregistrer leur consentement le 20 novembre.
 1 SOUR @SBE34@
 1 SOUR @SBE36@
+1 SOUR @SBEX13@
 0 @I970098@ INDI
 1 NAME Jacques Joseph /DEFECHE/
 2 GIVN Jacques Joseph
@@ -65394,6 +65418,10 @@
 2 SOUR @SVWS5@
 2 SOUR @SVWS6@
 2 SOUR @SVWS7@
+2 SOUR @SVWS8@
+2 SOUR @SVWS9@
+2 SOUR @SVWS10@
+2 SOUR @SVWS11@
 1 RESI
 2 DATE MAR 1954
 2 PLAC Gengenbach, Bade, Allemagne
@@ -65409,7 +65437,7 @@
 1 NOTE Serafine dans le journal qui annonce ses 80 ans, Seraphina dans le relevé de baptême. En 1954, elle habite Brückenhäuser 28 à Gengenbach. Le 13 mars, elle fait publier ses remerciements pour les vœux et les cadeaux reçus. Le journ
 2 CONC al annonce ses 81 ans le 10 mars 1955. Mariée à Valentin Lehmann, elle a un fils marié dans la ville. La filiation repose sur les filtres des deux index. Elle entre à treize ans à la fabrique de cigares de Gengenbach. Son portrait d
 2 CONC ’anniversaire précise qu’elle y a travaillé pendant des décennies. À distinguer de Serafine Walter née Walter. Cette dernière apparaît dans les décès de mars 1954 de Berghaupten à 75 ans et demi, puis dans les offices du mo
-2 CONC is suivant.
+2 CONC is suivant. La date du 20 septembre 1878, déduite du journal de 1953, concerne son homonyme de Heiligenreute.
 1 SOUR @SVWL8@
 1 SOUR @SVWL9@
 1 SOUR @SVWL2@
@@ -65426,6 +65454,10 @@
 1 SOUR @SVWS5@
 1 SOUR @SVWS6@
 1 SOUR @SVWS7@
+1 SOUR @SVWS8@
+1 SOUR @SVWS9@
+1 SOUR @SVWS10@
+1 SOUR @SVWS11@
 0 @I969305@ INDI
 1 NAME Louise /WALTER/
 2 GIVN Louise
@@ -86072,7 +86104,7 @@
 1 FAMS @F974395@
 1 NOTE De Hatley selon la notice de John. Les deux dates viennent du relevé de Saint James, où Ethel figure avec ses deux époux. À distinguer de sa fille Ethel. Ni le lieu ni la date des mariages ne sont établis. À Hatley, le ménage 35 d
 2 CONC u recensement de 1901 donne le même jour de naissance et la dit fille d’Orville. La maternité de Betsey est probable. Il faudrait lire le baptême. En 1911, Ethel F. a 22 ans et vit encore avec ses parents présumés et sa sœur Mabe
-2 CONC l D.
+2 CONC l D. La mention méthodiste en 1911 oriente la recherche du mariage vers Hatley. Le microfilm de Coaticook présente une lacune en 1913.
 1 SOUR @SMLD11@
 1 SOUR @SMLD39@
 1 SOUR @SMLD49@
@@ -86083,6 +86115,9 @@
 1 SOUR @SMLD75@
 1 SOUR @SMLD76@
 1 SOUR @SMLD77@
+1 SOUR @SMLD79@
+1 SOUR @SMLD80@
+1 SOUR @SMLD81@
 0 @I974518@ INDI
 1 NAME Marie Virginie /GUÉPRATTE/
 2 GIVN Marie Virginie
@@ -94474,9 +94509,15 @@
 1 CHIL @I970006@
 1 MARR
 2 DATE 23 DEC 1873
-2 PLAC Sarreguemines
+2 PLAC Sarreguemines (Moselle)
+2 SOUR @SBEX13@
+2 SOUR @SBEX14@
+2 SOUR @SBEX15@
 2 SOUR @SBE1@
 2 SOUR @SMV27@
+1 SOUR @SBEX13@
+1 SOUR @SBEX14@
+1 SOUR @SBEX15@
 1 SOUR @SBE1@
 1 SOUR @SMV27@
 0 @F970002@ FAM
@@ -102056,6 +102097,7 @@
 1 SOUR @SLY29@
 1 SOUR @SLY27@
 1 SOUR @SLY36@
+1 SOUR @SBEX13@
 1 SOUR @SFK1@
 1 SOUR @SFK2@
 1 SOUR @SGA1@
@@ -102906,6 +102948,7 @@
 2 SOUR @SMV25@
 2 SOUR @SLY29@
 2 SOUR @SLY53@
+2 SOUR @SBEX13@
 1 SOUR @SFK18@
 1 SOUR @SFK1@
 1 SOUR @SFK2@
@@ -134936,4 +134979,76 @@
 0 @SFKU15@ SOUR
 1 TITL Le Lorrain • 22 octobre 1937, p. 5, col. 3, art. 576, Merlebach, fondation de l’Amicale colombophile de l’Est mosellan
 1 NOTE https://kiosque.limedia.fr/ark:/79345/d6zv3xk6hn2hlvm9/p5
+0 @SBEX13@ SOUR
+1 TITL Archives municipales de Sarreguemines • 9E/5, mariages de 1873, vue 79, n° 78, le 23 décembre, Henri Defesche et Élisabeth Leidinger, métiers, pièces lues, témoins et signatures
+1 NOTE https://archives.sarreguemines.fr/ark:/84138/n1fmprj47gc6/5ea5e4fd-fc58-41de-ac82-841db52f3e0f
+0 @SBEX14@ SOUR
+1 TITL Archives municipales de Sarreguemines • 9E/5, mariages de 1873, vue 84, table annuelle, lignes Decker, Defesche, Ecker, Hasserick et Kiefer
+1 NOTE https://archives.sarreguemines.fr/ark:/84138/n1fmprj47gc6/9fc6eb95-5f26-48e7-b411-331c12d7d7fd
+0 @SBEX15@ SOUR
+1 TITL Archives municipales de Sarreguemines • 13E/8, table décennale 1873–1882, mariages, vue 151, p. 10, Defesche et Leidinger, renvoi erroné au n° 77, et ligne Decker
+1 NOTE https://archives.sarreguemines.fr/ark:/84138/2t5jdzk0c9hg/a027b31d-896a-4365-8b6a-ad365d6feb60
+0 @SBEX16@ SOUR
+1 TITL Archives municipales de Sarreguemines • 9E/5, mariages de 1873, vue 78, n° 77, le 20 décembre, Hasserick et Bauer
+1 NOTE https://archives.sarreguemines.fr/ark:/84138/n1fmprj47gc6/139ab15e-2aa0-4b41-9762-4921b934433b
+0 @SBEX17@ SOUR
+1 TITL Archives municipales de Sarreguemines • 13E/8, table décennale 1873–1882, mariages, vue 161, Hasserick et Bauer, renvoi au n° 76
+1 NOTE https://archives.sarreguemines.fr/ark:/84138/2t5jdzk0c9hg/bad64a72-29e2-4fa6-a788-89d0e439451c
+0 @SBEX18@ SOUR
+1 TITL Archives municipales de Sarreguemines • 13E/8, table décennale 1873–1882, mariages, vue 153, Ecker et Weinstein le 27 décembre 1873, renvoi au n° 79
+1 NOTE https://archives.sarreguemines.fr/ark:/84138/2t5jdzk0c9hg/3d224b88-c61c-48ef-bc1d-9ccc99a44631
+0 @SBEX19@ SOUR
+1 TITL Archives municipales de Sarreguemines • 9E/5, mariages de 1873, vue 80, n° 79 du 27 décembre, Ecker et Weinstein, signatures
+1 NOTE https://archives.sarreguemines.fr/ark:/84138/n1fmprj47gc6/bea45034-fbbb-40c0-9b66-d5ccaf39a2b0
+0 @SBEX20@ SOUR
+1 TITL Archives municipales de Sarreguemines • 9E/5, mariages de 1873, vue 77, n° 74 barré du 27 novembre, Ecker et Weinstein, motif au bas de la page et renvoi en rouge pour le n° 75
+1 NOTE https://archives.sarreguemines.fr/ark:/84138/n1fmprj47gc6/bc6c0bb2-db07-4018-a324-2f876fb88054
+0 @SBEX21@ SOUR
+1 TITL Archives municipales de Sarreguemines • 9E/5, mariages de 1873, vue 52, n° 75, Decker et Lintz, le 27 novembre, juste après le n° 50
+1 NOTE https://archives.sarreguemines.fr/ark:/84138/n1fmprj47gc6/ecd2e6ec-3b95-4709-ab9b-16c33dcceeae
+0 @SBEX22@ SOUR
+1 TITL Archives municipales de Sarreguemines • 9E/5, mariages de 1873, vue 53, n° 76, Kiefer et Glaub, le 29 novembre
+1 NOTE https://archives.sarreguemines.fr/ark:/84138/n1fmprj47gc6/ab42d1da-f154-42ed-84d4-bfece7972604
+0 @SVWS8@ SOUR
+1 TITL Badische Landesbibliothek • Der Kinzig-Bote, 22 septembre 1953, n° 113, p. 4, col. 3, Aus Berghaupten, 75 ans de Serafine Walter née Walter, Heiligenreute
+1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pageview/9198164
+0 @SVWS9@ SOUR
+1 TITL Badische Landesbibliothek • Anniversaire de Serafine Walter le 20 septembre, détail de la rubrique de Berghaupten du 22 septembre 1953
+1 NOTE https://digital.blb-karlsruhe.de/i3f/v20/9198164/2794,1305,1150,283/full/0/default.jpg
+0 @SVWS10@ SOUR
+1 TITL Badische Landesbibliothek • Der Kinzig-Bote, 27 mars 1954, n° 37, p. 3, col. 4, Berghaupten, office du lundi 29 mars à 7 h pour Serafine Walter
+1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pageview/9198802
+0 @SVWS11@ SOUR
+1 TITL Badische Landesbibliothek • Der Kinzig-Bote, 26 mars 1955, n° 36, p. 3, col. 4, Berghaupten, office anniversaire du 30 mars pour Serafine Walter
+1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pageview/9200089
+0 @SRWM4@ SOUR
+1 TITL Badische Landesbibliothek • Der Kinzig-Bote, 8 décembre 1951, n° 145, p. 7, col. 3, Berghaupten, office pour Franz Karl Walter, Magdalena et les fils Friedrich et Josef
+1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pageview/9195767
+0 @SRWM5@ SOUR
+1 TITL Badische Landesbibliothek • Der Kinzig-Bote, 21 août 1954, n° 99, p. 4, fin col. 2 et début col. 3, office du 24 août pour les Walter de Berghaupten
+1 NOTE https://digital.blb-karlsruhe.de/blbz/periodical/pageview/9199319
+0 @SRWM6@ SOUR
+1 TITL Badische Landesbibliothek • Berghaupten, les deux colonnes de l’annonce de 1954, avec le nom de naissance de Magdalena Ruf
+1 NOTE https://digital.blb-karlsruhe.de/i3f/v20/9199319/1380,638,1777,750/full/0/default.jpg
+0 @SMLD79@ SOUR
+1 TITL Institut généalogique Drouin • Catalogue des microfilms du Québec, Hatley, Methodist Church, 3187 et 3188, greffe, 1841–1926
+1 NOTE https://institutdrouin.com/microfilms/qc-h.html
+0 @SMLD80@ SOUR
+1 TITL Institut généalogique Drouin • Coaticook, Methodist Church, microfilm 3185 et années manquantes, dont 1913
+1 NOTE https://institutdrouin.com/microfilms/qc-co-cu.html
+0 @SMLD81@ SOUR
+1 TITL Inventaire des églises des Cantons-de-l’Est • Hatley Second Wesleyan Methodist Church, p. 54, fonds UC-014, 1861–1927
+1 NOTE https://genealogyensemble.com/wp-content/uploads/2016/05/loyalist-churches-stanstead-sherbrooke-west-compton-2014.pdf#page=54
+0 @SBEX23@ SOUR
+1 TITL Archives municipales de Sarreguemines • 13E/8, table décennale 1873–1882, mariages, vue 167, Kiefer et Glaub, n° 76 du 29 novembre 1873
+1 NOTE https://archives.sarreguemines.fr/ark:/84138/2t5jdzk0c9hg/850bdb08-c743-478b-9302-21783f06f73e
+0 @SBEX24@ SOUR
+1 TITL Archives municipales de Sarreguemines • 13E/8, table décennale 1873–1882, mariages, vue 195, Walter et Leidinger, 6 novembre 1880, n° 57
+1 NOTE https://archives.sarreguemines.fr/ark:/84138/2t5jdzk0c9hg/d0f8054d-2cbf-4fc8-9041-25949ba72ccf
+0 @SBEX25@ SOUR
+1 TITL Archives municipales de Sarreguemines • 9E/12, mariages de 1880, vue 117, n° 57 du 6 novembre, Karl Christian Walter et Margaretha Leidinger, état civil et parents
+1 NOTE https://archives.sarreguemines.fr/ark:/84138/nz958gp0qfcj/d80c4d32-bf9f-4d25-97e2-58352b58a045
+0 @SBEX26@ SOUR
+1 TITL Archives municipales de Sarreguemines • 9E/12, mariages de 1880, vue 118, n° 57, signatures des époux Walter et Leidinger
+1 NOTE https://archives.sarreguemines.fr/ark:/84138/nz958gp0qfcj/8b811dcb-b071-4238-957d-b88970477e3a
 0 TRLR
