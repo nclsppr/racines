@@ -691,6 +691,8 @@ assert.equal(relatives[974573].occupation,'Tisseuse · Brodeuse');
 assert.equal(relatives[974510].occupation,'Typographe · Imprimeur');
 assert.deepEqual(parentsOf(974478),[74,75]);
 assert.deepEqual(parentsOf(974484),[974483,901004]);
+for(const id of [974483,901004])assert(!kinship.get(974484).get(id).possible);
+assert(kinship.get(974484).has(974827));
 for(const id of [974486,974487])assert.deepEqual(parentsOf(id),[974485]);
 assert.deepEqual(parentsOf(974437),[974432,974431]);
 assert.deepEqual(parentsOf(974438),[974448,974449]);

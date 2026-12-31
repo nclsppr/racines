@@ -1398,7 +1398,8 @@
 1 FAMS @F8@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE Né à Sarrelouis. Mariage indiqué le 8 janvier 1852 avec Anna Maria Müller. Gertrude, née en 1830, est donnée comme sa sœur. Au mariage de son fils en 1901, le père est nommé Wilhelm Pieper, forgeron, déjà décédé et domicili
-2 CONC é en dernier lieu à Sarrelouis. La date de 1881 reste à vérifier.
+2 CONC é en dernier lieu à Sarrelouis. La date de 1881 reste à vérifier. Le décès de Gertrud à Rosselange en 1903 donne Johann Pieper et Nanette Michel comme parents. Il faut confronter ces prénoms à ceux du registre de naissance de Gu
+2 CONC illaume.
 1 SOUR @SPSG1@
 1 SOUR @SPMH45@
 1 SOUR @SPMH46@
@@ -1408,6 +1409,7 @@
 1 SOUR @SPLG2@
 1 SOUR @SPLJ3@
 1 SOUR @SPLJ4@
+1 SOUR @SRAX1@
 0 @I17@ INDI
 1 NAME Anna Maria /MÜLLER/
 2 GIVN Anna Maria
@@ -2385,7 +2387,8 @@
 1 NOTE Sept fiches donnent le mariage avec Suzanne Michel le 19 juillet 1820 et le décès le 6 octobre 1873. Pour la naissance, quatre indiquent le 6 janvier 1793 et trois le 6 juin. Certaines se recopient. Lenzen sur l’Elbe est proposé, Pi
 2 CONC llet mentionne aussi « Lensen ». Trois fiches nomment Christian Pieper et Elisabeth Köhn comme parents. Comparer les pièces du mariage aux baptêmes de Lenzen sous les cotes 24139/1 et 24138. Les visionneuses des deux registres de 17
 2 CONC 93 demandent un pass. Les feuillets restent à lire. Les patentes de Sarrelouis de 1819 et 1820 pourraient documenter son arrivée. Les annexes de mariage décrites sous CLXXVII/3 concernent 1922–1923. La conservation de celles de 182
-2 CONC 0 reste à confirmer. Si les origines proposées sont justes, Joachim et Suzanne étaient tous les deux enfants de cordonniers. Les actes de Sarrelouis et de Lenzen restent à confronter.
+2 CONC 0 reste à confirmer. Si les origines proposées sont justes, Joachim et Suzanne étaient tous les deux enfants de cordonniers. Les actes de Sarrelouis et de Lenzen restent à confronter. Un Johann Pieper est père de Gertrud dans le dé
+2 CONC cès de 1903. Sa profession semble se lire Proviantamtsdiener, employé du service des vivres. Vérifier son identité avant de lui attribuer ce métier.
 1 SOUR @SP1@
 1 SOUR @SP2@
 1 SOUR @SP7@
@@ -2422,6 +2425,7 @@
 1 SOUR @SPLZ1@
 1 SOUR @SPLZ2@
 1 SOUR @SPLZ15@
+1 SOUR @SRAX1@
 0 @I33@ INDI
 1 NAME Suzanne /MICHEL/
 2 GIVN Suzanne
@@ -2447,7 +2451,8 @@
 1 FAMS @F16@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
 1 NOTE Couturière, dite Nanette dans plusieurs arbres. Décès à Sarrelouis le 3 janvier 1872 selon Pillet et nadine35135, le 3 février selon Thomas, laureu et sichel57. L’acte reste à lire. À Saint-Louis, le registre des décès Kb 37 c
-2 CONC ouvre les deux mois. Son père Antoine est dit cordonnier. Les généalogistes donnent le même métier à Christian, père présumé de Joachim.
+2 CONC ouvre les deux mois. Son père Antoine est dit cordonnier. Les généalogistes donnent le même métier à Christian, père présumé de Joachim. Dans l’acte de décès de Gertrud Pieper, sa mère est appelée Nanette Michel. La compar
+2 CONC aison des actes de Sarrelouis permettra de vérifier si Nanette est bien Suzanne.
 1 SOUR @SP1@
 1 SOUR @SP2@
 1 SOUR @SP7@
@@ -2462,6 +2467,7 @@
 1 SOUR @SSAL1@
 1 SOUR @SPLZ1@
 1 SOUR @SPLZ2@
+1 SOUR @SRAX1@
 0 @I34@ INDI
 1 NAME Claude Alexandre /MÜLLER/
 2 GIVN Claude Alexandre
@@ -59350,14 +59356,12 @@
 1 DEAT
 2 DATE 1 FEB 1903
 2 PLAC Rosselange
-2 SOUR @SSAL28@
-2 SOUR @SPLG2@
-2 SOUR @SPLG3@
+2 SOUR @SRAX1@
 1 FAMC @F16@
 2 STAT challenged
 1 FAMS @F960088@
-1 NOTE Les actes de Rosselange la nomment épouse de Jacques Charles Michel en avril 1890 et mère survivante de Catherine Félicie en décembre. Les arbres la disent sœur de Guillaume, mariée le 8 avril 1848 à son cousin et morte le 1er fé
-2 CONC vrier 1903. Ces trois points restent à vérifier. À la déclaration du décès de Félix en 1919, son nom se lit Pieper. La table de son mariage porte la variante Piefer.
+1 NOTE Gertrud, veuve de Jakob Karl Michel, meurt le 1er février 1903 chez le déclarant Ludovic Artisson. Née à Sarrelouis, fille de Johann Pieper et de Nanette Michel. L’âge de 73 ans diffère d’un an du calcul pour le 19 juin 1830, d
+2 CONC ate proposée par les arbres. La place de sœur de Guillaume est probable. Confronter les deux naissances et son mariage présumé du 8 avril 1848. Le nom est transcrit Piefer à la table de 1882 et Pieper en 1903 et 1919.
 1 SOUR @SSAL28@
 1 SOUR @SPLG2@
 1 SOUR @SPLG3@
@@ -59370,6 +59374,12 @@
 1 SOUR @SRMI3@
 1 SOUR @SRMI5@
 1 SOUR @SRMI6@
+1 SOUR @SRAX1@
+1 SOUR @SRAX3@
+1 SOUR @SRAX5@
+1 SOUR @SPLM3@
+1 SOUR @SPLM4@
+1 SOUR @SPLM5@
 0 @I960362@ INDI
 1 NAME Charlotte Louise Nicole /GOUSSIER/
 2 GIVN Charlotte Louise Nicole
@@ -59692,12 +59702,22 @@
 2 PLAC Rosselange
 2 SOUR @SSAL40@
 2 SOUR @SSAL28@
+2 SOUR @SRAX3@
+2 SOUR @SRAX4@
+2 SOUR @SRAX5@
+2 SOUR @SRAX1@
+2 SOUR @SRMI6@
 1 FAMC @F960088@
 2 STAT challenged
 1 FAMS @F968111@
-1 NOTE Enfant de Jacques Charles Michel et de Gertrude Pieper selon Philippe Pillet.
+1 NOTE Les relevés du mariage de 1893 concordent sur ses parents et sur le nom de Joseph Ludovic Artisson. Vérifier les dates sur les actes.
 1 SOUR @SSAL40@
 1 SOUR @SSAL28@
+1 SOUR @SRAX3@
+1 SOUR @SRAX4@
+1 SOUR @SRAX5@
+1 SOUR @SRAX1@
+1 SOUR @SRMI6@
 0 @I960378@ INDI
 1 NAME François /MANGENOT/
 2 GIVN François
@@ -64573,9 +64593,12 @@
 2 PLAC Rosselange
 2 SOUR @SROS30@
 1 FAMS @F968111@
-1 NOTE Union indiquée par Philippe Pillet, à confirmer.
+1 NOTE En 1903, l’ouvrier des forges qui signe Artisson Ludovic déclare la mort de Gertrud Pieper dans son logement. Probablement le mari de Marie Caroline Michel, nommé Joseph Ludovic dans le relevé de 1893. Comparer leurs signatures.
 1 SOUR @SROS30@
 1 SOUR @SSAL40@
+1 SOUR @SRAX1@
+1 SOUR @SRAX3@
+1 SOUR @SRAX4@
 0 @I968031@ INDI
 1 NAME Alfred /ARTISSON/
 2 GIVN Alfred
@@ -64613,7 +64636,7 @@
 2 STAT challenged
 1 NOTE Filiation proposée par Philippe Pillet. Les actes restent à vérifier. Le 251ᵉ régiment de réserve le signale légèrement blessé en 1915, puis disparu en avril 1916. Venu de Russie, il arrive à Saint-Rambert en septembre sous l
 2 CONC e nom d’Artissen. La liste prussienne du 14 mars 1917 date sa captivité du 21 mars 1916, avec la réserve « A. N. », information étrangère non confirmée par la troupe. Le CICR relie les listes P 13806 et P 23019 malgré les varia
-2 CONC ntes du nom et du régiment.
+2 CONC ntes du nom et du régiment. La naissance de 1895 est aussi indexée sous les noms de Joseph Ludovic Artisson et Marie Caroline Michel. Les actes originaux restent à lire.
 1 SOUR @SROS31@
 1 SOUR @SSAL40@
 1 SOUR @SROS30@
@@ -64626,6 +64649,9 @@
 1 SOUR @SICR5@
 1 SOUR @SICR6@
 1 SOUR @SICR23@
+1 SOUR @SRAX6@
+1 SOUR @SRAX3@
+1 SOUR @SRAX4@
 0 @I968032@ INDI
 1 NAME Marie Marguerite /MICHEL/
 2 GIVN Marie Marguerite
@@ -86024,11 +86050,12 @@
 2 PLAC Allemagne
 2 SOUR @SPJE6@
 1 FAMS @F974367@
-1 NOTE Jacob dans la famille. Un mariage avec le critère Pieper renvoie à Jean Jacques. Vérifier son lieu de naissance et ses prénoms sur l’acte.
+1 NOTE Jacob dans la famille. Le décès de Madeleine donne Jean Jacques Kreuz pour père. Son année et son pays de naissance viennent du relevé de mariage et restent à préciser.
 1 SOUR @SPJE6@
 1 SOUR @SPJE5@
 1 SOUR @SPJE19@
 1 SOUR @SD@
+1 SOUR @SRKX1@
 0 @I974484@ INDI
 1 NAME Madeleine Charlotte /KREUZ/
 2 GIVN Madeleine Charlotte
@@ -86037,21 +86064,24 @@
 1 BIRT
 2 DATE 18 FEB 1927
 2 PLAC Merlebach
+2 SOUR @SRKX1@
 2 SOUR @SBREI2011@
 2 SOUR @SPJE18@
 1 DEAT
 2 DATE 20 DEC 2011
 2 PLAC Sarralbe
+2 SOUR @SRKX1@
 2 SOUR @SBREI2011@
 2 SOUR @SPJE18@
 1 FAMC @F974367@
-2 STAT challenged
-1 NOTE La famille nomme Madeleine. Le relevé avec Jean Jacques et Pieper pour parents donne les deux prénoms et l’année. Vérifier la filiation au décès n° 89 de Sarralbe.
+1 FAMS @F974587@
+1 NOTE Madeleine dans la famille. L’acte de Sarralbe la dit fille de Jean Jacques Kreuz et de Pauline Marie Pieper et veuve de Pierre Louis Consolini.
 1 SOUR @SPJE7@
 1 SOUR @SBREI2011@
 1 SOUR @SPJE18@
 1 SOUR @SC@
 1 SOUR @SD@
+1 SOUR @SRKX1@
 0 @I974485@ INDI
 1 NAME Jean Jules /MENEGHETTI/
 2 GIVN Jean Jules
@@ -92653,6 +92683,14 @@
 1 SOUR @SRMI2@
 1 SOUR @SRMI12@
 1 SOUR @SRMI13@
+0 @I974827@ INDI
+1 NAME Pierre Louis /CONSOLINI/
+2 GIVN Pierre Louis
+2 SURN CONSOLINI
+1 SEX M
+1 FAMS @F974587@
+1 NOTE Époux de Madeleine Charlotte Kreuz. Elle est déjà veuve le 20 décembre 2011.
+1 SOUR @SRKX1@
 0 @I940026@ INDI
 1 NAME Thomas /ANDRES/
 2 GIVN Thomas
@@ -93793,13 +93831,15 @@
 2 SOUR @SD@
 2 SOUR @SPP8@
 2 SOUR @SPPI97@
+1 SOUR @SRKX1@
 1 SOUR @SPJE5@
 1 SOUR @SPJE6@
 1 SOUR @SPJE15@
 1 SOUR @SPJE19@
 1 FAMS @F974367@
 1 FAMC @F4@
-1 NOTE Dite Paula. Marie Pauline dans le tableau et au mariage, Pauline Marie au décès. Son mari Jacob Kreuz pourrait être Jean Jacques. Le fichier des décès donne le 9 octobre, les tableaux le 7.
+1 NOTE Dite Paula. Marie Pauline dans le tableau et au mariage, Pauline Marie au décès. Le décès de Madeleine confirme les prénoms de ses parents, Jean Jacques Kreuz et Pauline Marie Pieper. Le fichier des décès donne le 9 octobre, les t
+2 CONC ableaux le 7.
 1 SOUR @SC@
 1 SOUR @SD@
 1 SOUR @SPP8@
@@ -99602,6 +99642,7 @@
 2 SOUR @SRMK4@
 2 SOUR @SRMI5@
 2 SOUR @SRMI6@
+2 SOUR @SRAX1@
 1 SOUR @SPLG4@
 1 SOUR @SPLG5@
 1 SOUR @SSAL28@
@@ -99610,6 +99651,7 @@
 1 SOUR @SRMK4@
 1 SOUR @SRMI5@
 1 SOUR @SRMI6@
+1 SOUR @SRAX1@
 0 @F960089@ FAM
 1 HUSB @I960378@
 1 WIFE @I960373@
@@ -100358,9 +100400,15 @@
 2 PLAC Rosselange
 2 SOUR @SSAL40@
 2 SOUR @SROS30@
+2 SOUR @SRAX3@
+2 SOUR @SRAX4@
+2 SOUR @SRAX5@
 2 NOTE Mariage à confirmer sur le registre. Date proposée par les arbres en ligne.
 1 SOUR @SSAL40@
 1 SOUR @SROS30@
+1 SOUR @SRAX3@
+1 SOUR @SRAX4@
+1 SOUR @SRAX5@
 0 @F968112@ FAM
 1 HUSB @I968015@
 1 WIFE @I968019@
@@ -104317,12 +104365,14 @@
 2 SOUR @SPJE6@
 2 SOUR @SPJE19@
 2 SOUR @SD@
-2 NOTE Union proposée à vérifier dans le registre. Jour et lieu non établis.
+2 SOUR @SRKX1@
+2 NOTE Jour et lieu à vérifier. Le décès n° 89 de Sarralbe nomme les parents de Madeleine et la dit veuve de Pierre Louis Consolini.
 1 CHIL @I974484@
 1 SOUR @SPJE5@
 1 SOUR @SPJE6@
 1 SOUR @SPJE19@
 1 SOUR @SD@
+1 SOUR @SRKX1@
 0 @F974368@ FAM
 1 HUSB @I974485@
 1 WIFE @I901006@
@@ -105276,6 +105326,13 @@
 1 CHIL @I968001@
 1 SOUR @SRMK4@
 1 SOUR @SRMI2@
+0 @F974587@ FAM
+1 HUSB @I974827@
+1 WIFE @I974484@
+1 MARR Y
+2 SOUR @SRKX1@
+2 NOTE Jour et lieu à vérifier. Le décès n° 89 de Sarralbe nomme les parents de Madeleine et la dit veuve de Pierre Louis Consolini.
+1 SOUR @SRKX1@
 0 @F940036@ FAM
 1 HUSB @I940036@
 1 WIFE @I197@
@@ -105516,6 +105573,7 @@
 1 SOUR @SPLG2@
 1 SOUR @SPLJ3@
 1 SOUR @SPLJ4@
+1 SOUR @SRAX1@
 1 SOUR @SPADR2@
 1 SOUR @SPADR3@
 1 SOUR @STWE11@
@@ -141856,4 +141914,27 @@
 0 @SRMI13@ SOUR
 1 TITL Filae • Rombas, 1848. Marie Royer et Jean Schmit, recherche inverse. Résultats publics filtrés, vérifier les actes
 1 NOTE https://www.filae.com/search?ln=Royer&fn=Marie&pln=Schmit&pfn=Jean&lon=6.09429&lat=49.24911&gid=2983005&fc=PPL&di=2991627&ri=11071622&pn=Rombas%2C+Moselle%2C+Grand+Est%2C+France&pf=1&sy=1848&ey=1848&yf=5
+0 @SRAX1@ SOUR
+1 TITL Rosselange • Décès de Gertrud Pieper, C, n° 5 du 2 février 1903. Relevé, âge et parents, signature du déclarant
+1 NOTE https://github.com/nclsppr/racines/blob/main/archives/Rombas-Michel.md#les-parents-de-gertrude
+0 @SRAX2@ SOUR
+1 TITL Ville de Sarrelouis • Liste des monuments, p. 6, Proviantamt, Deutsche Straße 14 et 19, vers 1838, remanié en 1899. Contexte local, aucun nom d’employé
+1 NOTE https://www.saarlouis.de/media/mxfhwyqg/3_anlagen_tabelle-1_teildenkmalliste.pdf?lang=fr#page=6
+0 @SRAX3@ SOUR
+1 TITL Filae • Rosselange. Mariage de Marie Caroline Michel, 1893. Parents Jacques Charles et Gertrude Pieper, conjoint Joseph Ludovic Artisson. Résultats publics filtrés, vérifier les actes
+1 NOTE https://www.filae.com/search?ln=Michel&fn=Marie+Caroline&pln=Artisson&pfn=Joseph+Ludovic&mln=Pieper&mfn=Gertrude&ffn=Jacques+Charles&lon=6.06993&lat=49.25583&gid=2982733&fc=PPL&di=2991627&ri=11071622&pn=Rosselange%2C+Moselle%2C+Grand+Es
+2 CONC t%2C+France&pf=1&sy=1893&ey=1893&yf=5
+0 @SRAX4@ SOUR
+1 TITL Filae • Rosselange. Joseph Ludovic Artisson, conjoint de Marie Caroline Michel en 1893. Résultats publics filtrés, vérifier les actes
+1 NOTE https://www.filae.com/search?ln=Artisson&fn=Joseph+Ludovic&pln=Michel&pfn=Marie+Caroline&lon=6.06993&lat=49.25583&gid=2982733&fc=PPL&di=2991627&ri=11071622&pn=Rosselange%2C+Moselle%2C+Grand+Est%2C+France&pf=1&sy=1893&ey=1893&yf=5
+0 @SRAX5@ SOUR
+1 TITL Filae • Rosselange. Gertrude Pieper dans le rôle de mère, mariage en 1893. Résultats publics filtrés, vérifier les actes
+1 NOTE https://www.filae.com/search?ln=Pieper&fn=Gertrude&pln=Michel&lon=6.06993&lat=49.25583&gid=2982733&fc=PPL&di=2991627&ri=11071622&pn=Rosselange%2C+Moselle%2C+Grand+Est%2C+France&pf=1&sy=1893&ey=1893&yf=5
+0 @SRAX6@ SOUR
+1 TITL Filae • Rosselange. Alfred Artisson, né en 1895, filtres Joseph Ludovic et Marie Caroline Michel. Résultats publics filtrés, vérifier les actes
+1 NOTE https://www.filae.com/search?ln=Artisson&fn=Alfred&ffn=Joseph+Ludovic&mln=Michel&mfn=Marie+Caroline&lon=6.06993&lat=49.25583&gid=2982733&fc=PPL&di=2991627&ri=11071622&pn=Rosselange%2C+Moselle%2C+Grand+Est%2C+France&pf=1&sy=1893&ey=1903&
+2 CONC yf=5
+0 @SRKX1@ SOUR
+1 TITL Sarralbe • Décès de Madeleine Charlotte Kreuz, n° 89 du 21 décembre 2011. Relevé de la filiation et du nom de son époux défunt
+1 NOTE https://github.com/nclsppr/racines/blob/main/archives/Sarralbe-Kreuz.md
 0 TRLR

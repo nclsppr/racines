@@ -586,6 +586,8 @@ for(const [alias,keys] of Object.entries({
   signaturesrombas:['RMK1', 'RMK2', 'ROS65', 'ROS63', 'ROS64', 'ROS6', 'RMI9', 'RMI10', 'RMI11', 'RMI6', 'SAL39', 'ROS62'],
   motsrayes:['RMK3', 'RMK1', 'RMK2', 'RMK4', 'RMI1', 'RMI2', 'RMI3', 'RMI4', 'RMI12', 'RMI13', 'SAL32', 'PLG4', 'SAL28'],
   dixmichel:['RMI5', 'RMI6', 'RMI7', 'RMI8', 'SAL28', 'PLG4', 'PLG5'],
+  nanettemichel:['RAX1', 'PLM3', 'PLM4', 'PLM5', 'PLG1', 'PLG2', 'SAL28', 'P1', 'PLG4', 'RAX2', 'PLS1', 'PLS2'],
+  chezartisson:['RAX1', 'RAX3', 'RAX4', 'RAX5', 'RAX6', 'RMI6', 'SAL40', 'ROS30', 'ROS31', 'ICR4', 'ICR5', 'VLW18'],
   troiswilliam:['MLD18', 'MLD1', 'MLD89', 'MLD92', 'MLD93', 'MLD94', 'MLD95', 'MLD96', 'MLD97', 'MLD98'],
   billprince:['MLD109', 'MLD108', 'MLD98', 'MLD101', 'MLD18', 'MLD92', 'MLD99'],
   plongeurs:['MLD102', 'MLD103', 'MLD104', 'MLD107', 'MLD98', 'MLD110'],
@@ -625,7 +627,7 @@ for(const [alias,keys] of Object.entries({
   deuxsecretaires:['FKU3','BMP6','FKU14','FKU15'],medaillemarguerite:['FKU4','FKU5','DU4'],
   noelpieper1926:['PLU75','PLU83','PLU84'],aventpieper:['PLU81'],susanne1964:['PLU78','PLU79'],
   bishoprock:['PLU88','PLU89','PLU91','PLU92'],capnord:['PLU32','PLU100','PLU101','PLU102','PLU104','PLU107'],
-  jeannepieper:['PJE19','PJE2'],jeannot:['CRE02'],paulakreuz:['PJE7'],mariabechtel:['PSG5','PSG6','PJE16','VS73'],signaturespieper:['PSG1','PSG2','PSG5'],organisteweber:['PSG2','PSG7'],demijournee:['PLU112','PLU117','PLU118','PLU127'],bareme1939:['PLU122','PLU123','PLU124','PLU125','PLU126'],
+  jeannepieper:['PJE19','PJE2'],jeannot:['CRE02'],paulakreuz:['PJE7', 'RKX1'],mariabechtel:['PSG5','PSG6','PJE16','VS73'],signaturespieper:['PSG1','PSG2','PSG5'],organisteweber:['PSG2','PSG7'],demijournee:['PLU112','PLU117','PLU118','PLU127'],bareme1939:['PLU122','PLU123','PLU124','PLU125','PLU126'],
   pieper1916:['PJE11','PJE12','PJE13','PJE22'],elisemerlebach:['PJE10','PJE20','PJE21'],
   albertmichel:['PPM16','PPM37','PPM38','PPM39','PJB1','PJB2','PJB3'],pierremadeleine:['PP3','PJB1','PJB2','PJB3'],deuxfoltz:['BTF6','BTF7','BTF10'],
   apprentiferblantier:['PPM1','PPM18','PPM19'],assesseur:['PPM25','PPM27'],
@@ -745,7 +747,7 @@ assert.match(letters[9],/24139\/1 und 24138/);
 for (const [anchor,ref] of Object.entries({joachimpieper:'PLJ5',baptemelenzen:'PLZ3',christianpieper:'PLZ12',
     rheinsberg:'PLR2',pieperrheinsberg:'PLR7',livrespieper:'CGPM54',gertrudepieper:'PLG4',catherinefelicie:'PLG5',
     valeriemichel:'ROS2',mariemichel:'ROS63',stanislaskieffer:'ROS66',michelriche:'ROS52',
-    encrechalons:'CHAL4',signatureschalons:'CHAL2',luziankieffer:'ROS73',signaturesrombas:'RMK1',motsrayes:'RMK3',dixmichel:'RMI5',gobelets:'GOB1',garnisongoussiez:'GOB1783',briestiel:'ROS19',charlottegoussier:'PLG4',reinegoussier:'GOU2',nicolashentz:'GOU3',
+    encrechalons:'CHAL4',signatureschalons:'CHAL2',luziankieffer:'ROS73',signaturesrombas:'RMK1',motsrayes:'RMK3',dixmichel:'RMI5',nanettemichel:'RAX1',chezartisson:'RAX1',gobelets:'GOB1',garnisongoussiez:'GOB1783',briestiel:'ROS19',charlottegoussier:'PLG4',reinegoussier:'GOU2',nicolashentz:'GOU3',
     anneparis:'GOU51',demorlant:'GOU50',annemetz:'GOU39',poinsignon:'GOU38',
     ferdinandpoinsignon:'GOU54',annamariamuller:'PLS1',louismercerie:'PLU2',ludwigannuaire:'PLU3',pieperdillingen:'PLU26'})){
   const [key,index]=passagesDirects[anchor];

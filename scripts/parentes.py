@@ -1729,7 +1729,7 @@ people.extend([
 
 # Gertrude Pieper et les Michel de Rosselange.
 people.extend([
- (960361, 16, True, 'Gertrude', 'PIEPER', 'F', ('19 JUN 1830', 'Sarrelouis (Saarlouis)'), ('1 FEB 1903', 'Rosselange'), '', 'SAL28 PLG2 PLG3 PLG4 PLG5 CGPM53 PLG6 RMK3 RMK4 RMI3 RMI5 RMI6', 'Les actes de Rosselange la nomment épouse de Jacques Charles Michel en avril 1890 et mère survivante de Catherine Félicie en décembre. Les arbres la disent sœur de Guillaume, mariée le 8 avril 1848 à son cousin et morte le 1er février 1903. Ces trois points restent à vérifier. À la déclaration du décès de Félix en 1919, son nom se lit Pieper. La table de son mariage porte la variante Piefer.'),
+ (960361, 16, True, 'Gertrude', 'PIEPER', 'F', ('19 JUN 1830', 'Sarrelouis (Saarlouis)'), ('1 FEB 1903', 'Rosselange'), '', 'SAL28 PLG2 PLG3 PLG4 PLG5 CGPM53 PLG6 RMK3 RMK4 RMI3 RMI5 RMI6 RAX1 RAX3 RAX5 PLM3 PLM4 PLM5', 'Gertrud, veuve de Jakob Karl Michel, meurt le 1er février 1903 chez le déclarant Ludovic Artisson. Née à Sarrelouis, fille de Johann Pieper et de Nanette Michel. L’âge de 73 ans diffère d’un an du calcul pour le 19 juin 1830, date proposée par les arbres. La place de sœur de Guillaume est probable. Confronter les deux naissances et son mariage présumé du 8 avril 1848. Le nom est transcrit Piefer à la table de 1882 et Pieper en 1903 et 1919.'),
  (960362, 968301, True, 'Charlotte Louise Nicole', 'GOUSSIER', 'F', ('3 JAN 1786', 'Valognes'), ('1860', 'Rosselange'), '', 'SAL31 SAL29 PLG4 GOU18 GOU19 GOU20 GOU1 GOB1785 GOB1786', 'Louise Charlotte Nicole dans le décès de son fils. Roger Ladrat renvoie au baptême de Valognes et au mariage du 7 mai 1810 à Thionville. Pour son décès à Rosselange, laureu indique le 5 février 1860, Pillet et sichel57 le 5 mai. Les deux dates restent à vérifier. Le régiment d’un M. Goussiez est bien donné à Valognes dans les éditions de 1785 et 1786. Cette concordance géographique laisse à contrôler les parents dans le baptême.'),
  (960363, 960087, False, 'Christophe', 'MICHEL', 'M', ('1819', ''), ('1849', ''), '', 'SAL29', ''),
  (960364, 960087, False, 'Jacques Charles', 'MICHEL', 'M', ('24 JUL 1821', 'Rosselange'), ('13 APR 1890', 'Rosselange'), 'Ouvrier aux forges', 'SAL30 SAL28 PLG4 PLG5 ROS61 RMK3 RMK4 RMI3', 'Son fils Louis déclare le décès. L’acte n° 9 du 15 avril 1890 le dit né à Rosselange et mort le 13 à 20 h. Il nomme Gertrude Pieper, son épouse, Jacques Michel et Louise Charlotte Nicole Goussier, ses parents décédés. Pour le 24 juillet 1821, laureu indique Boulange, Philippe Pillet Rosselange. L’acte de décès donne 69 ans, contre 68 si cette date de naissance est exacte. Sans profession à son décès, il est dit ouvrier aux forges dans celui de sa fille. Dans l’acte de décès de Félix en 1919, son père est désigné comme Jacques Michel, contremaître.'),
@@ -1745,7 +1745,7 @@ people.extend([
  (960374, 960088, True, 'Joseph Hyacinthe', 'MICHEL', 'M', ('19 SEP 1862', 'Rosselange'), ('19 MAY 1937', 'Rosselange'), '', 'SAL38 SAL28', 'Enfant de Jacques Charles Michel et de Gertrude Pieper selon Philippe Pillet.'),
  (960375, 960088, True, 'François Charles', 'MICHEL', 'M', ('13 JAN 1865', 'Rosselange'), ('5 AUG 1920', 'Rosselange'), '', 'SAL39 SAL28 ROS62 ROS40 RMK2 RMI6', 'Deux arbres situent son mariage avec Marie Marguerite Jacquin à Rombas le 2 mai 1892. Confirmer sa filiation et celle de ses quatre enfants à partir des actes. À 41 ans, un Franz Michel de Rosselange signe Michel François au mariage de Maria en 1906. C’est un âge compatible avec celui de son oncle présumé.'),
  (960376, 960088, True, 'Charles Louis', 'MICHEL', 'M', ('10 NOV 1869', 'Rosselange'), ('DEC 1875', 'Rosselange'), '', 'SAL28 ROS50 ROS60', 'À distinguer de Louis Charles, né en 1857. Philippe Pillet donne un décès le 8 décembre 1875 et laureu le 28. Chercher les deux jours à Rosselange.'),
- (960377, 960088, True, 'Marie Caroline', 'MICHEL', 'F', ('12 SEP 1872', 'Rosselange'), None, '', 'SAL40 SAL28', 'Enfant de Jacques Charles Michel et de Gertrude Pieper selon Philippe Pillet.'),
+ (960377, 960088, True, 'Marie Caroline', 'MICHEL', 'F', ('12 SEP 1872', 'Rosselange'), None, '', 'SAL40 SAL28 RAX3 RAX4 RAX5 RAX1 RMI6', 'Les relevés du mariage de 1893 concordent sur ses parents et sur le nom de Joseph Ludovic Artisson. Vérifier les dates sur les actes.'),
  (960378, None, False, 'François', 'MANGENOT', 'M', ('17 NOV 1858', 'Rosselange'), ('27 JUN 1918', 'Rosselange'), '', 'SAL33 SAL34 ROS48', 'Époux présumé d’Appoline Michel. Dates données par Philippe Pillet.'),
  (960379, 960089, True, 'Ernest Constant', 'MANGENOT', 'M', ('31 AUG 1886', 'Rosselange'), ('25 DEC 1964', 'Fameck'), 'Menuisier', 'SAL33 ROS45', 'Selon Philippe Pillet, mariage à Fameck le 28 novembre 1911 avec Marie Anne Schwenck. Actes à vérifier.'),
  (960380, 960089, True, 'François', 'MANGENOT', 'M', ('23 MAR 1888', 'Rosselange'), None, '', 'SAL33 ROS47 VLW13 VLW14', 'Mariage proposé à Fontoy le 2 février 1914 avec Pauline Julienne Donnen. Un Franz Mangenot de Rosselange, dragon au 13ᵉ régiment, est porté disparu en décembre 1914, puis de retour à la troupe en octobre 1916. C’est probablement lui.'),
@@ -1754,7 +1754,7 @@ people.extend([
 ])
 unions.extend([
  (960087,960320,960362,'7 MAY 1810','Thionville','SAL29 SAL31 GOU18'),
- (960088,960364,960361,'8 APR 1848','Sarrelouis (Saarlouis)','SAL28 SAL30 RMK3 RMK4 RMI5 RMI6'),
+ (960088,960364,960361,'8 APR 1848','Sarrelouis (Saarlouis)','SAL28 SAL30 RMK3 RMK4 RMI5 RMI6 RAX1'),
  (960089,960378,960373,'14 SEP 1885','Rosselange','SAL33'),
 ])
 
@@ -2086,8 +2086,8 @@ people.extend([
     (968027, 968108, True, 'François Paul', 'MANGENOT', 'M', ('4 FEB 1915', 'Fameck'), ('12 OCT 1988', 'Melun'), '', 'ROS27 ROS45 ROS26 ROS56', 'Décès à Melun n° 320. La filiation vient de l’arbre de Philippe Pillet.'),
     (968028, None, False, 'Marie Louis René', 'ABOUT', 'M', ('4 APR 1882', 'Conthil'), ('10 JAN 1925', 'Dieuze'), 'Quincaillier', 'ROS28 ROS46', 'Union indiquée par Philippe Pillet, à confirmer.'),
     (968029, None, False, 'Pauline Julienne', 'DONNEN', 'F', ('21 APR 1894', 'Fontoy'), ('26 NOV 1973', 'Villerupt'), '', 'ROS29 ROS47 ROS58', 'Insee, décès n° 70 à Villerupt le 26 novembre 1973. Philippe Pillet donne le 23.'),
-    (968030, None, False, 'Joseph Ludovic', 'ARTISSON', 'M', ('14 JUN 1868', 'Rosselange'), ('15 DEC 1948', 'Rosselange'), '', 'ROS30 SAL40', 'Union indiquée par Philippe Pillet, à confirmer.'),
-    (968031, 968111, True, 'Alfred', 'ARTISSON', 'M', ('14 FEB 1895', 'Rosselange'), ('28 SEP 1963', 'Rosselange'), 'Ouvrier aux forges', 'ROS31 SAL40 ROS30 VLW23 VLW17 VLW24 VLW18 VLW19 ICR4 ICR5 ICR6 ICR23', 'Filiation proposée par Philippe Pillet. Les actes restent à vérifier. Le 251ᵉ régiment de réserve le signale légèrement blessé en 1915, puis disparu en avril 1916. Venu de Russie, il arrive à Saint-Rambert en septembre sous le nom d’Artissen. La liste prussienne du 14 mars 1917 date sa captivité du 21 mars 1916, avec la réserve « A. N. », information étrangère non confirmée par la troupe. Le CICR relie les listes P 13806 et P 23019 malgré les variantes du nom et du régiment.'),
+    (968030, None, False, 'Joseph Ludovic', 'ARTISSON', 'M', ('14 JUN 1868', 'Rosselange'), ('15 DEC 1948', 'Rosselange'), '', 'ROS30 SAL40 RAX1 RAX3 RAX4', 'En 1903, l’ouvrier des forges qui signe Artisson Ludovic déclare la mort de Gertrud Pieper dans son logement. Probablement le mari de Marie Caroline Michel, nommé Joseph Ludovic dans le relevé de 1893. Comparer leurs signatures.'),
+    (968031, 968111, True, 'Alfred', 'ARTISSON', 'M', ('14 FEB 1895', 'Rosselange'), ('28 SEP 1963', 'Rosselange'), 'Ouvrier aux forges', 'ROS31 SAL40 ROS30 VLW23 VLW17 VLW24 VLW18 VLW19 ICR4 ICR5 ICR6 ICR23 RAX6 RAX3 RAX4', 'Filiation proposée par Philippe Pillet. Les actes restent à vérifier. Le 251ᵉ régiment de réserve le signale légèrement blessé en 1915, puis disparu en avril 1916. Venu de Russie, il arrive à Saint-Rambert en septembre sous le nom d’Artissen. La liste prussienne du 14 mars 1917 date sa captivité du 21 mars 1916, avec la réserve « A. N. », information étrangère non confirmée par la troupe. Le CICR relie les listes P 13806 et P 23019 malgré les variantes du nom et du régiment. La naissance de 1895 est aussi indexée sous les noms de Joseph Ludovic Artisson et Marie Caroline Michel. Les actes originaux restent à lire.'),
     (968032, 968112, True, 'Marie Marguerite', 'MICHEL', 'F', ('29 APR 1924', 'Rosselange'), ('1 OCT 1998', 'Schweighouse-sur-Moder'), '', 'ROS32 ROS15 ROS19 PPI99', 'Le fichier Insee de 1999, ligne 8 106, donne le 1ᵉʳ octobre 1998, acte n° 34. Les deux prénoms, la date et la commune de naissance concordent. Le relevé familial donnait 1988. Les parents proposés par Philippe Pillet restent à vérifier.'),
 ])
 unions.extend([
@@ -2101,7 +2101,7 @@ unions.extend([
     (968108, 960379, 968026, '28 NOV 1911', 'Fameck', 'ROS45 ROS26'),
     (968109, 968028, 960381, '25 JUL 1911', 'Rosselange', 'ROS46 ROS28'),
     (968110, 960380, 968029, '2 FEB 1914', 'Fontoy', 'ROS47 ROS29'),
-    (968111, 968030, 960377, '16 OCT 1893', 'Rosselange', 'SAL40 ROS30'),
+    (968111, 968030, 960377, '16 OCT 1893', 'Rosselange', 'SAL40 ROS30 RAX3 RAX4 RAX5'),
     (968112, 968015, 968019, '28 JUL 1919', 'Rosselange', 'ROS15 ROS19'),
 ])
 
@@ -3058,8 +3058,8 @@ people.extend([
  (974480, 37, True, 'Nicolas', 'FOLTZ', 'M', ('1812', ''), ('1812', ''), '', 'BTF11 BTF12', 'Deux mentions sous les mêmes filtres, naissance et décès en 1812. Un seul enfant compté ici sous réserve du contrôle des actes.'),
  (974481, 37, True, 'Suzanne', 'FOLTZ', 'F', ('1814', ''), None, '', 'BTF11 BTF13', 'Un mot suit le prénom dans l’index. Il faut relire l’acte avant d’en tirer une conclusion sur son métier ou son nom.'),
  (974482, None, False, 'Nicolas', 'MULLER', 'M', ('1812', ''), None, '', 'BTF7 BTF8', 'Un mariage ressort avec le filtre Catherine Foltz. Aucune parenté établie avec François Muller.'),
- (974483, None, False, 'Jean Jacques', 'KREUZ', 'M', ('1900', 'Allemagne'), None, '', 'PJE6 PJE5 PJE19 D', 'Jacob dans la famille. Un mariage avec le critère Pieper renvoie à Jean Jacques. Vérifier son lieu de naissance et ses prénoms sur l’acte.'),
- (974484, 974367, True, 'Madeleine Charlotte', 'KREUZ', 'F', ('18 FEB 1927', 'Merlebach'), ('20 DEC 2011', 'Sarralbe'), '', 'PJE7 BREI2011 PJE18 C D', 'La famille nomme Madeleine. Le relevé avec Jean Jacques et Pieper pour parents donne les deux prénoms et l’année. Vérifier la filiation au décès n° 89 de Sarralbe.'),
+ (974483, None, False, 'Jean Jacques', 'KREUZ', 'M', ('1900', 'Allemagne'), None, '', 'PJE6 PJE5 PJE19 D RKX1', 'Jacob dans la famille. Le décès de Madeleine donne Jean Jacques Kreuz pour père. Son année et son pays de naissance viennent du relevé de mariage et restent à préciser.'),
+ (974484, 974367, False, 'Madeleine Charlotte', 'KREUZ', 'F', ('18 FEB 1927', 'Merlebach'), ('20 DEC 2011', 'Sarralbe'), '', 'PJE7 BREI2011 PJE18 C D RKX1', 'Madeleine dans la famille. L’acte de Sarralbe la dit fille de Jean Jacques Kreuz et de Pauline Marie Pieper et veuve de Pierre Louis Consolini.'),
  (974485, None, False, 'Jean Jules', 'MENEGHETTI', 'M', ('ABT 1910', ''), None, '', 'PJE1 PJE2 PJE3 PJE4 PJE19 D WRF2 WRF3 WRF4 WRF5 WRF8', 'Jean Jules dans W06 et Hans dans W12. Le relevé d’un autre mariage donne un Jean Jules né en Allemagne en 1910. Cette identification, celle de l’apprenti et celle du marchand de radios restent à vérifier séparément.'),
  (974486, 974369, True, 'Liliane Brigitte Jeanne', 'MENEGHETTI', 'F', ('26 OCT 1936', 'Merlebach'), ('17 SEP 2002', 'Cocheren'), '', 'PJE4 CRE02 C D', 'Le tableau familial situe Liliane parmi les enfants du premier mariage de Jean Jules. Dates identiques dans le fichier des décès. Cocheren n° 44.'),
  (974487, 974369, True, 'Jean Jacques Alexandre', 'MENEGHETTI', 'M', ('24 JUN 1939', 'Merlebach'), ('18 MAR 2002', 'Freyming-Merlebach'), '', 'CRE02 C D', 'Jeannot dans la famille. Le jour de naissance et l’année du décès concordent avec le fichier Insee, acte n° 88. Son père reste à vérifier dans l’acte.'),
@@ -3067,7 +3067,7 @@ people.extend([
 ])
 unions.extend([
  (974366, 974482, 974478, None, None, 'BTF7 BTF8 BTF18'),
- (974367, 974483, 901004, None, None, 'PJE5 PJE6 PJE19 D'),
+ (974367, 974483, 901004, None, None, 'PJE5 PJE6 PJE19 D RKX1'),
  (974368, 974485, 901006, None, None, 'PJE1 PJE2 PJE19 D'),
  (974369, 974485, None, None, None, 'PJE4 C D'),
  (974370, 974488, 901001, '21 AUG 1921', 'Mothern (Bas-Rhin)', 'PSG5'),
@@ -3596,3 +3596,6 @@ unions.extend([
  (974585,974823,974824,None,None,'RMK1'),
  (974586,974825,974826,None,None,'RMK4 RMI2')
 ])
+
+people.append((974827,None,False,'Pierre Louis','CONSOLINI','M',None,None,'','RKX1','Époux de Madeleine Charlotte Kreuz. Elle est déjà veuve le 20 décembre 2011.'))
+unions.append((974587,974827,974484,None,None,'RKX1'))

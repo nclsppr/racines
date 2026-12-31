@@ -310,7 +310,7 @@ pieper = [
     (901003,'Frédéric','PIEPER','M','23 JAN 1903','Sarrelouis (Saarlouis)','23 JAN 1903','Sarrelouis (Saarlouis)','C D',
      'Jumeau mort-né de Pierre Auguste. Prénom de mémoire familiale. Le tableau simplifié précise qu’il n’avait pas reçu de prénom à la naissance.'),
     (901004,'Pauline Marie','PIEPER','F','OCT 1905','Merlebach','5 OCT 1997','Freyming-Merlebach','C D PP8 PPI97',
-     'Dite Paula. Marie Pauline dans le tableau et au mariage, Pauline Marie au décès. Son mari Jacob Kreuz pourrait être Jean Jacques. Le fichier des décès donne le 9 octobre, les tableaux le 7.'),
+     'Dite Paula. Marie Pauline dans le tableau et au mariage, Pauline Marie au décès. Le décès de Madeleine confirme les prénoms de ses parents, Jean Jacques Kreuz et Pauline Marie Pieper. Le fichier des décès donne le 9 octobre, les tableaux le 7.'),
     (901005,'Joséphine Élisabeth','PIEPER','F','12 DEC 1907','Merlebach','1954','','C D PPM17 PJE20 PJE21','Dite Élise. Le relevé de naissance de 1907 et celui du décès en 1954 donnent Joséphine Elisabeth avec les mêmes filtres sur les parents. Le jour de naissance vient de la famille. Au 26 janvier annoncé dans le journal du 28, elle aurait 46 ans révolus, dans sa 47ᵉ année. Jour du décès à vérifier.'),
     (901006,'Paula Jeanne','PIEPER','F','22 SEP 1917','Merlebach','16 FEB 2006','Freyming-Merlebach','C D PP8 PPI06',
      'Dite Jeanne ou Jeannelé. W06 nomme son mari Jean Jules Meneghetti, W12 l’appelle Hans. Les relevés du mariage recoupent les prénoms. Les deux enfants du premier mariage de son époux ont un foyer séparé. Pour le marchand du 11, rue de Forbach, il reste à établir le métier de Jean Jules.'),
@@ -1391,8 +1391,8 @@ for num,key in {974424: 'SF3833', 974425: 'SWG27991', 974426: 'SWG27990', 974427
 relative_death_refs[974204]=['RUGS1','RUGP','RUGA4']
 relative_birth_refs.update({974453:['BIS8'],974465:['BIS10'],974467:['BIS11'],974468:['BIS14','BIS16']})
 relative_death_refs.update({974453:['BIS8'],974465:['BIS10'],974468:['BIS14','BIS16']})
-relative_birth_refs.update({974478:['BTF6'],974480:['BTF12'],974481:['BTF13'],974482:['BTF8'],974483:['PJE6'],974484:['BREI2011','PJE18'],974485:['PJE3'],974486:['CRE02','C'],974487:['CRE02','C'],974488:['PJE16']})
-relative_death_refs.update({974484:['BREI2011','PJE18'],974486:['CRE02','C'],974487:['CRE02','C'],974480:['BTF12']})
+relative_birth_refs.update({974478:['BTF6'],974480:['BTF12'],974481:['BTF13'],974482:['BTF8'],974483:['PJE6'],974484:['RKX1','BREI2011','PJE18'],974485:['PJE3'],974486:['CRE02','C'],974487:['CRE02','C'],974488:['PJE16']})
+relative_death_refs.update({960361:['RAX1'],974484:['RKX1','BREI2011','PJE18'],974486:['CRE02','C'],974487:['CRE02','C'],974480:['BTF12']})
 relative_birth_refs.update({
     974490:['AVS3','AVR1','AVR2','AVF2'],974491:['AVR1','AVR7','AVF1'],974494:['AVR1','AVF6'],
     974500:['AVS5','AVR1','AVF3'],974501:['AVR1','AVF4'],974502:['AVE1','AVR1','AVF7'],
@@ -1478,7 +1478,7 @@ relative_birth_refs[969358]=['BAW4','BAW17']
 for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     refs=sources.split()
     person(i,g,s,sex,private=(960025<=i<=960038 or i>=960075 and i!=960160 and not 960443<=i<=960456 and not 960460<=i<=960477 and not 960480<=i<=960526 and not 965081<=i<=965595 and not 965609<=i<=965678 and not 965710<=i<=965761 and not 969300<=i<=969689 and not 969700<=i<=969769 and not 965812<=i<=965948 and not 971500<=i<=971683
-            and i not in (974823,974824,974825,974826,974798,974799,974786,974787,974788,974789,974783,974784,974740,974741,960319,967051,967052,974015,974016,974281,974407,974450,974451,974452,974464,974466,974471,974473,974475,974517,974519,974529,974530,974542,974543,974544,974545,974546,974575,974595,974598,974599,974600,974601,974603) and not 970118<=i<=970162 and not birth) and not death)
+            and i not in (974827,974823,974824,974825,974826,974798,974799,974786,974787,974788,974789,974783,974784,974740,974741,960319,967051,967052,974015,974016,974281,974407,974450,974451,974452,974464,974466,974471,974473,974475,974517,974519,974529,974530,974542,974543,974544,974545,974546,974575,974595,974598,974599,974600,974601,974603) and not 970118<=i<=970162 and not birth) and not death)
     if i in (974591,974554):
         event('EVEN','BET 1940 AND 1944','Comté de Cook, Illinois (États-Unis)',['MFX1','MFX2','MFX3','MFX4','MFX7'])
         text_line(2,'TYPE','Enregistrement aux États-Unis')
@@ -2293,7 +2293,7 @@ for i,first,last,sex,birth,town,death,where,refs,note in pieper:
     if i==901009:occupation('Couverture, plomberie et zinguerie',['ENT3','ENT7','PP9'])
     if i==901011:occupation('Viticulture',['ENT4','PP13','PPMOUS'],'1991','Moussy (Marne)')
     if i==901001:cite(['PJE8','PJE9','PJE16','PJE17','PJE19'])
-    if i==901004:cite(['PJE5','PJE6','PJE15','PJE19'])
+    if i==901004:cite(['RKX1','PJE5','PJE6','PJE15','PJE19'])
     if i==901005:cite(['PJE10'])
     if i==901006:cite(['WRF2','WRF3','WRF8','PJE1','PJE2','PJE19'])
     for f,dad,mum,*_ in parentes.unions:
@@ -2416,7 +2416,10 @@ for f,dad,mum,when,where,ref in parentes.unions:
     if f==960474:text_line(1,'NOTE','Date et lieu à vérifier. Le 6 février à Daxlanden selon Badische Heimat, le 6 août à Flaxlanden selon la notice alsacienne.')
     if f==960472:text_line(1,'NOTE','Le père est identifié par son métier et son hameau. Les deux actes de 1667 ne nomment pas la mère. Rien ne permet de déduire une autre union.')
     if f==964308:event('MARR',location=parentes.SEE,refs=ref.split())
-    if f in (974366,974367,974368,974379,974380,974381):
+    if f in (974367,974587):
+        event('MARR',refs=ref.split())
+        text_line(2,'NOTE','Jour et lieu à vérifier. Le décès n° 89 de Sarralbe nomme les parents de Madeleine et la dit veuve de Pierre Louis Consolini.')
+    if f in (974366,974368,974379,974380,974381):
         event('MARR',refs=ref.split())
         text_line(2,'NOTE','Union proposée à vérifier dans le registre. Jour et lieu non établis.')
     if f in (974396,974397):
@@ -2842,6 +2845,9 @@ assert {'2 DATE 4 MAR 1885','2 SOUR @SBFL13@','1 FAMC @F974577@'}<=set(records['
 assert {'2 DATE 22 JUN 1886','2 SOUR @SBFL14@','1 FAMC @F974577@'}<=set(records['@I974801@'])
 assert {'1 ASSO @I974801@','1 ASSO @I974266@','2 DATE 22 JUN 1886','2 DATE 1 JUL 1955','2 DATE 28 MAY 1918','2 DATE 4 DEC 1918','1 BURI'}<=set(records['@I974822@'])
 assert not any(v.startswith('1 FAMC') for v in records['@I974822@'])
+assert {'2 DATE 1 FEB 1903','2 SOUR @SRAX1@'} <= set(records['@I960361@'])
+assert {'2 DATE 20 DEC 2011','2 SOUR @SRKX1@'} <= set(records['@I974484@'])
+assert {'1 HUSB @I974827@','1 WIFE @I974484@','1 MARR Y'} <= set(records['@F974587@'])
 assert '1 ASSO @I974801@' in records['@I974266@'] and '1 FAMC @F974577@' not in records['@I974266@']
 for i in [974591,974554]:
     assert {'2 DATE 12 JUN 1951','2 SOUR @SMFX1@','2 SOUR @SMYU7@'}<=set(records[f'@I{i}@'])
