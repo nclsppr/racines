@@ -27,6 +27,24 @@ const bilanHudnut=()=>{
   <p>Sur les ${captifs} prisonniers, ${doubles} figurent déjà chez les blessés, dont cinq mortellement touchés. Il en reste ${seuls} à ajouter. Sur ces <strong>${total} hommes</strong>, ${total-16} sont comptés pour la seule journée du 3 juin. Le livre compte les pertes du régiment, sans donner ici l’effectif total engagé.</p>
  </details>`;
 };
+const travauxMairie=[
+ ['Plâtrerie','Heil','Merlebach'],
+ ['Menuiserie','Scharf-Ehrhardt','Forbach'],
+ ['Installation','Dome','Merlebach'],
+ ['Ferblanterie','Pieper','Merlebach'],
+ ['Chauffage à vapeur','Ehl','Saint-Avold'],
+ ['Électricité','Dolisy','Merlebach'],
+ ['Peinture','Ripp','Merlebach']
+];
+function chantierMerlebach(){
+ const surPlace=travauxMairie.filter(([, ,ville])=>ville==='Merlebach').length;
+ return `<figure class="h-digital h-chantier">
+  <blockquote lang="de">Klempnerarbeiten: Pieper, hier<span lang="fr">Ferblanterie, Pieper, d’ici.</span></blockquote>
+  <figcaption>Les artisans de Merlebach obtiennent <strong>${surPlace} des ${travauxMairie.length} lots</strong> intérieurs cités.</figcaption>
+  <ol>${travauxMairie.map(([lot,nom,ville])=>`<li${nom==='Pieper'?' class="h-lot-pieper"':''}><span>${lot}</span><b>${nom}</b><span>${ville}</span></li>`).join('')}</ol>
+  <small>Dans l’ordre du ${heritageLink('PPM40','journal du 2 septembre 1932')}. La charpente et la couverture figurent à part. La couverture revient à Friedrich, de Hombourg-Haut.</small>
+ </figure>`;
+}
 const heritageProof=(title,keys)=>`<details class="h-proof"><summary>${title}</summary>${keys.split(' ').map(ref).join('')}</details>`;
 // Un hiver commence en décembre. Les années seules, les bornes et les proches sont hors champ.
 function hiversFamille(records){
@@ -396,7 +414,8 @@ function heritagePage(){
  <h1 id="h-title">La médaille de papier de Willy Pieper</h1>
  <p>En 1931, un apprenti ferblantier de Merlebach remporte le bronze. Quatre jours après le palmarès, le journal prévient qu’aucune médaille ne sera distribuée.</p>
  <div class="h-tools"><button class="btn" data-tour>Lire l’histoire ${ic('down')}</button><button data-heritage-copy>Partager</button><button data-act="print">Imprimer</button><span role="status" id="h-status"></span></div>
- <div role="navigation" class="h-picks h-digital" aria-label="Soixante et une histoires à découvrir">
+ <div role="navigation" class="h-picks h-digital" aria-label="Soixante-deux histoires à découvrir">
+ <a href="#heritage-mairie"><span>1932</span>Un Pieper sur le chantier de la mairie ${ic('arrow')}</a>
  <a href="#heritage-leintrey"><span>1872</span>Les six enfants d’Adélaïde · piste côté Liliane ${ic('arrow')}</a>
  <a href="#heritage-panoyaux"><span>1915</span>La femme qui signait Émilie · piste côté Willy ${ic('arrow')}</a>
  <a href="#heritage-dentellemoncourt"><span>1914</span>Les cartes que Marie Eugénie a gardées · piste côté Liliane ${ic('arrow')}</a>
@@ -479,13 +498,18 @@ function heritagePage(){
  <p>Le ${heritageLink('PPM1','11 septembre')}, le <i>Metzer freies Journal</i> publie enfin les résultats. Sa dernière phrase promet aussi un diplôme aux lauréats. Et puis, quatre jours plus tard, tout en haut de la dernière colonne, arrive cette petite phrase.</p>
  <blockquote lang="de">«&nbsp;… doch Medaillen kommen keine zur Verteilung.&nbsp;»<span lang="fr">«&nbsp;… mais aucune médaille ne sera distribuée.&nbsp;»</span><cite>${heritageLink('PPM18','Metzer freies Journal · 15 septembre 1931, page 5')}</cite></blockquote>
  <p>Sur chaque diplôme, on inscrira le nom du métal. À l’hôtel Union, les artisans ont déjà décidé d’en commander environ cent cinquante. Pour vérifier les comptes de l’exposition, ils ont choisi un pâtissier et un photographe.</p>
- <p class="h-digital">Au printemps suivant, la ville veut transformer son ancien presbytère en mairie. Pour proposer un prix, les artisans doivent déposer ${heritagePassage('offremairie','un pli cacheté au bureau n° 4')}. Le 18 avril 1932, à dix heures, on ouvre les enveloppes. Pour la ferblanterie, le prix le plus bas porte un nom que vous connaissez. «&nbsp;Pieper, Merlebach&nbsp;». Willy a tout juste dix-huit ans. Il nous manque sa signature pour savoir si c’était lui.</p>
+ <h3 class="h-digital" id="heritage-mairie" tabindex="-1">À la mairie, un Pieper entre Dome et Ehl</h3>
+ <p class="h-digital">Le 18 avril 1932, à dix heures, on ouvre ${heritagePassage('offremairie','les plis du bureau n° 4')}. Merlebach va transformer l’ancien presbytère en mairie. Pour la ferblanterie, quatre entreprises ont proposé un prix. Tout au bas de la ${heritageLink('PPM2','liste publiée trois jours plus tard')}, une offre de <strong>1&nbsp;197,50 francs</strong>. C’est la moins chère. On lit «&nbsp;Pieper, Merlebach&nbsp;».</p>
+ <p class="h-digital">Qui a eu le travail&nbsp;? La réponse tient en trois mots, dans la ${heritageLink('PPM40','cinquième colonne du 2 septembre')}, entre l’installation confiée à Dome et le chauffage à vapeur d’Ehl.</p>
+ ${chantierMerlebach()}
+ <p class="h-digital">Le petit mot allemand <i lang="de">hier</i> veut dire «&nbsp;ici&nbsp;». C’est donc bien un Pieper de Merlebach. <strong>Était-ce Willy&nbsp;?</strong> L’apprenti du concours a dix-huit ans. À la fin de l’année suivante, un ferblantier de la rue de Forbach signe ${heritagePassage('voeuxwilly','«&nbsp;Pieper W.&nbsp;»')}. Pour en avoir le cœur net, il faudrait retrouver la signature sur l’offre originale.</p>
+ <p class="h-digital">Le journal annonce l’inauguration pour le 11 septembre, un an jour pour jour après la publication du palmarès de Willy. Le 13, ${heritageLink('PPM41','la photo de Gangloff')} montre deux portes et, entre les deux étages, les mots «&nbsp;Mairie Merlebach&nbsp;». Derrière la façade, la ville a prévu douze bureaux, un logement pour le concierge et une salle des séances de 65&nbsp;m².</p>
  <p>En février 1939, l’apprenti du palmarès siège à son tour au comité des artisans. ${heritageLink('PPM25','Le Messin')} donne son prénom en toutes lettres. En juillet, un Pieper figure parmi cinq délégués désignés pour rencontrer une commission parlementaire. Ripp le peintre et Dolisy l’électricien, les deux dirigeants de février, précèdent son nom. ${heritagePassage('assesseur','C’est très probablement Willy.')} On ignore s’il a fait le voyage à Forbach.</p>
  ${habitantsMerlebach()}
  <p class="h-digital">Willy avait de qui tenir. Trente ans avant son prix, son père Auguste était déjà ${heritageLink('PSG5','compagnon ferblantier')}. Et les deux grands-pères de Willy&nbsp;? Sur ${heritageLink('PSG1','une même page du mariage de ses parents')}, lisez le métier de Wilhelm Pieper, forgeron, puis celui de Peter Müller, cloutier. La même page nomme aussi la veuve de Wilhelm, Maria née Müller. Est-ce elle qui vendait ${heritagePassage('annamariamuller','des confiseries à Sarrelouis')} en 1905&nbsp;?</p>
  <p class="h-digital">Suzanne Michel, l’arrière-grand-mère de Willy du côté des Pieper, était couturière à Sarrelouis. Son père Antoine était cordonnier. Et Christian, le père présumé de son mari Joachim Pieper&nbsp;? Les généalogistes en font un autre cordonnier, à Lenzen sur l’Elbe. On espérait le reconnaître à son métier. Puis on a ouvert un livre de 1804 et lu, au milieu d’une longue liste, ${heritagePassage('christianpieper','«&nbsp;45 Schuster&nbsp;»')}. Quarante-cinq cordonniers pour 2&#8239;095 habitants.</p>
- ${heritageProof('La couturière et les cordonniers de Lenzen','SAL1 P1 P2 PLZ1 PLZ2 PLZ15 PLZ13 PLZ14')}
- ${heritageProof('Le palmarès, le rectificatif et les artisans','PP1 PPM20 PPM21 PPM22 PPM23 PPM24 PPM19 PPM1 PPM18 PPM32 PPM33 PPM2 PPM30 PPM31 PPM7 PPM25 PPM26 PPM27 PPM28')}
+ ${heritageProof('La couturière et les cordonniers de Lenzen','SAL1 P1 P2 PLZ1 PLZ2 PLZ15 PLZ13 PLZ14 LENB10A')}
+ ${heritageProof('Le palmarès, le rectificatif et les artisans','PP1 PPM20 PPM21 PPM22 PPM23 PPM24 PPM19 PPM1 PPM18 PPM32 PPM33 PPM2 PPM40 PPM41 PPM30 PPM31 PPM7 PPM25 PPM26 PPM27 PPM28')}
  <h3 class="h-digital" id="heritage-weyer" tabindex="-1">Le prénom écrit deux fois</h3>
  <p class="h-digital">Le 8 décembre 1695, à Weyer, le prêtre écrit deux fois «&nbsp;Anna Maria&nbsp;». La première, ${heritageLink('WYP21','tout en haut de l’acte')}, c’est la petite fille qu’il vient de baptiser. La seconde, trois lignes plus bas, c’est sa marraine, Anna Maria Untereiner. Neuf ans plus tôt, une femme du même nom avait déjà tenu un petit garçon de cette maison sur les fonts.</p>
  <p class="h-digital">On était venu chercher ici le prénom de George Schirman, un ancêtre probable d’Yvette. Regardez ce que le curé a laissé aux enfants de Frédéric et d’Élisabeth de Veckersviller.</p>
@@ -600,6 +624,7 @@ function heritagePage(){
  <p class="h-digital">Une autre signature permet de remonter d’une génération. En 1844, ${heritageLink('HLG10','Félicité Garnier signe à côté de son père')}. Dans ${heritageLink('HLG9','son acte de mariage')}, on lit la date du décès de sa mère, le 27 août 1825. Félicité avait six ans. Dix-huit ans avant les noces de Félicité, cette date avait déjà été lue ${heritageLink('HLG20','au remariage de son père à Dainville')}. La nouvelle mariée, Magdelaine Courtois, est la mère de Victor. ${heritagePassage('felicitegarnier','Félicité est donc la demi-sœur de Victor.')}</p>
  <p class="h-digital">Félicité a aussi une grande sœur, Marie. Elle n’a encore que trois ans et huit mois quand le maire de Badonvilliers annonce les noces de son aînée, ${heritagePassage('deuxdimanches','deux dimanches de suite à midi')}. Au bas des deux pages du ${heritageLink('HLG24','registre ouvert au mois de mars 1823')}, on lit le métier de Joseph. Il est déjà garde forestier. Le mardi suivant, ${heritageLink('HLG26','Marie et Joseph signent côte à côte')}.</p>
  <p class="h-digital">Pour trouver la date de naissance de Joseph, le père de Félicité, suivez le renvoi au bas du ${heritageLink('HLG23','baptême de Badonvilliers')}. Le curé a repris le mot « sixième ». Ce 6 mars 1782, la marraine signe du même nom que la mère du petit Joseph, ${heritagePassage('baptemejoseph','Catherine Caboret')}. On ignore ce qui liait les deux femmes.</p>
+ <p class="h-digital">Avant de marier Joseph, remontez encore de huit ans, à la ${heritageLink('HLG34','page de droite du registre de 1774')}. Un garçon en mars et une fille en avril, ${heritagePassage('onzebadonvilliers','à onze jours d’écart')}. Lui, c’est le grand frère de Joseph. Elle, la grande sœur de la future mariée.</p>
  <p class="h-digital">À ${heritageLink('HLG28','dix heures, le 21 décembre 1799')}, ce petit Joseph a dix-sept ans. Son père vient consentir à son mariage au temple décadaire de Demange-aux-Eaux. La mariée, Marie Anne, a vingt-quatre ans. Dans ${heritagePassage('troismarieanne','son baptême')}, vous trouverez trois Marie Anne. Et c’est la fille du couple qui signera tout près de Joseph, ${heritagePassage('vingthuitgerminal','trente-huit jours avant ses vingt-deux ans')}.</p>
  <p class="h-digital">Le samedi 16 mars 1850, à huit heures du soir, Victoire met au monde ${heritageLink('HLG3','Marie Emélie à Luméville')}. Dans la ${heritageLink('HLG4','table de cette année-là')}, il y a cinq naissances. Une seule sous le nom de Garnier. Nous connaissons maintenant ${heritagePassage('garnier1850','six enfants de Victor et Victoire dans trois communes.')}</p>
  <p class="h-digital">Le 16 mars 1901, <strong>cinquante et un ans jour pour jour</strong> après la naissance de Marie Emélie, c’est Victor qui va déclarer que Victoire est morte chez eux, à ${heritageLink('PMTV27','l’écluse n° 11 de Vacon')}. Cette fois le prénom de sa signature est passé devant. Et deux chiffres ont changé de place. On lui donne pour anniversaire le 12 septembre. Son père, lui, était venu déclarer sa naissance ${heritagePassage('vingtetunseptembre','le 21, six heures après sa venue au monde')}.</p>
@@ -629,6 +654,7 @@ function heritagePage(){
   <figcaption>Mariages Jouve et Richez du 7 août 1915, Garnier et Gavériaux du 14 août 1920. Détails, Archives de Paris, 20M 308 n° 794 et 20M 337 n° 2433. Téléchargés le 31 décembre 2026, ${heritageLink('JGA4','Licence Ouverte')}.</figcaption>
  </figure>
  <p class="h-digital">Le grand paraphe au milieu des deux pages, c’est celui de Paul Burg, l’adjoint qui célèbre les deux mariages. Regardez maintenant les deux traits sous le nom de Jouve. Cinq ans et sept jours après ses noces, le limonadier de la rue des Panoyaux semble avoir changé de place. De marié, il serait devenu témoin au ${heritageLink('JGA1','mariage de Jeanne')}. Même nom, même métier, même rue, même geste. Tout porte à croire que c’est ${heritagePassage('julienjouve','son beau-père')}. L’acte ne le dit pas.</p>
+ <p class="h-digital">À son mariage, Julien donne le 43 rue des Panoyaux. En janvier 1926, c’est encore son adresse dans ${heritageLink('JVR33','l’acte de décès')}. Son frère, lui, habitait ${heritagePassage('manoeuvrepanoyaux','un peu plus loin dans la même rue')}. C’est là qu’on a retrouvé l’une des quatre femmes qui signent avec Eugénie.</p>
  <h3 class="h-digital" id="heritage-panoyaux" tabindex="-1">La femme qui signait Émilie</h3>
  <p class="h-digital">Sur une branche encore incertaine du côté de Willy, une signature nous a conduits de Paris au champ de bataille de Verdun. En 1915, au mariage de Julien Jouve et d’Eugénie Richez, une des quatre témoins signe ${heritageLink('JVR6','« Émilie Jouve »')}. À trente-deux ans, elle est blanchisseuse au 56 rue des Panoyaux, dans le 20ᵉ arrondissement de Paris. Le registre ne dit pas ce qui la lie aux mariés.</p>
  <p class="h-digital">Huit ans plus tôt, le frère de Julien, Jean Paul Alphonse, avait épousé ${heritageLink('JVR9','Gabrielle Émilie Thomas')}. Même métier, même rue, au 53. ${heritageLink('JVR10','Née en avril 1883')}, elle a exactement l’âge de notre témoin. En janvier 1908, leur fille Jeanne naît au 53.</p>

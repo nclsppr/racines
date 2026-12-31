@@ -194,7 +194,8 @@
 2 CONC ze parmi les apprentis ferblantiers à l’exposition artisanale de Merlebach. Le rectificatif du 15 septembre 1931 précise que les lauréats reçoivent uniquement un diplôme portant la mention du métal. Il annonce la réouverture d
 2 CONC e son atelier en avril 1937, à son retour du service militaire. Le 1ᵉʳ janvier 1938, ses vœux paraissent dans les éditions française et allemande. En février 1939, Le Messin le cite parmi les assesseurs élus de l’Union des art
 2 CONC isans. Du 19 au 21 juillet 1949, il cherche deux apprentis à son tour. Du 5 au 7 juillet 1951, il recrute des couvreurs-plombiers au 11, rue de Forbach. Une annonce de septembre 1955 situe le magasin en face de la place du Marché. Le 2
-2 CONC 6 octobre 1988, Sirene enregistre la succession de son établissement par celui d’Yvette Breyer avec continuité économique.
+2 CONC 6 octobre 1988, Sirene enregistre la succession de son établissement par celui d’Yvette Breyer avec continuité économique. En avril 1932, la plus basse des quatre offres publiées pour la ferblanterie de la mairie est celle d’un P
+2 CONC ieper de Merlebach. Le 2 septembre, le journal attribue ce travail à un Pieper de la ville. Willy a dix-huit ans. L’attribution à sa personne reste à vérifier sur la soumission signée.
 1 SOUR @SPSG1@
 1 SOUR @SPSG2@
 1 SOUR @SPPM1@
@@ -254,6 +255,10 @@
 1 SOUR @SPPI88@
 1 SOUR @SSIR88@
 1 SOUR @SSIR88D@
+1 SOUR @SPPM32@
+1 SOUR @SPPM2@
+1 SOUR @SPPM40@
+1 SOUR @SPPM41@
 0 @I5@ INDI
 1 NAME Marguerite Yvette /BREYER/
 2 GIVN Marguerite Yvette
@@ -3523,7 +3528,8 @@
 1 NOTE Père présumé de Joachim. Pillet, laureu et sichel57 le disent cordonnier et originaire de Lenzen. Aucun de ces arbres ne nomme ses parents. Vérifier son nom, son domicile et son métier au mariage de Joachim en 1820, puis chercher s
 2 CONC a propre union avec Elisabeth Köhn dans les mariages de Lenzen et de Rheinsberg. Pour les sépultures de la ville de Lenzen, passer du volume 24150 au 24151 en 1837. Les comptes de Lenzen de 1792 à 1794 sont inventoriés sous 8 Lenze
 2 CONC n 4286 et 4287. La présence de Christian reste à vérifier. En 1800, Bratring compte 45 cordonniers dans la ville. Pour distinguer un Pieper ou un Piper, le cadastre de l’assurance incendie de 1806 à 1811 donne le métier des propri
-2 CONC étaires. Seules les notices ont été consultées.
+2 CONC étaires. Seules les notices ont été consultées. En 2004, Werner Heegewaldt signalait des papiers de la corporation des cordonniers au musée de Lenzen. Les années couvertes et la présence de Christian dans ces papiers restent incon
+2 CONC nues.
 1 SOUR @SP2@
 1 SOUR @SP7@
 1 SOUR @SP11@
@@ -3554,6 +3560,7 @@
 1 SOUR @SLENB4@
 1 SOUR @SLENB5@
 1 SOUR @SLENB6@
+1 SOUR @SLENB10A@
 0 @I65@ INDI
 1 NAME Elisabeth /KÖHN/
 2 GIVN Elisabeth
@@ -92731,7 +92738,8 @@
 2 CONC egistre confirme la naissance et le baptême ce jour-là. Cela donne 44 ans au lieu des 45 annoncés en 1826, et bien 37 à la déclaration de Félicité en 1819. Père de Marie et de Félicité, puis de Magdelaine Ursule et de Victor C
 2 CONC éleste. Cultivateur à Badonvilliers en 1819, garde forestier à Luméville puis à Horville, coquetier en 1844 et 1847, manouvrier au mariage de Victor en 1849. Son père et sa mère, Jean Hubert Garnier et Catherine Caboret, sont nomm
 2 CONC és au baptême. La marraine porte le même nom que la mère. Les publications du mariage de Marie le disent déjà garde forestier en 1823. Le 11 mars 1823, il signe au mariage de Marie. L’acte distingue son poste à Luméville du dom
-2 CONC icile à Badonvilliers. Lors de ses premières noces, à dix-sept ans, son père donne son consentement. La lecture du 7 mars dans cet acte est en conflit avec le registre du baptême et le second mariage. On retient le 6.
+2 CONC icile à Badonvilliers. Lors de ses premières noces, à dix-sept ans, son père donne son consentement. La lecture du 7 mars dans cet acte est en conflit avec le registre du baptême et le second mariage. On retient le 6. Son frère Jea
+2 CONC n Baptiste a été baptisé le 31 mars 1774 à Badonvilliers, onze jours avant Marie Pezet, sœur de sa future épouse.
 1 SOUR @SPMTV25@
 1 SOUR @SPMTV26@
 1 SOUR @SHLG1@
@@ -92755,6 +92763,7 @@
 1 SOUR @SHLG28@
 1 SOUR @SHLG29@
 1 SOUR @SHLG31@
+1 SOUR @SHLG34@
 0 @I974787@ INDI
 1 NAME Madelaine /COURTOIS/
 2 GIVN Madelaine
@@ -93889,21 +93898,39 @@
 2 PLAC Paris 11ᵉ
 2 SOUR @SJVR3@
 2 SOUR @SJVR1@
+2 SOUR @SJVR31@
+2 SOUR @SJVR33@
+1 DEAT
+2 DATE 13 JAN 1926
+2 PLAC Paris 20ᵉ
+2 SOUR @SJVR33@
+2 SOUR @SJVR32@
+2 SOUR @SJVR31@
+1 OCCU Teinturier
+2 SOUR @SJVR31@
 1 OCCU Limonadier
 2 DATE 7 AUG 1915
 2 PLAC Paris 20ᵉ
 2 SOUR @SJVR1@
+1 OCCU Manœuvre
+2 DATE 13 JAN 1926
+2 PLAC Paris 20ᵉ
+2 SOUR @SJVR33@
 1 FAMC @F974611@
 1 FAMS @F974592@
 1 NOTE À sa naissance, son père précise ne pas savoir signer. Julien signe à son mariage avec Eugénie Richez, le 7 août 1915. Un témoin du mariage de Jeanne en 1920 porte le même nom, exerce le même métier et habite la même rue. Le
-2 CONC s signatures se ressemblent. Il s’agit très probablement de lui. Le 2 mars 1907, Un témoin du mariage de son frère Jean Paul Alphonse se nomme Julien Jouve, étireur au 26 rue Duris. Le témoin se voit donner 29 ans deux mois avan
-2 CONC t son anniversaire.
+2 CONC s signatures se ressemblent. Il s’agit très probablement de lui. Le 2 mars 1907, un témoin du mariage de son frère Jean Paul Alphonse se nomme Julien Jouve, étireur au 26 rue Duris. Le témoin se voit donner 29 ans deux mois avan
+2 CONC t son anniversaire. À la classe 1898, Julien est teinturier. Le matricule 3671 donne le 26 rue Duris puis le 43 rue des Panoyaux. Sa campagne contre l’Allemagne est décomptée du 4 août 1914 au 30 janvier 1919. À son décès à hui
+2 CONC t heures quarante, il est manœuvre et veuf d’Eugénie Adolphine Richez. Son acte n° 175, dressé le 14 janvier, concorde avec le matricule et la table.
 1 SOUR @SJGA3@
 1 SOUR @SJGA1@
 1 SOUR @SJVR3@
 1 SOUR @SJVR1@
 1 SOUR @SJVR2@
 1 SOUR @SJVR9@
+1 SOUR @SJVR31@
+1 SOUR @SJVR32@
+1 SOUR @SJVR33@
 0 @I974841@ INDI
 1 NAME Marie Emélie /GARNIER/
 2 GIVN Marie Emélie
@@ -93943,12 +93970,13 @@
 2 DATE 4 NOV 1775
 2 PLAC Badonvilliers (Meuse)
 2 SOUR @SHLG30@
+2 SOUR @SHLG35@
 1 FAMC @F974624@
 1 FAMS @F974595@
 1 NOTE Marie Anne à la naissance de Félicité, Marianne au remariage de Joseph. Son nom se lit Pesey dans les tables de Luméville, Peset ou Pezet dans les actes de mariage. Le garde forestier déclare son décès rue de l’Église le 27 ao
 2 CONC ût 1825. À Dainville, il est à nouveau question du 27 août 1825 et de sa première femme. Les bans de 1823 nomment Marie Anne Pezet comme mère de Marie Garnier. Nicolas Pezet, qui signe au mariage de Marie Garnier en 1823, y est di
 2 CONC t oncle de la mariée. En 1826, un témoin du même nom est beau-frère de Joseph Garnier. Au baptême, elle porte les mêmes prénoms que sa mère et sa marraine. Le 21 décembre 1799 à Demange-aux-Eaux, Marianne Pezet épouse Joseph G
-2 CONC arnier. L’acte rappelle son jour de naissance et ses parents.
+2 CONC arnier. L’acte rappelle son jour de naissance et ses parents. Le baptême du 4 novembre 1775 figure deux fois dans le registre numérisé, aux vues 18 et 26. Sa sœur Marie a été baptisée le 11 avril 1774.
 1 SOUR @SHLG8@
 1 SOUR @SHLG9@
 1 SOUR @SHLG13@
@@ -93964,6 +93992,8 @@
 1 SOUR @SHLG29@
 1 SOUR @SHLG30@
 1 SOUR @SHLG31@
+1 SOUR @SHLG34@
+1 SOUR @SHLG35@
 0 @I974843@ INDI
 1 NAME Marie Félicité /GARNIER/
 2 GIVN Marie Félicité
@@ -95147,19 +95177,23 @@
 2 SURN GARNIER
 1 SEX M
 1 FAMS @F974609@
-1 NOTE Nommé avec Catherine Caboret au baptême de leur fils Joseph à Badonvilliers. En 1799 à Demange-aux-Eaux, il est présent au mariage de son fils Joseph, dix-sept ans, et donne son consentement.
+1 NOTE Nommé avec Catherine Caboret au baptême de leur fils Joseph à Badonvilliers. En 1799 à Demange-aux-Eaux, il est présent au mariage de son fils Joseph, dix-sept ans, et donne son consentement. Les deux parents sont nommés au baptêm
+2 CONC e de Jean Baptiste, le 31 mars 1774, huit ans avant celui de Joseph.
 1 SOUR @SHLG23@
 1 SOUR @SHLG28@
 1 SOUR @SHLG29@
+1 SOUR @SHLG34@
 0 @I974903@ INDI
 1 NAME Catherine /CABORET/
 2 GIVN Catherine
 2 SURN CABORET
 1 SEX F
 1 FAMS @F974609@
-1 NOTE Épouse de Jean Hubert Garnier. La marraine qui signe le baptême de Joseph est son homonyme. L’acte de mariage de Joseph et Marianne à Demange-aux-Eaux confirme le nom de la mère du marié.
+1 NOTE Épouse de Jean Hubert Garnier. La marraine qui signe le baptême de Joseph est son homonyme. L’acte de mariage de Joseph et Marianne à Demange-aux-Eaux confirme le nom de la mère du marié. Les deux parents sont nommés au baptêm
+2 CONC e de Jean Baptiste, le 31 mars 1774, huit ans avant celui de Joseph.
 1 SOUR @SHLG23@
 1 SOUR @SHLG28@
+1 SOUR @SHLG34@
 0 @I974904@ INDI
 1 NAME Oscar /GAVÉRIAUX/
 2 GIVN Oscar
@@ -95221,13 +95255,18 @@
 1 FAMS @F974611@
 1 NOTE Le 9 mai 1878 il déclare la naissance de son fils Julien. L’acte lui donne soixante-dix ans. Il dit ne pas savoir signer. Deux ans plus tard, la déclaration de naissance de Jean Paul Alphonse lui donne encore 70 ans. Les deux actes p
 2 CONC ortent la même adresse. En 1896 son fils Jean, rémouleur comme lui, déclare son décès au 26 rue Duris. Né à Condat dans le Cantal selon cet acte, il aurait alors 79 ans. Il était veuf de Jeanne Bernard avant son mariage avec Ann
-2 CONC e Parent. Le n° 1639 est rappelé au mariage de Jean Paul Alphonse.
+2 CONC e Parent. Le n° 1639 est rappelé au mariage de Jean Paul Alphonse. Le matricule de Julien donne Jean Louis pour le père. Au mariage Jouve et Parent repéré sous les filtres Condat et 1863, le marié est indexé comme né en 1816. Cet
+2 CONC te année est compatible avec le décès de 1896. Vérifier le veuvage de Jeanne Bernard et le prénom Louis avant de fixer sa naissance.
 1 SOUR @SJVR3@
 1 SOUR @SJVR1@
 1 SOUR @SJVR8@
 1 SOUR @SJVR12@
 1 SOUR @SJVR9@
 1 SOUR @SJVR13@
+1 SOUR @SJVR31@
+1 SOUR @SJVR33@
+1 SOUR @SJVR34@
+1 SOUR @SJVR35@
 0 @I974908@ INDI
 1 NAME Anne /PARENT/
 2 GIVN Anne
@@ -95235,20 +95274,25 @@
 1 SEX F
 1 DEAT
 2 DATE BEF 7 AUG 1915
-2 PLAC Blanchisseuse
 2 SOUR @SJVR1@
+1 OCCU Blanchisseuse
 2 DATE 2 MAR 1907
 2 PLAC Paris 20ᵉ
 2 SOUR @SJVR9@
 1 FAMS @F974611@
 1 NOTE Âgée de 36 ans selon l’acte de naissance de son fils Julien en 1878. Les deux parents sont morts avant le mariage de 1915. À la naissance de Jean Paul Alphonse en 1880, le registre lui en donne 41. Son âge exact reste à vérifier
-2 CONC . En 1907, blanchisseuse et veuve, elle vit au 26 rue Duris avec Jean Paul Alphonse. Elle assiste à son mariage et déclare ne pas savoir signer.
+2 CONC . En 1907, blanchisseuse et veuve, elle vit au 26 rue Duris avec Jean Paul Alphonse. Elle assiste à son mariage et déclare ne pas savoir signer. Le mariage Jouve et Parent ressort avec le filtre de Condat en 1863. L’année 1839 indiq
+2 CONC uée pour Anne est compatible avec les quarante et un ans de 1880. Vérifier son origine sur l’acte du mariage.
 1 SOUR @SJVR3@
 1 SOUR @SJVR1@
 1 SOUR @SJVR8@
 1 SOUR @SJVR9@
 1 SOUR @SJVR12@
 1 SOUR @SJVR13@
+1 SOUR @SJVR31@
+1 SOUR @SJVR33@
+1 SOUR @SJVR34@
+1 SOUR @SJVR35@
 0 @I974909@ INDI
 1 NAME Marie /GARNIER/
 2 GIVN Marie
@@ -95780,10 +95824,12 @@
 2 PLAC Demange-aux-Eaux (Meuse)
 2 SOUR @SHLG28@
 1 FAMS @F974624@
-1 NOTE Au mariage de sa fille en décembre 1799 à Demange-aux-Eaux, il signe au bas de l’acte.
+1 NOTE Au mariage de sa fille en décembre 1799 à Demange-aux-Eaux, il signe au bas de l’acte. Le 11 avril 1774, le couple fait baptiser Marie, l’aînée de Marie Anne.
 1 SOUR @SHLG30@
 1 SOUR @SHLG28@
 1 SOUR @SHLG29@
+1 SOUR @SHLG34@
+1 SOUR @SHLG35@
 0 @I974939@ INDI
 1 NAME Marie Anne /ÉTIENNE/
 2 GIVN Marie Anne
@@ -95793,10 +95839,12 @@
 2 DATE BEF 21 DEC 1799
 2 SOUR @SHLG28@
 1 FAMS @F974624@
-1 NOTE La mère de Marie Anne Pezet porte les mêmes prénoms que sa fille. Elle est déjà décédée au mariage de celle-ci en 1799.
+1 NOTE La mère de Marie Anne Pezet porte les mêmes prénoms que sa fille. Elle est déjà décédée au mariage de celle-ci en 1799. Le 11 avril 1774, le couple fait baptiser Marie, l’aînée de Marie Anne.
 1 SOUR @SHLG30@
 1 SOUR @SHLG28@
 1 SOUR @SHLG29@
+1 SOUR @SHLG34@
+1 SOUR @SHLG35@
 0 @I974940@ INDI
 1 NAME Albert Michel Joseph /BABILON/
 2 GIVN Albert Michel Joseph
@@ -96067,6 +96115,44 @@
 1 SOUR @SWYP27@
 1 SOUR @SWYP24@
 1 SOUR @SWYP14@
+0 @I974958@ INDI
+1 NAME Jean Baptiste /GARNIER/
+2 GIVN Jean Baptiste
+2 SURN GARNIER
+1 SEX M
+1 BIRT
+2 DATE 31 MAR 1774
+2 PLAC Badonvilliers (Meuse)
+2 SOUR @SHLG34@
+1 BAPM
+2 DATE 31 MAR 1774
+2 PLAC Badonvilliers (Meuse)
+2 SOUR @SHLG34@
+1 FAMC @F974609@
+1 NOTE Né et baptisé le même jour. Le curé nomme son père Jean Hubert Garnier et sa mère Catherine Caboret. Le parrain est Jean Garnier. La marraine, Magdeleine Garnier, déclare ne pas savoir signer.
+1 SOUR @SHLG34@
+1 SOUR @SHLG23@
+1 SOUR @SHLG28@
+0 @I974959@ INDI
+1 NAME Marie /PEZET/
+2 GIVN Marie
+2 SURN PEZET
+1 SEX F
+1 BIRT
+2 DATE 11 APR 1774
+2 PLAC Badonvilliers (Meuse)
+2 SOUR @SHLG34@
+1 BAPM
+2 DATE 11 APR 1774
+2 PLAC Badonvilliers (Meuse)
+2 SOUR @SHLG34@
+1 FAMC @F974624@
+1 NOTE Fille d’Éloy Pezet et de Marie Anne Étienne, baptisée le jour de sa naissance. Joseph Pezet et Marie Étienne signent comme parrain et marraine. Peut-être la témoin de Mauvages à la naissance de Marie Garnier en 1801. Un an d’
+2 CONC écart, aucun lien explicite. Rechercher un mariage ou une sépulture pour la distinguer des homonymes.
+1 SOUR @SHLG34@
+1 SOUR @SHLG30@
+1 SOUR @SHLG35@
+1 SOUR @SHLG31@
 0 @I940026@ INDI
 1 NAME Thomas /ANDRES/
 2 GIVN Thomas
@@ -109125,6 +109211,7 @@
 2 SOUR @SHLG28@
 2 SOUR @SHLG29@
 1 CHIL @I974786@
+1 CHIL @I974958@
 1 SOUR @SHLG23@
 1 SOUR @SHLG28@
 1 SOUR @SHLG29@
@@ -109142,12 +109229,16 @@
 2 SOUR @SJVR1@
 2 SOUR @SJVR9@
 2 SOUR @SJVR12@
+2 SOUR @SJVR34@
+2 SOUR @SJVR35@
 1 CHIL @I974840@
 1 CHIL @I974913@
 1 SOUR @SJVR3@
 1 SOUR @SJVR1@
 1 SOUR @SJVR9@
 1 SOUR @SJVR12@
+1 SOUR @SJVR34@
+1 SOUR @SJVR35@
 0 @F974612@ FAM
 1 HUSB @I974910@
 1 WIFE @I974909@
@@ -109270,6 +109361,7 @@
 1 HUSB @I974938@
 1 WIFE @I974939@
 1 CHIL @I974842@
+1 CHIL @I974959@
 1 SOUR @SHLG30@
 1 SOUR @SHLG28@
 1 SOUR @SHLG29@
@@ -147199,4 +147291,34 @@
 0 @SCXB2@ SOUR
 1 TITL Filae • Arbre de J. Strauss, Paulette Marie Eugénie Crouvoisier, filtres René, Hurel et 2012. Indice à vérifier
 1 NOTE https://www.filae.com/search?ln=Crouvoisier&fn=Paulette&mln=Hurel&ffn=Rene&sy=2012&ey=2012&yf=5
+0 @SPPM40@ SOUR
+1 TITL Bibliothèques de Metz • Metzer freies Journal, P REV 16, 2 septembre 1932, p. 5, col. 5, Merlebach, « Die neue Mairie ». Ferblanterie et six autres lots intérieurs
+1 NOTE https://rgw.atolcd.com/swift/v1/sillon_container_prod/entrepot/B574636101_P_REV_16_19320902_0005.jpg
+0 @SPPM41@ SOUR
+1 TITL Bibliothèques de Metz • Metzer freies Journal, P REV 16, 13 septembre 1932, p. 4, col. 3 et 4. « Die neue Merlebacher Mairie », photographie et cliché Gangloff
+1 NOTE https://rgw.atolcd.com/swift/v1/sillon_container_prod/entrepot/B574636101_P_REV_16_19320913_0004.jpg
+0 @SLENB10A@ SOUR
+1 TITL Werner Heegewaldt • Das Stadtarchiv Lenzen im Landeshauptarchiv Potsdam, Mitteilungen des Vereins für Geschichte der Prignitz, 4, 2004, p. 161. Papiers de la corporation des cordonniers dans la collection du musée
+1 NOTE https://www.geschichtsverein-prignitz.de/4.pdf#page=161
+0 @SJVR31@ SOUR
+1 TITL Archives de Paris • D4R1 970, classe 1898, matricule 3671 de Julien Jouve. Teinturier, 26 rue Duris, puis 43 rue des Panoyaux. Décès inscrit en bas à gauche
+1 NOTE https://archives.paris.fr/_recherche-images/show/2018946/image/10662975/0/full/2480,/0/default.jpg
+0 @SJVR32@ SOUR
+1 TITL Archives de Paris • XXᵉ, table des décès 1923–1932, V11E 731, vue 2, à gauche, Julien Jouve le 13 janvier 1926
+1 NOTE https://archives.paris.fr/_recherche-images/show/96895/image/91430/1/full/2360,/0/default.jpg
+0 @SJVR33@ SOUR
+1 TITL Archives de Paris • XXᵉ, 20D 308, n° 175, vue 18, dernier acte à gauche. Mort de Julien Jouve le 13 janvier 1926, déclarée le 14
+1 NOTE https://archives.paris.fr/_recherche-images/show/430332/image/307453/17/full/3620,/0/default.jpg
+0 @SJVR34@ SOUR
+1 TITL Filae • État civil du Cantal, mariage Jouve et Parent sous le nom de Jean Jouve, filtres Condat et 1863. Un même mariage probable, à vérifier sur acte
+1 NOTE https://www.filae.com/search?ln=Jouve&fn=Jean&pln=Parent&pfn=Anne&sy=1863&ey=1863&yf=5&lon=2.75791&lat=45.34093&gid=3023984&fc=PPL&di=3028791&ri=11071625&pn=Condat%2C+Cantal%2C+Auvergne-Rh%C3%B4ne-Alpes%2C+France&pf=1
+0 @SJVR35@ SOUR
+1 TITL Filae • État civil du Cantal, mariage Jouve et Parent sous le nom de Anne Parent, filtres Condat et 1863. Un même mariage probable, à vérifier sur acte
+1 NOTE https://www.filae.com/search?ln=Parent&fn=Anne&pln=Jouve&pfn=Jean&sy=1863&ey=1863&yf=5&lon=2.75791&lat=45.34093&gid=3023984&fc=PPL&di=3028791&ri=11071625&pn=Condat%2C+Cantal%2C+Auvergne-Rh%C3%B4ne-Alpes%2C+France&pf=1
+0 @SHLG34@ SOUR
+1 TITL AD Meuse • Badonvilliers, E dépôt 18 (1 E 7), vue 9, f. 11 recto. Jean Baptiste Garnier le 31 mars et Marie Pezet le 11 avril 1774, deuxième et quatrième actes à droite
+1 NOTE https://archives.meuse.fr/ark:/52669/084snbfgrxh7/4ac13eff-fdc6-4480-a276-273ac51ebab0
+0 @SHLG35@ SOUR
+1 TITL AD Meuse • Badonvilliers, E dépôt 18 (1 E 7), vue 18, fin de la page gauche et début du f. 20 recto, baptême de Marie Anne Pezet du 4 novembre 1775, également à la vue 26
+1 NOTE https://archives.meuse.fr/ark:/52669/084snbfgrxh7/e87d006a-646e-49a8-99bc-0b1732997682
 0 TRLR

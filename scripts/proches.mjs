@@ -1027,6 +1027,8 @@ assert.deepEqual(parentsOf(974847),[974786,974787]);
 assert.deepEqual(parentsOf(974843),[974786,974842]);
 assert.deepEqual(parentsOf(974786),[974902,974903]);
 assert.deepEqual(parentsOf(974838),[974905,974906]);
+assert.deepEqual(parentsOf(974958),[974902,974903]);
+assert.deepEqual(parentsOf(974959),[974938,974939]);
 assert.deepEqual(parentsOf(974840),[974907,974908]);
 assert.deepEqual(parentsOf(974904),[974837,974838]);
 assert.deepEqual(parentsOf(974909),[974786,974842]);

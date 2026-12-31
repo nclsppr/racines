@@ -2255,6 +2255,21 @@ figure.h-francis{clear:both;margin:1.55em auto;max-width:620px}
 .h-carte-moncourt svg{display:block;width:100%;height:auto;color:#61472688}
 .h-carte-moncourt img{position:absolute;inset:5.625% 4.29%;width:91.42%;height:auto;max-width:none}
 .h-carte-moncourt figcaption,.lecture-barbara figcaption{font:400 16px/1.45 Barlow,Arial,sans-serif;color:var(--muted);margin:18px 0 0}
+.heritage .h-chantier{margin:28px 0;padding:20px clamp(10px,2vw,24px);border-block:3px double var(--link);background:var(--paper,#b5905312);font:400 17px/1.3 Barlow,Arial,sans-serif}
+.heritage .h-chantier blockquote{margin:0 0 16px;padding:0;border:0;text-align:center;font:500 clamp(23px,3vw,30px)/1.15 var(--big);text-wrap:balance}
+.heritage .h-chantier blockquote span{display:block;color:var(--muted);font:italic 18px/1.4 var(--read);margin-top:5px}
+.heritage .h-chantier figcaption{font:400 18px/1.32 Barlow,Arial,sans-serif;color:inherit;text-wrap:pretty}
+.heritage .h-chantier ol{margin:15px 0;padding:0;list-style:none}
+.heritage .h-chantier li{padding:9px 5px;display:grid;grid-template-columns:1.12fr 1fr auto;gap:6px;align-items:baseline;border-block-start:1px solid var(--line);margin:0}
+.heritage .h-chantier li:last-child{border-block-end:1px solid var(--line)}
+.heritage .h-chantier li span:last-child{text-align:right;font-size:15px;color:var(--muted)}
+.heritage .h-chantier .h-lot-pieper{box-shadow:inset 3px 0 var(--link);padding-left:9px;background:#bb872322}
+.heritage .h-chantier small{display:block;font:400 15px/1.4 Barlow,Arial,sans-serif;color:var(--muted)}
+@media(max-width:540px){
+ .heritage .h-chantier li{grid-template-columns:1fr auto;gap:0 8px}
+ .heritage .h-chantier li b{grid-row:1;grid-column:2;text-align:right}
+ .heritage .h-chantier li span:first-child{grid-row:1 / 3;align-self:center}
+}
 .h-leintrey{border-collapse:collapse;width:100%;margin:24px 0 0;font:400 clamp(16px,2vw,19px)/1.3 Barlow,Arial,sans-serif;font-variant-numeric:tabular-nums}
 .h-leintrey caption{margin-bottom:14px;text-align:left;font:500 24px/1.16 var(--big);text-wrap:balance}
 .h-leintrey :is(th,td){border-bottom:1px solid var(--line);padding:0 3px;text-align:center}

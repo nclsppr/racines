@@ -200,12 +200,12 @@ function comingBlock(){
 }
 // For readers who come back, newest first: a day, a title, one line, then the story, the person or the page it opens. Add each publication at the top and keep six.
 const news=[
+ ['31 décembre 2026', 'La mairie de Merlebach a choisi un Pieper', 'La moins chère des quatre offres portait ce nom. En septembre 1932, le journal lui attribue la ferblanterie. Reste à trouver le prénom.', 'offremairie'],
+ ['31 décembre 2026', 'Deux baptêmes, puis un mariage', 'À Badonvilliers, les aînés sont sur la même page en 1774. Les cadets se marient vingt-cinq ans après. Piste côté Willy.', 'onzebadonvilliers'],
+ ['31 décembre 2026', 'Le 43 et le 56 rue des Panoyaux', 'La fiche militaire de Julien et son acte de décès permettent de retrouver les deux frères Jouve dans la même rue à Paris, sur une piste de Willy.', 'manoeuvrepanoyaux'],
  ['31 décembre 2026', 'Les six enfants d’Adélaïde', 'À Leintrey, on cherchait Gissel ou Kissel. Sous le nom de Rissel, six âges sur six concordent. La piste de Marie Louise, côté Liliane.', 'lignevingtsix'],
  ['31 décembre 2026', 'Quel Jules au 7ᵉ bataillon de Metz ?', 'Deux douaniers de Donnelay portent ce prénom. Une date dans le répertoire nous ramène à André Jules, né le 4 mai 1894.', 'tombolafalck'],
- ['31 décembre 2026', 'Du jardin de l’hospice aux vignes', 'En 1901, Pierre a huit mois. Dix ans plus tard, lui et ses deux sœurs nous aident à retrouver leur père Victor, probablement devenu vigneron.', 'jardinhospice'],
- ['31 décembre 2026', 'Entre les cierges, les lampes de Reumaux', 'Le 30 mars 1925, un photographe entre dans le hall de paie. Un détail de son cliché confirme le récit des journaux. La parenté des Lehmann avec Rose reste à établir.', 'lampesreumaux'],
- ['31 décembre 2026', 'Les maris des sœurs Walter', 'Les registres révèlent deux cousines germaines à Oberdorf. Leurs fils auraient-ils épousé Franziska et Serafine, deux tantes possibles de Rose ?', 'cousinesoberdorf'],
- ['31 décembre 2026', 'Des cravates à la boulangerie ?', 'À Malden, une seule ligne sur toute une page. Josephine Masters travaille dans une boulangerie, et sa sœur probable est sur la feuille précédente.', 'boulangeriemalden']
+ ['31 décembre 2026', 'Du jardin de l’hospice aux vignes', 'En 1901, Pierre a huit mois. Dix ans plus tard, lui et ses deux sœurs nous aident à retrouver leur père Victor, probablement devenu vigneron.', 'jardinhospice']
 ];
 const newsPages={search:'data-act="search"',questions:'data-archive="3"',dossiers:'data-kin="1"',lucien:'data-act="story"'};
 const newsAction=to=>newsPages[to]?newsPages[to]:typeof to==='number'?`data-id="${to}"`:(([file,i])=>`data-dossier="${file}" data-section="${i}"`)(passagesDirects[to]);

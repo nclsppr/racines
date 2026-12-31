@@ -1520,7 +1520,8 @@ relative_death_refs[974898]=['PFD10']
 relative_death_refs[974900]=['ROS57']
 relative_death_refs[974901]=['KMC21']
 relative_birth_refs[974786]=['HLG23', 'HLG20']
-relative_birth_refs[974840]=['JVR3', 'JVR1']
+relative_birth_refs[974840]=['JVR3', 'JVR1', 'JVR31', 'JVR33']
+relative_death_refs[974840]=['JVR33', 'JVR32', 'JVR31']
 relative_birth_refs[974904]=['JVR4', 'JVR5']
 relative_death_refs[974904]=['JVR4', 'JVR5']
 relative_death_refs[974905]=['JVR1']
@@ -1576,6 +1577,8 @@ relative_birth_refs[968426]=['SHB27']
 relative_birth_refs[974267]=['MLD14', 'MLD15', 'MLD1']
 relative_birth_refs[965595]=['CXB1', 'BRX5']
 relative_death_refs[965595]=['BRX5']
+relative_birth_refs[974958]=['HLG34']
+relative_birth_refs[974959]=['HLG34']
 relative_birth_refs[974882]=['VNT10','MLD21']
 relative_death_refs[974882]=['MLD21','VNT10']
 relative_birth_refs[974828]=['SHB18']
@@ -1946,7 +1949,10 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     elif i==974935:occupation(job,['JVR20','JVR21'],'1931','Paris 20ᵉ')
     elif i==974936:occupation(job,['JVR10'],'30 APR 1883','Paris 11ᵉ')
     elif i==974938:occupation(job,['HLG28'],'21 DEC 1799','Demange-aux-Eaux (Meuse)')
-    elif i==974840:occupation(job,['JVR1'],'7 AUG 1915','Paris 20ᵉ')
+    elif i==974840:
+        occupation('Teinturier',['JVR31'])
+        occupation('Limonadier',['JVR1'],'7 AUG 1915','Paris 20ᵉ')
+        occupation('Manœuvre',['JVR33'],'13 JAN 1926','Paris 20ᵉ')
     elif i==974837:
         occupation(job,['JGA2'],'23 OCT 1896','Paris 11ᵉ')
         occupation(job,['JVR4'],'10 OCT 1901','Paris 20ᵉ')
@@ -2246,7 +2252,8 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     if i in baptisms_nalbach:event('BAPM',baptisms_nalbach[i],'Nalbach (Sarre)',[f'NAB{i-969199}'])
     if i==969213:event('BAPM','24 MAR 1691','Sarrelouis (Saarlouis)',['PAU23'])
     if i==969212:event('BURI',None,'Lisdorf (Sarre)',['PAU22'])
-    if i==974842:event('BAPM','4 NOV 1775','Badonvilliers (Meuse)',['HLG30'])
+    if i==974842:event('BAPM','4 NOV 1775','Badonvilliers (Meuse)',['HLG30','HLG35'])
+    if i in (974958,974959):event('BAPM','31 MAR 1774' if i==974958 else '11 APR 1774','Badonvilliers (Meuse)',['HLG34'])
     if i==974913:
         event('BURI',location='Nécropole nationale de Douaumont, Fleury-devant-Douaumont (Meuse)',refs=['JVR13','JVR27'])
         text_line(2,'NOTE','Transfert depuis le bois Fumin après identification par la plaque.')
