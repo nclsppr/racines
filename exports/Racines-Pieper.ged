@@ -56478,6 +56478,8 @@
 2 SOUR @SKPF3@
 2 SOUR @SFKU3@
 2 SOUR @SBMP6@
+2 SOUR @SFKU14@
+2 SOUR @SFKU15@
 1 DEAT
 2 DATE 25 OCT 1995
 2 PLAC Freyming-Merlebach
@@ -56504,6 +56506,8 @@
 2 SOUR @SKPF3@
 2 SOUR @SFKU3@
 2 SOUR @SBMP6@
+2 SOUR @SFKU14@
+2 SOUR @SFKU15@
 1 OCCU Employé de bureau en 1934
 2 SOUR @SKUX3@
 2 SOUR @SKUX4@
@@ -56528,6 +56532,8 @@
 2 SOUR @SKPF3@
 2 SOUR @SFKU3@
 2 SOUR @SBMP6@
+2 SOUR @SFKU14@
+2 SOUR @SFKU15@
 1 FAMC @F11@
 2 STAT challenged
 1 ASSO @I960258@
@@ -56538,7 +56544,8 @@
 1 FAMS @F960085@
 1 NOTE Johann à la naissance, n° 129. Époux de Joséphine Marie Adt. Le relevé du mariage retrouvé par le nom des deux parents fait de Jean le second fils probable de Nicolas Kupper et Anne Pfeiffer. En 1934, le secrétaire de l’Œuvre d
 2 CONC es vieux militaires au 12 rue de Forbach porte le même nom. Ce sera l’adresse du faire-part d’Anne en 1937. Un Jean Kupper est aussi secrétaire des colombophiles de Merlebach. Son âge manque pour l’identifier avec certitude. Le
-2 CONC s 19 et 20 février 1937, deux comités citent un secrétaire nommé Jean Kupper. Son identification reste à établir.
+2 CONC s 19 et 20 février 1937, deux comités citent un secrétaire nommé Jean Kupper. Son identification reste à établir. En octobre, deux journaux donnent le secrétariat de l’amicale de l’Est mosellan à J. Kupper, de Merlebach. L’
+2 CONC initiale laisse ouverte la question de l’identité.
 1 SOUR @SKUX3@
 1 SOUR @SKUX4@
 1 SOUR @SKUX18@
@@ -56562,6 +56569,8 @@
 1 SOUR @SKPF3@
 1 SOUR @SFKU3@
 1 SOUR @SBMP6@
+1 SOUR @SFKU14@
+1 SOUR @SFKU15@
 0 @I960257@ INDI
 1 NAME Joséphine Marie /ADT/
 2 GIVN Joséphine Marie
@@ -85762,26 +85771,20 @@
 2 PLAC Puttelange-aux-Lacs (Moselle)
 2 SOUR @SAVS1@
 2 SOUR @SAVS15@
+1 DEAT
+2 DATE 15 MAY 1913
+2 PLAC Sarreguemines (Moselle)
+2 SOUR @SAVS27@
 1 OCCU Commerçante
-2 SOUR @SAVS1@
-2 SOUR @SAVS2@
-2 SOUR @SAVS4@
-2 SOUR @SAVS6@
+2 DATE 29 JUL 1893
+2 PLAC Sarreguemines (Moselle)
 2 SOUR @SAVS15@
-2 SOUR @SAVS16@
-2 SOUR @SAVS17@
-2 SOUR @SAVS18@
-2 SOUR @SAVS22@
-2 SOUR @SAVS23@
-2 SOUR @SAVS24@
-2 SOUR @SAVS25@
-2 SOUR @SAVS26@
 1 FAMC @F974386@
 2 STAT challenged
 1 FAMS @F974375@
 1 FAMS @F974388@
 1 NOTE Les deux mariages donnent le même jour de naissance et les mêmes parents. En 1893, la veuve de Johann Fritz tient un commerce. Elle épouse Adam Merker, lui aussi horloger. Les deux dernières naissances donnent Maria Luise au lieu d
-2 CONC e Marie. Vérifier ce second prénom à Puttelange.
+2 CONC e Marie. Vérifier ce second prénom à Puttelange. En 1913, Adam déclare le décès de sa femme, veuve de Johann Fritz et fille du boulanger Michel Müller et de Barbe Houvig. Le second prénom revient en 1925 au mariage de Paula.
 1 SOUR @SAVS1@
 1 SOUR @SAVS2@
 1 SOUR @SAVS4@
@@ -85795,6 +85798,11 @@
 1 SOUR @SAVS24@
 1 SOUR @SAVS25@
 1 SOUR @SAVS26@
+1 SOUR @SAVS27@
+1 SOUR @SAVS28@
+1 SOUR @SAVS29@
+1 SOUR @SAVS31@
+1 SOUR @SAVS33@
 0 @I974512@ INDI
 1 NAME Karl /ROLLAR/
 2 GIVN Karl
@@ -86789,14 +86797,32 @@
 2 PLAC Unter-Mengelbach (Hesse)
 2 SOUR @SAVS15@
 1 OCCU Horloger
+2 DATE 29 JUL 1893
+2 PLAC Sarreguemines (Moselle)
 2 SOUR @SAVS15@
-2 SOUR @SAVS16@
-2 SOUR @SAVS17@
+1 OCCU Horloger
+2 DATE 16 MAY 1913
+2 PLAC Sarreguemines (Moselle)
+2 SOUR @SAVS27@
+1 OCCU Horloger
+2 DATE 21 MAY 1918
+2 PLAC Sarreguemines (Moselle)
+2 SOUR @SAVS31@
+2 SOUR @SAVS32@
+1 OCCU Horloger
+2 DATE 30 SEP 1925
+2 PLAC Sarreguemines (Moselle)
+2 SOUR @SAVS33@
 1 FAMS @F974388@
-1 NOTE Fils de Georg Merker et Margaretha Wolf. Il signe après son mariage avec la veuve de l’horloger Johann Fritz.
+1 NOTE Fils de Georg Merker et Margaretha Wolf. Il signe après son mariage avec la veuve de l’horloger Johann Fritz. Son nom dans la table des décès de 1913 renvoie à celui de sa femme. Le 21 mai 1918, il signe au mariage de sa fille aîn
+2 CONC ée, puis en 1925 il est toujours cité comme horloger.
 1 SOUR @SAVS15@
 1 SOUR @SAVS16@
 1 SOUR @SAVS17@
+1 SOUR @SAVS27@
+1 SOUR @SAVS31@
+1 SOUR @SAVS32@
+1 SOUR @SAVS33@
 0 @I974552@ INDI
 1 NAME Joseph /LÉGER/
 2 GIVN Joseph
@@ -86839,9 +86865,13 @@
 2 PLAC Sarreguemines (Moselle)
 2 SOUR @SAVS22@
 1 FAMC @F974388@
-1 NOTE Le 1er février, l’horloger déclare sa fille née le 25 janvier à deux heures du matin.
+1 FAMS @F974404@
+1 NOTE Le 1er février, l’horloger déclare sa fille née le 25 janvier à deux heures du matin. Maria Stefanie dans l’acte de mariage, le 21 mai 1918. Elle signe « Maria Maykemper geborene Merker ». Son père est témoin.
 1 SOUR @SAVS22@
 1 SOUR @SAVS15@
+1 SOUR @SAVS30@
+1 SOUR @SAVS31@
+1 SOUR @SAVS32@
 0 @I974555@ INDI
 1 NAME Anne Victorine /MERKER/
 2 GIVN Anne Victorine
@@ -86872,32 +86902,43 @@
 2 DATE 2 APR 1896
 2 PLAC Sarreguemines (Moselle)
 2 SOUR @SAVS24@
+2 SOUR @SMLE18@
 1 DEAT
-2 DATE 25 APR 1982
+2 DATE 25 APR 1992
 2 PLAC Sarreguemines (Moselle)
 2 SOUR @SAVS24@
+2 SOUR @SMLE18@
 1 FAMC @F974388@
-1 NOTE Margaretha Josephine. Décès lu dans la marge de l’acte de naissance.
+1 NOTE Margaretha Josephine. Décès lu dans la marge de l’acte de naissance. L’Insee confirme ses dates et son décès à 96 ans, acte n° 166.
 1 SOUR @SAVS24@
 1 SOUR @SAVS15@
+1 SOUR @SMLE18@
 0 @I974557@ INDI
-1 NAME Barbe Madeleine Paule /MERKER/
-2 GIVN Barbe Madeleine Paule
+1 NAME Barbe Madeleine Paula /MERKER/
+2 GIVN Barbe Madeleine Paula
 2 SURN MERKER
 1 SEX F
 1 BIRT
 2 DATE 3 AUG 1897
 2 PLAC Sarreguemines (Moselle)
 2 SOUR @SAVS25@
+2 SOUR @SROS57@
 1 DEAT
-2 DATE 15 AUG 1983
+2 DATE 15 AUG 1993
 2 PLAC Sarreguemines (Moselle)
 2 SOUR @SAVS25@
+2 SOUR @SROS57@
 1 FAMC @F974388@
 2 STAT challenged
-1 NOTE Barbara Magdalena Paula. Sa naissance et son décès sont inscrits sur la même feuille. Le père donne deux prénoms à son épouse, Maria Luise.
+1 FAMS @F974405@
+1 NOTE Barbara Magdalena Paula. Sa naissance et son décès sont inscrits sur la même feuille. Le père donne deux prénoms à son épouse, Maria Luise. Le registre du mariage donne Paula, elle signe « Pauline Bund née Merker ». L’Insee c
+2 CONC onfirme ses trois prénoms et son décès à 96 ans, acte n° 306.
 1 SOUR @SAVS25@
 1 SOUR @SAVS15@
+1 SOUR @SAVS33@
+1 SOUR @SAVS35@
+1 SOUR @SAVS36@
+1 SOUR @SROS57@
 0 @I974558@ INDI
 1 NAME Georges Alfred /MERKER/
 2 GIVN Georges Alfred
@@ -87338,12 +87379,6 @@
 2 GIVN Marcel Étienne
 2 SURN FRITZ
 1 SEX M
-1 EVEN
-2 DATE 6 MAY 1924
-2 PLAC Le Mans (Sarthe)
-2 SOUR @SAVM1@
-2 TYPE Mariage mentionné en marge de la naissance
-2 NOTE Prénoms lus Juliette Renée. Nom de l’épouse à confirmer avant de créer sa fiche.
 1 BIRT
 2 DATE 11 MAY 1897
 2 PLAC Mayenne (Mayenne)
@@ -87353,11 +87388,13 @@
 2 PLAC Lanvallay (Côtes-d’Armor)
 2 SOUR @SAVM1@
 1 FAMC @F974398@
-1 NOTE Né au Pavé Morin le 11 mai à 21 h 30. Son père le présente le lendemain à 11 h 30. En marge, mariage le 6 mai 1924 au Mans et décès le 18 octobre 1948 à Lanvallay, alors dans les Côtes-du-Nord. On lit Juliette Renée. Le nom d
-2 CONC e son épouse reste à vérifier dans le registre du Mans.
+1 FAMS @F974406@
+1 NOTE Né au Pavé Morin le 11 mai à 21 h 30. Son père le présente le lendemain à 11 h 30. En marge, mariage le 6 mai 1924 au Mans et décès le 18 octobre 1948 à Lanvallay, alors dans les Côtes-du-Nord. La même date et le nom de Marce
+2 CONC l en marge de la naissance de Juliette Renée Antoinette Théfenne à Fougères identifient son épouse.
 1 SOUR @SAVM1@
 1 SOUR @SAVM2@
 1 SOUR @SAVM3@
+1 SOUR @SAVM4@
 0 @I974575@ INDI
 1 NAME Louis Félix /OURSEL/
 2 GIVN Louis Félix
@@ -87540,6 +87577,93 @@
 1 NOTE Comme sa mère Rosalie, elle est blanchisseuse. Fille de Jean, ouvrier en paillassons. Mariée quatre jours avant ses dix-sept ans. Divorce mentionné en marge du mariage. Sa naissance porte en marge un autre mariage en 1913.
 1 SOUR @SPMT16@
 1 SOUR @SPMT8@
+0 @I974591@ INDI
+1 NAME Johann Heinrich Friedrich /MAYKEMPER/
+2 GIVN Johann Heinrich Friedrich
+2 SURN MAYKEMPER
+1 SEX M
+1 BIRT
+2 DATE 7 JAN 1896
+2 PLAC Kreuznach, Allemagne
+2 SOUR @SAVS31@
+1 OCCU Technicien
+2 DATE 21 MAY 1918
+2 PLAC Sarreguemines (Moselle)
+2 SOUR @SAVS31@
+1 FAMS @F974404@
+1 NOTE Domicilié à Kreuznach au mariage de 1918. Date et lieu de naissance d’après le mariage.
+1 SOUR @SAVS30@
+1 SOUR @SAVS31@
+1 SOUR @SAVS32@
+0 @I974592@ INDI
+1 NAME Charles /BUND/
+2 GIVN Charles
+2 SURN BUND
+1 SEX M
+1 BIRT
+2 DATE 16 NOV 1887
+2 PLAC Sarreguemines (Moselle)
+2 SOUR @SAVS36@
+2 SOUR @SAVS33@
+1 DEAT
+2 DATE 9 AUG 1985
+2 PLAC Sarreguemines (Moselle)
+2 SOUR @SAVS36@
+1 OCCU Mécanicien
+2 DATE 30 SEP 1925
+2 PLAC Sarreguemines (Moselle)
+2 SOUR @SAVS33@
+1 FAMS @F974405@
+1 NOTE Déclaré Karl le 17 novembre par Joseph Bund. Sa naissance porte en marge son mariage avec Barbe Madeleine Paula Merker et son décès. Il signe Charles au mariage. Le fichier Insee de 1985 ne donne aucun décès correspondant. Le 9 ao
+2 CONC ût repose sur la mention en marge. Charles Jacob Bund, né à Zinswiller en 1891 et mort à Strasbourg, est un homonyme.
+1 SOUR @SAVS33@
+1 SOUR @SAVS34@
+1 SOUR @SAVS36@
+1 SOUR @SAVS37@
+1 SOUR @SAVS35@
+1 SOUR @SRMB1@
+0 @I974593@ INDI
+1 NAME Juliette Renée Antoinette /THÉFENNE/
+2 GIVN Juliette Renée Antoinette
+2 SURN THÉFENNE
+1 SEX F
+1 BIRT
+2 DATE 12 DEC 1906
+2 PLAC Fougères (Ille-et-Vilaine)
+2 SOUR @SAVM4@
+2 SOUR @SCIN1982@
+1 DEAT
+2 DATE 28 JUN 1982
+2 PLAC Rennes (Ille-et-Vilaine)
+2 SOUR @SAVM4@
+2 SOUR @SCIN1982@
+1 FAMS @F974406@
+1 FAMS @F974407@
+1 NOTE Née à dix heures et déclarée à seize heures par son père, comptable. Les mentions en marge de trois naissances confirment les mariages avec Marcel Fritz puis André Piron. Renée dans les actes, Reine dans le fichier de l’Insee
+2 CONC . Les dates et les lieux de naissance et de décès coïncident.
+1 SOUR @SAVM4@
+1 SOUR @SAVM1@
+1 SOUR @SAVM5@
+1 SOUR @SCIN1982@
+0 @I974594@ INDI
+1 NAME André Pierre /PIRON/
+2 GIVN André Pierre
+2 SURN PIRON
+1 SEX M
+1 BIRT
+2 DATE 17 MAR 1922
+2 PLAC Médréac (Ille-et-Vilaine)
+2 SOUR @SAVM5@
+2 SOUR @SPPI90@
+1 DEAT
+2 DATE 19 JAN 1990
+2 PLAC Rennes (Ille-et-Vilaine)
+2 SOUR @SPPI90@
+1 FAMS @F974407@
+1 NOTE La mention du mariage avec Juliette Renée Antoinette Théfenne figure en marge de son acte de naissance, dressé le 18 mars.
+1 SOUR @SAVM5@
+1 SOUR @SAVM4@
+1 SOUR @SPPI90@
 0 @I974220@ INDI
 1 NAME Elisabeth /MOHR/
 2 GIVN Elisabeth
@@ -100203,6 +100327,52 @@
 2 PLAC Paris 20ᵉ
 2 SOUR @SPMT8@
 1 SOUR @SPMT8@
+0 @F974404@ FAM
+1 HUSB @I974591@
+1 WIFE @I974554@
+1 MARR
+2 DATE 21 MAY 1918
+2 PLAC Sarreguemines (Moselle)
+2 SOUR @SAVS31@
+2 SOUR @SAVS32@
+2 SOUR @SAVS30@
+1 SOUR @SAVS31@
+1 SOUR @SAVS32@
+1 SOUR @SAVS30@
+0 @F974405@ FAM
+1 HUSB @I974592@
+1 WIFE @I974557@
+1 MARR
+2 DATE 30 SEP 1925
+2 PLAC Sarreguemines (Moselle)
+2 SOUR @SAVS33@
+2 SOUR @SAVS36@
+2 SOUR @SAVS34@
+2 SOUR @SAVS35@
+1 SOUR @SAVS33@
+1 SOUR @SAVS36@
+1 SOUR @SAVS34@
+1 SOUR @SAVS35@
+0 @F974406@ FAM
+1 HUSB @I974574@
+1 WIFE @I974593@
+1 MARR
+2 DATE 6 MAY 1924
+2 PLAC Le Mans (Sarthe)
+2 SOUR @SAVM1@
+2 SOUR @SAVM4@
+1 SOUR @SAVM1@
+1 SOUR @SAVM4@
+0 @F974407@ FAM
+1 HUSB @I974594@
+1 WIFE @I974593@
+1 MARR
+2 DATE 9 JUN 1950
+2 PLAC Rennes (Ille-et-Vilaine)
+2 SOUR @SAVM4@
+2 SOUR @SAVM5@
+1 SOUR @SAVM4@
+1 SOUR @SAVM5@
 0 @F974320@ FAM
 1 HUSB @I974221@
 1 WIFE @I974222@
@@ -117974,7 +118144,7 @@
 1 TITL Planet Schule • Die Schwarzwaldbauern, la transmission de la ferme et le logement des parents en Forêt-Noire
 1 NOTE https://www.planet-schule.de/schwerpunkt/der-schwarzwald/die-schwarzwaldbauern-hintergrund-100.html
 0 @SRMB1@ SOUR
-1 TITL Insee • Fichier des décès de 1985, Pierre Leidinger, né à Rombas (57591), décès à Metz (57463), acte n° 442
+1 TITL Insee • Fichier des décès de 1985, Pierre Leidinger, né à Rombas (57591), décès à Metz (57463), acte n° 442 • Homonyme écarté, Charles Jacob Bund, Zinswiller, décès à Strasbourg, ligne 328 001
 1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-184643/deces-1985.txt
 0 @SRMB2@ SOUR
 1 TITL GénéaFrance • Pierre Leidinger, Rombas 1909 et Metz 1985, d’après les décès de l’Insee
@@ -123102,7 +123272,7 @@
 1 TITL Insee • Décès de 1988, François Paul Mangenot à Melun, n° 320
 1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-184849/deces-1988.txt
 0 @SROS57@ SOUR
-1 TITL Insee • Décès de 1993, Raymond Effling à Épinal, n° 574
+1 TITL Insee • Décès de 1993, Raymond Effling à Épinal, n° 574 • Barbe Madeleine Paula Merker, ligne 379 787, Sarreguemines n° 306
 1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-185630/deces-1993.txt
 0 @SROS58@ SOUR
 1 TITL Insee • Décès de 1973, Pauline Julienne Donnen à Villerupt, n° 70
@@ -125561,7 +125731,7 @@
 1 TITL Insee, fichier des décès de 1976 • Edmond Leidinger à Metz, n° 2173, et Édouard Pierre Leidinger à Briey, n° 37
 1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-183230/deces-1976.txt
 0 @SMLE18@ SOUR
-1 TITL Insee, fichier des décès de 1992 • Albert Jacques Leidinger à Amnéville, n° 76
+1 TITL Insee, fichier des décès de 1992 • Albert Jacques Leidinger à Amnéville, n° 76 • Marguerite Joséphine Merker, ligne 268 529, Sarreguemines n° 166
 1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-185542/deces-1992.txt
 0 @SMLE19@ SOUR
 1 TITL Insee, fichier des décès de 2012 • Marcelle Marie Reifer à Briey, n° 345
@@ -128506,7 +128676,7 @@
 1 TITL Insee • Décès de 1977, lignes 207741 et 207742, Charles François et Paul Victor Crouvoisier, actes n° 8 et n° 308
 1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-183343/deces-1977.txt
 0 @SCIN1982@ SOUR
-1 TITL Insee • Décès de 1982, ligne 232205, Anne Claire Romac, Saint-Laurent-de-Chamousset, n° 17
+1 TITL Insee • Décès de 1982, ligne 232205, Anne Claire Romac, Saint-Laurent-de-Chamousset, n° 17 • Juliette Reine Antoinette Théfenne, ligne 139 365, Rennes n° 1499
 1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-184439/deces-1982.txt
 0 @SCIN2022@ SOUR
 1 TITL Insee • Décès de 2022, ligne 224252, Claire Mathilde Crouvoisier, Saint-Laurent-de-Chamousset, n° 21
@@ -132031,7 +132201,7 @@
 1 TITL Insee • Fichier des décès de 1988, ligne 235 206, Friederic Guillaume Nicolas Pieper, n° 301 • Georges Alfred Merker, ligne 237 820, Strasbourg n° 267
 1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-184849/deces-1988.txt
 0 @SPPI90@ SOUR
-1 TITL Insee • Fichier des décès de 1990, ligne 292 130, Pierre Auguste Pieper, n° 204
+1 TITL Insee • Fichier des décès de 1990, ligne 292 130, Pierre Auguste Pieper, n° 204 • André Pierre Piron, ligne 94 267, Rennes n° 192
 1 NOTE https://static.data.gouv.fr/resources/fichier-des-personnes-decedees/20191209-185413/deces-1990.txt
 0 @SPPI97@ SOUR
 1 TITL Insee • Fichier des décès de 1997, ligne 464 088, Pauline Marie Pieper, n° 296
@@ -134275,7 +134445,7 @@
 1 TITL Archives municipales de Sarreguemines • 8E/28, 1896, vue 124, naissance n° 105, Marguerite Joséphine Merker et mentions en marge
 1 NOTE https://archives.sarreguemines.fr/ark:/84138/gxt4b9pkmv62/20c4a494-ca87-4b5e-9e49-1ce79f1968a0
 0 @SAVS25@ SOUR
-1 TITL Archives municipales de Sarreguemines • 8E/29, 1897, vue 318, naissance n° 296, Barbe Madeleine Paule Merker et mentions en marge
+1 TITL Archives municipales de Sarreguemines • 8E/29, 1897, vue 318, naissance n° 296, Barbe Madeleine Paula Merker et mentions en marge
 1 NOTE https://archives.sarreguemines.fr/ark:/84138/bcq87rvf0hk6/f6376837-db8c-4c2a-84cc-2801d1533925
 0 @SAVS26@ SOUR
 1 TITL Archives municipales de Sarreguemines • 8E/32, 1900, vue 354, naissance n° 333, Georges Alfred Merker et mentions en marge
@@ -134718,4 +134888,52 @@
 0 @SPLU131@ SOUR
 1 TITL National Archives, RG 85 • Arrivées à New York, T612, bobine 768, vue 805, index de troisième classe de l’Europa, Jakob Pieper, renvoi à 62-5 · Statue of Liberty–Ellis Island Foundation
 1 NOTE https://www.statueofliberty.org/arrival-details/?id=QG2Q-9G6V
+0 @SAVS27@ SOUR
+1 TITL Archives municipales de Sarreguemines • 11E/46, décès de 1913, vue 150, n° 132 du 16 mai, déclaration d’Adam Merker, décès de Marie Müller le 15
+1 NOTE https://archives.sarreguemines.fr/ark:/84138/nfgdlq9hwx05/e2998139-ff45-4a20-a561-9aa639f00cdb
+0 @SAVS28@ SOUR
+1 TITL Archives municipales de Sarreguemines • 11E/46, décès de 1913, vue 11, table, ligne 237, renvoi au n° 132 sous Merker Adam
+1 NOTE https://archives.sarreguemines.fr/ark:/84138/nfgdlq9hwx05/b6de4ac0-4995-4681-a86c-ced769c0b2a2
+0 @SAVS29@ SOUR
+1 TITL Archives municipales de Sarreguemines • 11E/46, décès de 1913, vue 12, table, ligne 265, renvoi au n° 132 sous Müller Marie, épouse Merker
+1 NOTE https://archives.sarreguemines.fr/ark:/84138/nfgdlq9hwx05/0b67a96f-1dcc-40ab-aa79-2f06ac9e0787
+0 @SAVS30@ SOUR
+1 TITL Archives municipales de Sarreguemines • 9E/50, mariages de 1918, vue 4, table, Maykemper et Merker, n° 24
+1 NOTE https://archives.sarreguemines.fr/ark:/84138/dtbkqv3x90m1/64454a01-e7fd-40e3-879c-6d1082bf92fe
+0 @SAVS31@ SOUR
+1 TITL Archives municipales de Sarreguemines • 9E/50, mariages de 1918, vue 54, n° 24 du 21 mai, Johann Heinrich Friedrich Maykemper et Maria Stefanie Merker
+1 NOTE https://archives.sarreguemines.fr/ark:/84138/dtbkqv3x90m1/4f8a6949-c21d-40ad-823b-a5d1cc7ced81
+0 @SAVS32@ SOUR
+1 TITL Archives municipales de Sarreguemines • 9E/50, mariages de 1918, vue 55, n° 24, signatures des époux et des témoins, dont Adam Merker
+1 NOTE https://archives.sarreguemines.fr/ark:/84138/dtbkqv3x90m1/9aee9d00-f68c-4966-bef9-65b7631f30a3
+0 @SAVS33@ SOUR
+1 TITL Archives municipales de Sarreguemines • 9E/55, mariages de 1925, vue 223, n° 85 du 30 septembre, Charles Bund et Barbe Madeleine Paula Merker, signature « Pauline Bund née Merker »
+1 NOTE https://archives.sarreguemines.fr/ark:/84138/529xc40d1s3h/f967a23d-b485-4c8d-8eb1-b23b127fc5d8
+0 @SAVS34@ SOUR
+1 TITL Archives municipales de Sarreguemines • 9E/55, mariages de 1925, vue 251, table, ligne 19 à gauche, Charles Bund, n° 85
+1 NOTE https://archives.sarreguemines.fr/ark:/84138/529xc40d1s3h/a6d2666b-8f6b-47ec-bc33-8d4de90e51ba
+0 @SAVS35@ SOUR
+1 TITL Archives municipales de Sarreguemines • 9E/55, mariages de 1925, vue 252, table, ligne 121 à droite, Merker, n° 85
+1 NOTE https://archives.sarreguemines.fr/ark:/84138/529xc40d1s3h/c16fb956-5c1a-4bd2-b385-877a6aa72d15
+0 @SAVS36@ SOUR
+1 TITL Archives municipales de Sarreguemines • 8E/19, naissances de 1887, vue 337, n° 331 du 17 novembre, Karl Bund, mariage et décès en marge
+1 NOTE https://archives.sarreguemines.fr/ark:/84138/tzcq5nmbsvkg/d9ecb1f6-853d-438f-b049-7ff959a62537
+0 @SAVS37@ SOUR
+1 TITL Archives municipales de Sarreguemines • 8E/19, naissances de 1887, vue 399, table, ligne 63, Bund, n° 331
+1 NOTE https://archives.sarreguemines.fr/ark:/84138/tzcq5nmbsvkg/270227e5-083b-4fd1-b4fe-74b9bc3720b9
+0 @SAVM4@ SOUR
+1 TITL AD Ille-et-Vilaine • Fougères, 10 NUM 35115 6, naissances, exemplaire communal de 1906, vue 88/102, n° 503 en haut à droite, Juliette Renée Antoinette Théfenne et ses deux mariages
+1 NOTE https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/ark:/49933/thtk3j9kfccc/49608/38
+0 @SAVM5@ SOUR
+1 TITL AD Ille-et-Vilaine • Médréac, 10 NUM 35171 461, naissances, greffe de 1922, vue 4/11, n° 14 au milieu à gauche, André Pierre Piron et mariage avec Juliette Théfenne
+1 NOTE https://archives-en-ligne.ille-et-vilaine.fr/thot_internet/ark:/49933/tht8gthtbkww/725304/4
+0 @SFKU13@ SOUR
+1 TITL Metzer freies Journal • 4 septembre 1935, n° 206, p. 8, col. 3, Stiring-Wendel, « Brieftaubensport », les dix premiers prix depuis Verdun
+1 NOTE https://kiosque.limedia.fr/ark:/79345/df1vzpddnhgnrlj2/p8
+0 @SFKU14@ SOUR
+1 TITL Metzer freies Journal • 20 octobre 1937, n° 244, p. 6, col. 4 et 5, Merlebach, les statuts de l’amicale colombophile et le bureau
+1 NOTE https://kiosque.limedia.fr/ark:/79345/dwc9p18bd4gk718w/p6
+0 @SFKU15@ SOUR
+1 TITL Le Lorrain • 22 octobre 1937, p. 5, col. 3, art. 576, Merlebach, fondation de l’Amicale colombophile de l’Est mosellan
+1 NOTE https://kiosque.limedia.fr/ark:/79345/d6zv3xk6hn2hlvm9/p5
 0 TRLR

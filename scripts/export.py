@@ -1391,8 +1391,8 @@ relative_birth_refs.update({
     974520:['BCN2','BCN4','MNC19'],974537:['BCN3','BCN14'],974538:['BCN17'],974539:['BCN16','BCN18'],974528:['MNC20','VS80']
 })
 relative_death_refs.update({965479:['GHC45'],965481:['CIN1984'],974233:['JRF2','JRF12'],974528:['VS80']})
-relative_birth_refs.update({974549: ['AVS18', 'AVS21'], 974550: ['AVS10', 'AVS13', 'AVS11'], 974551: ['AVS15'], 974552: ['AVE1', 'AVE5'], 974553: ['AVE5'], 974554: ['AVS22'], 974555: ['AVS23', 'VS73'], 974556: ['AVS24'], 974557: ['AVS25'], 974558: ['AVS26', 'PPI88']})
-relative_death_refs.update({974547: ['AVS1', 'AVS15'], 974548: ['AVS1', 'AVS15'], 974549: ['AVS18', 'AVS19', 'AVS20'], 974550: ['AVS13', 'AVS14'], 974555: ['AVS23', 'VS73'], 974556: ['AVS24'], 974557: ['AVS25'], 974558: ['AVS26', 'PPI88']})
+relative_birth_refs.update({974549: ['AVS18', 'AVS21'], 974550: ['AVS10', 'AVS13', 'AVS11'], 974551: ['AVS15'], 974552: ['AVE1', 'AVE5'], 974553: ['AVE5'], 974554: ['AVS22'], 974555: ['AVS23', 'VS73'], 974556: ['AVS24', 'MLE18'], 974557: ['AVS25', 'ROS57'], 974558: ['AVS26', 'PPI88']})
+relative_death_refs.update({974547: ['AVS1', 'AVS15'], 974548: ['AVS1', 'AVS15'], 974549: ['AVS18', 'AVS19', 'AVS20'], 974550: ['AVS13', 'AVS14'], 974555: ['AVS23', 'VS73'], 974556: ['AVS24', 'MLE18'], 974557: ['AVS25', 'ROS57'], 974558: ['AVS26', 'PPI88']})
 relative_birth_refs.update({974571:['BCM19','BCM16','BCM17'],974520:['BCM1','BCN2','BCN4','MNC19'],974537:['BCM1','BCN3','BCN14']})
 relative_death_refs.update({974538:['BCM1'],974571:['BCM19','BCM16','BCM17']})
 relative_birth_refs.update({974264:['MLD14'],974517:['MLD49','MLD72'],974561:['MLD16'],974562:['MLD16','MLD47'],974563:['MLD43'],974564:['MLD43'],974565:['MLD43'],974566:['MLD43'],974567:['MLD50'],974568:['MLD43']})
@@ -1405,6 +1405,12 @@ relative_death_refs[974582]=['MLD76']
 relative_birth_refs[974577]=relative_birth_refs[974578]=['MLD65']
 relative_birth_refs[974573]=['AVE13','AVM1','AVF30']
 relative_birth_refs[974574]=relative_death_refs[974574]=['AVM1']
+relative_birth_refs.update({
+    974591:['AVS31'],974592:['AVS36','AVS33'],974593:['AVM4','CIN1982'],974594:['AVM5','PPI90']
+})
+relative_death_refs.update({
+    974511:['AVS27'],974592:['AVS36'],974593:['AVM4','CIN1982'],974594:['PPI90']
+})
 relative_death_refs[974576]=['AVE13']
 relative_birth_refs[969358]=['BAW4','BAW17']
 for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
@@ -1444,10 +1450,6 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     if i in (974510,974573):
         event('RESI','12 MAY 1897','Mayenne (Mayenne)',['AVM1'])
         text_line(2,'NOTE','Au Pavé Morin, dans la déclaration de naissance de leur fils Marcel.')
-    if i==974574:
-        event('EVEN','6 MAY 1924','Le Mans (Sarthe)',['AVM1'])
-        text_line(2,'TYPE','Mariage mentionné en marge de la naissance')
-        text_line(2,'NOTE','Prénoms lus Juliette Renée. Nom de l’épouse à confirmer avant de créer sa fiche.')
     if i==974510:
         raw('1 EVEN')
         raw('2 TYPE Appel au service militaire')
@@ -1631,6 +1633,14 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     elif i==974583:
         occupation('Découpeur',['PMT15','PMT11','PMT12','PMT13'],'','Paris 20ᵉ')
         occupation('Journalier',['PMT9'],'20 APR 1889','Paris 20ᵉ')
+    elif i==974511:occupation(job,['AVS15'],'29 JUL 1893','Sarreguemines (Moselle)')
+    elif i==974551:
+        occupation(job,['AVS15'],'29 JUL 1893','Sarreguemines (Moselle)')
+        occupation(job,['AVS27'],'16 MAY 1913','Sarreguemines (Moselle)')
+        occupation(job,['AVS31','AVS32'],'21 MAY 1918','Sarreguemines (Moselle)')
+        occupation(job,['AVS33'],'30 SEP 1925','Sarreguemines (Moselle)')
+    elif i==974591:occupation(job,['AVS31'],'21 MAY 1918','Sarreguemines (Moselle)')
+    elif i==974592:occupation(job,['AVS33'],'30 SEP 1925','Sarreguemines (Moselle)')
     elif i==974264:occupation(job,['MLD19','MLD20'])
     elif i==974582:occupation(job,['MLD77'],'1911')
     elif i==974579:occupation(job,['MLD72'],'1901')
@@ -2467,6 +2477,19 @@ assert '2 DATE 26 MAR 1975' in records['@I974517@'] and '1 WIFE @I974517@' in re
 assert '1 MARR' not in records['@F974394@']
 assert '1 MARR Y' in records['@F974398@'] and '1 CHIL @I974574@' in records['@F974398@']
 assert '2 DATE 11 MAY 1897' in records['@I974574@'] and '2 DATE 18 OCT 1948' in records['@I974574@']
+for number,husband,wife,day in [(974404,974591,974554,'21 MAY 1918'),(974405,974592,974557,'30 SEP 1925'),
+                               (974406,974574,974593,'6 MAY 1924'),(974407,974594,974593,'9 JUN 1950')]:
+    union=records[f'@F{number}@']
+    assert f'1 HUSB @I{husband}@' in union and f'1 WIFE @I{wife}@' in union and f'2 DATE {day}' in union
+assert '2 DATE 15 MAY 1913' in records['@I974511@'] and '1 DEAT' not in records['@I974551@']
+# Âges indiqués dans la chronique, recalculés depuis les événements exportés.
+for sister,days,source in [(974556,23,'MLE18'),(974557,12,'ROS57')]:
+    record=records[f'@I{sister}@']
+    birth,death=[datetime.strptime(record[record.index('1 '+event)+1],'2 DATE %d %b %Y')
+                 for event in ('BIRT','DEAT')]
+    assert (death-birth.replace(year=birth.year+96)).days==days
+    assert f'2 SOUR @S{source}@' in record[record.index('1 DEAT')+1:]
+assert '2 DATE 6 MAY 1924' not in records['@I974574@']
 assert '1 OCCU Brodeuse' in records['@I974573@']
 assert '2 STAT challenged' in records['@I974564@'] and '2 STAT challenged' not in records['@I974568@']
 assert '1 MARR' not in records['@F13@']

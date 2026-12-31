@@ -602,6 +602,10 @@ assert.equal(relatives[974577].born,'vers 1913');
 assert.equal(relatives[974578].born,'vers 1907');
 assert.deepEqual(parentsOf(974510),[974494,974502]);
 assert.deepEqual(parentsOf(974573),[974575,974576]);
+for(const [i,day] of [[974511,'15 mai 1913'],[974556,'25 avril 1992'],[974557,'15 août 1993'],[974592,'9 août 1985'],[974593,'28 juin 1982'],[974594,'19 janvier 1990']])assert.equal(relatives[i].died,day);
+for(const [a,b] of [[974591,974554],[974592,974557],[974574,974593],[974594,974593]]){
+ assert(kinship.get(a).has(b)&&kinship.get(b).has(a));
+}
 assert.deepEqual(parentsOf(974574),[974510,974573]);
 assert.equal(relatives[974574].born,'11 mai 1897');
 assert.equal(relatives[974574].died,'18 octobre 1948');
