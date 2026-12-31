@@ -186,7 +186,11 @@ const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,eva
     for(const id of ['heritage-coldharbor','heritage-relais'])assert(article.includes('id="'+id+'"')&&article.includes('href="#'+id+'"'));
     for(const photo of ['browner','coldHarbor','coldCamp'])assert(images[photo]&&article.includes(images[photo]));
     assert(article.includes(e(S.PCH7.url))&&article.includes('≈ 7 s')&&article.includes('25 s'));
-    assert.equal((article.match(/<a href="#heritage-/g)||[]).length,47);
+    const sommaire=article.split('class="h-picks ')[1].split('</div>')[0];
+    const ancres=[...sommaire.matchAll(/href="#(heritage-[^"]+)"/g)].map(m=>m[1]);
+    assert.equal(ancres.length,49);
+    assert.equal(new Set(ancres).size,49);
+    for(const id of ancres)assert(article.includes('id="'+id+'"'),id);
     assert(article.includes('id="heritage-victoire"')&&article.includes('href="#heritage-victoire"'));
     for(const k of ['PMTV25','PMTV26','PMTV27','PMTV32','PMTV31','PMTV35','CHAL2'])assert(article.includes(e(S[k].url)));
     assert(images.tenon1908&&article.includes(images.tenon1908));
@@ -203,6 +207,11 @@ const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,eva
     for(const photo of ['paquebot','manifeste1886','valleeLyngdal'])assert(images[photo]&&article.includes(images[photo]));
     assert.equal((cinqDuWesternland().match(/<circle /g)||[]).length,5);
     assert.equal(37+32+575,46*14);
+    assert(article.includes('id="heritage-barriere"')&&article.includes('href="#heritage-barriere"'));
+    assert.equal((article.match(/<tr><th scope="row">(?:18|19|20|21|22|23)</g)||[]).length,6);
+    assert(article.includes('id="heritage-merker"')&&article.includes('href="#heritage-merker"'));
+    assert(article.includes(images.mariaCongres));
+    for(const k of ['MFX1','MFX5','MFX6','MFX7','MFF1','MFF4','MFF11','MFF12'])assert(article.includes(e(S[k].url)));
     assert(article.includes('id="heritage-maykemper"')&&article.includes('href="#heritage-maykemper"'));
     for(const k of ['MYA2','MYA3','MYA4','MYA6','MYU5','MYU6','MYU7','MYB2','MYB3','MYB4','MYB5','MYB6','MYB7'])assert(article.includes(e(S[k].url)));
     for(const photo of ['avionPhoto','avionCouverture'])assert(images[photo]&&article.includes(images[photo]));
@@ -561,6 +570,14 @@ for(const [alias,keys] of Object.entries({
   quatretenon:['PMTV31', 'PMT3', 'PMT4', 'PMT1', 'PMT2', 'PMTV35', 'PMT9', 'PMT34', 'PMTV18', 'PMTV25'],
   nathalievacon:['PMTV29', 'PMTV30', 'PFD11', 'PMTV13', 'PMTV14'],
   ruegobelins:['PMTV37', 'PMTV42', 'PMTV41', 'PMTV38', 'PMTV39', 'PMTV40', 'PMTV32', 'PMTV36'],
+  merkercongres:['MFX6', 'MYU6', 'MYU7', 'MFX1', 'MFX2', 'MFX3', 'MFX4', 'MFX5', 'MFX7', 'MFX8', 'AVS22', 'AVS31', 'AVS32', 'MYT7', 'MYT8', 'MYT9', 'MYU5'],
+  ailesfrancfort:['MFF1', 'MFF2', 'MFF3', 'MFF4', 'MFF5', 'MFF6', 'MFF7', 'MFF8', 'MFF9', 'MYT2', 'MYT3', 'MYT5', 'MYA1', 'MYA4', 'MYA5', 'AVS31', 'AVS32'],
+  dossard607:['MFF10', 'MFF11', 'MFF12', 'MFF1', 'MFF4', 'MYA4', 'MYA5', 'MFF13', 'MFF14', 'MFF15', 'MFF16', 'MFF17', 'MFF18'],
+  horlogercorbeil:['CBL9', 'CBL10', 'CBL11', 'AVP11', 'AVE7', 'AVF16', 'AVE8', 'AVP9'],
+  couturierebolay:['CBL22', 'CBL21', 'CBL1', 'CBL3', 'CBL4', 'CBL7', 'CBL13', 'CBL14', 'CBL15', 'CBL17', 'CBL18', 'CBL19', 'CBL20', 'CBL23', 'CBL24', 'AVF24', 'AVF25'],
+  gardebarriere:['TEIL2', 'CHMZ1', 'TEIL1', 'GAT1', 'GAT2', 'AVM4', 'AVM1', 'TEIL4', 'GAT9'],
+  septsemaines:['TEIL4', 'TEIL5', 'TEIL1', 'TEIL2', 'TEIL3', 'TEIL6'],
+  louisadinan:['GAT2', 'GAT3', 'CHMZ9', 'CHMZ6', 'AVM4', 'AVT1', 'AVT2', 'GAT10', 'GAT11', 'GAT4', 'GAT17', 'GAT20', 'GAT21', 'TEIL2', 'CHMZ1', 'GAT1'],
   troiswilliam:['MLD18', 'MLD1', 'MLD89', 'MLD92', 'MLD93', 'MLD94', 'MLD95', 'MLD96', 'MLD97', 'MLD98'],
   billprince:['MLD109', 'MLD108', 'MLD98', 'MLD101', 'MLD18', 'MLD92', 'MLD99'],
   plongeurs:['MLD102', 'MLD103', 'MLD104', 'MLD107', 'MLD98', 'MLD110'],
@@ -843,7 +860,7 @@ assert.match(sources.BR31.title,/mariages de .*Paul/);
 assert.equal(people[164].father,328);
 assert.equal(people[165].mother,331);
 assert(people[329].saar && people[329].breyer);
-for(const [key,ref] of Object.entries({maykemper:'MYT9',detroit:'MYU1',eauclaire:'MYB7',muzy:'AVC31',onzeaout:'AVT2',hackenspiel:'YIL8',cartegoettelborn:'YIL32',soeurslimbach:'LIMB308',nocesdecembre:'YIL10',noceseva:'YIL2',boisgresaubach:'LIMB399',bergerzenner:'HVS21',ecolesholzsulzbach:'YIL30'})){
+for(const [key,ref] of Object.entries({merkercongres:'MFX6',ailesfrancfort:'MFF1',dossard607:'MFF10',horlogercorbeil:'CBL9',couturierebolay:'CBL22',gardebarriere:'TEIL2',septsemaines:'TEIL4',louisadinan:'GAT2',maykemper:'MYT9',detroit:'MYU1',eauclaire:'MYB7',muzy:'AVC31',onzeaout:'AVT2',hackenspiel:'YIL8',cartegoettelborn:'YIL32',soeurslimbach:'LIMB308',nocesdecembre:'YIL10',noceseva:'YIL2',boisgresaubach:'LIMB399',bergerzenner:'HVS21',ecolesholzsulzbach:'YIL30'})){
  const [book,index]=passagesDirects[key];
  assert.equal(book,'sarre');
  assert(dossiers[book].sections[index][2].includes(ref));

@@ -2130,3 +2130,19 @@ figure.h-tenon figcaption span{margin-top:5px}
 .h-tenon ol li span{font-variant-numeric:tabular-nums;padding-top:1px}
 .h-tenon ol li+li{border-top:1px solid #b5905333}
 @media(max-width:450px){.h-tenon ol li{grid-template-columns:39% 1fr;gap:.6em;font-size:16px}.h-tenon li span,.h-tenon small{font-size:14px}}
+
+figure.h-congres{clear:both;margin:1.55em 0}
+.h-congres>a,.h-congres img{display:block;width:100%;height:auto}
+.h-congres>a{background:#d6d4d1;padding:2.4% 2.8%;box-sizing:border-box;cursor:zoom-in}
+.h-congres figcaption a{color:inherit;text-decoration:underline;text-underline-offset:.16em}
+
+figure.h-teille{clear:both;margin:1.55em 0;max-width:100%}
+.h-teille table{border-collapse:collapse;width:100%;font:500 clamp(15px,2.4vw,19px)/1.32 Barlow,Arial,sans-serif;font-variant-numeric:tabular-nums}
+.h-teille caption{font:500 1.24em/1.2 Georgia,serif;text-align:left;padding:.45em 0;border-top:2px solid currentColor}
+.h-teille :is(th,td){text-align:left;padding:.42em .22em;border-bottom:1px solid #b5905366}
+.h-teille th:first-child{padding-left:0;font-weight:400}
+.h-teille :is(th,td):nth-child(3){text-align:right;padding-right:1em}
+.h-teille td:last-child{padding-right:0}
+.h-teille tbody tr:nth-child(2){background:#b5905324;font-weight:700}
+.h-teille figcaption a{color:inherit;text-decoration:underline;text-underline-offset:.16em}
+@media(max-width:370px){.h-teille table{font-size:14px}.h-teille :is(th,td):nth-child(3){padding-right:.44em}}

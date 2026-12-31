@@ -1397,7 +1397,7 @@ relative_birth_refs.update({
     974490:['AVS3','AVR1','AVR2','AVF2'],974491:['AVR1','AVR7','AVF1'],974494:['AVR1','AVF6'],
     974500:['AVS5','AVR1','AVF3'],974501:['AVR1','AVF4'],974502:['AVE1','AVR1','AVF7'],
     974511:['AVS1','AVS15'],974503:['AVS1','AVF11','AVR2'],974504:['AVF13','AVR1'],974505:['AVF14','AVR1'],
-    974506:['AVF24','AVF29'],974507:['AVF24','AVF29'],974508:['AVE7','AVF21','AVF22'],
+    974506:['CBL24','CBL3','AVF24','AVF29'],974507:['CBL4','AVF24','AVF29'],974508:['AVE7','AVF21','AVF22'],
     974509:['AVE8','AVF21','AVF23'],974559:['AVE7'],974560:['AVE8'],974510:['AVE11','AVF18','AVF19','AVF20']
 })
 relative_death_refs.update({974490:['AVS3','AVS7'],974503:['AVS4','AVS8'],974500:['AVS5','AVS9'],974504:['AVF13','AVR1'],974505:['AVF15','AVF29']})
@@ -1430,14 +1430,14 @@ relative_birth_refs[974577]=['NYB3','MLD65']
 relative_birth_refs[974578]=['MLD65']
 relative_birth_refs[974573]=['AVE13','AVM1','AVF30']
 relative_birth_refs[974574]=relative_death_refs[974574]=['AVM1']
-relative_birth_refs.update({974730:['CHMZ1'],974731:['AVM4','AVT1','AVT2'],974732:['AVT1'],974733:['AVT2']})
+relative_birth_refs.update({974730:['CHMZ1'],974731:['GAT3','GAT2','AVM4','AVT1','AVT2'],974732:['AVT1'],974733:['AVT2']})
 relative_death_refs.update({974732:['AVT4'],974733:['AVT2','AVT5']})
 relative_birth_refs.update({974750:['MLD1'],974751:['MLD1','MLD93'],974752:['MLD98']})
 relative_death_refs[974752]=['MLD98','MLD99','MLD101']
 relative_birth_refs.update({974710:['AVC11','AVC15'],974711:['AVC8'],974712:['AVC1','AVC28'],974714:['AVC19'],974715:['AVC21']})
 relative_death_refs.update({974502:['AVC2'],974560:['AVC4','AVC5','AVC2'],974710:['AVC11','AVC14','AVC15'],974713:['AVC1'],974714:['AVC19','AVC6','AVC1']})
 relative_birth_refs[974608]=['AVP9','AVP10']
-relative_birth_refs.update({974770:['AVC23','AVC24'],974771:['AVC31'],974772:['CHMZ1'],974773:['CHMZ1']})
+relative_birth_refs.update({974770:['AVC23','AVC24'],974771:['AVC31'],974772:['GAT4','GAT1','CHMZ1'],974773:['TEIL4','GAT1','CHMZ1']})
 relative_death_refs.update({974770:['AVC30'],974771:['AVC31']})
 relative_birth_refs[974609]=['AVP5','AVP6','AVP4']
 relative_birth_refs[974509].append('AVP13')
@@ -1467,11 +1467,23 @@ relative_death_refs.update({968215:['CHAL1'],968217:['CHAL1'],968006:['ROS73','R
 relative_birth_refs.update({974793:['PMTV37'],974794:['PMTV38'],974795:['PMTV39','PMTV42'],974796:['PMTV40'],974797:['PMTV42']})
 relative_death_refs.update({974794:['PMTV41'],974796:['PMTV40']})
 relative_birth_refs.update({974800:['BFL13'],974801:['BFL14']})
+relative_birth_refs.update({974802:['CBL11'],974803:['CBL23']})
+relative_birth_refs.update({974804:['TEIL2'],974805:['TEIL2'],974806:['TEIL2'],974807:['TEIL1'],974808:['TEIL3'],
+ 974809:['GAT5','GAT6'],974810:['GAT7'],974811:['GAT9'],974812:['GAT9'],974813:['GAT10'],974814:['GAT10'],
+ 974815:['GAT11'],974816:['GAT4'],974817:['GAT17'],974818:['GAT12','GAT13'],974819:['GAT12'],974820:['GAT14','GAT15'],974821:['GAT14']})
+relative_death_refs.update({974773:['TEIL4','TEIL6'],974807:['TEIL1'],974808:['TEIL5','TEIL6'],974809:['GAT6'],974810:['GAT8'],974818:['GAT13'],974820:['GAT15']})
 relative_birth_refs[969358]=['BAW4','BAW17']
 for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     refs=sources.split()
     person(i,g,s,sex,private=(960025<=i<=960038 or i>=960075 and i!=960160 and not 960443<=i<=960456 and not 960460<=i<=960477 and not 960480<=i<=960526 and not 965081<=i<=965595 and not 965609<=i<=965678 and not 965710<=i<=965761 and not 969300<=i<=969689 and not 969700<=i<=969763 and not 965812<=i<=965948 and not 971500<=i<=971683
             and i not in (974798,974799,974786,974787,974788,974789,974783,974784,974740,974741,960319,967051,967052,974015,974016,974281,974407,974450,974451,974452,974464,974466,974471,974473,974475,974517,974519,974529,974530,974542,974543,974544,974545,974546,974575,974595,974598,974599,974600,974601,974603) and not 970118<=i<=970162 and not birth) and not death)
+    if i in (974591,974554):
+        event('EVEN','BET 1940 AND 1944','Comté de Cook, Illinois (États-Unis)',['MFX1','MFX2','MFX3','MFX4','MFX7'])
+        text_line(2,'TYPE','Enregistrement aux États-Unis')
+        text_line(2,'NOTE','Index de format A, période indicative. '+('Maria Merker, année 1894.' if i==974554 else 'Johann H. Maykemper, année 1896.'))
+        event('EVEN','12 JUN 1951','',['MYU6','MYU7','MFX5','MFX6','MFX7'])
+        text_line(2,'TYPE','Approbation de la suspension d’expulsion par le Congrès')
+        text_line(2,'NOTE','Identification très probable d’après les deux numéros et le nom de naissance de Maria. Aucune naturalisation déduite.')
     if i in (974591,974554):
         event('RESI','1937','Francfort-sur-le-Main (Allemagne)',['MYT6','MYT7','MYT8'])
         text_line(2,'NOTE','Dernière résidence indiquée sur les documents de passage en Amérique du Nord.')
@@ -1486,6 +1498,14 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     if i in (974609,974712):
         event('RESI','25 OCT 1908','Muzy (Eure)',['AVC23'])
         event('RESI','1911','L’Estrée, Muzy (Eure)',['AVC26'])
+    if i in (974494,974502,974508,974802):
+        event('CENS','1866','Corbeil (Essonne)',['CBL9','CBL10','CBL11','AVP11'])
+        text_line(2,'NOTE','Lignes 18 à 21 de la transcription automatique, à contrôler sur image.')
+    if i in (974506,974803):
+        event('CENS','1906','Corbeil (Essonne)',['CBL23','CBL24'])
+        text_line(2,'NOTE','Index du recensement, à contrôler sur image.')
+    if i in (974772,974773,974804,974805,974730,974806):
+        event('CENS','1886','La Vallée, Teillé (Loire-Atlantique)',['TEIL2'])
     if i in (974730,974731):
         event('RESI','11 MAY 1915','30 rue de Sévigné, Fougères (Ille-et-Vilaine)',['AVT1'])
         event('RESI','21 APR 1917','30 rue de Sévigné, Fougères (Ille-et-Vilaine)',['AVT2'])
@@ -1817,6 +1837,16 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
         occupation(job,['AVP3'],'1901','Le Mesnil-sur-l’Estrée (Eure)')
         occupation(job,['AVC20'],'25 JUL 1903','Le Mesnil-sur-l’Estrée (Eure)')
         occupation(job,['AVC4','AVC5'],'15 AUG 1905','Le Mesnil-sur-l’Estrée (Eure)')
+    elif i==974491:
+        occupation(job,['CBL18'],'1886','Corbeil (Essonne)')
+        occupation(job,['CBL21'],'1891','Corbeil (Essonne)')
+    elif i==974501:
+        occupation('Journalier',['CBL13'],'1872','Corbeil (Essonne)')
+        occupation('Horloger à vérifier',['CBL17'],'1886','Corbeil (Essonne)')
+    elif i==974506:
+        for year,key in [(1872,'CBL15'),(1886,'CBL19'),(1891,'CBL22'),(1906,'CBL24')]:
+            occupation(job,[key],str(year),'Corbeil (Essonne)')
+    elif i==974803:occupation(job,['CBL23'],'1906','Corbeil (Essonne)')
     elif i in (974508,974559):
         occupation('Domestique',['AVP9'],'5 APR 1884','Dreux (Eure-et-Loir)')
         occupation('Journalière' if i==974508 else 'Journalier',['AVC11'],'17 SEP 1918','Saint-Rémy-sur-Avre (Eure-et-Loir)')
@@ -1825,7 +1855,13 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
             occupation('Brocheuse' if i==974609 else job,[ref_key],day,town)
         occupation('Couturière à son compte' if i==974609 else 'Menuisier',['AVC26'],'1911','Muzy (Eure)')
     elif i==974771:occupation(job,['AVC31'],'15 JUL 1975','Paris 10ᵉ')
-    elif i==974772:occupation(job,['CHMZ1'],'5 MAR 1878','Chemazé (Mayenne)')
+    elif i==974772:
+        occupation('Garde-barrière',['CHMZ1'],'5 MAR 1878','Chemazé (Mayenne)')
+        occupation('Chef d’équipe',['TEIL2','TEIL3'],'1886','Teillé (Loire-Atlantique)')
+    elif i==974773:
+        occupation(job,['TEIL1'],'26 SEP 1885','Teillé (Loire-Atlantique)')
+        occupation(job,['TEIL2','TEIL3'],'1886','Teillé (Loire-Atlantique)')
+        occupation(job,['TEIL4'],'2 MAR 1887','Teillé (Loire-Atlantique)')
     elif i==974710:
         occupation('Apprenti bourrelier',['AVC9'],'1906','Saint-Rémy-sur-Avre (Eure-et-Loir)')
         occupation(job,['AVC11'],'17 SEP 1918','')
@@ -1860,6 +1896,9 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     elif i==974740:occupation(job,['AVS31'],'21 MAY 1918')
     elif i==974591:
         occupation('Technicien',['AVS31'],'21 MAY 1918','Sarreguemines (Moselle)')
+        occupation('Ingénieur',['MFF1','MFF2','MYT2','MYT3'],'1923','Francfort-sur-le-Main (Allemagne)')
+        occupation('Ingénieur',['MFF4','MFF5'],'1926','Francfort-sur-le-Main (Allemagne)')
+        occupation('Ingénieur',['MFF8','MFF9','MYT5'],'1936','Francfort-sur-le-Main (Allemagne)')
         occupation('Ingénieur',['MYT6','MYT7'],'12 SEP 1937','Détroit, Michigan (États-Unis)')
     elif i==974592:occupation(job,['AVS33'],'30 SEP 1925','Sarreguemines (Moselle)')
     elif i==974264:
@@ -2385,9 +2424,6 @@ for f,dad,mum,when,where,ref in parentes.unions:
     if f==974572:
         event('MARR',refs=['RHO1','RHO2'])
         text_line(2,'NOTE','Époux selon les décès de 1977 et 1982. L’attribution du mariage de 1919 à ce couple dépend encore de la vérification des prénoms.')
-    if f==974570:
-        event('MARR',refs=ref.split())
-        text_line(2,'NOTE','Époux dans l’acte de naissance de Louis Gustave. Mariage à retrouver.')
     if f==974540:
         event('MARR',refs=['AVS31'])
         text_line(2,'NOTE','Le mariage de leur fils les dit époux. Leur propre acte reste à retrouver.')
@@ -2777,6 +2813,11 @@ assert '1 MARR' not in records['@F974394@']
 assert '1 MARR Y' in records['@F974398@'] and '1 CHIL @I974574@' in records['@F974398@']
 assert '2 DATE 5 APR 1884' in records['@I974608@'] and '1 CHIL @I974608@' in records['@F974390@']
 assert '2 DATE 11 AUG 1903' in records['@F974530@'] and records['@F974530@'].count('1 MARR')==1
+assert {'2 DATE 26 NOV 1873','2 SOUR @SGAT1@'}<=set(records['@F974570@'])
+assert records['@F974570@'].count('1 MARR')==1
+assert {'1 OCCU Garde-barrière','2 DATE 2 MAR 1887','2 SOUR @STEIL4@'}<=set(records['@I974773@'])
+assert {'2 DATE 12 DEC 1886','2 DATE 20 APR 1887'}<=set(records['@I974808@'])
+assert '2 DATE 31 JAN 1883' in records['@I974731@']
 assert '2 DATE 4 MAR 1878' in records['@I974730@']
 assert {'2 DATE 21 NOV 1735','2 SOUR @SCHAL2@','1 BAPM'}<=set(records['@I968201@'])
 assert '2 DATE BEF 14 FEB 1735' in records['@I968217@']
@@ -2788,6 +2829,9 @@ assert {'2 DATE 12 AUG 1916','1 DIV','2 DATE 29 MAR 1933','2 SOUR @SPMTV42@'}<=s
 assert {'2 DATE 4 MAR 1885','2 SOUR @SBFL13@','1 FAMC @F974577@'}<=set(records['@I974800@'])
 assert {'2 DATE 22 JUN 1886','2 SOUR @SBFL14@','1 FAMC @F974577@'}<=set(records['@I974801@'])
 assert '1 ASSO @I974801@' in records['@I974266@'] and '1 FAMC @F974577@' not in records['@I974266@']
+for i in [974591,974554]:
+    assert {'2 DATE 12 JUN 1951','2 SOUR @SMFX1@','2 SOUR @SMYU7@'}<=set(records[f'@I{i}@'])
+    assert '1 NATU' not in records[f'@I{i}@']
 assert '2 DATE 11 JUN 1889' in records['@I974791@']
 assert '2 DATE 13 OCT 1974' in records['@I974751@']
 assert '2 DATE 23 SEP 2016' in records['@I974752@']

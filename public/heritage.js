@@ -319,11 +319,13 @@ function heritagePage(){
  <h1 id="h-title">La médaille de papier de Willy Pieper</h1>
  <p>En 1931, un apprenti ferblantier de Merlebach remporte le bronze. Quatre jours après le palmarès, le journal prévient qu’aucune médaille ne sera distribuée.</p>
  <div class="h-tools"><button class="btn" data-tour>Lire l’histoire ${ic('down')}</button><button data-heritage-copy>Partager</button><button data-act="print">Imprimer</button><span role="status" id="h-status"></span></div>
- <div role="navigation" class="h-picks h-digital" aria-label="Quarante-sept histoires à découvrir">
+ <div role="navigation" class="h-picks h-digital" aria-label="Quarante-neuf histoires à découvrir">
+ <a href="#heritage-maykemper"><span>1926</span>La voiture qui repliait ses ailes · piste côté Yvette ${ic('arrow')}</a>
+ <a href="#heritage-merker"><span>1951</span>Les deux noms de Maria · piste côté Yvette ${ic('arrow')}</a>
+ <a href="#heritage-barriere"><span>1886</span>Qui gardait la barrière&nbsp;? · piste côté Yvette ${ic('arrow')}</a>
  <a href="#heritage-victoire"><span>1849</span>Elle signe Victoire · piste côté Willy ${ic('arrow')}</a>
  <a href="#heritage-donnelay"><span>2022</span>Les deux centenaires de Donnelay · piste côté Liliane ${ic('arrow')}</a>
  <a href="#heritage-westernland"><span>1886</span>Les deux vagues du Westernland · piste côté Lucien ${ic('arrow')}</a>
- <a href="#heritage-maykemper"><span>1926</span>La voiture qui repliait ses ailes · piste côté Yvette ${ic('arrow')}</a>
  <a href="#heritage-gobelets"><span>1784</span>Deux verres gravés, un mariage entre les deux · piste côté Willy ${ic('arrow')}</a>
  <a href="#heritage-coldharbor"><span>1864</span>Martin, de l’école à la guerre de Sécession&nbsp;? · piste côté Liliane ${ic('arrow')}</a>
  <a href="#heritage-relais"><span>1927</span>Deux sœurs, deux noces, une adresse · côté Liliane ${ic('arrow')}</a>
@@ -553,7 +555,9 @@ function heritagePage(){
  <p class="h-digital">En couverture, l’engin rouge s’élève déjà au-dessus de la route. À l’intérieur, ${heritageLink('MYA3','le journaliste promet')} qu’il suffit d’un levier pour passer des roues à l’hélice. Le tout tiendrait dans moins de <strong>1,83&nbsp;m</strong> de large, ailes repliées.</p>
  <p class="h-digital">Un détail manque à cette belle histoire. Dans ${heritageLink('MYA6','le brevet allemand')}, il faut <em>démonter l’hélice</em> pour que le moteur entraîne les roues. Les deux photos ont été prises au sol. On aimerait savoir si quelqu’un a vu cette voiture décoller.</p>
  <p class="h-digital h-aero-clear">L’inventeur s’appelle ${heritagePassage('maykemper','J. H. Maykemper')}. Une revue aéronautique allemande donne ses prénoms, Johann Heinrich, et sa ville, Francfort. C’est très probablement le technicien que <strong>Marie Stéphanie Merker</strong>, fille d’un horloger de Sarreguemines, a épousé en 1918. Ce jour-là, elle a ${heritageLink('AVS32','signé de sa main')} «&nbsp;Maria Maykemper geborene Merker&nbsp;».</p>
- <p class="h-digital">C’est elle qui nous permet de retrouver son mari de l’autre côté de l’Atlantique. À Détroit, le 12 septembre 1937, ${heritagePassage('detroit','les deux fiches de Maria')} donnent, l’une, sa ville natale sous son nom allemand, Saargemünd, l’autre, la France et sa date de naissance exacte, le 25 janvier 1894. Le couple arrive de Francfort. Lui est ingénieur. Chacun a indiqué la même maison de Bad Kreuznach, celle de sa mère à lui.</p>
+ <p class="h-digital">Regardez ce que promet déjà ${heritageLink('MFF1','l’annuaire de 1923')}. Au 11 de la Senckenbergstraße, Heinrich tient ${heritagePassage('ailesfrancfort','un bureau d’ingénieur pour les avions')} et les appareils sans moteur inspirés du vol des oiseaux. C’est le numéro que le voyageur donne pour son épouse. La même année que la photo, ${heritageLink('MFF4','l’annuaire imprime ses trois initiales')}, J. H. F.</p>
+ <p class="h-digital">Berlin, 31 mai 1925. Il est quatre heures passées, il pleut. À l’abri sous un parasol, le reporter de ${heritageLink('MFF16','<i>Flight</i>')} voit enfin s’élancer le premier des petits avions du tour d’Allemagne. C’est un <i>Kolibri</i>. Un Maykemper de Francfort était inscrit dans cette catégorie sous ${heritagePassage('dossard607','le numéro 607')}. Cherchez-le parmi les <strong>sept</strong> appareils qui ont pris le départ. Le plus petit numéro de ${heritageLink('MFF12','la liste')} est le <strong>608</strong>.</p>
+ <p class="h-digital">C’est Maria qui nous permet de retrouver son mari de l’autre côté de l’Atlantique. À Détroit, le 12 septembre 1937, ${heritagePassage('detroit','les deux fiches de Maria')} donnent, l’une, sa ville natale sous son nom allemand, Saargemünd, l’autre, la France et sa date de naissance exacte, le 25 janvier 1894. Le couple arrive de Francfort. Lui est ingénieur. Chacun a indiqué la même maison de Bad Kreuznach, celle de sa mère à lui.</p>
  <p class="h-digital">Treize ans plus tard, ${heritageLink('MYU5','à la ligne 27 du recensement d’Eau Claire')}, dans le Wisconsin, on hésite encore sur le pays de naissance de Maria.</p>
  <figure class="h-digital h-maria-pays">
   <div lang="en" aria-hidden="true"><span>26</span><span>Maykemper, Henry F.</span><span>Germany</span><span>27</span><span>Maria S.</span><span><del>Germany</del> <ins>France</ins></span></div>
@@ -562,7 +566,18 @@ function heritagePage(){
  <p class="h-digital">Les prénoms, les initiales et le métier concordent. Henry a bien 54 ans. Maria a un an de trop sur la feuille. Le couple semble être le bon. Leurs deux noms réapparaissent au bas d’une ${heritagePassage('eauclaire','résolution du Congrès américain')} en faveur de la suspension de leur expulsion. Ce qui s’est passé entre-temps reste à éclaircir.</p>
  <p class="h-digital">À Eau Claire, <strong>21 jours</strong> après le passage du recenseur, un ingénieur du nom d’Henry Maykemper dépose un nouveau brevet. Cette fois, la machine tient dans une main. Elle sert à ${heritageLink('MYB3','humecter le linge en le repassant')}.</p>
  <p class="h-digital">Dans ${heritageLink('MYB4','l’un des six brevets américains')} retrouvés pour des fers à repasser, Henry explique comment passer du repassage à sec à la vapeur ou au jet d’eau. Si c’est bien notre homme, il a décidément le goût des machines qui savent faire plusieurs métiers.</p>
- ${heritageProof('Les deux photographies, les traversées et les six brevets','AVS22 AVS31 AVS32 AVK8 MYA1 MYA2 MYA3 MYA4 MYA5 MYA6 MYA7 MYT1 MYT2 MYT3 MYT4 MYT5 MYT6 MYT7 MYT8 MYT9 MYU5 MYU6 MYU7 MYB2 MYB3 MYB4 MYB5 MYB6 MYB7')}
+ <h3 class="h-digital" id="heritage-merker" tabindex="-1">Les deux noms de Maria</h3>
+ <p class="h-digital">Sur une branche encore incertaine d’Yvette, la fille d’un horloger de Sarreguemines nous emmène à Washington. Le 5 juin 1951, le greffier de la Chambre des représentants lit une liste de ${heritageLink('MFX5','382 dossiers')}. Les deux derniers noms tiennent sur trois lignes.</p>
+ <figure class="h-digital h-congres">
+  <a href="${e(S.MFX6.url)}" target="_blank" rel="noopener noreferrer"><img src="${e(images.mariaCongres)}" width="1212" height="184" loading="lazy" alt="Deux numéros masqués, suivis des noms Maykemper, John Henry, or Henry Maykemper, puis Maykemper, Maria."/></a>
+  <figcaption>${heritageLink('MFX6','Congressional Record, page 6158')}, colonne du milieu, juste avant les amendements. Extrait de l’édition numérisée par le gouvernement américain. Les deux rectangles noirs figurent sur la page.</figcaption>
+ </figure>
+ <p class="h-digital">Pourquoi ces deux noms ensemble&nbsp;? Le Congrès se prononce sur la suspension de leur expulsion des États-Unis. La Chambre retire deux entrées plus haut dans la liste et en ajoute six après Maria. Une semaine plus tard, ${heritageLink('MYU7','le texte adopté le 12 juin')} donne son accord. Le couple y occupe les <strong>379ᵉ et 380ᵉ places sur 386</strong>. Cette fois, les numéros sont imprimés.</p>
+ <p class="h-digital">Suivons celui de Maria dans ${heritageLink('MFX7','l’index des services d’immigration')}. À la ligne 41 d’une fiche, le prénom est bien là. L’année de naissance aussi, 1894. Mais le nom a changé.</p>
+ <p class="h-digital"><strong>Merker.</strong> Le nom qu’elle avait pris soin d’ajouter après celui de son mari, trente-trois ans plus tôt, en ${heritageLink('AVS32','signant le registre de Sarreguemines')}.</p>
+ <p class="h-digital">Le numéro voisin ramène lui aussi en arrière. John Henry y redevient Johann H., né en 1896. Les deux enregistrements se situent dans le comté de Cook, en Illinois. ${heritagePassage('merkercongres','Ces deux lignes')} nous disent avec une quasi-certitude de quel couple il s’agit. On ignore ce qui a conduit à la procédure et ce qui s’est passé ensuite.</p>
+ <p class="h-digital"><a href="#heritage-maykemper">Revoir la voiture aux ailes repliables</a></p>
+ ${heritageProof('La voiture, les voyages, les six brevets et les lignes du Congrès','AVS22 AVS31 AVS32 AVK8 MFF1 MFF2 MFF3 MFF4 MFF8 MFF9 MFF10 MFF11 MFF12 MFF13 MFF14 MFF15 MFF16 MFF17 MFF18 MFX1 MFX2 MFX3 MFX4 MFX5 MFX6 MFX7 MFX8 MYA1 MYA2 MYA3 MYA4 MYA5 MYA6 MYA7 MYT1 MYT2 MYT3 MYT4 MYT5 MYT6 MYT7 MYT8 MYT9 MYU5 MYU6 MYU7 MYB2 MYB3 MYB4 MYB5 MYB6 MYB7')}
  <h3 class="h-digital" id="heritage-provins" tabindex="-1">Les cinq noms de Provins</h3>
  <p class="h-digital">Toujours sur cette piste du côté d’Yvette, les sœurs Fritz ont eu leurs enfants à <strong>dix jours d’intervalle</strong>. Rose a donné naissance à Georges le 5 juin 1891. Le 15, Héloïse a eu Cécile. Jean, l’horloger, est leur grand-père à tous les deux.</p>
  <p class="h-digital">À Saint-Rémy, en 1906, ${heritagePassage('georgetteherve','la ligne de Georgette')} porte le mot «&nbsp;couturière&nbsp;». À la ligne suivante, ${heritageLink('AVC9','la transcription du recensement')} donne Georges apprenti bourrelier. Un ${heritageLink('AVC17','bourrelier')} fabrique les harnais des chevaux.</p>
@@ -582,6 +597,28 @@ function heritagePage(){
  <p class="h-digital">Étienne a présenté le bébé à la mairie le lendemain matin. Il se dit imprimeur. À côté du nom d’Alexandrine, on lit désormais «&nbsp;brodeuse&nbsp;». En marge, une autre main nous emmène ${heritagePassage('pavemorin','au Mans, le jour des noces de Marcel')}. Pour retrouver la mariée, il a fallu ouvrir le registre de ${heritageLink('AVM4','Fougères')}. La même date, le 6 mai 1924, y figure à côté du nom de Marcel. ${heritagePassage('juliettet','Juliette Théfenne a dix-sept ans')}.</p>
  <p class="h-digital">Le père de Juliette, lui aussi, a deux mariages inscrits en marge de ${heritageLink('CHMZ1','sa naissance')}. L’un est écrit de travers, l’autre à l’endroit. Lisez les deux dates. Dinan, 11 août 1903. Fougères, ${heritagePassage('onzeaout','11 août 1925')}. Vingt-deux ans jour pour jour.</p>
  <p class="h-digital">Le 7 octobre 1939, un Marcel Fritz de Dinan passe ${heritageLink('AVM6','une petite annonce dans <i>L’Ouest-Éclair</i>')}. Chef cuisinier, il cherche une place dans un hôtel, un hôpital ou un collège. Il a quarante-deux ans, exactement l’âge du fils d’Étienne. ${heritagePassage('chefdinan','Comment vérifier que c’est lui ?')}</p>
+ <h3 class="h-digital" id="heritage-barriere" tabindex="-1">Qui gardait la barrière&nbsp;?</h3>
+ <p class="h-digital">Sur cette branche possible d’Yvette, remontons jusqu’aux grands-parents paternels de Juliette. Le 5 mars 1878, à huit heures du soir, Louis Marie Théfenne vient ${heritageLink('CHMZ1','déclarer la naissance de son fils')} à Chemazé, en Mayenne. Son métier&nbsp;? Garde-barrière.</p>
+ <p class="h-digital">Huit ans plus tard, la famille habite à Teillé, en Loire-Atlantique. Retrouvez le même métier dans les six dernières lignes du hameau de La Vallée.</p>
+ <figure class="h-digital h-teille">
+  <table>
+   <caption>La Vallée · 1886</caption>
+   <thead><tr><th scope="col">Ligne</th><th scope="col">Prénom</th><th scope="col">Âge</th><th scope="col">Profession</th></tr></thead>
+   <tbody>
+    <tr><th scope="row">18</th><td>Louis</td><td>37</td><td>Chef d’équipe</td></tr>
+    <tr><th scope="row">19</th><td>Jeanne</td><td>34</td><td>Garde-barrière</td></tr>
+    <tr><th scope="row">20</th><td>Marie Louise</td><td>11</td><td></td></tr>
+    <tr><th scope="row">21</th><td>François</td><td>10</td><td></td></tr>
+    <tr><th scope="row">22</th><td>Louis</td><td>8</td><td></td></tr>
+    <tr><th scope="row">23</th><td>Célimène&nbsp;?</td><td>4</td><td></td></tr>
+   </tbody>
+  </table>
+  <figcaption>Ce foyer réunit <strong>6 des 23 habitants</strong> recensés à La Vallée. Transcription abrégée, dernier prénom incertain. ${heritageLink('TEIL2','Archives de Loire-Atlantique, 2 M 589, vue 12')}, sur la page de droite.</figcaption>
+ </figure>
+ <p class="h-digital">C’est ${heritagePassage('gardebarriere','Jeanne Courtel')}, la mère du petit Louis. Son mari est chef d’équipe. On pourrait croire que le recenseur s’est trompé de ligne. Mais l’année précédente déjà, à la mort de leur fille ${heritageLink('TEIL1','Léontine')}, on avait inscrit le même métier à côté du nom de Jeanne.</p>
+ <p class="h-digital">Il manque donc une petite fille à cette table. Il manque aussi un petit garçon, qui naîtra en décembre. Il s’appellera Constant. Dans le registre des décès de 1887, ${heritageLink('TEIL4','le nom de Jeanne')} et ${heritageLink('TEIL5','celui de Constant')} apparaissent à ${heritagePassage('septsemaines','sept semaines d’intervalle')}. Elle avait trente-cinq ans. Il avait quatre mois.</p>
+ <p class="h-digital">Le petit Louis, celui de la ligne 22, semble réapparaître cinq ans plus tard à ${heritagePassage('louisadinan','Dinan, quatre lignes sous un autre Louis Théfenne')}.</p>
+ ${heritageProof('Les six lignes de La Vallée et la piste de Dinan','CHMZ1 TEIL1 TEIL2 TEIL3 TEIL4 TEIL5 TEIL6 GAT1 GAT2 GAT3 GAT4 GAT20 GAT21 AVM4 AVM1')}
  <p class="h-digital">Revenons à la dernière signature du mariage de Marie en 1884. Ferdinand Laroche, sculpteur. Le 26 avril 1892, c’est très probablement lui qui vient ${heritageLink('AVS4','déclarer la mort de Johann')}. Le 29 juillet de l’année suivante, ${heritageLink('AVS16','Marie signe à nouveau')}. Son deuxième mari s’appelle Adam Merker. Encore un horloger&nbsp;!</p>
  <p class="h-digital">Cette fois, juste avant le prénom de Marie, le registre dit ${heritageLink('AVS15','<i lang="de">Geschäftsinhaberin</i>')}. Elle tient un commerce. La page ne dit pas ce qu’on y vend.</p>
  <p class="h-digital">Vingt ans jour pour jour après la déclaration de 1892, Ferdinand meurt à son tour. Dans l’acte, on a donné à sa femme le prénom de Marie. Une ${heritageLink('AVS13','décision du tribunal')} le remplace par Marguerite. Qui est-elle&nbsp;?</p>

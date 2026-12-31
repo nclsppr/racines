@@ -86087,10 +86087,19 @@
 2 SOUR @SAVR1@
 2 SOUR @SAVR7@
 2 SOUR @SAVF1@
+1 OCCU Journalière
+2 DATE 1886
+2 PLAC Corbeil (Essonne)
+2 SOUR @SCBL18@
+1 OCCU Journalière
+2 DATE 1891
+2 PLAC Corbeil (Essonne)
+2 SOUR @SCBL21@
 1 FAMC @F964129@
 2 STAT challenged
 1 FAMS @F974373@
-1 NOTE Le relevé de Werbeln et l’arbre Jacobs indiquent le même jour. En France, les résultats donnent entre autres 1826 et vers 1830. Retrouver l’âge sur son mariage avec Mathias Bolay.
+1 NOTE Le relevé de Werbeln et l’arbre Jacobs indiquent le même jour. En France, les résultats donnent entre autres 1826 et vers 1830. Retrouver l’âge sur son mariage avec Mathias Bolay. Les transcriptions de Corbeil donnent successivem
+2 CONC ent Fritr, Frritz, Fritz et Foitz. En 1886, elle est journalière auprès de Mathias. En 1891, la femme qui semble être sa veuve est à la tête du ménage. Vérifier sur l’image.
 1 SOUR @SAVR1@
 1 SOUR @SAVR2@
 1 SOUR @SAVR6@
@@ -86099,6 +86108,15 @@
 1 SOUR @SAVF4@
 1 SOUR @SAVF12@
 1 SOUR @SAVF25@
+1 SOUR @SCBL1@
+1 SOUR @SCBL3@
+1 SOUR @SCBL4@
+1 SOUR @SCBL14@
+1 SOUR @SCBL18@
+1 SOUR @SCBL19@
+1 SOUR @SCBL20@
+1 SOUR @SCBL21@
+1 SOUR @SCBL22@
 0 @I974492@ INDI
 1 NAME Peter /FRITZ/
 2 GIVN Peter
@@ -86138,6 +86156,14 @@
 2 GIVN Jean
 2 SURN FRITZ
 1 SEX M
+1 CENS
+2 DATE 1866
+2 PLAC Corbeil (Essonne)
+2 SOUR @SCBL9@
+2 SOUR @SCBL10@
+2 SOUR @SCBL11@
+2 SOUR @SAVP11@
+2 NOTE Lignes 18 à 21 de la transcription automatique, à contrôler sur image.
 1 RESI
 2 DATE 1891
 2 PLAC Saint-Germain-sur-Avre (Eure)
@@ -86179,6 +86205,9 @@
 2 SOUR @SAVP11@
 2 SOUR @SAVC2@
 2 SOUR @SAVC3@
+2 SOUR @SCBL9@
+2 SOUR @SCBL10@
+2 SOUR @SCBL11@
 1 RESI
 2 DATE 22 JUN 1907
 2 PLAC Saint-Rémy-sur-Avre (Eure-et-Loir)
@@ -86188,9 +86217,9 @@
 1 FAMS @F974374@
 1 NOTE Johann dans la liste des enfants de Werbeln. Le mariage de 1854 le distingue de son frère du même prénom mort en 1827. Chercher son ménage dans la liste nominative de Saint-Rémy en 1872. Le témoin homonyme à Saint-Germain-sur-Avr
 2 CONC e en 1884 est une piste. En 1891 et 1896, le mari d’Amélie est bien horloger à Saint-Germain-sur-Avre. Le rapprochement avec le témoin de 1884 est très probable malgré un an d’écart. Une demande de naturalisation est signalé
-2 CONC e en 1891. Le recenseur le compte parmi les Français en 1901. Rechercher la décision. Le métier et la résidence sont établis dès 1883. En 1887, Philippe est nommé oncle de sa fille Héloïse. En avril 1884, Jean Fritz, horloger d
-2 CONC e la rue de France, présente à la mairie le fils de Rose. Sa signature figure sous l’acte n° 5. En 1907, l’horloger est veuf et habite Saint-Rémy-sur-Avre. Sa petite-fille Cécile a son domicile chez lui. Il consent à son mariag
-2 CONC e au Mesnil.
+2 CONC e en 1891. Le recenseur le compte parmi les Français en 1901. Rechercher la décision. Le métier et la résidence dans l’Eure sont établis dès 1883. En 1887, Philippe est nommé oncle de sa fille Héloïse. En avril 1884, Jean Frit
+2 CONC z, horloger de la rue de France, présente à la mairie le fils de Rose. Sa signature figure sous l’acte n° 5. En 1907, l’horloger est veuf et habite Saint-Rémy-sur-Avre. Sa petite-fille Cécile a son domicile chez lui. Il consen
+2 CONC t à son mariage au Mesnil. La transcription de Corbeil en 1866 donne 31 ans et « horloyer », lu horloger. Les lignes suivantes nomment Amélie, Jean et Rose. Vérifier la page originale.
 1 SOUR @SAVS2@
 1 SOUR @SAVR1@
 1 SOUR @SAVR2@
@@ -86213,6 +86242,9 @@
 1 SOUR @SAVP11@
 1 SOUR @SAVC2@
 1 SOUR @SAVC3@
+1 SOUR @SCBL9@
+1 SOUR @SCBL10@
+1 SOUR @SCBL11@
 0 @I974495@ INDI
 1 NAME Michael /FRITZ/
 2 GIVN Michael
@@ -86336,20 +86368,42 @@
 2 PLAC Werbeln, Sarre, Allemagne
 2 SOUR @SAVR1@
 2 SOUR @SAVF4@
+1 OCCU Journalier
+2 DATE 1872
+2 PLAC Corbeil (Essonne)
+2 SOUR @SCBL13@
+1 OCCU Horloger à vérifier
+2 DATE 1886
+2 PLAC Corbeil (Essonne)
+2 SOUR @SCBL17@
 1 FAMC @F974371@
 2 STAT challenged
 1 FAMS @F974373@
-1 NOTE Époux présumé d’Élisabeth Fritz. Le serrurier Mathias Boley né en 1805, qui épouse Marie Louise Félicitée Wender en 1860, appartient à un autre foyer.
+1 NOTE Époux présumé d’Élisabeth Fritz. Le serrurier Mathias Boley né en 1805, qui épouse Marie Louise Félicitée Wender en 1860, appartient à un autre foyer. À Corbeil en 1872 la transcription donne journalier et en 1886 horloger. L
+2 CONC e métier reste à vérifier sur l’image. À rechercher, un décès entre 1886 et 1891.
 1 SOUR @SAVR1@
 1 SOUR @SAVR3@
 1 SOUR @SAVF1@
 1 SOUR @SAVF4@
 1 SOUR @SAVF12@
+1 SOUR @SCBL13@
+1 SOUR @SCBL14@
+1 SOUR @SCBL17@
+1 SOUR @SCBL18@
+1 SOUR @SCBL21@
 0 @I974502@ INDI
 1 NAME Virginie Amélie /LÉGER/
 2 GIVN Virginie Amélie
 2 SURN LÉGER
 1 SEX F
+1 CENS
+2 DATE 1866
+2 PLAC Corbeil (Essonne)
+2 SOUR @SCBL9@
+2 SOUR @SCBL10@
+2 SOUR @SCBL11@
+2 SOUR @SAVP11@
+2 NOTE Lignes 18 à 21 de la transcription automatique, à contrôler sur image.
 1 RESI
 2 DATE 1891
 2 PLAC Saint-Germain-sur-Avre (Eure)
@@ -86376,7 +86430,7 @@
 1 FAMS @F974374@
 1 NOTE Fille de Joseph et de Marie Anne Radegonde selon son acte de naissance. Rechercher aussi Amélie tout court. Distinguer Virginie Antoinette Léger dans le recensement. Le registre de Bois-le-Roi donne le patronyme Brétignière. À Saint
 2 CONC -Germain-sur-Avre en 1891, elle est recensée sous le prénom d’Amélie avec Jean Fritz, son mari. Aux deux mariages de ses filles, Amélie déclare ne pas savoir signer. Elle est déjà décédée au mariage de sa petite-fille en jui
-2 CONC n 1907. Lieu et jour à retrouver.
+2 CONC n 1907. Lieu et jour à retrouver. En 1866, la transcription de Corbeil donne Amélie, 34 ans, avec son mari Jean Fritz et deux enfants, Jean et Rose.
 1 SOUR @SAVR1@
 1 SOUR @SAVR5@
 1 SOUR @SAVF6@
@@ -86393,6 +86447,10 @@
 1 SOUR @SAVE7@
 1 SOUR @SAVE8@
 1 SOUR @SAVC2@
+1 SOUR @SCBL9@
+1 SOUR @SCBL10@
+1 SOUR @SCBL11@
+1 SOUR @SAVP11@
 0 @I974503@ INDI
 1 NAME Jean /FRITZ/
 2 GIVN Jean
@@ -86479,17 +86537,53 @@
 2 GIVN Geneviève Élisabeth
 2 SURN BOLAY
 1 SEX F
+1 CENS
+2 DATE 1906
+2 PLAC Corbeil (Essonne)
+2 SOUR @SCBL23@
+2 SOUR @SCBL24@
+2 NOTE Index du recensement, à contrôler sur image.
 1 BIRT
 2 DATE 1855
-2 PLAC Essonne, commune à vérifier
+2 PLAC Corbeil (Essonne)
+2 SOUR @SCBL24@
+2 SOUR @SCBL3@
 2 SOUR @SAVF24@
 2 SOUR @SAVF29@
+1 OCCU Couturière
+2 DATE 1872
+2 PLAC Corbeil (Essonne)
+2 SOUR @SCBL15@
+1 OCCU Couturière
+2 DATE 1886
+2 PLAC Corbeil (Essonne)
+2 SOUR @SCBL19@
+1 OCCU Couturière
+2 DATE 1891
+2 PLAC Corbeil (Essonne)
+2 SOUR @SCBL22@
+1 OCCU Couturière
+2 DATE 1906
+2 PLAC Corbeil (Essonne)
+2 SOUR @SCBL24@
 1 FAMC @F974373@
 2 STAT challenged
-1 NOTE Piste limitée à un arbre. Rechercher les deux anciennes communes de Corbeil et d’Essonnes séparément.
+1 FAMS @F974578@
+1 NOTE Geneviève Élisabeth à cinq ans en 1861, probablement Elisa à seize ans en 1872 et Élisabeth à trente ans en 1886. En 1891 les deux prénoms sont inversés et l’âge transcrit de 85 ans est impossible. En 1906 Geneviève, née e
+2 CONC n 1855 à Corbeil, est couturière à son compte chez son fils Armand. Contrôler les filiations sur les naissances de 1855 et 1878.
 1 SOUR @SAVF24@
 1 SOUR @SAVF25@
 1 SOUR @SAVF29@
+1 SOUR @SCBL3@
+1 SOUR @SCBL7@
+1 SOUR @SCBL15@
+1 SOUR @SCBL18@
+1 SOUR @SCBL19@
+1 SOUR @SCBL20@
+1 SOUR @SCBL21@
+1 SOUR @SCBL22@
+1 SOUR @SCBL23@
+1 SOUR @SCBL24@
 0 @I974507@ INDI
 1 NAME Mathias /BOLAY/
 2 GIVN Mathias
@@ -86498,19 +86592,31 @@
 1 BIRT
 2 DATE 1860
 2 PLAC Essonne, commune à vérifier
+2 SOUR @SCBL4@
 2 SOUR @SAVF24@
 2 SOUR @SAVF29@
 1 FAMC @F974373@
 2 STAT challenged
-1 NOTE Second fils de ce prénom selon l’arbre Jvaudel. Ne pas fusionner avec le premier enfant né en 1851.
+1 NOTE Transcrit à un an en 1861 à Corbeil, juste après Geneviève Élisabeth. Naissance à vérifier à Corbeil et à Essonnes. Le premier Mathias, né en 1851, serait mort en 1852.
 1 SOUR @SAVF24@
 1 SOUR @SAVF25@
 1 SOUR @SAVF29@
+1 SOUR @SCBL1@
+1 SOUR @SCBL3@
+1 SOUR @SCBL4@
 0 @I974508@ INDI
 1 NAME Rose /FRITZ/
 2 GIVN Rose
 2 SURN FRITZ
 1 SEX F
+1 CENS
+2 DATE 1866
+2 PLAC Corbeil (Essonne)
+2 SOUR @SCBL9@
+2 SOUR @SCBL10@
+2 SOUR @SCBL11@
+2 SOUR @SAVP11@
+2 NOTE Lignes 18 à 21 de la transcription automatique, à contrôler sur image.
 1 BIRT
 2 DATE 2 FEB 1865
 2 PLAC Corbeil (Essonne)
@@ -86529,7 +86635,7 @@
 1 FAMS @F974390@
 1 NOTE À dix-huit ans, elle épouse Pierre Maurice Hervé. Ses parents sont présents. On reconnaît sa signature en bas de la page de droite. À dix-neuf ans, elle accouche chez son père à Saint-Germain-sur-Avre. Deux recensements à contr
 2 CONC ôler sur image. En 1866 à Corbeil, la transcription donne à Rose quinze mois et la qualifie de fils. À Saint-Rémy en 1906, elle indique 1863 au lieu de 1865. Au décès de Georges Étienne à Provins en 1918, Rose Fritz et Pierre Ma
-2 CONC urice Hervé sont tous deux dits journaliers à Saint-Rémy-sur-Avre.
+2 CONC urice Hervé sont tous deux dits journaliers à Saint-Rémy-sur-Avre. La ligne précédente, celle de Jean, trois ans, porte la même mention de fils.
 1 SOUR @SAVE7@
 1 SOUR @SAVF16@
 1 SOUR @SAVF21@
@@ -86542,6 +86648,9 @@
 1 SOUR @SAVC8@
 1 SOUR @SAVC9@
 1 SOUR @SAVC11@
+1 SOUR @SCBL9@
+1 SOUR @SCBL10@
+1 SOUR @SCBL11@
 0 @I974509@ INDI
 1 NAME Héloïse Prudence /FRITZ/
 2 GIVN Héloïse Prudence
@@ -87893,6 +88002,25 @@
 2 GIVN Marie Stéphanie
 2 SURN MERKER
 1 SEX F
+1 EVEN
+2 DATE BET 1940 AND 1944
+2 PLAC Comté de Cook, Illinois (États-Unis)
+2 SOUR @SMFX1@
+2 SOUR @SMFX2@
+2 SOUR @SMFX3@
+2 SOUR @SMFX4@
+2 SOUR @SMFX7@
+2 TYPE Enregistrement aux États-Unis
+2 NOTE Index de format A, période indicative. Maria Merker, année 1894.
+1 EVEN
+2 DATE 12 JUN 1951
+2 SOUR @SMYU6@
+2 SOUR @SMYU7@
+2 SOUR @SMFX5@
+2 SOUR @SMFX6@
+2 SOUR @SMFX7@
+2 TYPE Approbation de la suspension d’expulsion par le Congrès
+2 NOTE Identification très probable d’après les deux numéros et le nom de naissance de Maria. Aucune naturalisation déduite.
 1 RESI
 2 DATE 1937
 2 PLAC Francfort-sur-le-Main, Allemagne
@@ -87914,7 +88042,8 @@
 1 FAMS @F974404@
 1 NOTE Le 1er février, l’horloger déclare sa fille née le 25 janvier à deux heures du matin. Maria Stefanie dans l’acte de mariage, le 21 mai 1918. Elle signe « Maria Maykemper geborene Merker ». Son père est témoin. À Détroit, de
 2 CONC ux fiches du 12 septembre 1937 donnent Saargemünd et le 25 janvier 1894. La première nomme sa belle-mère à Bad Kreuznach, à la même adresse que la mère de Heinrich. Le couple de 1950 à Eau Claire lui correspond très probablement
-2 CONC . Maria S. y a 57 ans au lieu des 56 attendus. Rapprochement à contrôler avec le dossier américain de Maria Maykemper cité en 1951.
+2 CONC . Maria S. y a 57 ans au lieu des 56 attendus. Dans l’index américain Flexoline, le numéro attribué à Maria Maykemper dans la résolution du 12 juin 1951 conduit à Maria Merker, année 1894, enregistrée dans le comté de Cook com
+2 CONC me Johann H. Maykemper. Les deux noms recoupent la signature du mariage. La résolution approuve la suspension de leur expulsion. La suite du séjour reste à documenter.
 1 SOUR @SAVS22@
 1 SOUR @SAVS15@
 1 SOUR @SAVS30@
@@ -87931,6 +88060,18 @@
 1 SOUR @SMYU5@
 1 SOUR @SMYU6@
 1 SOUR @SMYU7@
+1 SOUR @SMFX1@
+1 SOUR @SMFX2@
+1 SOUR @SMFX3@
+1 SOUR @SMFX4@
+1 SOUR @SMFX5@
+1 SOUR @SMFX6@
+1 SOUR @SMFX7@
+1 SOUR @SMFF1@
+1 SOUR @SMFF2@
+1 SOUR @SMFF3@
+1 SOUR @SMFF8@
+1 SOUR @SMFF9@
 0 @I974555@ INDI
 1 NAME Anne Victorine /MERKER/
 2 GIVN Anne Victorine
@@ -88919,6 +89060,25 @@
 2 GIVN Johann Heinrich Friedrich
 2 SURN MAYKEMPER
 1 SEX M
+1 EVEN
+2 DATE BET 1940 AND 1944
+2 PLAC Comté de Cook, Illinois (États-Unis)
+2 SOUR @SMFX1@
+2 SOUR @SMFX2@
+2 SOUR @SMFX3@
+2 SOUR @SMFX4@
+2 SOUR @SMFX7@
+2 TYPE Enregistrement aux États-Unis
+2 NOTE Index de format A, période indicative. Johann H. Maykemper, année 1896.
+1 EVEN
+2 DATE 12 JUN 1951
+2 SOUR @SMYU6@
+2 SOUR @SMYU7@
+2 SOUR @SMFX5@
+2 SOUR @SMFX6@
+2 SOUR @SMFX7@
+2 TYPE Approbation de la suspension d’expulsion par le Congrès
+2 NOTE Identification très probable d’après les deux numéros et le nom de naissance de Maria. Aucune naturalisation déduite.
 1 RESI
 2 DATE 1937
 2 PLAC Francfort-sur-le-Main, Allemagne
@@ -88944,6 +89104,24 @@
 2 PLAC Sarreguemines (Moselle)
 2 SOUR @SAVS31@
 1 OCCU Ingénieur
+2 DATE 1923
+2 PLAC Francfort-sur-le-Main, Allemagne
+2 SOUR @SMFF1@
+2 SOUR @SMFF2@
+2 SOUR @SMYT2@
+2 SOUR @SMYT3@
+1 OCCU Ingénieur
+2 DATE 1926
+2 PLAC Francfort-sur-le-Main, Allemagne
+2 SOUR @SMFF4@
+2 SOUR @SMFF5@
+1 OCCU Ingénieur
+2 DATE 1936
+2 PLAC Francfort-sur-le-Main, Allemagne
+2 SOUR @SMFF8@
+2 SOUR @SMFF9@
+2 SOUR @SMYT5@
+1 OCCU Ingénieur
 2 DATE 12 SEP 1937
 2 PLAC Détroit, Michigan (États-Unis)
 2 SOUR @SMYT6@
@@ -88952,7 +89130,9 @@
 1 FAMS @F974404@
 1 NOTE Domicilié à Kreuznach au mariage de 1918. Date et lieu de naissance d’après le mariage. À Détroit en 1937 avec Maria, il est ingénieur. Sa mère vit au 39 de la Salinenstraße. Très probablement le Johann Heinrich Maykemper de F
 2 CONC rancfort dont parle Flugsport en 1927. Vérifier par le registre domiciliaire. Les brevets américains ne donnent ni date ni lieu de naissance. Henry F. et Maria S. à Eau Claire en 1950 sont un rapprochement très probable. L’index ne
-2 CONC w-yorkais des déclarations d’intention ne prouve aucune naturalisation.
+2 CONC w-yorkais des déclarations d’intention ne prouve aucune naturalisation. Dans les annuaires de Francfort, le bureau d’aviation de 1923 et le 322 Marbachweg en 1936 recoupent les adresses des listes de voyageurs. Un Maykemper de Franc
+2 CONC fort figure parmi les inscrits au tour aérien de 1925, sans départ établi. Le numéro de John Henry dans la résolution de 1951 renvoie à Johann H. Maykemper né en 1896, enregistré dans le comté de Cook. Au n° 83 d’une premièr
+2 CONC e liste de 1925, un Maykemper de Francfort engage un B.A.G. E. 2 à moteur Blackburne. Ne pas l’identifier à la voiture de 1926. Le reportage de Flight à Berlin conforte l’absence au départ du n° 607. La cause en est inconnue.
 1 SOUR @SAVS30@
 1 SOUR @SAVS31@
 1 SOUR @SAVS32@
@@ -88987,6 +89167,31 @@
 1 SOUR @SMYB5@
 1 SOUR @SMYB6@
 1 SOUR @SMYB7@
+1 SOUR @SMFX1@
+1 SOUR @SMFX2@
+1 SOUR @SMFX3@
+1 SOUR @SMFX4@
+1 SOUR @SMFX5@
+1 SOUR @SMFX6@
+1 SOUR @SMFX7@
+1 SOUR @SMFF1@
+1 SOUR @SMFF2@
+1 SOUR @SMFF3@
+1 SOUR @SMFF4@
+1 SOUR @SMFF5@
+1 SOUR @SMFF6@
+1 SOUR @SMFF7@
+1 SOUR @SMFF8@
+1 SOUR @SMFF9@
+1 SOUR @SMFF10@
+1 SOUR @SMFF11@
+1 SOUR @SMFF12@
+1 SOUR @SMFF13@
+1 SOUR @SMFF14@
+1 SOUR @SMFF15@
+1 SOUR @SMFF16@
+1 SOUR @SMFF17@
+1 SOUR @SMFF18@
 0 @I974592@ INDI
 1 NAME Charles /BUND/
 2 GIVN Charles
@@ -89019,6 +89224,10 @@
 2 GIVN Louis Gustave
 2 SURN THÉFENNE
 1 SEX M
+1 CENS
+2 DATE 1886
+2 PLAC La Vallée, Teillé (Loire-Atlantique)
+2 SOUR @STEIL2@
 1 RESI
 2 DATE 11 MAY 1915
 2 PLAC 30 rue de Sévigné, Fougères (Ille-et-Vilaine)
@@ -89046,7 +89255,8 @@
 1 FAMC @F974570@
 1 FAMS @F974530@
 1 NOTE Il présente ses trois enfants à Fougères et signe les trois actes. Il a 28 ans en décembre 1906, 37 en mai 1915 et 38 en avril 1917. Naissance le 4 mars à 19 h 30, déclaration le 5. La table donne le 24 mars, en désaccord avec l
-2 CONC ’acte et la suite des numéros. Deux mariages en marge, à Dinan le 11 août 1903 puis à Fougères le 11 août 1925. Le nom de la seconde épouse reste à vérifier.
+2 CONC ’acte et la suite des numéros. Deux mariages en marge, à Dinan le 11 août 1903 puis à Fougères le 11 août 1925. Le nom de la seconde épouse reste à vérifier. Très probablement le petit Louis de huit ans chez ses parents à Te
+2 CONC illé en 1886 et celui de treize ans à Dinan en 1891. Le relevé du mariage de 1903 donne son lieu de naissance et ses parents.
 1 SOUR @SAVM4@
 1 SOUR @SAVT1@
 1 SOUR @SAVT2@
@@ -89057,6 +89267,11 @@
 1 SOUR @SCHMZ4@
 1 SOUR @SCHMZ5@
 1 SOUR @SCHMZ8@
+1 SOUR @SGAT1@
+1 SOUR @SGAT2@
+1 SOUR @STEIL2@
+1 SOUR @SGAT20@
+1 SOUR @SGAT21@
 0 @I974731@ INDI
 1 NAME Louisa Victorine Marie /PLANCHETTE/
 2 GIVN Louisa Victorine Marie
@@ -89071,7 +89286,10 @@
 2 PLAC 30 rue de Sévigné, Fougères (Ille-et-Vilaine)
 2 SOUR @SAVT2@
 1 BIRT
-2 DATE ABT 1883
+2 DATE 31 JAN 1883
+2 PLAC Dinan (Côtes-d’Armor)
+2 SOUR @SGAT3@
+2 SOUR @SGAT2@
 2 SOUR @SAVM4@
 2 SOUR @SAVT1@
 2 SOUR @SAVT2@
@@ -89083,9 +89301,11 @@
 2 DATE 21 APR 1917
 2 PLAC Fougères (Ille-et-Vilaine)
 2 SOUR @SAVT2@
+1 FAMC @F974581@
 1 FAMS @F974530@
 1 NOTE Louisa en 1906 et 1917, Louise en 1915. L’acte de Juliette la dit sans profession. Elle est couturière dans les actes d’Odette et de Raymond. Les âges de 23, 32 et 34 ans situent sa naissance à la fin de 1882 ou au début de 1883
-2 CONC . La marge de la naissance de son époux donne Dinan et le 11 août 1903. L’index de 1921 indique 1882 à Dinan. Contrôler dans les registres de Dinan.
+2 CONC . La marge de la naissance de son époux donne Dinan et le 11 août 1903. Le relevé de naissance et celui du mariage de 1903 donnent les deux mêmes parents. Le 31 janvier 1883 concorde avec les trois âges à Fougères. L’année 188
+2 CONC 2 de la transcription de 1921 est en désaccord. Relire l’acte de naissance.
 1 SOUR @SAVM4@
 1 SOUR @SAVT1@
 1 SOUR @SAVT2@
@@ -89093,6 +89313,12 @@
 1 SOUR @SCHMZ1@
 1 SOUR @SCHMZ6@
 1 SOUR @SCHMZ9@
+1 SOUR @SGAT2@
+1 SOUR @SGAT3@
+1 SOUR @SGAT10@
+1 SOUR @SGAT11@
+1 SOUR @SGAT18@
+1 SOUR @SGAT19@
 0 @I974732@ INDI
 1 NAME Odette Simonne /THÉFENNE/
 2 GIVN Odette Simonne
@@ -91304,27 +91530,91 @@
 2 GIVN Louis Marie
 2 SURN THÉFENNE
 1 SEX M
+1 CENS
+2 DATE 1886
+2 PLAC La Vallée, Teillé (Loire-Atlantique)
+2 SOUR @STEIL2@
 1 BIRT
 2 DATE ABT 1849
+2 PLAC La Prénessaye (Côtes-d’Armor)
+2 SOUR @SGAT4@
+2 SOUR @SGAT1@
 2 SOUR @SCHMZ1@
 1 OCCU Garde-barrière
 2 DATE 5 MAR 1878
 2 PLAC Chemazé (Mayenne)
 2 SOUR @SCHMZ1@
+1 OCCU Chef d’équipe
+2 DATE 1886
+2 PLAC Teillé (Loire-Atlantique)
+2 SOUR @STEIL2@
+2 SOUR @STEIL3@
+1 FAMC @F974579@
 1 FAMS @F974570@
-1 NOTE 29 ans en mars 1878 à Chemazé. Il déclare la naissance de Louis Gustave.
+1 FAMS @F974582@
+1 NOTE Teffaine au relevé des noces de 1873. Garde-barrière à Chemazé en 1878, chef d’équipe à Teillé en 1886. Le deuxième mariage probable à Dinan donne à nouveau Laurent et Jeanne Vrot comme parents. En 1891, la transcription donn
+2 CONC e deux Louis dans le même ménage, de 42 et 13 ans.
 1 SOUR @SCHMZ1@
+1 SOUR @SGAT1@
+1 SOUR @SGAT2@
+1 SOUR @SGAT4@
+1 SOUR @SGAT5@
+1 SOUR @SGAT6@
+1 SOUR @SGAT8@
+1 SOUR @STEIL1@
+1 SOUR @STEIL2@
+1 SOUR @STEIL3@
+1 SOUR @STEIL4@
+1 SOUR @STEIL5@
+1 SOUR @SGAT20@
+1 SOUR @SGAT21@
 0 @I974773@ INDI
-1 NAME Jeanne Marie /COURTELLE/
+1 NAME Jeanne Marie /COURTEL/
 2 GIVN Jeanne Marie
-2 SURN COURTELLE
+2 SURN COURTEL
 1 SEX F
+1 CENS
+2 DATE 1886
+2 PLAC La Vallée, Teillé (Loire-Atlantique)
+2 SOUR @STEIL2@
 1 BIRT
 2 DATE ABT 1852
+2 PLAC La Prénessaye (Côtes-d’Armor)
+2 SOUR @STEIL4@
+2 SOUR @SGAT1@
 2 SOUR @SCHMZ1@
+1 DEAT
+2 DATE 2 MAR 1887
+2 PLAC Teillé (Loire-Atlantique)
+2 SOUR @STEIL4@
+2 SOUR @STEIL6@
+1 OCCU Garde-barrière
+2 DATE 26 SEP 1885
+2 PLAC Teillé (Loire-Atlantique)
+2 SOUR @STEIL1@
+1 OCCU Garde-barrière
+2 DATE 1886
+2 PLAC Teillé (Loire-Atlantique)
+2 SOUR @STEIL2@
+2 SOUR @STEIL3@
+1 OCCU Garde-barrière
+2 DATE 2 MAR 1887
+2 PLAC Teillé (Loire-Atlantique)
+2 SOUR @STEIL4@
+1 FAMC @F974580@
 1 FAMS @F974570@
-1 NOTE 26 ans à la naissance de Louis Gustave. Graphie du patronyme à contrôler dans son mariage.
+1 NOTE Courtel au mariage de La Prénessaye et dans les actes de Teillé, Courtelle à la naissance de son fils Louis et dans le relevé de son mariage de 1903. Garde-barrière à La Vallée. Le 2 mars 1887 elle meurt à dix-sept heures. Le dé
+2 CONC cès nomme ses parents, François Courtel et Perrine Labrosse, Périne Labrousse dans les relevés des mariages.
 1 SOUR @SCHMZ1@
+1 SOUR @SGAT1@
+1 SOUR @SGAT2@
+1 SOUR @SGAT9@
+1 SOUR @STEIL1@
+1 SOUR @STEIL2@
+1 SOUR @STEIL3@
+1 SOUR @STEIL4@
+1 SOUR @STEIL5@
+1 SOUR @STEIL6@
 0 @I974780@ INDI
 1 NAME Charles François /CROUVOISIER/
 2 GIVN Charles François
@@ -91748,6 +92038,358 @@
 1 SOUR @SMLD27@
 1 SOUR @SMLD14@
 1 SOUR @SMLD15@
+0 @I974802@ INDI
+1 NAME Jean /FRITZ/
+2 GIVN Jean
+2 SURN FRITZ
+1 SEX M
+1 CENS
+2 DATE 1866
+2 PLAC Corbeil (Essonne)
+2 SOUR @SCBL9@
+2 SOUR @SCBL10@
+2 SOUR @SCBL11@
+2 SOUR @SAVP11@
+2 NOTE Lignes 18 à 21 de la transcription automatique, à contrôler sur image.
+1 BIRT
+2 DATE ABT 1863
+2 SOUR @SCBL11@
+1 FAMC @F974374@
+2 STAT challenged
+1 NOTE Trois ans au recensement de Corbeil de 1866, entre Amélie et Rose. Il pourrait être le Jean né en 1862 du relevé de Saint-Rémy-sur-Avre. Vérifier le lieu et la date sur acte.
+1 SOUR @SCBL11@
+1 SOUR @SCBL9@
+1 SOUR @SCBL10@
+1 SOUR @SAVP11@
+1 SOUR @SAVF16@
+0 @I974803@ INDI
+1 NAME Armand /BOLAY/
+2 GIVN Armand
+2 SURN BOLAY
+1 SEX M
+1 CENS
+2 DATE 1906
+2 PLAC Corbeil (Essonne)
+2 SOUR @SCBL23@
+2 SOUR @SCBL24@
+2 NOTE Index du recensement, à contrôler sur image.
+1 BIRT
+2 DATE 1878
+2 PLAC Corbeil (Essonne)
+2 SOUR @SCBL23@
+1 OCCU Commis
+2 DATE 1906
+2 PLAC Corbeil (Essonne)
+2 SOUR @SCBL23@
+1 FAMC @F974578@
+2 STAT challenged
+1 NOTE Probablement le petit-fils de huit ans en 1886. En 1906 Armand est chef de ménage, commis chez M. Pasquet. Sa mère Geneviève habite avec lui. À vérifier sur la naissance.
+1 SOUR @SCBL20@
+1 SOUR @SCBL19@
+1 SOUR @SCBL21@
+1 SOUR @SCBL23@
+1 SOUR @SCBL24@
+0 @I974804@ INDI
+1 NAME Marie Louise /THÉFENNE/
+2 GIVN Marie Louise
+2 SURN THÉFENNE
+1 SEX F
+1 CENS
+2 DATE 1886
+2 PLAC La Vallée, Teillé (Loire-Atlantique)
+2 SOUR @STEIL2@
+1 BIRT
+2 DATE ABT 1875
+2 SOUR @STEIL2@
+1 FAMC @F974570@
+2 STAT challenged
+1 NOTE Onze ans en 1886 à La Vallée. Le recensement donne le lien de fille, sans date de naissance exacte.
+1 SOUR @STEIL2@
+0 @I974805@ INDI
+1 NAME François /THÉFENNE/
+2 GIVN François
+2 SURN THÉFENNE
+1 SEX M
+1 CENS
+2 DATE 1886
+2 PLAC La Vallée, Teillé (Loire-Atlantique)
+2 SOUR @STEIL2@
+1 BIRT
+2 DATE ABT 1876
+2 SOUR @STEIL2@
+1 FAMC @F974570@
+2 STAT challenged
+1 NOTE Dix ans à La Vallée, recensé entre Marie Louise et Louis.
+1 SOUR @STEIL2@
+0 @I974806@ INDI
+1 NAME Célimène /THÉFENNE/
+2 GIVN Célimène
+2 SURN THÉFENNE
+1 SEX F
+1 CENS
+2 DATE 1886
+2 PLAC La Vallée, Teillé (Loire-Atlantique)
+2 SOUR @STEIL2@
+1 BIRT
+2 DATE ABT 1882
+2 SOUR @STEIL2@
+1 FAMC @F974570@
+2 STAT challenged
+1 NOTE Quatre ans. Dernière ligne du hameau de La Vallée en 1886. Vérifier la graphie du prénom sur la naissance.
+1 SOUR @STEIL2@
+0 @I974807@ INDI
+1 NAME Léontine Marie /THÉFENNE/
+2 GIVN Léontine Marie
+2 SURN THÉFENNE
+1 SEX F
+1 BIRT
+2 DATE ABT 1883
+2 PLAC Sarthe
+2 SOUR @STEIL1@
+1 DEAT
+2 DATE 26 SEP 1885
+2 PLAC Teillé (Loire-Atlantique)
+2 SOUR @STEIL1@
+1 FAMC @F974570@
+1 NOTE Morte à trois heures de l’après-midi à La Vallée à vingt-deux mois. Le lieu de naissance se lit Saint-Rémy-de-Sillé-le-Guillaume. Chercher Saint-Rémy-de-Sillé et Sillé-le-Guillaume.
+1 SOUR @STEIL1@
+0 @I974808@ INDI
+1 NAME Constant Jean Louis /THÉFENNE/
+2 GIVN Constant Jean Louis
+2 SURN THÉFENNE
+1 SEX M
+1 BIRT
+2 DATE 12 DEC 1886
+2 PLAC Teillé (Loire-Atlantique)
+2 SOUR @STEIL3@
+1 DEAT
+2 DATE 20 APR 1887
+2 PLAC Teillé (Loire-Atlantique)
+2 SOUR @STEIL5@
+2 SOUR @STEIL6@
+1 FAMC @F974570@
+1 NOTE Né à trois heures du matin, déclaré à seize heures par son père. Mort à quatre mois à La Vallée, sept semaines après sa mère. Deux voisins déclarent le décès.
+1 SOUR @STEIL3@
+1 SOUR @STEIL4@
+1 SOUR @STEIL5@
+1 SOUR @STEIL6@
+0 @I974809@ INDI
+1 NAME Laurent /THÉFENNE/
+2 GIVN Laurent
+2 SURN THÉFENNE
+1 SEX M
+1 BIRT
+2 DATE ABT 1810
+2 PLAC Plémet (Côtes-d’Armor)
+2 SOUR @SGAT5@
+2 SOUR @SGAT6@
+1 DEAT
+2 DATE 9 APR 1895
+2 PLAC La Prénessaye (Côtes-d’Armor)
+2 SOUR @SGAT6@
+1 FAMS @F974579@
+1 NOTE Teffaine au mariage et Théfenne au décès, même épouse et mêmes parents dans les relevés. Fils de Joseph Joachim et de Jeanne Gegouic. La naissance reste à préciser.
+1 SOUR @SGAT5@
+1 SOUR @SGAT6@
+1 SOUR @SGAT1@
+1 SOUR @SGAT4@
+0 @I974810@ INDI
+1 NAME Jeanne /VROT/
+2 GIVN Jeanne
+2 SURN VROT
+1 SEX F
+1 BIRT
+2 DATE 11 FEB 1816
+2 PLAC La Prénessaye (Côtes-d’Armor)
+2 SOUR @SGAT7@
+1 DEAT
+2 DATE 13 AUG 1898
+2 PLAC La Prénessaye (Côtes-d’Armor)
+2 SOUR @SGAT8@
+1 FAMS @F974579@
+1 NOTE Fille de Simon et de Noëlle Gapaillart ou Gapaillard. Les relevés du mariage et du décès donnent le même époux sous deux graphies.
+1 SOUR @SGAT7@
+1 SOUR @SGAT5@
+1 SOUR @SGAT8@
+1 SOUR @SGAT1@
+1 SOUR @SGAT4@
+0 @I974811@ INDI
+1 NAME François /COURTEL/
+2 GIVN François
+2 SURN COURTEL
+1 SEX M
+1 BIRT
+2 DATE ABT 1816
+2 SOUR @SGAT9@
+1 FAMS @F974580@
+1 NOTE Vingt-sept ans en février 1843. Selon le relevé fils de François Courtel et Jeanne Lebas. Le décès de sa fille nomme aussi son épouse.
+1 SOUR @SGAT9@
+1 SOUR @SGAT1@
+1 SOUR @STEIL4@
+0 @I974812@ INDI
+1 NAME Périne /LABROUSSE/
+2 GIVN Périne
+2 SURN LABROUSSE
+1 SEX F
+1 BIRT
+2 DATE ABT 1821
+2 SOUR @SGAT9@
+1 FAMS @F974580@
+1 NOTE Fille de Mathurin et de Julienne Guillemot dans le relevé de La Prénessaye. La graphie de Teillé, au décès de Jeanne, est Perrine Labrosse.
+1 SOUR @SGAT9@
+1 SOUR @SGAT1@
+1 SOUR @STEIL4@
+0 @I974813@ INDI
+1 NAME Pierre Mathurin /PLANCHETTE/
+2 GIVN Pierre Mathurin
+2 SURN PLANCHETTE
+1 SEX M
+1 BIRT
+2 DATE ABT 1835
+2 PLAC Calorguen (Côtes-d’Armor)
+2 SOUR @SGAT10@
+1 FAMC @F974583@
+2 STAT challenged
+1 FAMS @F974581@
+1 NOTE Quarante ans en 1875. Le relevé du mariage le dit originaire de Calorguen. Un enfant sans prénom en 1877 et une Eugénie Françoise née avant le mariage restent à vérifier à Lanvallay.
+1 SOUR @SGAT10@
+1 SOUR @SGAT3@
+1 SOUR @SGAT11@
+1 SOUR @SGAT2@
+1 SOUR @SGAT12@
+1 SOUR @SGAT13@
+1 SOUR @SGAT18@
+1 SOUR @SGAT19@
+0 @I974814@ INDI
+1 NAME Françoise Yvonne /RENAULT/
+2 GIVN Françoise Yvonne
+2 SURN RENAULT
+1 SEX F
+1 BIRT
+2 DATE ABT 1846
+2 PLAC Aucaleuc (Côtes-d’Armor)
+2 SOUR @SGAT10@
+1 FAMC @F974584@
+2 STAT challenged
+1 FAMS @F974581@
+1 NOTE Vingt-neuf ans au mariage de Lanvallay. Les relevés de naissance de Jules et de Louisa donnent les deux prénoms de leur mère.
+1 SOUR @SGAT10@
+1 SOUR @SGAT3@
+1 SOUR @SGAT11@
+1 SOUR @SGAT2@
+1 SOUR @SGAT14@
+1 SOUR @SGAT15@
+1 SOUR @SGAT18@
+1 SOUR @SGAT19@
+0 @I974815@ INDI
+1 NAME Jules Francis Marie /PLANCHETTE/
+2 GIVN Jules Francis Marie
+2 SURN PLANCHETTE
+1 SEX M
+1 BIRT
+2 DATE 22 APR 1880
+2 PLAC Dinan (Côtes-d’Armor)
+2 SOUR @SGAT11@
+1 FAMC @F974581@
+1 NOTE Le relevé de sa naissance donne les mêmes parents que celui de Louisa, trois ans plus tard.
+1 SOUR @SGAT11@
+1 SOUR @SGAT3@
+0 @I974816@ INDI
+1 NAME Anne Marie Angélique /MORIN/
+2 GIVN Anne Marie Angélique
+2 SURN MORIN
+1 SEX F
+1 BIRT
+2 DATE ABT 1853
+2 PLAC Le Fœil (Côtes-d’Armor)
+2 SOUR @SGAT4@
+1 FAMS @F974582@
+1 NOTE Fille de Jean Pierre Morin et Marie Joseph Tocque selon le relevé de Dinan. Une naissance au nom d’Yvonne Jeanne Marie le 29 décembre 1890 reste à contrôler, le champ du sexe est discordant.
+1 SOUR @SGAT4@
+1 SOUR @SGAT16@
+1 SOUR @SGAT17@
+1 SOUR @SGAT20@
+1 SOUR @SGAT21@
+0 @I974817@ INDI
+1 NAME Angélique Marie Joseph /THÉFENNE/
+2 GIVN Angélique Marie Joseph
+2 SURN THÉFENNE
+1 SEX F
+1 BIRT
+2 DATE 26 AUG 1892
+2 PLAC Dinan (Côtes-d’Armor)
+2 SOUR @SGAT17@
+1 FAMC @F974582@
+2 STAT challenged
+1 NOTE Le relevé de sa naissance réunit les deux noms des mariés de 1889.
+1 SOUR @SGAT17@
+1 SOUR @SGAT4@
+0 @I974818@ INDI
+1 NAME Mathurin Raoul François /PLANCHETTE/
+2 GIVN Mathurin Raoul François
+2 SURN PLANCHETTE
+1 SEX M
+1 BIRT
+2 DATE ABT 1796
+2 PLAC Calorguen (Côtes-d’Armor)
+2 SOUR @SGAT12@
+2 SOUR @SGAT13@
+1 DEAT
+2 DATE 30 JUN 1870
+2 PLAC Lanvallay (Côtes-d’Armor)
+2 SOUR @SGAT13@
+1 FAMS @F974583@
+1 NOTE Fils de Joseph et de Françoise Revault. Le relevé du décès ne donne que le premier prénom, avec les mêmes parents et la même épouse.
+1 SOUR @SGAT12@
+1 SOUR @SGAT13@
+1 SOUR @SGAT10@
+0 @I974819@ INDI
+1 NAME Marguerite /JACQUES/
+2 GIVN Marguerite
+2 SURN JACQUES
+1 SEX F
+1 BIRT
+2 DATE ABT 1810
+2 PLAC Calorguen (Côtes-d’Armor)
+2 SOUR @SGAT12@
+1 FAMS @F974583@
+1 NOTE Le relevé du mariage la dit âgée de dix-sept ans et fille de Jean Jacques et de Marie Frin.
+1 SOUR @SGAT12@
+1 SOUR @SGAT13@
+1 SOUR @SGAT10@
+0 @I974820@ INDI
+1 NAME François /RENAULT/
+2 GIVN François
+2 SURN RENAULT
+1 SEX M
+1 BIRT
+2 DATE ABT 1823
+2 PLAC Aucaleuc (Côtes-d’Armor)
+2 SOUR @SGAT14@
+2 SOUR @SGAT15@
+1 DEAT
+2 DATE 20 FEB 1865
+2 PLAC Aucaleuc (Côtes-d’Armor)
+2 SOUR @SGAT15@
+1 FAMS @F974584@
+1 NOTE Fils de François et Isabelle Lefort ou Le Fort. Quarante-deux ans au décès, le relevé donne les mêmes parents et la même épouse.
+1 SOUR @SGAT14@
+1 SOUR @SGAT15@
+1 SOUR @SGAT10@
+0 @I974821@ INDI
+1 NAME Françoise /CHEVALIER/
+2 GIVN Françoise
+2 SURN CHEVALIER
+1 SEX F
+1 BIRT
+2 DATE ABT 1815
+2 PLAC Trébédan (Côtes-d’Armor)
+2 SOUR @SGAT14@
+1 FAMS @F974584@
+1 NOTE Trente ans au mariage à Aucaleuc selon le relevé. Fille de Jean Chevalier et Françoise Durand.
+1 SOUR @SGAT14@
+1 SOUR @SGAT15@
+1 SOUR @SGAT10@
 0 @I940026@ INDI
 1 NAME Thomas /ANDRES/
 2 GIVN Thomas
@@ -103449,6 +104091,7 @@
 1 CHIL @I974508@
 1 CHIL @I974509@
 1 CHIL @I974510@
+1 CHIL @I974802@
 1 MARR
 2 DATE 23 DEC 1854
 2 PLAC Saint-Rémy-sur-Avre (Eure-et-Loir)
@@ -103846,8 +104489,10 @@
 1 MARR
 2 DATE 11 AUG 1903
 2 PLAC Dinan (Côtes-d’Armor)
+2 SOUR @SGAT2@
 2 SOUR @SCHMZ1@
 2 SOUR @SAVM7@
+1 SOUR @SGAT2@
 1 SOUR @SCHMZ1@
 1 SOUR @SAVM7@
 0 @F974406@ FAM
@@ -104133,11 +104778,21 @@
 0 @F974570@ FAM
 1 HUSB @I974772@
 1 WIFE @I974773@
-1 MARR Y
-2 SOUR @SCHMZ1@
-2 NOTE Époux dans l’acte de naissance de Louis Gustave. Mariage à retrouver.
 1 CHIL @I974730@
+1 CHIL @I974804@
+1 CHIL @I974805@
+1 CHIL @I974806@
+1 CHIL @I974807@
+1 CHIL @I974808@
+1 MARR
+2 DATE 26 NOV 1873
+2 PLAC La Prénessaye (Côtes-d’Armor)
+2 SOUR @SGAT1@
+2 SOUR @SCHMZ1@
+2 SOUR @STEIL4@
+1 SOUR @SGAT1@
 1 SOUR @SCHMZ1@
+1 SOUR @STEIL4@
 0 @F974571@ FAM
 1 HUSB @I974783@
 1 WIFE @I974784@
@@ -104209,6 +104864,94 @@
 1 CHIL @I974801@
 1 SOUR @SBFL13@
 1 SOUR @SBFL14@
+0 @F974578@ FAM
+1 WIFE @I974506@
+1 CHIL @I974803@
+1 SOUR @SCBL23@
+1 SOUR @SCBL24@
+1 SOUR @SCBL19@
+1 SOUR @SCBL20@
+0 @F974579@ FAM
+1 HUSB @I974809@
+1 WIFE @I974810@
+1 CHIL @I974772@
+1 MARR
+2 DATE 12 OCT 1840
+2 PLAC La Prénessaye (Côtes-d’Armor)
+2 SOUR @SGAT5@
+2 SOUR @SGAT6@
+2 SOUR @SGAT8@
+1 SOUR @SGAT5@
+1 SOUR @SGAT6@
+1 SOUR @SGAT8@
+0 @F974580@ FAM
+1 HUSB @I974811@
+1 WIFE @I974812@
+1 CHIL @I974773@
+1 MARR
+2 DATE 20 FEB 1843
+2 PLAC La Prénessaye (Côtes-d’Armor)
+2 SOUR @SGAT9@
+2 SOUR @SGAT1@
+2 SOUR @STEIL4@
+1 SOUR @SGAT9@
+1 SOUR @SGAT1@
+1 SOUR @STEIL4@
+0 @F974581@ FAM
+1 HUSB @I974813@
+1 WIFE @I974814@
+1 CHIL @I974731@
+1 CHIL @I974815@
+1 MARR
+2 DATE 14 APR 1875
+2 PLAC Lanvallay (Côtes-d’Armor)
+2 SOUR @SGAT10@
+2 SOUR @SGAT3@
+2 SOUR @SGAT11@
+1 SOUR @SGAT10@
+1 SOUR @SGAT3@
+1 SOUR @SGAT11@
+0 @F974582@ FAM
+1 HUSB @I974772@
+1 WIFE @I974816@
+1 CHIL @I974817@
+1 MARR
+2 DATE 9 FEB 1889
+2 PLAC Dinan (Côtes-d’Armor)
+2 SOUR @SGAT4@
+2 SOUR @SGAT17@
+2 SOUR @SGAT20@
+2 SOUR @SGAT21@
+1 SOUR @SGAT4@
+1 SOUR @SGAT17@
+1 SOUR @SGAT20@
+1 SOUR @SGAT21@
+0 @F974583@ FAM
+1 HUSB @I974818@
+1 WIFE @I974819@
+1 CHIL @I974813@
+1 MARR
+2 DATE 23 OCT 1827
+2 PLAC Calorguen (Côtes-d’Armor)
+2 SOUR @SGAT12@
+2 SOUR @SGAT13@
+2 SOUR @SGAT10@
+1 SOUR @SGAT12@
+1 SOUR @SGAT13@
+1 SOUR @SGAT10@
+0 @F974584@ FAM
+1 HUSB @I974820@
+1 WIFE @I974821@
+1 CHIL @I974814@
+1 MARR
+2 DATE 30 APR 1845
+2 PLAC Aucaleuc (Côtes-d’Armor)
+2 SOUR @SGAT14@
+2 SOUR @SGAT15@
+2 SOUR @SGAT10@
+1 SOUR @SGAT14@
+1 SOUR @SGAT15@
+1 SOUR @SGAT10@
 0 @F940036@ FAM
 1 HUSB @I940036@
 1 WIFE @I197@
@@ -140477,4 +141220,217 @@
 0 @SBFL14@ SOUR
 1 TITL Moyeuvre-Grande, naissances de Gross-Moyeuvre, 1886, n° 102 du 22 juin. Jacob Brühmüller, né le jour même. Relevé de l’acte
 1 NOTE https://github.com/nclsppr/racines/blob/main/archives/Moyeuvre-Bruehmueller.md#jacob
+0 @SMFX1@ SOUR
+1 TITL NARA, RG 566, Flexoline Index Data File, NAID 350561581. M057B00339, ligne 41, Maria Merker et M051E01628, ligne 34, Johann H. Maykemper. Données publiques de 2024
+1 NOTE https://catalog.archives.gov/id/350561581
+0 @SMFX2@ SOUR
+1 TITL NARA • Flexoline, format A, années de naissance et codes du lieu d’enregistrement. Ne donne pas de date exacte
+1 NOTE https://www.archives.gov/research/immigration/flexoline
+0 @SMFX3@ SOUR
+1 TITL NARA, RG 566, Flexoline, liste des pays, format A. Code 10, Allemagne
+1 NOTE https://catalog.archives.gov/medialz/electronic-records/rg-566/Flex/flex-cobcode-formatA.txt
+0 @SMFX4@ SOUR
+1 TITL NARA, RG 566, Flexoline. Illinois 13, comté de Cook 20, ville 00. Lecture de Flex-POR.csv
+1 NOTE https://catalog.archives.gov/medialz/electronic-records/rg-566/Flex/Flex-POR.csv
+0 @SMFX5@ SOUR
+1 TITL Sénat américain, 82ᵉ Congrès, rapport n° 137 du 26 février 1951, page 2. Les 382 dossiers de la résolution initiale
+1 NOTE https://www.govinfo.gov/content/pkg/SERIALSET-11486_00_00-138-0137-0000/pdf/SERIALSET-11486_00_00-138-0137-0000.pdf#page=2
+0 @SMFX6@ SOUR
+1 TITL Congressional Record, Chambre des représentants, 5 juin 1951, p. 6158, colonne centrale. Les Maykemper suivis des amendements, deux retraits et six ajouts
+1 NOTE https://www.govinfo.gov/content/pkg/GPO-CRECB-1951-pt5/pdf/GPO-CRECB-1951-pt5-6-2.pdf#page=10
+0 @SMFX7@ SOUR
+1 TITL Racines • Lecture croisée de l’index Flexoline et de la résolution 15. Repères du fichier et décompte des 386 entrées par page
+1 NOTE https://github.com/nclsppr/racines/blob/main/archives/Maria-Merker.md
+0 @SMFX8@ SOUR
+1 TITL NARA, RG 566. Fichier Flexoline, spécifications du 15 mai 2024, 8 253 861 lignes de données
+1 NOTE https://catalog.archives.gov/medialz/electronic-records/rg-566/Flex/Flex_TSS723.pdf
+0 @SMFF1@ SOUR
+1 TITL Université de Francfort • Adressbuch für Frankfurt am Main und Umgebung, 1923, I, p. 366, col. 4. Bureau d’ingénieur pour avions et appareils sans moteur, au n° 11
+1 NOTE https://sammlungen.ub.uni-frankfurt.de/periodika/periodical/pageview/8719991
+0 @SMFF2@ SOUR
+1 TITL Université de Francfort • Adressbuch für Frankfurt am Main und Umgebung, 1923, II, p. 253. Senckenberg-Straße, H. Maykemper au n° 11
+1 NOTE https://sammlungen.ub.uni-frankfurt.de/periodika/periodical/pageview/8720540
+0 @SMFF3@ SOUR
+1 TITL Université de Francfort • Adressbuch für Frankfurt am Main und Umgebung, 1924, I, p. 352, col. 3. Heinrich Maykemper, bureau au n° 11
+1 NOTE https://sammlungen.ub.uni-frankfurt.de/periodika/periodical/pageview/8716230
+0 @SMFF4@ SOUR
+1 TITL Université de Francfort • Adressbuch für Frankfurt am Main und Umgebung, 1926, I, p. 383, col. 2. J. H. F. Maykemper, ingénieur, Friedberger Landstraße 177
+1 NOTE https://sammlungen.ub.uni-frankfurt.de/periodika/periodical/pageview/8724690
+0 @SMFF5@ SOUR
+1 TITL Université de Francfort • Adressbuch für Frankfurt am Main und Umgebung, 1927, I, p. 397, col. 2. Les trois initiales au même numéro
+1 NOTE https://sammlungen.ub.uni-frankfurt.de/periodika/periodical/pageview/8726157
+0 @SMFF6@ SOUR
+1 TITL Université de Francfort • Adressbuch für Frankfurt am Main und Umgebung, 1929, I, p. 406, col. 1. J. H. Maykemper, ingénieur, Bruchfeldstraße 91
+1 NOTE https://sammlungen.ub.uni-frankfurt.de/periodika/periodical/pageview/8729286
+0 @SMFF7@ SOUR
+1 TITL Université de Francfort • Adressbuch für Frankfurt am Main und Umgebung, 1935, I, p. 450, col. 1. Heinrich, ingénieur, Clarastraße 17
+1 NOTE https://sammlungen.ub.uni-frankfurt.de/periodika/periodical/pageview/8735636
+0 @SMFF8@ SOUR
+1 TITL Université de Francfort • Adressbuch für Frankfurt am Main und Umgebung, 1936, II, p. 224. H. May-Kemper, ingénieur au 322 Marbachweg
+1 NOTE https://sammlungen.ub.uni-frankfurt.de/periodika/periodical/pageview/8749256
+0 @SMFF9@ SOUR
+1 TITL Université de Francfort • Adressbuch für Frankfurt am Main und Umgebung, 1937, I, p. 461, col. 4. Heinrich Maykemper, ingénieur au 322 Marbachweg
+1 NOTE https://sammlungen.ub.uni-frankfurt.de/periodika/periodical/pageview/8737072
+0 @SMFF10@ SOUR
+1 TITL Flugsport, 1925, n° 10, groupe A du Deutscher Rundflug. Concurrent 607 de Francfort, transcription Pennula. Chercher « 607 Maykemper »
+1 NOTE https://www.pennula.de/zeitschrift-flugsport/online-archiv/segelflug-modellflug-flugzeuge-luftfahrt-1925#:~:text=607%20Maykemper
+0 @SMFF11@ SOUR
+1 TITL Hans Weil, Aeroplane Spandau 1 und der Deutsche Rundflug 1925, p. 18. Liste initiale de 28 avions, n° 601 à 628, et inscriptions tardives
+1 NOTE https://hans-weil.faszination-uhrwerk.de/aeroplane_spandau-1.pdf#page=18
+0 @SMFF12@ SOUR
+1 TITL Hans Weil, même étude, p. 22. Les sept appareils du groupe A sur la liste des départs du 31 mai 1925
+1 NOTE https://hans-weil.faszination-uhrwerk.de/aeroplane_spandau-1.pdf#page=22
+0 @SMFF13@ SOUR
+1 TITL Flugsport, 8 avril 1925, n° 7. Liste arrêtée au 1ᵉʳ avril. Chercher le numéro 83 et comparer les colonnes, transcription Pennula
+1 NOTE https://www.pennula.de/zeitschrift-flugsport/online-archiv/segelflug-modellflug-flugzeuge-luftfahrt-1925#:~:text=83.%20Maykemper
+0 @SMFF14@ SOUR
+1 TITL Flight, 30 avril 1925, p. 258, colonne de droite, n° 83, Maykemper, Frankfort. B.A.G. E. 2, Blackburne. Même tableau reproduit par Hans Weil, p. 20
+1 NOTE https://archive.org/details/Flight_International_Magazine_1925-04-30-pdf/page/n7/mode/1up
+0 @SCBL1@ SOUR
+1 TITL FranceArchives • SocFace, transcription automatique du recensement de Corbeil de 1861, AD Essonne, p. 67, ligne 2. Fritr, Elisabeth
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/938b6b3e0dfbeecfdbce1a2d2c7980fa4eec194b
+0 @SCBL3@ SOUR
+1 TITL FranceArchives • SocFace, transcription automatique du recensement de Corbeil de 1861, AD Essonne, p. 67, ligne 4. Bolay, Geneviève Elisabeth
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/4ceae5e8de4f546445a69e9ae6ae5d0afb1c53f2
+0 @SCBL4@ SOUR
+1 TITL FranceArchives • SocFace, transcription automatique du recensement de Corbeil de 1861, AD Essonne, p. 67, ligne 5. Bolay, Mathias
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/55324225d5d9530279f29ca384b30f39b25879f7
+0 @SCBL7@ SOUR
+1 TITL FranceArchives • SocFace, transcription automatique du recensement de Corbeil de 1866, AD Essonne, p. 57, ligne 3. Bolay, Elisabeth
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/d07a5ec865d42fb7de7321bac367ecda30a06f7e
+0 @SCBL9@ SOUR
+1 TITL FranceArchives • SocFace, transcription automatique du recensement de Corbeil de 1866, AD Essonne, p. 164, ligne 18. Fritz, Jean
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/63064c811cbb4c6998312aca96088f7abf24540d
+0 @SCBL10@ SOUR
+1 TITL FranceArchives • SocFace, transcription automatique du recensement de Corbeil de 1866, AD Essonne, p. 164, ligne 19. Leger, Amélie
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/eb61fe51c2d6dcf27df1c9885d5907a4d2bb595e
+0 @SCBL11@ SOUR
+1 TITL FranceArchives • SocFace, transcription automatique du recensement de Corbeil de 1866, AD Essonne, p. 164, ligne 20. Fritz, Jean
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/c888ae5fa970139ab5ca85c19ec2e17d52dc0cba
+0 @SCBL13@ SOUR
+1 TITL FranceArchives • SocFace, transcription automatique du recensement de Corbeil de 1872, AD Essonne, p. 106, ligne 19. Bolay, Mathias
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/74bf4050479671d1a970759e5a4906cc62fccf77
+0 @SCBL14@ SOUR
+1 TITL FranceArchives • SocFace, transcription automatique du recensement de Corbeil de 1872, AD Essonne, p. 106, ligne 20. Frritz fe Bolay, Elisabeth
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/b2b6a44aeb7608c6fb6b87c6dfcd90fbfcfd7f9b
+0 @SCBL15@ SOUR
+1 TITL FranceArchives • SocFace, transcription automatique du recensement de Corbeil de 1872, AD Essonne, p. 106, ligne 21. Bolay, Elisa
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/6192074287e481a812920ea441307c45f5c5fb02
+0 @SCBL17@ SOUR
+1 TITL FranceArchives • SocFace, transcription automatique du recensement de Corbeil de 1886, AD Essonne, p. 216, ligne 1. Bolay, Mathias
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/9dc7b6d6bedf2488345542acc69df726ac527e55
+0 @SCBL18@ SOUR
+1 TITL FranceArchives • SocFace, transcription automatique du recensement de Corbeil de 1886, AD Essonne, p. 216, ligne 2. Fritz fme Bolay, Elisabeth
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/c4b55c4d14914c35a3d9a5cd7add1d8e1cfd6cae
+0 @SCBL19@ SOUR
+1 TITL FranceArchives • SocFace, transcription automatique du recensement de Corbeil de 1886, AD Essonne, p. 216, ligne 3. Bolay, Elisabeth
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/090e20dd121f4ed7421c282151287bb6a9ba2df9
+0 @SCBL20@ SOUR
+1 TITL FranceArchives • SocFace, transcription automatique du recensement de Corbeil de 1886, AD Essonne, p. 216, ligne 4. Bolay, Armand
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/3bead6e131931a0072ba19e7cfa9b90c4ba2a5fd
+0 @SCBL21@ SOUR
+1 TITL FranceArchives • SocFace, transcription automatique du recensement de Corbeil de 1891, AD Essonne, p. 225, ligne 15. Foitz Vve Bolay, Elisabeth
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/a0a99a37ace9c92e10546e54b5d25eb06dd9b584
+0 @SCBL22@ SOUR
+1 TITL FranceArchives • SocFace, transcription automatique du recensement de Corbeil de 1891, AD Essonne, p. 225, ligne 16. Bolay, Elisabeth Geneviève (âge incohérent)
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/70b67b83587d901813a3effd9c86ae961cc20054
+0 @SCBL23@ SOUR
+1 TITL FranceArchives • SocFace, transcription automatique du recensement de Corbeil de 1906, AD Essonne, p. 206, ligne 25. Bolay, Armand
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/14ee6c688c5c5e6ec66072d57ae172a3b36bc928
+0 @SCBL24@ SOUR
+1 TITL FranceArchives • SocFace, transcription automatique du recensement de Corbeil de 1906, AD Essonne, p. 206, ligne 27. Bolay, Geneviève
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/903f1fc309a73bdb08ed6bb88cb950824ef764f1
+0 @STEIL1@ SOUR
+1 TITL AD Loire-Atlantique • Teillé, décès 1885, vue 5 sur 7 en haut à droite, ad44_1730_0280. Léontine Marie Théfenne, n° 30 du 26 septembre, vingt-deux mois
+1 NOTE https://archives-numerisees.loire-atlantique.fr/_recherche-images/show/474140/image/110998/4/full/2740,/0/default.jpg
+0 @STEIL2@ SOUR
+1 TITL AD Loire-Atlantique • Teillé, 2 M 589, recensement de 1886, vue 12 sur 32, p. 22, La Vallée, ménage 4, lignes 18 à 23. Louis, Jeanne et quatre enfants
+1 NOTE https://archives-numerisees.loire-atlantique.fr/_recherche-images/show/858683/image/498146/11/full/3430,/0/default.jpg
+0 @STEIL3@ SOUR
+1 TITL AD Loire-Atlantique • Teillé, naissances de 1886, vue 7 sur 8, ad44_1726_0441, à droite. Constant Jean Louis Théfenne, n° 47 du 12 décembre
+1 NOTE https://archives-numerisees.loire-atlantique.fr/_recherche-images/show/473925/image/110783/6/full/2850,/0/default.jpg
+0 @STEIL4@ SOUR
+1 TITL AD Loire-Atlantique • Teillé, décès de 1887, vue 2 sur 5, ad44_1730_0294, à gauche. Jeanne Marie Courtel, n° 3 du 2 mars
+1 NOTE https://archives-numerisees.loire-atlantique.fr/_recherche-images/show/474142/image/111000/1/full/2900,/0/default.jpg
+0 @STEIL5@ SOUR
+1 TITL AD Loire-Atlantique • Teillé, décès de 1887, vue 3 sur 5, ad44_1730_0295, à gauche. Constant Jean Louis Théfenne, n° 11 du 20 avril
+1 NOTE https://archives-numerisees.loire-atlantique.fr/_recherche-images/show/474142/image/111000/2/full/2900,/0/default.jpg
+0 @STEIL6@ SOUR
+1 TITL AD Loire-Atlantique • Teillé, décès de 1887, vue 5 sur 5, table annuelle, Courtel et Théfenne
+1 NOTE https://archives-numerisees.loire-atlantique.fr/_recherche-images/show/474142/image/111000/4/full/2240,/0/default.jpg
+0 @SGAT1@ SOUR
+1 TITL AD Côtes-d’Armor • GénéArmor, relevé. La Prénessaye, mariage du 26 novembre 1873. Louis Marie Teffaine et Jeanne Marie Courtel
+1 NOTE https://genearmor.cotesdarmor.fr/mariage/personne/242717
+0 @SGAT2@ SOUR
+1 TITL AD Côtes-d’Armor • GénéArmor, relevé. Dinan, mariage du 11 août 1903. Louis Gustave Théfenne et Louisa Victorine Marie Planchette
+1 NOTE https://genearmor.cotesdarmor.fr/mariage/personne/112817
+0 @SGAT3@ SOUR
+1 TITL AD Côtes-d’Armor • GénéArmor, relevé. Dinan, Louisa Victorine Marie Planchette, naissance du 31 janvier 1883
+1 NOTE https://genearmor.cotesdarmor.fr/naissance/personne/1349637
+0 @SGAT4@ SOUR
+1 TITL AD Côtes-d’Armor • GénéArmor, relevé. Dinan, mariage du 9 février 1889. Louis Marie Théfenne et Anne Marie Angélique Morin
+1 NOTE https://genearmor.cotesdarmor.fr/mariage/personne/111718
+0 @SGAT5@ SOUR
+1 TITL AD Côtes-d’Armor • GénéArmor, relevé. La Prénessaye, mariage du 12 octobre 1840. Laurent Teffaine et Jeanne Vrot
+1 NOTE https://genearmor.cotesdarmor.fr/mariage/personne/242303
+0 @SGAT6@ SOUR
+1 TITL AD Côtes-d’Armor • GénéArmor, relevé. La Prénessaye, décès de Laurent Théfenne, 9 avril 1895, 84 ans
+1 NOTE https://genearmor.cotesdarmor.fr/deces/personne/709310
+0 @SGAT7@ SOUR
+1 TITL AD Côtes-d’Armor • GénéArmor, relevé. La Prénessaye, naissance de Jeanne Vrot le 11 février 1816
+1 NOTE https://genearmor.cotesdarmor.fr/naissance/personne/1900011
+0 @SGAT8@ SOUR
+1 TITL AD Côtes-d’Armor • GénéArmor, relevé. La Prénessaye, décès de Jeanne Vrot, 13 août 1898, 82 ans
+1 NOTE https://genearmor.cotesdarmor.fr/deces/personne/709414
+0 @SGAT9@ SOUR
+1 TITL AD Côtes-d’Armor • GénéArmor, relevé. La Prénessaye, mariage du 20 février 1843. François Courtel et Périne Labrousse
+1 NOTE https://genearmor.cotesdarmor.fr/mariage/personne/242348
+0 @SGAT10@ SOUR
+1 TITL AD Côtes-d’Armor • GénéArmor, relevé. Lanvallay, mariage du 14 avril 1875. Pierre Mathurin Planchette et Françoise Yvonne Renault
+1 NOTE https://genearmor.cotesdarmor.fr/mariage/personne/309355
+0 @SGAT11@ SOUR
+1 TITL AD Côtes-d’Armor • GénéArmor, relevé. Dinan, naissance de Jules Francis Marie Planchette le 22 avril 1880
+1 NOTE https://genearmor.cotesdarmor.fr/naissance/personne/1348968
+0 @SGAT12@ SOUR
+1 TITL AD Côtes-d’Armor • GénéArmor, relevé. Calorguen, mariage de Mathurin Raoul François Planchette et Marguerite Jacques, 23 octobre 1827
+1 NOTE https://genearmor.cotesdarmor.fr/mariage/personne/66254
+0 @SGAT13@ SOUR
+1 TITL AD Côtes-d’Armor • GénéArmor, relevé. Lanvallay, décès de Mathurin Planchette, 30 juin 1870, 74 ans
+1 NOTE https://genearmor.cotesdarmor.fr/deces/personne/886321
+0 @SGAT14@ SOUR
+1 TITL AD Côtes-d’Armor • GénéArmor, relevé. Aucaleuc, mariage de François Renault et Françoise Chevalier, 30 avril 1845
+1 NOTE https://genearmor.cotesdarmor.fr/mariage/personne/5449
+0 @SGAT15@ SOUR
+1 TITL AD Côtes-d’Armor • GénéArmor, relevé. Aucaleuc, décès de François Renault le 20 février 1865, 42 ans
+1 NOTE https://genearmor.cotesdarmor.fr/deces/personne/20187
+0 @SGAT16@ SOUR
+1 TITL AD Côtes-d’Armor • GénéArmor, relevé. Dinan, naissance d’Yvonne Jeanne Marie Théfenne, 29 décembre 1890. Contrôler le champ du sexe
+1 NOTE https://genearmor.cotesdarmor.fr/naissance/personne/1351451
+0 @SGAT17@ SOUR
+1 TITL AD Côtes-d’Armor • GénéArmor, relevé. Dinan, naissance d’Angélique Marie Joseph Théfenne le 26 août 1892
+1 NOTE https://genearmor.cotesdarmor.fr/naissance/personne/1351804
+0 @SGAT18@ SOUR
+1 TITL AD Côtes-d’Armor • GénéArmor, relevé. Lanvallay, 21 février 1877, décès au nom de Planchette, sans prénom. Rapprochement à vérifier
+1 NOTE https://genearmor.cotesdarmor.fr/deces/personne/886526
+0 @SGAT19@ SOUR
+1 TITL AD Côtes-d’Armor • GénéArmor, relevé. Dinan, mariage du 27 juin 1899, Eugénie Françoise Planchette et François Pierre Marie Quedignel. Filiation à contrôler
+1 NOTE https://genearmor.cotesdarmor.fr/mariage/personne/112497
+0 @SGAT20@ SOUR
+1 TITL FranceArchives, SocFace • AD Côtes-d’Armor, Dinan, recensement de 1891, 6 M 119, p. 45-2, l. 3, transcription automatique, Louis, 42 ans
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/551dad07974070764b29c666dcc4af6b280503b2
+0 @SGAT21@ SOUR
+1 TITL FranceArchives, SocFace • AD Côtes-d’Armor, Dinan, recensement de 1891, 6 M 119, p. 45-2, l. 7, transcription automatique, Louis, 13 ans
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/10f3fd8086ca25ce6953d5e67e6c6f28161a42e9
+0 @SMFF15@ SOUR
+1 TITL Flight, 4 juin 1925, p. 343. Le 30 mai à Tempelhof, le journaliste cherche les monoplans Bahnbedarf à moteur Blackburne Tomtit
+1 NOTE https://archive.org/details/Flight_International_Magazine_1925-06-04-pdf/page/n10/mode/1up
+0 @SMFF16@ SOUR
+1 TITL Flight, 4 juin 1925, p. 344. Le matin du 31 mai, la pluie, les parasols et le premier appareil de la classe A, un Udet Kolibri
+1 NOTE https://archive.org/details/Flight_International_Magazine_1925-06-04-pdf/page/n11/mode/1up
+0 @SMFF17@ SOUR
+1 TITL Flight, 11 juin 1925, p. 354. Compte rendu technique, les appareils Bahnbedarf annoncés restent introuvables
+1 NOTE https://archive.org/details/Flight_International_Magazine_1925-06-11-pdf/page/n5/mode/1up
+0 @SMFF18@ SOUR
+1 TITL Flight, 18 juin 1925, p. 372. Le petit moteur britannique Blackburne Tomtit en course est celui du Mohamed de Darmstadt
+1 NOTE https://archive.org/details/Flight_International_Magazine_1925-06-18-pdf/page/n7/mode/1up
 0 TRLR

@@ -200,10 +200,10 @@ function comingBlock(){
 }
 // For readers who come back, newest first: a day, a title, one line, then the story, the person or the page it opens. Add each publication at the top and keep six.
 const news=[
+ ['31 décembre 2026','Les deux noms de Maria','Sur une piste d’Yvette, la fille de l’horloger de Sarreguemines et son mari terminent une liste lue devant la Chambre des représentants américaine. Le numéro de Maria nous ramène à sa signature de 1918.','merkercongres'],
  ['31 décembre 2026','Elle signe Victoire','Une piste côté Willy. Au mariage du sabotier, la mère et la fille signent. Un demi-siècle plus tard, deux chiffres ont changé de place à l’écluse n° 11.','victoiresalme'],
  ['31 décembre 2026','Les deux centenaires de Donnelay','Du côté de Liliane, une parenté à vérifier. Marie et Claire sont nées dans le même village de Moselle. Toutes deux ont vécu plus de cent ans et ont fini leurs jours dans le Rhône.','deuxcentenaires'],
  ['31 décembre 2026','Les deux vagues du Westernland','Une piste côté Lucien. Dans ses papiers de naturalisation, August donne le nom du bateau qui l’a emmené en Amérique. Les journaux racontent la traversée.','tempete'],
- ['31 décembre 2026','La voiture qui repliait ses ailes','Sur une piste d’Yvette, un ingénieur de Francfort pose avec sa machine dans la presse américaine. Deux fiches au nom de Maria, sa probable épouse, nous mènent à Détroit.','maykemper'],
  ['31 décembre 2026','Deux verres gravés, un mariage entre les deux','1781 sur le sien, 1784 sur celui de Marie Anne. À Paris, les deux gobelets réapparaissent ensemble en 2012. Une piste du côté de Gertrude Pieper.','gobelets'],
  ['31 décembre 2026','Amélie et ses deux témoins','À Vacon en 1892, les deux mêmes hommes se présentent à la mairie à 59 jours d’intervalle. La seconde fois, c’est la mère qui prend la parole.','marievacon']
 ];
