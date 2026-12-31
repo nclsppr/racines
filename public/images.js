@@ -166,3 +166,9 @@ images.rolCortege="assets/merlebach-rol-99579.jpg";
 images.rolLampes="assets/merlebach-rol-99586-detail.jpg";
 
 images.boulangerieMalden="assets/malden-1950-boulangerie.jpg";
+
+images.maldenFrancis="assets/malden-francis-1914.webp";
+
+images.providenceFrances="assets/providence-frances-1927.webp";
+
+images.providenceHarry="assets/providence-harry-1927.webp";

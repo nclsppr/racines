@@ -446,7 +446,8 @@ function heritagePage(){
  <h1 id="h-title">La médaille de papier de Willy Pieper</h1>
  <p>En 1931, un apprenti ferblantier de Merlebach remporte le bronze. Quatre jours après le palmarès, le journal prévient qu’aucune médaille ne sera distribuée.</p>
  <div class="h-tools"><button class="btn" data-tour>Lire l’histoire ${ic('down')}</button><button data-heritage-copy>Partager</button><button data-act="print">Imprimer</button><span role="status" id="h-status"></span></div>
- <div role="navigation" class="h-picks h-digital" aria-label="Soixante-trois histoires à découvrir">
+ <div role="navigation" class="h-picks h-digital" aria-label="Soixante-quatre histoires à découvrir">
+ <a href="#heritage-frances"><span>1914</span>Le petit garçon du 12 Silver Street · piste côté Lucien ${ic('arrow')}</a>
  <a href="#heritage-suzanne"><span>1934</span>La médaillée que le journal appelle Pierre · piste côté Yvette ${ic('arrow')}</a>
  <a href="#heritage-mairie"><span>1932</span>Un Pieper sur le chantier de la mairie ${ic('arrow')}</a>
  <a href="#heritage-leintrey"><span>1872</span>Les six enfants d’Adélaïde · piste côté Liliane ${ic('arrow')}</a>
@@ -1013,6 +1014,28 @@ function heritagePage(){
  <p class="h-digital">Et son frère Julius&nbsp;? En 1910, il est bijoutier. On le retrouve des années plus tard à la tête d’un ${heritagePassage('royalvictoria','hôtel aux Bahamas')}. Sur son certificat de décès à New York, à la case 15, le nom de sa mère est tapé à la machine. <strong>Catherine Lidenger.</strong> Et qui a fourni les renseignements&nbsp;? Deux cases plus bas, un mot, «&nbsp;Patient&nbsp;». C’est Julius lui-même que le document désigne.</p>
  <p class="h-digital">Trois ans plus tard, dans le journal de Malden, pour le décès de William, le frère de Julius, on lit ${heritagePassage('malden','«&nbsp;Ledinger&nbsp;»')}. Le ${heritageLink('BFL1','relevé du mariage de 1879 à Falck')} correspond aux noms des époux et des parents attendus. Il nous reste à lire l’acte.</p>
  ${heritageProof('La famille de Malden, la commande de l’arsenal et l’hôtel de Nassau','MLD19 MLD20 MLD17 MLD22 MLD18 MLD14 MLD15 MLD16 MLD24 MV32')}
+ <h3 class="h-digital" id="heritage-frances" tabindex="-1">Le petit garçon du 12 Silver Street</h3>
+ <p class="h-digital">À Malden, dans le Massachusetts, sur une branche qui pourrait rejoindre celle de Lucien, on connaissait Frances et le petit William, son fils présumé. On les avait trouvés côte à côte dans le ${heritageLink('MLD89','recensement de 1920')}. Il a fallu remonter six ans en arrière et lire, entre les nouvelles de la famille Walsh et celles des scouts, le petit paragraphe que voici.</p>
+ <figure class="h-digital h-francis h-silver">
+  <a href="${e(S.FWB1.url)}" target="_blank" rel="noopener noreferrer">${img('maldenFrancis','Francis William Bruhmuller, fils de Wm H et de Frances Wall Bruhmuller. Le journal rapporte son décès et ses obsèques.','width="854" height="426" loading="lazy"')}</a>
+  <figcaption>${heritageLink('FWB1','Malden Evening News, 26 octobre 1914, page 6')} · Rubrique «&nbsp;Maplewood&nbsp;», cinquième colonne. Microfilm de la bibliothèque de Malden.</figcaption>
+ </figure>
+ <p class="h-digital"><strong>Francis William.</strong> Une seule lettre distingue son premier prénom de celui de sa mère, Frances. Le samedi 24 octobre, après quelques jours de diphtérie, il meurt à l’hôpital. Il a deux ans et cinq mois, écrit le journal. Le dimanche, ses obsèques ont lieu à la maison, au 12 Silver Street. À Holy Cross, le révérend Holland de la paroisse Saint-Joseph officie au bord de la tombe.</p>
+ <p class="h-digital">La ${heritageLink('FWB2','fiche de Frances sur FamilySearch')} la dit mère des deux garçons. Si cette parenté se confirme, William avait <strong>58 jours</strong> quand son grand frère est mort. Le ${heritageLink('BVA1','fichier des anciens combattants')} et ${heritageLink('MLD92','sa fiche familiale')} donnent le 27 août 1914 pour sa naissance. Une lettre invite à la prudence. Le journal imprime H après le prénom du père, là où l’on attendait un N. Et la mère est appelée Wall, ailleurs Whall. ${heritagePassage('franciswilliam','Les deux actes de naissance à comparer')}</p>
+ <p class="h-digital">Treize ans plus tard, le nom de Frances réapparaît peut-être dans l’État voisin du Rhode Island. Lisez la ligne du milieu dans l’index des mariages de Providence, d’abord à la lettre B, puis à la lettre A.</p>
+ <figure class="h-double-entry h-digital h-providence">
+  <a href="${e(S.FWB3.url)}" target="_blank" rel="noopener noreferrer">Page 130 · Frances G. Bruhmuller ${img('providenceFrances','Bruhmuller Frances G et Harry E Anderson, 17 août 1927, volume 33, page 135.','width="1849" height="164" loading="lazy"')}</a>
+  <a href="${e(S.FWB4.url)}" target="_blank" rel="noopener noreferrer">Page 22 · Harry E. Anderson ${img('providenceHarry','Anderson Harry E et Frances G Bruhmuller, 17 août 1927, volume 33, page 135.','width="1850" height="165" loading="lazy"')}</a>
+  <details>
+   <summary>Lire les deux lignes en gros caractères</summary>
+   <div lang="en"><b>Bruhmuller Frances G</b> and Harry E Anderson<br>Aug 17 1927 … 33&nbsp;: 135</div>
+   <div lang="en"><b>Anderson Harry E</b> and Frances G Bruhmuller<br>Aug 17 1927 … 33&nbsp;: 135</div>
+  </details>
+  <figcaption>Providence, index des mariages de 1921 à 1930, publié en 1932. Library of Congress.</figcaption>
+ </figure>
+ <p class="h-digital">Les époux changent de place. À droite, les deux nombres restent les mêmes. Ils renvoient à <strong>un seul mariage</strong>, celui du 17 août 1927, ${heritageLink('FWB6','volume 33, page 135')}. Même avec le livre ouvert, on aurait tort de situer la cérémonie à Providence. Cette année-là, ${heritageLink('FWB5','455 des 2 679 mariages enregistrés')} par la ville, soit 17&nbsp;%, ont été célébrés ailleurs.</p>
+ <p class="h-digital">En 1940, à Boston, ${heritagePassage('pensionboston','William, le père présumé, se dit divorcé')}. Pour savoir si la mariée de 1927 était bien ${heritagePassage('francesanderson','la mère de Francis William')}, on espère retrouver dans l’acte les noms de ses propres parents.</p>
+ <div class="h-digital">${heritageProof('Le journal, les deux garçons et les pages de Providence','FWB1 MLD1 MLD89 FWB2 MLD92 BVA1 MLD18 FWB3 FWB4 FWB5 FWB6 MLD111')}</div>
  <h3 class="h-digital" id="heritage-cravates" tabindex="-1">Qui repassait les cravates à Malden&nbsp;?</h3>
  <p class="h-digital">À Malden, sur une branche possible de Lucien, ouvrez le recensement de janvier 1920. Entre deux William, vous trouverez Frances. Elle a vingt-huit ans. Le premier William est vraisemblablement son mari, le second a cinq ans. Et elle, que fait-elle de ses journées&nbsp;?</p>
  <p class="h-digital">Choisissez l’une des trois femmes pour suivre sa ligne d’un bout à l’autre de la page. À gauche, le recenseur note le lien avec Catherine, qui tient la maison. À droite, il écrit le métier.</p>

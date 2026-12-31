@@ -1099,15 +1099,15 @@ events.update({969762:[('BAPM','27 SEP 1829',G,['SHT1'])],969763:[('BAPM','11 FE
 
 # Trois mariages donnent le même couple de parents à Oberdorf. Les témoins homonymes ne sont pas assimilés aux époux.
 people.extend([
-    (969764,969433,False,'Benedict','SUHM','M',None,None,'','SHT9 SHT8 KLS10 KLS11 SFA13 SFA15 SFA16 SVL1 VWL33','Frère de Joseph Alois et de Valentin. Le témoin et le parrain homonymes pourraient être cet oncle. À Oberdorf, son fils Benedict porte son prénom. Le petit Ciprian meurt à neuf jours en mai 1842. Sa fille M. Anna naît en 1826. Les noms des deux parents reparaissent à son mariage en 1853.'),
+    (969764,969433,False,'Benedict','SUHM','M',None,None,'','SHT9 SHT8 KLS10 KLS11 SFA13 SFA15 SFA16 SVL1 VWL33 SVL3','Frère de Joseph Alois et de Valentin. Le témoin et le parrain homonymes pourraient être cet oncle. À Oberdorf, son fils Benedict porte son prénom. Le petit Ciprian meurt à neuf jours en mai 1842. Sa fille M. Anna naît en 1826. Les noms des deux parents reparaissent à son mariage en 1853. En novembre 1828, à la naissance de sa fille Helena, il est journalier à Oberdorf.'),
     (969765,969433,False,'Joseph Alois','SUHM','M',None,None,'Journalier à Oberdorf','SHT8 SHT9 KLS10 KLS11 SFA4 SFA5 SFA1 SFA9 SFA11 SFA12', 'Le 4 novembre 1822, Martin Suhm est témoin à son mariage. Le témoin de Benedict en 1824 est un Joseph Suhm d’Oberdorf. Le père de Joseph et d’Euphrosina est journalier à Oberdorf. Le curé le dit encore journalier à Oberdorf aux baptêmes de Bernhard et de Valentin. Le métier du père en 1831 demande une nouvelle lecture.'),
-    (969766,969437,False,'Theres','GEIGER','F',None,None,'','SHT9 SHT10 SFA13 SFA15 SFA16 SVL1 VWL33','À son mariage, la famille Geiger est d’Ohlsbach. Le relevé aide à lire le nom de sa mère. Appelée Theresia dans les actes des deux garçons, elle est à Oberdorf en 1840 et en 1842. Le curé la nomme déjà au baptême de sa fille M. Anna en mars 1826.'),
+    (969766,969437,False,'Theres','GEIGER','F',None,None,'','SHT9 SHT10 SFA13 SFA15 SFA16 SVL1 VWL33 SVL3','À son mariage, la famille Geiger est d’Ohlsbach. Le relevé aide à lire le nom de sa mère. Appelée Theresia dans les actes des deux garçons, elle est à Oberdorf en 1840 et en 1842. Le curé la nomme déjà au baptême de sa fille M. Anna en mars 1826. Le 3 novembre 1828, elle met au monde une autre fille, Helena, à cinq heures du matin.'),
     (969767,969438,False,'M. Franziska','FAIST','F',None,None,'','SHT8 SFA1 SFA2 SFA3 SFA4 SFA5 SFA6 SFA7 SFA8 SFA9 SFA10 SFA11 SFA12', 'Fille de Joseph Faist et de A. Maria Schwarz, de Hüttersbach, au mariage de 1822. Les deux baptêmes de 1823 et 1825 confirment la lecture du nom, également écrit Faißt. Bernhard en 1827, Valentin en 1829 et Peter en 1831 restent à contrôler. La mère de Michael en 1822 paraît être Franziska Gissler. Elle et Joseph sont nommés aux baptêmes de Bernhard en 1827 et de Valentin en 1829. En 1831, pour lire son nom au baptême de Peter, il faut passer de la page 24 à la page 25.'),
     (969768,None,False,'Jakob','GEIGER','M',None,None,'','SHT9 SHT10','Père de Theres, mariée à Gengenbach en 1824.'),
     (969769,None,False,'Theres','LEHMANN','F',None,None,'','SHT9 SHT10','Mère de Theres Geiger. Aucune parenté établie avec les autres Lehmann du récit.')
 ])
 unions.extend([
-    (969435,969764,969766,'25 NOV 1824',G,'SHT9 SHT10 SVL1 VWL33 SFA13 SFA15 SFA16'),
+    (969435,969764,969766,'25 NOV 1824',G,'SHT9 SHT10 SVL1 VWL33 SFA13 SFA15 SFA16 SVL3'),
     (969436,969765,969767,'4 NOV 1822',G,'SHT8 SFA1 SFA2 SFA3 SFA4 SFA5 SFA9 SFA11 SFA12'),
     (969437,969768,969769,None,None,'SHT9 SHT10')
 ])
@@ -1124,7 +1124,7 @@ events.update({969772:[('BAPM','15 DEC 1823',G,['SFA4'])],969773:[('BAPM','19 MA
 
 # Oberdorf, deux cousins baptisés en septembre 1829, puis un autre Valentin en 1833.
 people.extend([
-    (969774,969436,False,'Bernhard','SUHM','M',('8 AUG 1827','Oberdorf, Gengenbach, Bade, Allemagne'),None,'','SFA9 SFA10 SFA5 SHT8','Le n° 111 commence tout en bas de la page 30 et se termine en haut de la page 31. Euphrosina Faißt de Hüttersbach, célibataire et majeure, est citée au baptême.'),
+    (969774,969436,False,'Bernhard','SUHM','M',('8 AUG 1827','Oberdorf, Gengenbach, Bade, Allemagne'),None,'','SFA9 SFA10 SFA5 SHT8 SVL6','Le n° 111 commence tout en bas de la page 30 et se termine en haut de la page 31. Euphrosina Faißt de Hüttersbach, célibataire et majeure, est citée au baptême. Écarter le décès n° 176 de 1842. Le fils de Joseph à Fußbach a trois ans alors que Bernhard d’Oberdorf en aurait quinze.'),
     (969775,969436,False,'Valentin','SUHM','M',('7 SEP 1829','Oberdorf, Gengenbach, Bade, Allemagne'),None,'','SFA11 RHG119 SHT8 SHT1 SHT2','Fils de Joseph et de Franziska. Né à sept heures, baptisé le même jour à dix-sept heures. Ne pas le confondre avec son cousin Valentin, fils de Valentin et de M. Eva Braig, né en 1833.')
 ])
 birth_refs.update({969774:['SFA9','SFA10'],969775:['SFA11','RHG119']})
@@ -1148,3 +1148,7 @@ events[969777]=[('BAPM','21 FEB 1840',G,['SFA13'])]
 birth_refs.update({969346:['SVL2','RHG119','VWL32'],969347:['SVL1','WSGQ20','VWL33']})
 events[969346]=[('BAPM','13 JUL 1829',G,['SVL2'])]
 events[969347]=[('BAPM','29 MAR 1826',G,['SVL1'])]
+
+people.append((969779,969435,False,'Helena','SUHM','F',('3 NOV 1828','Oberdorf, Gengenbach, Bade, Allemagne'),None,'','SVL3 SVL4 SHT9 SVL1','Née à cinq heures du matin, baptisée à quatre heures de l’après-midi. L’acte n° 162 nomme Benedict Suhm, journalier à Oberdorf, et Theresia Geiger. Ce sont aussi les parents de M. Anna, née en 1826.'))
+birth_refs[969779]=['SVL3']
+events[969779]=[('BAPM','3 NOV 1828',G,['SVL3'])]

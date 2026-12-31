@@ -1585,6 +1585,8 @@ relative_birth_refs[974963]=['WYP41']
 relative_death_refs[974963]=['WYP42']
 relative_birth_refs[974967]=['BREI2004', 'CAV22', 'CAV24']
 relative_death_refs[974967]=['BREI2004', 'CAV24']
+relative_birth_refs[974968]=['FWB2', 'MLD92']
+relative_death_refs[974968]=['FWB1', 'FWB2']
 relative_birth_refs[974882]=['VNT10','MLD21']
 relative_death_refs[974882]=['MLD21','VNT10']
 relative_birth_refs[974828]=['SHB18']
@@ -2223,6 +2225,8 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     if i in parentes.baptisms_voelklingen:event('BAPM',parentes.baptisms_voelklingen[i],parentes.VO,refs)
     if i==968426:event('BAPM','3 OCT 1844','',['SHB27'])
     if i==974963:event('BURI','3 AUG 1725','Veckersviller',['WYP42'])
+    if i==974968:
+        event('BURI','25 OCT 1914','Holy Cross, Massachusetts, États-Unis',['FWB1'])
     if i in parentes.baptismes_schirmann:
         day,town,ref=parentes.baptismes_schirmann[i]
         event('BAPM',day,town,[ref])

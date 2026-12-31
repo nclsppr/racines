@@ -2354,3 +2354,10 @@ figure.h-francis{clear:both;margin:1.55em auto;max-width:620px}
  .heritage .h-filleuls table{font-size:16px}
  .h-filleuls th{font-size:15px}
 }
+
+.heritage .h-silver{max-width:440px}
+.heritage .h-silver figcaption,.heritage .h-providence figcaption{font:400 15px/1.45 Barlow,Arial,sans-serif;color:var(--muted);text-align:left;margin:8px 0}
+.heritage .h-providence img{background:#fff;border-block:1px solid #d2c8b7}
+
+.h-providence summary{cursor:pointer;color:var(--link);font:500 16px/1.4 Barlow,Arial,sans-serif;padding:10px 0}
+.h-providence details div{font:400 20px/1.4 var(--read);padding:10px 0;border-top:1px solid var(--line);font-variant-numeric:tabular-nums}

@@ -75167,7 +75167,7 @@
 1 FAMC @F969433@
 1 FAMS @F969435@
 1 NOTE Frère de Joseph Alois et de Valentin. Le témoin et le parrain homonymes pourraient être cet oncle. À Oberdorf, son fils Benedict porte son prénom. Le petit Ciprian meurt à neuf jours en mai 1842. Sa fille M. Anna naît en 1826. Le
-2 CONC s noms des deux parents reparaissent à son mariage en 1853.
+2 CONC s noms des deux parents reparaissent à son mariage en 1853. En novembre 1828, à la naissance de sa fille Helena, il est journalier à Oberdorf.
 1 SOUR @SSHT9@
 1 SOUR @SSHT8@
 1 SOUR @SKLS10@
@@ -75177,6 +75177,7 @@
 1 SOUR @SSFA16@
 1 SOUR @SSVL1@
 1 SOUR @SVWL33@
+1 SOUR @SSVL3@
 0 @I969765@ INDI
 1 NAME Joseph Alois /SUHM/
 2 GIVN Joseph Alois
@@ -75210,7 +75211,7 @@
 1 FAMC @F969437@
 1 FAMS @F969435@
 1 NOTE À son mariage, la famille Geiger est d’Ohlsbach. Le relevé aide à lire le nom de sa mère. Appelée Theresia dans les actes des deux garçons, elle est à Oberdorf en 1840 et en 1842. Le curé la nomme déjà au baptême de sa fill
-2 CONC e M. Anna en mars 1826.
+2 CONC e M. Anna en mars 1826. Le 3 novembre 1828, elle met au monde une autre fille, Helena, à cinq heures du matin.
 1 SOUR @SSHT9@
 1 SOUR @SSHT10@
 1 SOUR @SSFA13@
@@ -75218,6 +75219,7 @@
 1 SOUR @SSFA16@
 1 SOUR @SSVL1@
 1 SOUR @SVWL33@
+1 SOUR @SSVL3@
 0 @I969767@ INDI
 1 NAME M. Franziska /FAIST/
 2 GIVN M. Franziska
@@ -75336,11 +75338,13 @@
 2 PLAC Gengenbach, Bade, Allemagne
 2 SOUR @SSFA9@
 1 FAMC @F969436@
-1 NOTE Le n° 111 commence tout en bas de la page 30 et se termine en haut de la page 31. Euphrosina Faißt de Hüttersbach, célibataire et majeure, est citée au baptême.
+1 NOTE Le n° 111 commence tout en bas de la page 30 et se termine en haut de la page 31. Euphrosina Faißt de Hüttersbach, célibataire et majeure, est citée au baptême. Écarter le décès n° 176 de 1842. Le fils de Joseph à Fußbach a t
+2 CONC rois ans alors que Bernhard d’Oberdorf en aurait quinze.
 1 SOUR @SSFA9@
 1 SOUR @SSFA10@
 1 SOUR @SSFA5@
 1 SOUR @SSHT8@
+1 SOUR @SSVL6@
 0 @I969775@ INDI
 1 NAME Valentin /SUHM/
 2 GIVN Valentin
@@ -75421,6 +75425,25 @@
 1 SOUR @SSFA16@
 1 SOUR @SBLB30@
 1 SOUR @SSHT9@
+0 @I969779@ INDI
+1 NAME Helena /SUHM/
+2 GIVN Helena
+2 SURN SUHM
+1 SEX F
+1 BIRT
+2 DATE 3 NOV 1828
+2 PLAC Oberdorf, Gengenbach, Bade, Allemagne
+2 SOUR @SSVL3@
+1 BAPM
+2 DATE 3 NOV 1828
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SSVL3@
+1 FAMC @F969435@
+1 NOTE Née à cinq heures du matin, baptisée à quatre heures de l’après-midi. L’acte n° 162 nomme Benedict Suhm, journalier à Oberdorf, et Theresia Geiger. Ce sont aussi les parents de M. Anna, née en 1826.
+1 SOUR @SSVL3@
+1 SOUR @SSVL4@
+1 SOUR @SSHT9@
+1 SOUR @SSVL1@
 0 @I965812@ INDI
 1 NAME Pierre /MANCK/
 2 GIVN Pierre
@@ -87814,13 +87837,15 @@
 1 FAMS @F974377@
 1 NOTE Gendre de Catherine au recensement de janvier 1920. Vingt ans, puis 51 en 1950. Il se prénomme Charles J. sur cette dernière feuille. L’index du journal signale un cinquantième anniversaire de mariage en novembre 1969. Le rapprochem
 2 CONC ent suggère de chercher le mariage en 1919 sans en fixer le jour. En 1950, ligne 14, Charles est affûteur d’outils chez un fabricant de radios et de radars. Quarante heures sont inscrites pour la semaine de référence. L’entrepris
-2 CONC e n’est pas nommée.
+2 CONC e n’est pas nommée. Un Charles Cure de Malden figure dans un répertoire avec une naissance le 2 mars 1899 et un décès en janvier 1982. Les deux âges sont compatibles. Le mariage devrait donner les parents à rechercher.
 1 SOUR @SMLD1@
 1 SOUR @SMLD18@
 1 SOUR @SMLD32@
 1 SOUR @SMLD41@
 1 SOUR @SMLD71@
 1 SOUR @SJMS3@
+1 SOUR @SCTN1@
+1 SOUR @SCTN2@
 0 @I974582@ INDI
 1 NAME Leon Herbert /PARKER/
 2 GIVN Leon Herbert
@@ -90985,7 +91010,8 @@
 1 FAMS @F974550@
 1 NOTE Le journal du 8 avril 1941 le dit né à Au Sable et mort la veille à Boston. Ancien soldat du 3ᵉ régiment provisoire à Camp Hancock, il a été conducteur de tramway puis vendeur de combustible. Au verso du certificat de Julius e
 2 CONC n 1938, William N. est désigné comme son frère, au 198 Broadway à Malden. En 1920, entre Anna et Frances, le vendeur de la ligne 22 a 28 ans. Son avis de décès distingue son fils William N. Jr et un petit-fils William N. III. Au 7
-2 CONC 2 Commonwealth Avenue, William se déclare concierge de pension en avril 1940. L’adresse de Boston et la naissance au Michigan concordent avec le journal de 1941. L’âge diffère d’environ un an.
+2 CONC 2 Commonwealth Avenue, William se déclare concierge de pension en avril 1940. L’adresse de Boston et la naissance au Michigan concordent avec le journal de 1941. L’âge diffère d’environ un an. Le journal de 1914 appelle le pèr
+2 CONC e de Francis William « Wm H ». L’arbre partagé propose William Nicholas. Vérifier le mariage de Boston du 1er octobre 1911 et l’acte de décès de l’enfant.
 1 SOUR @SMLD14@
 1 SOUR @SMLD15@
 1 SOUR @SMLD17@
@@ -90998,6 +91024,8 @@
 1 SOUR @SMLD111@
 1 SOUR @SMLD112@
 1 SOUR @SMLD113@
+1 SOUR @SFWB1@
+1 SOUR @SFWB2@
 0 @I974264@ INDI
 1 NAME August Joseph /BRUHMULLER/
 2 GIVN August Joseph
@@ -91269,9 +91297,10 @@
 2 SOUR @SMLD32@
 1 FAMC @F974333@
 1 FAMS @F974377@
-1 NOTE Âgée de cinq ans en 1910 et de quinze en janvier 1920. Le journal de 1938 la nomme Catherine Cure. À distinguer de sa mère. Catherine et Charles Cure sont inscrits comme fille et gendre chez sa mère en 1920. En 1950, à Malden, le
-2 CONC s âges et les lieux de naissance concordent pour le couple. Ligne 15, douzième année achevée selon les colonnes 26 et 27. La fiche C_14023 annonce les noces d’or de M. et Mme Charles J. Cure en novembre 1969. Le texte de l’articl
-2 CONC e manque et la fiche ne nomme pas l’épouse. Les suppléments du recensement de 1950 situent en Allemagne la naissance du père et en France celle de la mère, comme pour Josephine M. Masters, sur la feuille suivante.
+1 NOTE Âgée de cinq ans en 1910 et de quinze en janvier 1920. Le journal de 1938 la nomme Catherine Cure. À distinguer de sa mère. Catherine et Charles Cure sont inscrits comme fille et gendre chez sa mère en 1920. En 1950, à Malden, ell
+2 CONC e a 45 ans et Charles 51. Ligne 15, douzième année achevée selon les colonnes 26 et 27. La fiche C_14023 annonce les noces d’or de M. et Mme Charles J. Cure en novembre 1969. Le texte de l’article manque et la fiche ne nomme pas l
+2 CONC ’épouse. Les suppléments du recensement de 1950 situent en Allemagne la naissance du père et en France celle de la mère, comme pour Josephine M. Masters, sur la feuille suivante. Un répertoire donne pour Catherine Cure de Malden l
+2 CONC e 26 janvier 1905 et mars 1982. Avec cette naissance, elle aurait eu quatorze ans au 1er janvier 1920. Vérifier 1904 et 1905 à l’état civil.
 1 SOUR @SMLD15@
 1 SOUR @SMLD1@
 1 SOUR @SMLD17@
@@ -91284,6 +91313,8 @@
 1 SOUR @SMLD42@
 1 SOUR @SMLD71@
 1 SOUR @SJMS5@
+1 SOUR @SCTN1@
+1 SOUR @SCTN2@
 0 @I974595@ INDI
 1 NAME Mathias /HECTOR/
 2 GIVN Mathias
@@ -92221,13 +92252,20 @@
 2 SOUR @SMLD90@
 2 SOUR @SMLD91@
 1 FAMS @F974550@
-1 NOTE Belle-fille de Catherine, 28 ans en janvier 1920. Entre les deux William, la même main a écrit Frances à la ligne 23 et Fore-lady dans la colonne du métier. Un arbre propose Frances G. Whall. Retrouver la naissance de William en 191
-2 CONC 4 pour vérifier son nom.
+1 NOTE Belle-fille de Catherine, 28 ans en janvier 1920. Entre les deux William, la même main a écrit Frances à la ligne 23 et Fore-lady dans la colonne du métier. Le journal de 1914 nomme Frances Wall, mère de Francis William. L’arbre p
+2 CONC artagé propose Frances G. Whall, née le 13 juillet 1891 à East Boston, mariée à William Nicholas Bruhmuller le 1er octobre 1911 à Boston, puis à Harry E. Anderson. L’index de Providence donne ce dernier nom en regard de France
+2 CONC s G. Bruhmuller le 17 août 1927. Vérifier les parents et le précédent mariage dans le volume 33, page 135, avant de réunir les deux femmes.
 1 SOUR @SMLD1@
 1 SOUR @SMLD89@
 1 SOUR @SMLD90@
 1 SOUR @SMLD91@
 1 SOUR @SMLD92@
+1 SOUR @SFWB1@
+1 SOUR @SFWB2@
+1 SOUR @SFWB3@
+1 SOUR @SFWB4@
+1 SOUR @SFWB6@
+1 SOUR @SMLD111@
 0 @I974751@ INDI
 1 NAME William N. Jr /BRUHMULLER/
 2 GIVN William N. Jr
@@ -92258,7 +92296,8 @@
 1 FAMS @F974551@
 1 NOTE Le journal de 1941 donne le fils et le petit-fils de William N. Le garçon de cinq ans qui suit Frances en 1920 est très probablement ce fils. Un soldat du même nom est inscrit à Boston le 2 novembre 1942. Ni sa femme ni ses parents n
 2 CONC e sont nommés sur cette fiche. L’arbre partagé propose une naissance le 27 août 1914 à Boston et un décès le 13 octobre 1974 à Medford. Le BIRLS donne les 27 août 1914 et 13 octobre 1974. L’entrée du 2 novembre 1942 correspo
-2 CONC nd à la fiche de Boston. Fin du service actif le 7 décembre 1945. Les lieux précis et la filiation restent à vérifier par l’état civil.
+2 CONC nd à la fiche de Boston. Fin du service actif le 7 décembre 1945. Les lieux précis et la filiation restent à vérifier par l’état civil. L’arbre lui donne un frère aîné, Francis William. Le décès rapporté par le journal to
+2 CONC mbe 58 jours après la naissance de William. Vérifier leurs actes de naissance.
 1 SOUR @SMLD1@
 1 SOUR @SMLD89@
 1 SOUR @SMLD18@
@@ -92269,6 +92308,8 @@
 1 SOUR @SMLD97@
 1 SOUR @SMLD92@
 1 SOUR @SBVA1@
+1 SOUR @SFWB1@
+1 SOUR @SFWB2@
 0 @I974752@ INDI
 1 NAME William N. III /BRUHMULLER/
 2 GIVN William N. III
@@ -96359,6 +96400,32 @@
 1 SOUR @SBREI2004@
 1 SOUR @SCAV24@
 1 SOUR @SCAV25@
+0 @I974968@ INDI
+1 NAME Francis William /BRUHMULLER/
+2 GIVN Francis William
+2 SURN BRUHMULLER
+1 SEX M
+1 BIRT
+2 DATE 25 MAY 1912
+2 SOUR @SFWB2@
+2 SOUR @SMLD92@
+1 DEAT
+2 DATE 24 OCT 1914
+2 SOUR @SFWB1@
+2 SOUR @SFWB2@
+1 BURI
+2 DATE 25 OCT 1914
+2 PLAC Holy Cross, Massachusetts, États-Unis
+2 SOUR @SFWB1@
+1 FAMC @F974550@
+2 STAT challenged
+1 NOTE Le journal du lundi 26 octobre 1914 annonce sa mort de la diphtérie le samedi à l’hôpital, ses obsèques le dimanche au 12 Silver Street et son inhumation à Holy Cross. Il nomme Frances Wall et Wm H. La date de naissance vient de l
+2 CONC ’arbre partagé, qui donne Whall et William Nicholas. L’âge annoncé de deux ans et cinq mois est à un jour près celui qu’on en déduit. Vérifier la filiation dans les actes, notamment l’initiale du père.
+1 SOUR @SFWB1@
+1 SOUR @SFWB2@
+1 SOUR @SMLD92@
+1 SOUR @SMLD1@
+1 SOUR @SMLD18@
 0 @I940026@ INDI
 1 NAME Thomas /ANDRES/
 2 GIVN Thomas
@@ -106023,6 +106090,7 @@
 1 CHIL @I969347@
 1 CHIL @I969777@
 1 CHIL @I969778@
+1 CHIL @I969779@
 1 MARR
 2 DATE 25 NOV 1824
 2 PLAC Gengenbach, Bade, Allemagne
@@ -106033,6 +106101,7 @@
 2 SOUR @SSFA13@
 2 SOUR @SSFA15@
 2 SOUR @SSFA16@
+2 SOUR @SSVL3@
 1 SOUR @SSHT9@
 1 SOUR @SSHT10@
 1 SOUR @SSVL1@
@@ -106040,6 +106109,7 @@
 1 SOUR @SSFA13@
 1 SOUR @SSFA15@
 1 SOUR @SSFA16@
+1 SOUR @SSVL3@
 0 @F969436@ FAM
 1 HUSB @I969765@
 1 WIFE @I969767@
@@ -108871,10 +108941,13 @@
 1 HUSB @I974263@
 1 WIFE @I974750@
 1 CHIL @I974751@
+1 CHIL @I974968@
 1 SOUR @SMLD1@
 1 SOUR @SMLD89@
 1 SOUR @SMLD18@
 1 SOUR @SMLD92@
+1 SOUR @SFWB1@
+1 SOUR @SFWB2@
 0 @F974551@ FAM
 1 HUSB @I974751@
 1 CHIL @I974752@
@@ -147647,4 +147720,40 @@
 0 @SKUX89@ SOUR
 1 TITL Bibliothèques de Metz • Metzer freies Journal, P REV 16, 30 mai 1934, p. 6, col. 2. Merlebach, Das Fest der Mütter. La musique, les écoliers et les quatre médailles dont celle de Mme Kupper née Hector
 1 NOTE https://rgw.atolcd.com/swift/v1/sillon_container_prod/entrepot/B574636101_P_REV_16_19340530_0006.jpg
+0 @SFWB1@ SOUR
+1 TITL Malden Public Library • Malden Evening News du lundi 26 octobre 1914, p. 6, col. 5, Maplewood, bobine 49, vue 157. Francis William Bruhmuller, entre Walsh et les scouts
+1 NOTE https://drive.google.com/file/d/1sdot_Lb8fzteTck-95OphmQR8Ia-XjX5/view
+0 @SFWB2@ SOUR
+1 TITL FamilySearch • Arbre partagé, Frances G Whall, 9WN4-L51. Relevés cités sous Wall et Whall, deux fils, dates de Francis William (LKBG-P9Y) et second conjoint dans les données de la fiche. À confronter aux actes
+1 NOTE https://ancestors.familysearch.org/en/9WN4-L51/frances-g-whall-1891
+0 @SFWB3@ SOUR
+1 TITL Library of Congress • D. L. Richardson, Providence, index alphabétique des mariages, 1921–1930, vol. XXII, partie I, p. 130, Bruhmuller Frances G, 17 août 1927
+1 NOTE https://tile.loc.gov/storage-services/public/gdcmassbookdig/alphabeticalinde08prov/alphabeticalinde08prov_bw.pdf#page=140
+0 @SFWB4@ SOUR
+1 TITL Library of Congress • D. L. Richardson, Providence, index alphabétique des mariages, 1921–1930, vol. XXII, partie I, p. 22, Anderson Harry E, même mariage
+1 NOTE https://tile.loc.gov/storage-services/public/gdcmassbookdig/alphabeticalinde08prov/alphabeticalinde08prov_bw.pdf#page=32
+0 @SFWB5@ SOUR
+1 TITL Library of Congress • D. L. Richardson, Providence, index alphabétique des mariages, 1921–1930, vol. XXII, partie I, préface du 31 octobre 1932, tableau des cérémonies dans la ville et hors de la ville
+1 NOTE https://tile.loc.gov/storage-services/public/gdcmassbookdig/alphabeticalinde08prov/alphabeticalinde08prov_bw.pdf#page=9
+0 @SFWB6@ SOUR
+1 TITL Library of Congress • D. L. Richardson, Providence, index alphabétique des mariages, 1921–1930, vol. XXII, partie I, p. 1, lecture du volume et de la page pour retrouver l’acte
+1 NOTE https://tile.loc.gov/storage-services/public/gdcmassbookdig/alphabeticalinde08prov/alphabeticalinde08prov_bw.pdf#page=11
+0 @SCTN1@ SOUR
+1 TITL AncientFaces • Répertoire Cure. Charles et Catherine, Malden, Massachusetts, dates de naissance et mois de décès attribués, à vérifier dans les registres
+1 NOTE https://www.ancientfaces.com/surname/cure-family-history/116159
+0 @SCTN2@ SOUR
+1 TITL U.S. Census Bureau • Dates de référence des recensements fédéraux de 1910, 1920 et 1950
+1 NOTE https://www.census.gov/about/history/historical-censuses-and-surveys/census-programs-surveys/demographic/faq.html
+0 @SSVL3@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 Nr. 1624, 1828, p. 38, n° 162, en bas à gauche. Helena Suhm, fille de Benedict et de Theresia Geiger à Oberdorf
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482256-545
+0 @SSVL4@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 Nr. 1624, 1828, table des naissances, Suhm, renvoi à la page 38
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482256-551
+0 @SSVL5@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 Nr. 1624, 1828, p. 36, n° 153 et 154, Wendelin et Theres Suhm, parents différents
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482256-544
+0 @SSVL6@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 Nr. 1629, 1842, p. 60, n° 176. À Fußbach, le décès d’un autre Bernhard Suhm, fils de Joseph, à trois ans
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482261-269
 0 TRLR
