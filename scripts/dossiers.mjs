@@ -243,6 +243,10 @@ const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,eva
     assert(dossiers.crouvoisier.sections[6][2].includes('HAG76'));
     assert([S.JCR14,S.JCR1,S.JCR8,S.JCR9,S.JCR17,S.JCR18,S.BCM16,S.BCM17,S.BCM19,S.BCM20,S.ICR27,S.ICR28].every(src=>article.includes(e(src.url))));
     assert(dossiers.juvelize.sections[38][2].includes('BCM20'));
+    for(const k of ['EBL1','EBL2','EBL3','EBL4','EBL16','EBL17','VDC1','VDC2','VDC3','VDC27','POU96','POU97','POU98','POU100','JCX1','CJ1'])assert(article.includes(e(S[k].url)),k);
+    assert.deepEqual(dossiers.crouvoisier.sections[8][2].filter(k=>k.startsWith('POU')),['POU31','POU36','POU96','POU97','POU98','POU99','POU100']);
+    assert.equal((Date.UTC(1926,2,7)-Date.UTC(1926,2,3))/86400000,4);
+    assert.equal(article.split('<em>dentelière</em>').length-1,3);
     assert(dossiers.crouvoisier.sections[81][2].includes('JCR18'));
     assert(dossiers.crouvoisier.sections[60][2].includes('ICR28'));
     const legion=tableauEugene();
@@ -436,9 +440,11 @@ for(const [alias,keys] of Object.entries({
   jeanpierre1685:['WYP2','WYP4'],marraineweyer:['WYP8','WYP9','WYP10'],deuxoswalt:['WYP15','WYP14'],
   bansjoeuf:['JTR15','JTR16'],emilejoeuf:['JTR17','JTR18','JTR19'],charlesdonnelay:['DNE1','DNE7','DNE2'],
   pauloucharles:['DNE4','DNE5','CIN1977','CIN1982','CIN2022','DNE6'],
-  mariemercy:['MRC1','MRC2'],margueritemercy:['CIN1984'],josephduss:['DIE41'],deuxseptiemes:['GRM23','GRM24'],
+  mariemercy:['MRC1','MRC2'],margueritemercy:['CIN1984'],josephduss:['DIE41','CJ1','JCX1','JCX2','JCX3'],deuxseptiemes:['GRM23','GRM24'],
   jeannefriche:['JRF13'],deuxfoyersjeanne:['JRF14','JRF15'],embermenil:['MNC13'],augustinejustine:['MNC16'],
   enfantsbarbier:['MNC19','MNC20'],troisprenomsbarbier:['VS80'],deuxdecrets:['BCN3','BCN4'],moncourt1871:['BCN1','BCN2'],vandeleville:['BCN14'],troismariecamus:['BCN18'],
+  clercemile:['EBL1','EBL2','EBL3','EBL4','EBL5','EBL16','EBL17'],dentellierescamus:['VDC1','VDC2','VDC3','VDC6','VDC27'],
+  pensionnairesfoug:['EBL5','EBL6','EBL7','VDC15','BCM12','BCM11','EBL1'],
   pereswussler:['MWU1','MWU2'],deuxannamaria:['MWU3'],dixseptans:['HSF10','WHK68'],onclejakob:['MWU1','BLB37'],
   ecolehatley:['MLD72','MLD73','MLD74','MLD78'],soeursparker:['MLD49','MLD76','MLD72','MLD77','MLD79','MLD80','MLD81'],
   janetbasket:['MLD56','MLD57','MLD58','MLD20'],semainehoffman:['MLD65','MLD66','MLD67','MLD69','MLD20'],deuxjoe:['MLD59','MLD60','MLD61','MLD62','MLD63','MLD64'],

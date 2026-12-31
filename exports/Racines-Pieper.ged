@@ -1249,7 +1249,8 @@
 2 CONC e inconnu. Le 4 septembre 1946, l’acte de naissance de Jean-Marie à Creutzwald nomme les deux parents, domiciliés à L’Hôpital. Joseph y est dit garde. Le décès d’Eugène Hubert à Haguenau en 1976 donne les mêmes parents qu
 2 CONC e la naissance de Joseph à Juvelize. Ses frères Alphonse Edmond et Eugène Hubert ont reçu la Médaille militaire par décrets des 10 décembre 1936 et 11 juillet 1947. La fiche de prisonnier de 1918 se trouve entre Krowke et Kroworsc
 2 CONC h. Son verso porte un cachet du 24 mars 1919. La date de son retour reste à établir. Le décret du 29 juin 1934 lui confère la Médaille militaire. Le Journal officiel du 8 juillet donne ses trois prénoms, son grade de garde et dix-h
-2 CONC uit ans de services dans la liste de la 4ᵉ légion de garde républicaine mobile. On ignore la date de remise.
+2 CONC uit ans de services dans la liste de la 4ᵉ légion de garde républicaine mobile. On ignore la date de remise. Le prisonnier Joseph Crouvizier de la liste du 23 octobre 1940 est né le 16 mars 1896 à Vého. Les deux hommes ne doiven
+2 CONC t pas être confondus. Les dossiers de regroupement des gardes et de retour des gendarmes restent à vérifier.
 1 SOUR @SJCR1@
 1 SOUR @SJCR14@
 1 SOUR @SJCR2@
@@ -1315,6 +1316,9 @@
 1 SOUR @SJCR16@
 1 SOUR @SJCR17@
 1 SOUR @SJCR18@
+1 SOUR @SJCX1@
+1 SOUR @SJCX2@
+1 SOUR @SJCX3@
 0 @I15@ INDI
 1 NAME Élise /HUBSCH/
 2 GIVN Élise
@@ -45485,6 +45489,11 @@
 2 SOUR @SDGC55@
 2 SOUR @SPOU31@
 2 SOUR @SPOU36@
+2 SOUR @SPOU96@
+2 SOUR @SPOU97@
+2 SOUR @SPOU98@
+2 SOUR @SPOU99@
+2 SOUR @SPOU100@
 1 DEAT
 2 DATE 20 APR 1974
 2 PLAC Paris 14ᵉ
@@ -45495,9 +45504,20 @@
 2 SOUR @SDGC55@
 2 SOUR @SPOU31@
 2 SOUR @SPOU36@
+2 SOUR @SPOU96@
+2 SOUR @SPOU97@
+2 SOUR @SPOU98@
+2 SOUR @SPOU99@
+2 SOUR @SPOU100@
 1 OCCU Domestique en 1925, concierge en 1931
 2 SOUR @SAPC2@
 2 SOUR @SPOU31@
+1 CENS
+2 DATE 1926
+2 PLAC Montrouge (Hauts-de-Seine)
+2 SOUR @SPOU96@
+2 SOUR @SPOU97@
+2 ADDR 30, avenue de la République
 1 RESI
 2 DATE 1931
 2 PLAC Paris 14ᵉ
@@ -45511,7 +45531,9 @@
 1 FAMC @F964144@
 1 FAMS @F964149@
 1 NOTE Née à Juvelize, acte n° 2, elle travaille à Paris et réside rue de Rennes. Victor et Apolline, journaliers à Juvelize, signent à son mariage. En 1931, Eugénie est concierge au 43, rue de la Tombe-Issoire. En 1936, le couple y ré
-2 CONC side encore. La case de sa profession est vide. L’acte de décès n° 1504 la dit épouse de Michel Pougetoux. Elle résidait à Fontenay-aux-Roses et meurt à Paris à 12 h 20.
+2 CONC side encore. La case de sa profession est vide. L’acte de décès n° 1504 la dit épouse de Michel Pougetoux. Elle résidait à Fontenay-aux-Roses et meurt à Paris à 12 h 20. En 1926, à Montrouge, la liste donne à Eugénie une nai
+2 CONC ssance en Corrèze en 1902. Son acte de naissance, son mariage et deux recensements parisiens concordent pour la Moselle en 1901. Leur fils Jean est présent sur les trois listes. Sa naissance à Paris en 1926 pourrait être celle de Jea
+2 CONC n Raymond le 3 mars. Vérifier les parents dans l’acte du VIᵉ.
 1 SOUR @SAPC2@
 1 SOUR @SAPC3@
 1 SOUR @SAPC7@
@@ -45519,6 +45541,11 @@
 1 SOUR @SDGC55@
 1 SOUR @SPOU31@
 1 SOUR @SPOU36@
+1 SOUR @SPOU96@
+1 SOUR @SPOU97@
+1 SOUR @SPOU98@
+1 SOUR @SPOU99@
+1 SOUR @SPOU100@
 0 @I965483@ INDI
 1 NAME Michel /POUGETOUX/
 2 GIVN Michel
@@ -45534,6 +45561,8 @@
 2 SOUR @SPOU31@
 2 SOUR @SPOU36@
 2 SOUR @SGEN37M@
+2 SOUR @SPOU96@
+2 SOUR @SPOU97@
 1 DEAT
 2 DATE 28 AUG 1978
 2 PLAC Clamart
@@ -45544,8 +45573,21 @@
 2 SOUR @SPOU31@
 2 SOUR @SPOU36@
 2 SOUR @SGEN37M@
-1 OCCU Employé d’autobus en 1925
+2 SOUR @SPOU96@
+2 SOUR @SPOU97@
+1 OCCU Employé d’autobus en 1925, machiniste en 1926
 2 SOUR @SAPC2@
+2 SOUR @SPOU96@
+1 CENS
+2 DATE 1926
+2 PLAC Montrouge (Hauts-de-Seine)
+2 SOUR @SPOU96@
+2 SOUR @SPOU97@
+2 ADDR 30, avenue de la République
+1 OCCU Machiniste
+2 DATE 1926
+2 PLAC Montrouge (Hauts-de-Seine)
+2 SOUR @SPOU96@
 1 RESI
 2 DATE 1931
 2 PLAC Paris 14ᵉ
@@ -45560,7 +45602,7 @@
 1 FAMS @F964149@
 1 NOTE Il vit à Montrouge à son mariage. En 1931 et en 1936, il habite avec Eugénie au 43, rue de la Tombe-Issoire à Paris. Même nom, même adresse et même secteur d’activité pour le témoin de Marie Amélie, sa nièce par alliance, e
 2 CONC n 1937. Identification très probable. Ses parents, Jean Baptiste Pougetoux et Marie Coudert, sont cultivateurs à Saint-Exupéry. L’acte de mariage et le fichier des décès donnent le seul prénom Michel et le 16 mars 1898. Décès n
-2 CONC ° 707.
+2 CONC ° 707. Machiniste à Montrouge en 1926, au 30 avenue de la République. Pour lire le foyer entier, il faut tourner la page. Eugénie et Jean, leur fils né en 1926, occupent les deux lignes suivantes.
 1 SOUR @SAPC2@
 1 SOUR @SAPC3@
 1 SOUR @SAPC5@
@@ -45568,6 +45610,8 @@
 1 SOUR @SPOU31@
 1 SOUR @SPOU36@
 1 SOUR @SGEN37M@
+1 SOUR @SPOU96@
+1 SOUR @SPOU97@
 0 @I965484@ INDI
 1 NAME François /CHAMBOURG/
 2 GIVN François
@@ -86264,6 +86308,11 @@
 2 GIVN Marie Célina
 2 SURN CAMUS
 1 SEX F
+1 CENS
+2 DATE 1886
+2 PLAC Vandeléville, Meurthe-et-Moselle, France
+2 SOUR @SVDC3@
+2 NOTE Transcription automatique à vérifier sur la liste manuscrite, 6 M 33/544. Les âges comportent des incohérences.
 1 EVEN
 2 TYPE Réintégration dans la nationalité française
 2 DATE 4 SEP 1898
@@ -86313,10 +86362,15 @@
 2 SOUR @SBCM1@
 2 SOUR @SBCN3@
 2 SOUR @SBCN14@
+1 OCCU Dentellière selon le relevé
+2 DATE 1886
+2 PLAC Vandeléville, Meurthe-et-Moselle, France
+2 SOUR @SVDC3@
 1 FAMC @F974383@
 1 FAMS @F974382@
 1 NOTE Réintégrée dans la nationalité française le 4 septembre 1898 à la même date que la naturalisation de son mari. Le relevé du baptême à Vandeléville recoupe les prénoms et la date du décret. L’inventaire écrit Vaudeléville
-2 CONC . Le mariage n° 23 confirme sa naissance et ses parents. Elle signe Célina Camus. Sept recensements du couple à Bar-le-Duc de 1901 à 1936. En 1911, un neveu habite chez eux.
+2 CONC . Le mariage n° 23 confirme sa naissance et ses parents. Elle signe Célina Camus. Sept recensements du couple à Bar-le-Duc de 1901 à 1936. En 1911, un neveu habite chez eux. En 1886, les trois sœurs sont inscrites à la suite comm
+2 CONC e dentelières dans la transcription du recensement de Vandeléville. Celle de 1891 suggère la bonneterie, mais se trompe sur l’âge. Relire le manuscrit avant de conclure à un changement de métier.
 1 SOUR @SBCN3@
 1 SOUR @SBCN5@
 1 SOUR @SBCN8@
@@ -86336,6 +86390,14 @@
 1 SOUR @SBCM15@
 1 SOUR @SBCM6@
 1 SOUR @SBCM7@
+1 SOUR @SVDC3@
+1 SOUR @SVDC1@
+1 SOUR @SVDC2@
+1 SOUR @SVDC4@
+1 SOUR @SVDC5@
+1 SOUR @SVDC8@
+1 SOUR @SVDC9@
+1 SOUR @SVDC19@
 0 @I974520@ INDI
 1 NAME Charles Mansuy /BARBIER/
 2 GIVN Charles Mansuy
@@ -86575,6 +86637,11 @@
 2 GIVN François Pierre
 2 SURN CAMUS
 1 SEX M
+1 CENS
+2 DATE 1886
+2 PLAC Vandeléville, Meurthe-et-Moselle, France
+2 SOUR @SVDC4@
+2 NOTE Transcription automatique à vérifier sur la liste manuscrite, 6 M 33/544. Les âges comportent des incohérences.
 1 BIRT
 2 DATE 10 JUL 1833
 2 PLAC Fécocourt, Meurthe-et-Moselle, France
@@ -86583,19 +86650,31 @@
 2 DATE 21 DEC 1896
 2 PLAC Vandeléville, Meurthe-et-Moselle, France
 2 SOUR @SBCM1@
+1 OCCU Manœuvre selon le relevé
+2 DATE 1886
+2 PLAC Vandeléville, Meurthe-et-Moselle, France
+2 SOUR @SVDC4@
 1 FAMC @F974384@
 2 STAT challenged
 1 FAMS @F974383@
-1 NOTE Naissance donnée par le relevé de son mariage à Vandeléville le 7 janvier 1862. Décès indiqué dans le mariage de sa fille Marie Célina, qui mentionne la production de son acte de décès.
+1 NOTE Naissance donnée par le relevé de son mariage à Vandeléville le 7 janvier 1862. Décès indiqué dans le mariage de sa fille Marie Célina, qui mentionne la production de son acte de décès. Le recensement transcrit à Vandelévill
+2 CONC e le donne comme manœuvre en 1886. En 1896 son épouse est inscrite comme manœuvrière.
 1 SOUR @SBCN17@
 1 SOUR @SBCN18@
 1 SOUR @SBCN14@
 1 SOUR @SBCM1@
+1 SOUR @SVDC4@
+1 SOUR @SVDC10@
 0 @I974539@ INDI
 1 NAME Marie Rose Félicienne /THOMAS/
 2 GIVN Marie Rose Félicienne
 2 SURN THOMAS
 1 SEX F
+1 CENS
+2 DATE 1886
+2 PLAC Vandeléville, Meurthe-et-Moselle, France
+2 SOUR @SVDC5@
+2 NOTE Transcription automatique à vérifier sur la liste manuscrite, 6 M 33/544. Les âges comportent des incohérences.
 1 BAPM
 2 DATE 8 MAR 1836
 2 PLAC Vandeléville, Meurthe-et-Moselle, France
@@ -86605,11 +86684,16 @@
 2 PLAC Vandeléville, Meurthe-et-Moselle, France
 2 SOUR @SBCN16@
 2 SOUR @SBCN18@
+1 OCCU Manœuvrière selon le relevé
+2 DATE 1896
+2 PLAC Vandeléville, Meurthe-et-Moselle, France
+2 SOUR @SVDC10@
 1 FAMC @F974385@
 2 STAT challenged
 1 FAMS @F974383@
 1 NOTE Le relevé du mariage donne la même date et les mêmes parents que celui du baptême. Elle assiste au mariage de sa fille et signe Félicienne Thomas. En 1911, Félicienne veuve Camus, née en 1836 à Vandeléville, habite chez son gend
-2 CONC re présumé Lucien Bichet.
+2 CONC re présumé Lucien Bichet. Félicienne Thomas, née en 1836, est aussi recensée comme chef de ménage à Vandeléville en 1906. La Félicienne Camus du même âge inscrite à Bar-le-Duc comme épouse de Lucien cette année-là pourrai
+2 CONC t résulter d’une confusion entre mère et fille.
 1 SOUR @SBCN16@
 1 SOUR @SBCN18@
 1 SOUR @SBCN17@
@@ -86617,11 +86701,26 @@
 1 SOUR @SBCM1@
 1 SOUR @SBCM10@
 1 SOUR @SBCM9@
+1 SOUR @SVDC5@
+1 SOUR @SVDC10@
+1 SOUR @SVDC11@
+1 SOUR @SVDC6@
+1 SOUR @SVDC22@
 0 @I974540@ INDI
 1 NAME Marie Félicie /CAMUS/
 2 GIVN Marie Félicie
 2 SURN CAMUS
 1 SEX F
+1 CENS
+2 DATE 1886
+2 PLAC Vandeléville, Meurthe-et-Moselle, France
+2 SOUR @SVDC1@
+2 NOTE Transcription automatique à vérifier sur la liste manuscrite, 6 M 33/544. Les âges comportent des incohérences.
+1 CENS
+2 DATE 1891
+2 PLAC Vandeléville, Meurthe-et-Moselle, France
+2 SOUR @SVDC6@
+2 NOTE Foyer très probable selon le relevé SocFace. Âges à contrôler sur le manuscrit.
 1 BAPM
 2 DATE 9 JUN 1862
 2 PLAC Vandeléville, Meurthe-et-Moselle, France
@@ -86634,21 +86733,58 @@
 2 SOUR @SBCM8@
 2 SOUR @SBCM9@
 2 SOUR @SBCM10@
+2 SOUR @SVDC17@
+2 SOUR @SVDC1@
+2 SOUR @SVDC6@
+2 SOUR @SVDC7@
+2 SOUR @SVDC22@
+2 SOUR @SVDC23@
+1 OCCU Dentellière selon le relevé
+2 DATE 1886
+2 PLAC Vandeléville, Meurthe-et-Moselle, France
+2 SOUR @SVDC1@
+1 OCCU Dentellière selon le relevé
+2 DATE 1891
+2 PLAC Vandeléville, Meurthe-et-Moselle, France
+2 SOUR @SVDC6@
 1 FAMC @F974383@
 2 STAT challenged
 1 FAMS @F974397@
-1 NOTE Baptisée le 9 juin selon le relevé. Très probablement la Marie Camus que le recenseur de 1911 dit née en 1863 à Vandeléville et épouse de Lucien Bichet, témoin au mariage de Célina. Sa mère vit avec eux. Le mariage Bichet et Ca
-2 CONC mus permettrait de contrôler le prénom et la date.
+1 NOTE Baptisée le 9 juin selon le relevé. Très probablement la Marie Camus que le recenseur de 1911 dit née en 1863 à Vandeléville et épouse de Lucien Bichet, témoin au mariage de Célina. Sa mère vit avec eux. Le relevé du mariage r
+2 CONC etrouvé par les deux familles donne Marie Félicie, née en 1862. L’original reste à vérifier. La transcription de 1886 donne le même métier aux trois sœurs. Elle lit 14 ans pour Marie, qui en a vraisemblablement 24. En 1891, Mar
+2 CONC ie Camus, 28 ans, dentellière, vit avec le sabotier Lucien Bichet à Vandeléville.
 1 SOUR @SBCN14@
 1 SOUR @SBCM1@
 1 SOUR @SBCM8@
 1 SOUR @SBCM9@
 1 SOUR @SBCM10@
+1 SOUR @SVDC17@
+1 SOUR @SVDC1@
+1 SOUR @SVDC6@
+1 SOUR @SVDC7@
+1 SOUR @SVDC22@
+1 SOUR @SVDC23@
 0 @I974541@ INDI
 1 NAME Marie Adèle /CAMUS/
 2 GIVN Marie Adèle
 2 SURN CAMUS
 1 SEX F
+1 CENS
+2 DATE 1886
+2 PLAC Vandeléville, Meurthe-et-Moselle, France
+2 SOUR @SVDC2@
+2 NOTE Transcription automatique à vérifier sur la liste manuscrite, 6 M 33/544. Les âges comportent des incohérences.
+1 CENS
+2 DATE 1891
+2 PLAC Vandeléville, Meurthe-et-Moselle, France
+2 SOUR @SVDC13@
+2 NOTE Foyer très probable selon le relevé SocFace. Âges à contrôler sur le manuscrit.
+1 CENS
+2 DATE 1906
+2 PLAC Bar-le-Duc
+2 SOUR @SEBL1@
+2 ADDR Rue de l’Hospice
+2 NOTE Ménage 2303. Le registre donne Louise Adèle Camus, Marc Auguste et Lucien Émile. Le prénom de la mère varie selon les listes.
 1 BAPM
 2 DATE 21 FEB 1864
 2 PLAC Vandeléville, Meurthe-et-Moselle, France
@@ -86662,17 +86798,35 @@
 2 SOUR @SBCM12@
 2 SOUR @SBCM13@
 2 SOUR @SBCM19@
+2 SOUR @SVDC18@
+2 SOUR @SVDC2@
+2 SOUR @SVDC13@
+2 SOUR @SVDC24@
+2 SOUR @SVDC25@
+2 SOUR @SEBL1@
+1 OCCU Dentellière selon le relevé
+2 DATE 1886
+2 PLAC Vandeléville, Meurthe-et-Moselle, France
+2 SOUR @SVDC2@
 1 FAMC @F974383@
 2 STAT challenged
 1 FAMS @F974396@
 1 NOTE Baptisée le jour même selon le relevé. L’âge et les prénoms de la femme de Charles Joseph Legrand en 1901 concordent. En 1898 cet homme est désigné comme beau-frère de Célina. Vérifier les parents à leur mariage. Le 22 juill
-2 CONC et 1915, l’acte de décès de Marc Auguste nomme sa mère, déjà décédée, sous le seul prénom de Marie. L’acte de naissance de Marc permettrait de contrôler le second prénom.
+2 CONC et 1915, l’acte de décès de Marc Auguste nomme sa mère, déjà décédée, sous le seul prénom de Marie. L’acte de naissance de Marc permettrait de contrôler le second prénom. En 1886 à Vandeléville, la transcription la donn
+2 CONC e dentellière. Le recensement de 1891 place Adèle auprès de Joseph et de deux fils. En 1906, celui de Bar-le-Duc inscrit Louise Adèle, née en 1863, avec les mêmes trois hommes. La naissance d’Émile Lucien est indexée pour Charl
+2 CONC es Joseph Legrand et Marie Adèle Camus.
 1 SOUR @SBCN14@
 1 SOUR @SBCM1@
 1 SOUR @SBCM11@
 1 SOUR @SBCM12@
 1 SOUR @SBCM13@
 1 SOUR @SBCM19@
+1 SOUR @SVDC18@
+1 SOUR @SVDC2@
+1 SOUR @SVDC13@
+1 SOUR @SVDC24@
+1 SOUR @SVDC25@
+1 SOUR @SEBL1@
 0 @I974542@ INDI
 1 NAME Auguste Eugène /CAMUS/
 2 GIVN Auguste Eugène
@@ -87281,52 +87435,107 @@
 2 GIVN Charles Joseph
 2 SURN LEGRAND
 1 SEX M
+1 CENS
+2 DATE 1891
+2 PLAC Vandeléville, Meurthe-et-Moselle, France
+2 SOUR @SVDC12@
+2 NOTE Foyer très probable selon le relevé SocFace. Âges à contrôler sur le manuscrit.
+1 CENS
+2 DATE 1906
+2 PLAC Bar-le-Duc
+2 SOUR @SEBL1@
+2 ADDR Rue de l’Hospice
+2 NOTE Ménage 2303. Le registre donne Louise Adèle Camus, Marc Auguste et Lucien Émile. Le prénom de la mère varie selon les listes.
 1 BIRT
-2 DATE ABT 1866
-2 SOUR @SBCM1@
-2 SOUR @SBCM11@
-2 SOUR @SBCM12@
-2 SOUR @SBCM19@
+2 DATE 1865
+2 PLAC Vandeléville, Meurthe-et-Moselle, France
+2 SOUR @SEBL1@
+2 SOUR @SVDC21@
+2 SOUR @SEBL8@
 1 OCCU Chauffeur chez Durenne
-2 SOUR @SBCM1@
+2 DATE 1901
+2 PLAC Bar-le-Duc
 2 SOUR @SBCM11@
-2 SOUR @SBCM12@
-2 SOUR @SBCM19@
+1 OCCU Chauffeur chez Durenne
+2 DATE 1906
+2 PLAC Bar-le-Duc
+2 SOUR @SEBL1@
 1 FAMS @F974396@
 1 NOTE Le témoin de 1898, 32 ans, est beau-frère de Célina. En 1901, même nom, même métier, 35 ans. Son épouse est inscrite Marie Adèle Camus. L’acte de décès de son fils Marc Auguste le nomme en toutes lettres avec feue Marie Camus
-2 CONC .
+2 CONC . Le 19 juin 1865 correspond au baptême d’un Charles Joseph à Vandeléville. Joseph, cordonnier en 1891, paraît être le père de ce même foyer. En 1906, Charles Joseph est toujours chauffeur chez Durenne. En 1911 à Foug, un Charl
+2 CONC es Legrand de 1865 est pensionnaire avec un Émile de 1890. Le lieu de naissance commun et les deux années concordent. Vérifier le décès à Foug pour confirmer le remariage. Écarter le Charles né à Paris.
 1 SOUR @SBCM1@
 1 SOUR @SBCM11@
 1 SOUR @SBCM12@
 1 SOUR @SBCM19@
+1 SOUR @SVDC12@
+1 SOUR @SVDC21@
+1 SOUR @SVDC24@
+1 SOUR @SVDC25@
+1 SOUR @SVDC26@
+1 SOUR @SEBL1@
+1 SOUR @SEBL6@
+1 SOUR @SEBL7@
+1 SOUR @SEBL8@
+1 SOUR @SEBL9@
+1 SOUR @SEBL11@
 0 @I974570@ INDI
 1 NAME Jean Baptiste Lucien /BICHET/
 2 GIVN Jean Baptiste Lucien
 2 SURN BICHET
 1 SEX M
+1 CENS
+2 DATE 1891
+2 PLAC Vandeléville, Meurthe-et-Moselle, France
+2 SOUR @SVDC7@
+2 NOTE Foyer très probable selon le relevé SocFace. Âges à contrôler sur le manuscrit.
 1 BIRT
 2 DATE ABT 1861
 2 PLAC Vandeléville, Meurthe-et-Moselle, France
-2 SOUR @SBCM1@
-2 SOUR @SBCM8@
 2 SOUR @SBCM9@
 2 SOUR @SBCM10@
-1 OCCU Manœuvre, fondeur chez Durenne en 1906
+2 SOUR @SVDC20@
+1 OCCU Sabotier selon le relevé
+2 DATE 1891
+2 PLAC Vandeléville, Meurthe-et-Moselle, France
+2 SOUR @SVDC7@
+1 OCCU Manœuvre
+2 DATE 21 FEB 1898
+2 PLAC Bar-le-Duc
 2 SOUR @SBCM1@
-2 SOUR @SBCM8@
+1 OCCU Fondeur chez Durenne
+2 DATE 1906
+2 PLAC Bar-le-Duc
 2 SOUR @SBCM9@
-2 SOUR @SBCM10@
 1 FAMS @F974397@
-1 NOTE Beau-frère de Célina et témoin à son mariage, 37 ans. La liste de 1906 donne 1861 et celle de 1911 donne 1860. Marie Camus et Félicienne, sa belle-mère, sont toutes deux présentes en 1911.
+1 NOTE Beau-frère de Célina et témoin à son mariage, 37 ans. La liste de 1906 donne 1861 et celle de 1911 donne 1860. Marie Camus et Félicienne, sa belle-mère, sont toutes deux présentes en 1911. Le relevé donne un baptême au 7 janvie
+2 CONC r 1861, sans jour de naissance. En 1881 comme en 1891, Lucien est inscrit sabotier dans les transcriptions de Vandeléville. Son épouse Marie est dentellière en 1891.
 1 SOUR @SBCM1@
 1 SOUR @SBCM8@
 1 SOUR @SBCM9@
 1 SOUR @SBCM10@
+1 SOUR @SVDC16@
+1 SOUR @SVDC20@
+1 SOUR @SVDC6@
+1 SOUR @SVDC7@
+1 SOUR @SVDC22@
+1 SOUR @SVDC23@
 0 @I974571@ INDI
 1 NAME Marc Auguste /LEGRAND/
 2 GIVN Marc Auguste
 2 SURN LEGRAND
 1 SEX M
+1 CENS
+2 DATE 1891
+2 PLAC Vandeléville, Meurthe-et-Moselle, France
+2 SOUR @SVDC14@
+2 NOTE Foyer très probable selon le relevé SocFace. Âges à contrôler sur le manuscrit.
+1 CENS
+2 DATE 1906
+2 PLAC Bar-le-Duc
+2 SOUR @SEBL1@
+2 ADDR Rue de l’Hospice
+2 NOTE Ménage 2303. Le registre donne Louise Adèle Camus, Marc Auguste et Lucien Émile. Le prénom de la mère varie selon les listes.
 1 BIRT
 2 DATE 11 FEB 1888
 2 PLAC Vandeléville, Meurthe-et-Moselle, France
@@ -87352,7 +87561,8 @@
 1 NOTE Auguste en 1896, Marie Auguste en 1901, Marc Auguste chez son oncle et sa tante en 1911 et dans le registre militaire. Le recrutement le donne fils de Charles Joseph et de feue Marie Camus, prénom suivant abrégé. La fiche Mort pour l
 2 CONC a France porte Marcel et Vaudeville. Les deux matricules, les dates et la 6ᵉ section d’infirmiers concordent. L’acte de décès n° 2588 rétablit Marc Auguste et Vandeléville. Célibataire et domicilié à Bar-le-Duc, il meurt l
 2 CONC e 20 juillet 1915 à 17 h à l’hôpital Saint-Étienne. La mention Mort pour la France figure en marge. En 1901, à treize ans, il est inscrit comme commis de greffe civil, n° 2483. Le nom de son employeur correspond très probablemen
-2 CONC t au greffier Charles Victor Henry Caillotelle, domicilié rue Voltaire.
+2 CONC t au greffier Charles Victor Henry Caillotelle, domicilié rue Voltaire. À Vandeléville en 1891, un Auguste de trois ans figure juste au-dessus d’Émile. À Bar-le-Duc en 1906, le manuscrit donne Marc Auguste et les contributions dir
+2 CONC ectes en abrégé, alors que la transcription lit Marie Auguste Ledrand.
 1 SOUR @SBCM16@
 1 SOUR @SBCM17@
 1 SOUR @SBCM18@
@@ -87364,20 +87574,50 @@
 1 SOUR @SBCM20@
 1 SOUR @SBCM21@
 1 SOUR @SBCM22@
+1 SOUR @SVDC14@
+1 SOUR @SEBL1@
+1 SOUR @SEBL13@
 0 @I974572@ INDI
 1 NAME Émile Lucien /LEGRAND/
 2 GIVN Émile Lucien
 2 SURN LEGRAND
 1 SEX M
+1 CENS
+2 DATE 1891
+2 PLAC Vandeléville, Meurthe-et-Moselle, France
+2 SOUR @SVDC15@
+2 NOTE Foyer très probable selon le relevé SocFace. Âges à contrôler sur le manuscrit.
+1 CENS
+2 DATE 1906
+2 PLAC Bar-le-Duc
+2 SOUR @SEBL1@
+2 ADDR Rue de l’Hospice
+2 NOTE Ménage 2303. Le registre donne Louise Adèle Camus, Marc Auguste et Lucien Émile. Le prénom de la mère varie selon les listes.
 1 BIRT
-2 DATE ABT 1891
-2 SOUR @SBCM11@
-2 SOUR @SBCM12@
+2 DATE 1890
+2 PLAC Vandeléville, Meurthe-et-Moselle, France
+2 SOUR @SEBL1@
+2 SOUR @SVDC24@
+2 SOUR @SEBL5@
+1 OCCU Clerc d’huissier chez Driesbach en 1906
+2 DATE 1906
+2 PLAC Bar-le-Duc
+2 SOUR @SEBL1@
 1 FAMC @F974396@
 2 STAT challenged
-1 NOTE Émile dans le ménage Legrand en 1896, Émile Lucien, dix ans, en 1901. L’acte de naissance reste à retrouver.
+1 NOTE Émile dans le ménage Legrand en 1896, Émile Lucien, dix ans, en 1901. L’index des naissances de 1890 répond aux prénoms des deux parents. L’acte reste à lire. Le 1 R 1415 de Toul le situe en 1890 à Vandeléville, classe 1910
+2 CONC , matricule 87. À Bar-le-Duc en 1906, la ligne 6975 inverse ses prénoms. Le nom de son patron correspond très probablement à l’huissier Henry Joseph Driesbach de la rue du Bourg. À Foug en 1911, Émile, ajusteur, et Charles, perce
+2 CONC ur, sont très probablement le fils et son père, tous deux pensionnaires chez Ernest Mangin.
 1 SOUR @SBCM11@
 1 SOUR @SBCM12@
+1 SOUR @SVDC15@
+1 SOUR @SVDC24@
+1 SOUR @SEBL1@
+1 SOUR @SEBL2@
+1 SOUR @SEBL5@
+1 SOUR @SEBL6@
+1 SOUR @SEBL7@
+1 SOUR @SEBL14@
 0 @I974573@ INDI
 1 NAME Alexandrine Augustine /OURSEL/
 2 GIVN Alexandrine Augustine
@@ -100316,6 +100556,11 @@
 1 SOUR @SBCM11@
 1 SOUR @SBCM12@
 1 SOUR @SBCM19@
+1 SOUR @SVDC12@
+1 SOUR @SVDC13@
+1 SOUR @SVDC24@
+1 SOUR @SVDC25@
+1 SOUR @SEBL1@
 0 @F974397@ FAM
 1 HUSB @I974570@
 1 WIFE @I974540@
@@ -100324,6 +100569,10 @@
 1 SOUR @SBCM8@
 1 SOUR @SBCM9@
 1 SOUR @SBCM10@
+1 SOUR @SVDC6@
+1 SOUR @SVDC7@
+1 SOUR @SVDC22@
+1 SOUR @SVDC23@
 0 @F974398@ FAM
 1 HUSB @I974510@
 1 WIFE @I974573@
@@ -132707,10 +132956,10 @@
 1 TITL Archives de Paris • Recensement 1936, XIXᵉ, D2M8 686, vue 217, à droite, 148 avenue Jean-Jaurès, ménage n° 4, Léon et les deux Marie Genin, Léa Crouvoisier
 1 NOTE https://archives.paris.fr/_recherche-images/show/21712/image/21643/216/full/full/0/default.jpg
 0 @SPOU31@ SOUR
-1 TITL Archives de Paris • Recensement 1931, XIVᵉ, D2M8 416, vue 244, à gauche, 43 rue de la Tombe-Issoire, Michel Pougetoux et Eugénie, concierge
+1 TITL Archives de Paris • Recensement 1931, XIVᵉ, D2M8 416, vue 244, à gauche, 43 rue de la Tombe-Issoire, Michel Pougetoux et Eugénie, concierge, et leur fils Jean
 1 NOTE https://archives.paris.fr/_recherche-images/show/21202/image/21132/243/full/full/0/default.jpg
 0 @SPOU36@ SOUR
-1 TITL Archives de Paris • Recensement 1936, XIVᵉ, D2M8 621, vue 272, les deux premières lignes de droite, Michel et Eugénie Pougetoux au 43 rue de la Tombe-Issoire
+1 TITL Archives de Paris • Recensement 1936, XIVᵉ, D2M8 621, vue 272, les trois premières lignes de droite, Michel et Eugénie Pougetoux et leur fils Jean au 43 rue de la Tombe-Issoire
 1 NOTE https://archives.paris.fr/_recherche-images/show/21577/image/21507/271/full/full/0/default.jpg
 0 @SLEA40@ SOUR
 1 TITL Archives de Paris • Paris XIXᵉ, 19M 355_B, vue 7 sur 31, f. 89, mariage n° 522 du 23 avril 1940, à 11 h 05, Livier Courteau et Apolline Léa Crouvoisier, au milieu à droite
@@ -135051,4 +135300,160 @@
 0 @SBEX26@ SOUR
 1 TITL Archives municipales de Sarreguemines • 9E/12, mariages de 1880, vue 118, n° 57, signatures des époux Walter et Leidinger
 1 NOTE https://archives.sarreguemines.fr/ark:/84138/nz958gp0qfcj/8b811dcb-b071-4238-957d-b88970477e3a
+0 @SVDC1@ SOUR
+1 TITL FranceArchives • AD54, 6 M 33/544, Vandeléville, 1886, p. 8-1, l. 9, transcription automatique SocFace, Marie Camus, dentelière
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/4594ec59555f6b71de7d80173c262056990d7a40
+0 @SVDC2@ SOUR
+1 TITL FranceArchives • AD54, 6 M 33/544, Vandeléville, 1886, p. 8-1, l. 10, transcription automatique SocFace, Adèle Camus, dentelière
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/ad3a7bff17e4b50a13f5b5d86b9d970f3671da6a
+0 @SVDC3@ SOUR
+1 TITL FranceArchives • AD54, 6 M 33/544, Vandeléville, 1886, p. 8-1, l. 11, transcription automatique SocFace, Célina Camus, dentelière
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/a4a0586f271fd48f4814f59c486a176750f448f3
+0 @SVDC4@ SOUR
+1 TITL FranceArchives • AD54, 6 M 33/544, Vandeléville, 1886, p. 8-1, l. 7, transcription automatique SocFace, François Camus, manœuvre et père des trois filles
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/6426e4a45cec676da04061cd57282c6ab27a5e01
+0 @SVDC5@ SOUR
+1 TITL FranceArchives • AD54, 6 M 33/544, Vandeléville, 1886, p. 8-1, l. 8, transcription automatique SocFace, Félicie, épouse de François, lue Chomas
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/00d38b86a5550b27f229bb3e466c90f796d87f6d
+0 @SVDC6@ SOUR
+1 TITL FranceArchives • AD54, 6 M 33/544, Vandeléville, 1891, p. 7-2, l. 13, transcription automatique SocFace, Marie Camus, dentellière, femme de Lucien Bichet
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/a3f01735b6c9ad5718baf2ee7a538b36f85187b6
+0 @SVDC7@ SOUR
+1 TITL FranceArchives • AD54, 6 M 33/544, Vandeléville, 1891, p. 7-2, l. 12, transcription automatique SocFace, Lucien Bichet, sabotier
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/09551fd390d38fb7e5f07bdb4135115c3cdb8d69
+0 @SVDC8@ SOUR
+1 TITL FranceArchives • AD54, 6 M 33/544, Vandeléville, 1891, p. 4-2, l. 17, transcription automatique SocFace, Célina chez François Camus et Félicie Thomas, âge à revoir
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/ae0c97d037dc7c57358e04018a3fe2b4f2d6401d
+0 @SVDC9@ SOUR
+1 TITL FranceArchives • AD54, 6 M 33/544, Vandeléville, 1896, p. 4-2, l. 24, transcription automatique SocFace, Célina, fille de François et de Félicienne
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/222656f63620bcc511fc7cc9d8546c4fd5bfb3d7
+0 @SVDC10@ SOUR
+1 TITL FranceArchives • AD54, 6 M 33/544, Vandeléville, 1896, p. 4-2, l. 23, transcription automatique SocFace, Félicienne Thomas, manœuvrière
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/6903738f0e8d4b6ca8ef25385a763397bf178cd5
+0 @SVDC11@ SOUR
+1 TITL FranceArchives • AD54, 6 M 33/544, Vandeléville, 1906, p. 3-2, l. 9, transcription automatique SocFace, Félicienne Thomas, née à Vandeléville en 1836, chef de ménage
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/48b92e3390b53b7ac433bf3f81a7c542ff83fd09
+0 @SVDC12@ SOUR
+1 TITL FranceArchives • AD54, 6 M 33/544, Vandeléville, 1891, p. 8-2, l. 2, transcription automatique SocFace, Joseph Legrand, cordonnier
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/fc6a1786633516a0b068a32353bd0ca04041cb4c
+0 @SVDC13@ SOUR
+1 TITL FranceArchives • AD54, 6 M 33/544, Vandeléville, 1891, p. 8-2, l. 3, transcription automatique SocFace, Adèle Camus, âge transcrit incohérent
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/b0939a9d41e290c51ce57c936d4b560ee03ba822
+0 @SVDC14@ SOUR
+1 TITL FranceArchives • AD54, 6 M 33/544, Vandeléville, 1891, p. 8-2, l. 4, transcription automatique SocFace, Auguste Legrand, trois ans
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/3b702c145d41c89fbc96e71761c9f83242eed140
+0 @SVDC15@ SOUR
+1 TITL FranceArchives • AD54, 6 M 33/544, Vandeléville, 1891, p. 8-2, l. 5, transcription automatique SocFace, Émile Legrand, un an
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/f32430ee4f20db51822ee59e86599608ae71ae81
+0 @SVDC16@ SOUR
+1 TITL FranceArchives • AD54, 6 M 33/544, Vandeléville, 1881, p. 8-1, l. 30, transcription automatique SocFace, Lucien Bichet, sabotier, fils de Claude et de Louise Bagnon
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/7345f85b5ce94829bc38c057eff0fd27fc420f5c
+0 @SVDC17@ SOUR
+1 TITL FranceArchives • AD54, 6 M 33/544, Vandeléville, 1881, p. 9-2, l. 29, transcription automatique SocFace, Marie Camus dans le ménage de François et de Félicie
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/702be2474c71b24636f7d8535e706846147f8764
+0 @SVDC18@ SOUR
+1 TITL FranceArchives • AD54, 6 M 33/544, Vandeléville, 1881, p. 9-2, l. 30, transcription automatique SocFace, Adèle Camus, après Marie
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/62ca430d517a35de37852bddbf4c6db22299fd0c
+0 @SVDC19@ SOUR
+1 TITL FranceArchives • AD54, 6 M 33/544, Vandeléville, 1881, p. 10-1, l. 1, transcription automatique SocFace, Célina Camus, douze ans
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/51ba0a7a5ce03ad5304a6024c466324c8b831487
+0 @SVDC20@ SOUR
+1 TITL Maiaux • Relevé FamilySearch de Vandeléville, C827120, p. 3, Jean Baptiste Lucien Bichet, baptême du 7 janvier 1861
+1 NOTE https://maiaux.fr/maiaux/3-3-familysearch/fs_fichier/Vandeleville%20-%20naissances.pdf#page=3
+0 @SVDC21@ SOUR
+1 TITL Maiaux • Relevé FamilySearch de Vandeléville, C827120, p. 15, Charles Joseph Legrand, baptême du 19 juin 1865
+1 NOTE https://maiaux.fr/maiaux/3-3-familysearch/fs_fichier/Vandeleville%20-%20naissances.pdf#page=15
+0 @SVDC22@ SOUR
+1 TITL Filae • Relevés associatifs, Marie Félicie Camus, mariage en Meurthe-et-Moselle, recherche avec les noms du conjoint et des parents · index partiel
+1 NOTE https://www.filae.com/search?ln=Camus&fn=Marie%20F%C3%A9licie&pln=Bichet&pfn=Jean%20Baptiste%20Lucien&ffn=Fran%C3%A7ois%20Pierre&mln=Thomas&mfn=Marie%20Rose%20F%C3%A9licienne&sy=1880&ey=1898&yf=5
+0 @SVDC23@ SOUR
+1 TITL Filae • Relevés associatifs, Jean Baptiste Lucien Bichet, même mariage recherché par les parents du marié · index partiel
+1 NOTE https://www.filae.com/search?ln=Bichet&fn=Jean%20Baptiste%20Lucien&pln=Camus&pfn=Marie%20F%C3%A9licie&ffn=Claude&mln=Bagnon&mfn=Catherine&sy=1880&ey=1898&yf=5
+0 @SVDC24@ SOUR
+1 TITL Filae • Relevés associatifs, Émile Lucien Legrand, naissance en 1890 en Meurthe-et-Moselle, recherche avec les deux parents · index partiel
+1 NOTE https://www.filae.com/search?ln=Legrand&fn=Emile%20Lucien&ffn=Charles%20Joseph&mln=Camus&mfn=Marie%20Ad%C3%A8le&sy=1890&ey=1890&yf=5
+0 @SVDC25@ SOUR
+1 TITL Filae • Relevés associatifs, Charles Joseph Legrand, mariage avec Camus en Meurthe-et-Moselle, intervalle 1886–1888 · index partiel
+1 NOTE https://www.filae.com/search?ln=Legrand&fn=Charles%20Joseph&pln=Camus&sy=1886&ey=1888&yf=5
+0 @SVDC26@ SOUR
+1 TITL Filae • Relevés associatifs, Charles Joseph Legrand, 1865, deux unions, décès indexé en Meurthe-et-Moselle, recherche de 1926 à 1936 · index partiel
+1 NOTE https://www.filae.com/search?ln=Legrand&fn=Charles%20Joseph&pln=Camus&ffn=Isidore&mln=Mirguet&sy=1926&ey=1936&yf=5
+0 @SVDC27@ SOUR
+1 TITL Mirecourt • Carreau à rouleau pour la dentelle au mètre, Maison de la musique mécanique et de la dentelle, Ji-Elle, 3 septembre 2019, Wikimedia Commons, CC BY-SA 4.0, format web réduit
+1 NOTE https://commons.wikimedia.org/wiki/File:Carreau_%C3%A0_rouleau_pour_la_dentelle_au_m%C3%A8tre-Mirecourt_(d%C3%A9tail).jpg
+0 @SEBL1@ SOUR
+1 TITL Archives de la Meuse • Bar-le-Duc, E dépôt 460/F1 (24), recensement de 1906, vue 119, p. 233, rue de l’Hospice, ménage 2303, nos 6972 à 6975, Charles Joseph Legrand, Louise Adèle Camus, Marc Auguste et Lucien Émile
+1 NOTE https://archives.meuse.fr/ark:/52669/k4m86tsnr51f/e5451e40-1cb6-468f-a185-d788a79788ab
+0 @SEBL2@ SOUR
+1 TITL Archives de la Meuse • Bar-le-Duc, E dépôt 460/F1 (24), recensement de 1906, vue 18, p. 31, rue du Bourg, ménage 312, nos 915 à 918, l’huissier Henry Joseph Driesbach, Lucie Virginie Burgunder et leur fils Jean
+1 NOTE https://archives.meuse.fr/ark:/52669/k4m86tsnr51f/4af20fa5-dda1-476f-93f8-941155c607ba
+0 @SEBL3@ SOUR
+1 TITL Musée barrois • Jean Dries, de Bar-le-Duc à Honfleur, exposition 2013–2014, dossier de presse, p. 5, naissance rue du Bourg, fils d’un huissier
+1 NOTE https://ekladata.com/E5b0mY0SFMCmDgGKNWNepmceOmo/DP-Jean-Dries.pdf#page=5
+0 @SEBL4@ SOUR
+1 TITL Musée barrois • Jean Driesbach dit Jean Dries, Le Déjeuner en forêt, 1928, inv. 2015.3.8, notice de juillet 2024, modèles et récit du peintre dans le Cahier bleu
+1 NOTE https://www.meusegrandsud.fr/vivre/vos-loisirs/musee-barrois/loeuvre-du-mois#c4144
+0 @SEBL5@ SOUR
+1 TITL FranceArchives • AD54, 1 R 1415, Toul, classe 1910, matricule 87, Émile Lucien Legrand né en 1890 à Vandeléville, notice de recrutement
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/1078b35ebe04ed2c558e45f9439eb74536b3f77d
+0 @SEBL6@ SOUR
+1 TITL FranceArchives • AD54, Foug, 6 M 33/203, 1911, p. 2-2, l. 2, transcription automatique SocFace, Charles Legrand, perceur, pensionnaire chez Ernest Mangin
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/547800a9143506e183c13af9c035d5d694fadd96
+0 @SEBL7@ SOUR
+1 TITL FranceArchives • AD54, Foug, 6 M 33/203, 1911, p. 2-2, l. 3, transcription automatique SocFace, Émile Legrand, ajusteur, deuxième pensionnaire
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/d53094d79e8079fc28b4f628314fa784514a548c
+0 @SEBL8@ SOUR
+1 TITL FranceArchives • AD54, Foug, 6 M 33/203, 1921, p. 6-2, l. 24, transcription automatique SocFace, Charles Joseph Legrand, né à Vandeléville en 1865
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/fd8e09c0a4a925eadfff07bdace9491c63f256be
+0 @SEBL9@ SOUR
+1 TITL FranceArchives • AD54, Foug, 6 M 33/203, 1926, p. 8-2, l. 5, transcription automatique SocFace, Charles Legrand, né à Vandeléville en 1865
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/45194371d861f5d5597b1a8147f52133da04b3bf
+0 @SEBL10@ SOUR
+1 TITL FranceArchives • AD54, Foug, 6 M 33/203, 1931, p. 9-2, l. 10, transcription automatique SocFace, autre ménage Legrand, chef né à Paris, prénom transcrit Garles
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/11089c91abdba548b1c2855b56690ee2310e7cbd
+0 @SEBL11@ SOUR
+1 TITL FranceArchives • AD54, Foug, 6 M 33/203, 1936, p. 8-1, l. 5, transcription automatique SocFace, Charles Legrand né à Paris, autre ménage
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/eae5b7cfa898d4aca3bc777c6939bca719d3185e
+0 @SEBL12@ SOUR
+1 TITL FranceArchives • Bar-le-Duc, 1906, transcription automatique SocFace, p. 119-1, l. 12, Pegrand
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/cd661ff4c7115a719e8b56568ff8ed8bd29a4829
+0 @SEBL13@ SOUR
+1 TITL FranceArchives • Bar-le-Duc, 1906, transcription automatique SocFace, p. 119-1, l. 14, Ledrand, Marie Auguste
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/04a4e626403ec3840418c79f900d67a8faa58395
+0 @SEBL14@ SOUR
+1 TITL FranceArchives • Bar-le-Duc, 1906, transcription automatique SocFace, p. 119-1, l. 15, Ledrand, Lucien Émile, employeur lu Drissack
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/f6cfef777a85712fea5a257010cf4052406cc097
+0 @SEBL15@ SOUR
+1 TITL FranceArchives • Bar-le-Duc, 1906, transcription automatique SocFace, p. 18-1, l. 17, Jean Driesbach, père lu Driesback
+1 NOTE https://francearchives.gouv.fr/fr/basedenoms/00d1cdaccf41b380f953d3546f98ebc2a726d469
+0 @SPOU96@ SOUR
+1 TITL Archives des Hauts-de-Seine • Montrouge, 1926, 1 D_NUM _MON_1926 (D2M8 344), 30 avenue de la République, ménage 68, vue 96, en bas à droite, Michel Pougetoux, n° 148
+1 NOTE https://archives.hauts-de-seine.fr/ark:/74903/vta0b93ee070186620d/dao/0/96
+0 @SPOU97@ SOUR
+1 TITL Archives des Hauts-de-Seine • Montrouge, 1926, 1 D_NUM _MON_1926 (D2M8 344), 30 avenue de la République, ménage 68, vue 97, en haut à gauche, Eugénie et Jean, nos 149 et 150
+1 NOTE https://archives.hauts-de-seine.fr/ark:/74903/vta0b93ee070186620d/dao/0/97
+0 @SPOU98@ SOUR
+1 TITL Archives de Paris • VIᵉ, table décennale des naissances de 1923 à 1932, V11E 121, vue 13, colonne de droite, Jean Raymond Pougetoux, 3 mars 1926
+1 NOTE https://archives.paris.fr/_recherche-images/show/86937/image/81472/12/full/full/0/default.jpg
+0 @SPOU99@ SOUR
+1 TITL Insee via MatchID • Jean Raymond Pougetoux, né à Paris VIᵉ le 3 mars 1926, décédé à Fontenay-aux-Roses le 22 mars 1994, acte 41 N, ligne 176102 du fichier annuel
+1 NOTE https://deces.matchid.io/id/ZwHbKVerYUof
+0 @SPOU100@ SOUR
+1 TITL Journal de la Société de statistique de Paris • Chronique de démographie, 1926, tome 67, p. 187, recensement du 7 mars selon le décret du 4 décembre 1925
+1 NOTE https://www.numdam.org/item/JSFS_1926__67__185_0.pdf#page=4
+0 @SJCX1@ SOUR
+1 TITL Liste officielle des prisonniers français • n° 35, 23 octobre 1940, p. 16, vue 19, col. droite entre Crotte et Crouzet, Joseph Crouvizier de Vého, autre soldat
+1 NOTE https://stalags.org/_donotlist/lopg/35.pdf#page=19
+0 @SJCX2@ SOUR
+1 TITL Luc Demarconnay • Thèse, Sorbonne Université, 2022, p. 83–84, notes 250 et 251, regroupement des gardes, 4 septembre 1940, SHD Gendarmerie 1 A 450
+1 NOTE https://www.force-publique.net/wp-content/uploads/2023/02/DEMARCONNAY_Luc_2022_these-1.pdf#page=85
+0 @SJCX3@ SOUR
+1 TITL Luc Demarconnay • Thèse, Sorbonne Université, 2022, p. 81, notes 237 et 238, gendarmes alsaciens et lorrains, notes 4742 et 5254 de mars 1941, SHD Gendarmerie 1 A 455
+1 NOTE https://www.force-publique.net/wp-content/uploads/2023/02/DEMARCONNAY_Luc_2022_these-1.pdf#page=83
+0 @SEBL16@ SOUR
+1 TITL Statistique générale de la France • Recensement général de la population effectué le 4 mars 1906, deuxième partie, introduction
+1 NOTE https://www.bnsp.insee.fr/ark%3A/12148/bc6p06z2dgk.pdf#page=6
+0 @SEBL17@ SOUR
+1 TITL Archives de la Meuse • Bar-le-Duc, E dépôt 460/F1 (26), recensement de 1921, vue 216, p. 429, rue Traversière, nos 12864 à 12868, les Driesbach et leurs trois enfants
+1 NOTE https://archives.meuse.fr/ark:/52669/vsjlp2b7z0nc/ad94fcdd-6ae4-4da3-8ac0-0a1dbb3ae9b5
 0 TRLR

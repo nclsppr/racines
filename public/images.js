@@ -80,6 +80,7 @@ images.farst="assets/umhausen-depuis-farst.jpg";
 images.oetztal="assets/vallee-oetztal-374.jpg";
 images.ligneCure="assets/malden-1950-cure.jpg";
 images.parentsCure="assets/malden-1950-parents.jpg";
+images.carreauMirecourt="assets/dentelle-mirecourt.webp";
 images.celinaCamus="assets/camus-1898.jpg";
 images.charlesBarbier="assets/barbier-1898.jpg";
 images.mansuy1896="assets/barbier-1896.jpg";

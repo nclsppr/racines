@@ -1403,6 +1403,7 @@ relative_death_refs.update({965479:['GHC45'],965481:['CIN1984'],974233:['JRF2','
 relative_birth_refs.update({974549: ['AVS18', 'AVS21'], 974550: ['AVS10', 'AVS13', 'AVS11'], 974551: ['AVS15'], 974552: ['AVE1', 'AVE5'], 974553: ['AVE5'], 974554: ['AVS22'], 974555: ['AVS23', 'VS73'], 974556: ['AVS24', 'MLE18'], 974557: ['AVS25', 'ROS57'], 974558: ['AVS26', 'PPI88']})
 relative_death_refs.update({974547: ['AVS1', 'AVS15'], 974548: ['AVS1', 'AVS15'], 974549: ['AVS18', 'AVS19', 'AVS20'], 974550: ['AVS13', 'AVS14'], 974555: ['AVS23', 'VS73'], 974556: ['AVS24', 'MLE18'], 974557: ['AVS25', 'ROS57'], 974558: ['AVS26', 'PPI88']})
 relative_birth_refs.update({974571:['BCM19','BCM16','BCM17'],974520:['BCM1','BCN2','BCN4','MNC19'],974537:['BCM1','BCN3','BCN14']})
+relative_birth_refs.update({974569:['EBL1','VDC21','EBL8'],974570:['BCM9','BCM10','VDC20'],974572:['EBL1','VDC24','EBL5']})
 relative_death_refs.update({974538:['BCM1'],974571:['BCM19','BCM16','BCM17']})
 relative_birth_refs.update({974264:['MLD14'],974517:['MLD49','MLD72'],974561:['MLD16'],974562:['MLD16','MLD47'],974563:['MLD43'],974564:['MLD43'],974565:['MLD43'],974566:['MLD43'],974567:['MLD50'],974568:['MLD43']})
 relative_death_refs.update({974264:['MLD20'],974517:['MLD49'],974562:['MLD48'],974563:['MLD44'],974564:['MLD55'],974565:['MLD44'],974568:['MLD55'],974567:['MLD50']})
@@ -1476,6 +1477,18 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     if i in (974202,974204):
         event('RESI','1926','Engelfangen (Sarre)',['RUG26','RUG27'])
         text_line(2,'NOTE','N° 24 dans l’annuaire de 1927, état de l’automne précédent.')
+    if i in (974537,974538,974539,974540,974541):
+        code={974537:'VDC3',974538:'VDC4',974539:'VDC5',974540:'VDC1',974541:'VDC2'}[i]
+        event('CENS','1886','Vandeléville (Meurthe-et-Moselle)',[code])
+        text_line(2,'NOTE','Transcription automatique à vérifier sur la liste manuscrite, 6 M 33/544. Les âges comportent des incohérences.')
+    if i in (974540,974570,974569,974541,974571,974572):
+        code={974540:'VDC6',974570:'VDC7',974569:'VDC12',974541:'VDC13',974571:'VDC14',974572:'VDC15'}[i]
+        event('CENS','1891','Vandeléville (Meurthe-et-Moselle)',[code])
+        text_line(2,'NOTE','Foyer très probable selon le relevé SocFace. Âges à contrôler sur le manuscrit.')
+    if i in (974569,974541,974571,974572):
+        event('CENS','1906','Bar-le-Duc',['EBL1'])
+        text_line(2,'ADDR','Rue de l’Hospice')
+        text_line(2,'NOTE','Ménage 2303. Le registre donne Louise Adèle Camus, Marc Auguste et Lucien Émile. Le prénom de la mère varie selon les listes.')
     if i==974520:
         event('RESI','28 FEB 1896','Vandeléville (Meurthe-et-Moselle)',['BCN1','BCN2','BCN7','BCN10'])
         text_line(2,'NOTE','Admission à domicile pour cinq ans. Lecture probable de la commune, Vaudeléville dans le répertoire.')
@@ -1662,6 +1675,18 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     elif i==974563:occupation(job,['MLD43'],'1950')
     elif i==974565:occupation(job,['MLD44','MLD45','MLD46'])
     elif i==974566:occupation(job,['MLD43','MLD44'])
+    elif i in (974537,974540,974541):
+        occupation('Dentellière selon le relevé',[{974537:'VDC3',974540:'VDC1',974541:'VDC2'}[i]],'1886','Vandeléville (Meurthe-et-Moselle)')
+        if i==974540:occupation('Dentellière selon le relevé',['VDC6'],'1891','Vandeléville (Meurthe-et-Moselle)')
+    elif i==974538:occupation('Manœuvre selon le relevé',['VDC4'],'1886','Vandeléville (Meurthe-et-Moselle)')
+    elif i==974539:occupation('Manœuvrière selon le relevé',['VDC10'],'1896','Vandeléville (Meurthe-et-Moselle)')
+    elif i==974570:
+        occupation('Sabotier selon le relevé',['VDC7'],'1891','Vandeléville (Meurthe-et-Moselle)')
+        occupation('Manœuvre',['BCM1'],'21 FEB 1898','Bar-le-Duc')
+        occupation('Fondeur chez Durenne',['BCM9'],'1906','Bar-le-Duc')
+    elif i==974569:
+        for an,code in [('1901','BCM11'),('1906','EBL1')]:occupation('Chauffeur chez Durenne',[code],an,'Bar-le-Duc')
+    elif i==974572:occupation(job,['EBL1'],'1906','Bar-le-Duc')
     elif i==974571:
         occupation('Commis de greffe civil',['BCM11'],'1901','Bar-le-Duc')
         occupation('Comptable',['BCM13','BCM16'],'1911','Bar-le-Duc')
@@ -1675,7 +1700,7 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
         960138:['PFD26','PFD22'],960156:['PFD23','PFD26','PFD22','PFD47'],960157:['PFD46','PFD22'],
         960223:['PFD47'],975001:['PFD47'],975002:['PFD47'],960168:['PFD26','PFD47'],
         965469:['APC1','GEN37M'],965470:['APC1','GEN36','GEN37M','LEA40'],965471:['GEN36','GEN37M'],
-        965487:['GEN36','LEA40'],972010:['LEA40'],965482:['APC2','POU31'],965483:['APC2'],965453:['GLZ1'],
+        965487:['GEN36','LEA40'],972010:['LEA40'],965482:['APC2','POU31'],965483:['APC2','POU96'],965453:['GLZ1'],
         965779:['HWM2','HWM4'],965766:['MLE10','MLE11'],966050:['MZMPARIS'],960364:['PLG5'],960320:['SAL29'],902121:['PMH46','PMH48','PLU3','PLU12','PLU14','PLU20'],
         960379:['ROS45'],968009:['ROS9'],968010:['ROS10'],968024:['ROS24','ROS44'],
         968028:['ROS28'],968031:['ROS31'],968201:['GOU22'],968203:['GOU26'],
@@ -1703,6 +1728,9 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
         event('RESI','1 APR 1937','Paris 19ᵉ',['GEN37M'])
         text_line(2,'ADDR','148, avenue Jean-Jaurès')
     if i in (965482,965483):
+        event('CENS','1926','Montrouge (Hauts-de-Seine)',['POU96','POU97'])
+        text_line(2,'ADDR','30, avenue de la République')
+        if i==965483:occupation('Machiniste',['POU96'],'1926','Montrouge (Hauts-de-Seine)')
         for year,source in [('1931','POU31'),('1936','POU36')]:
             event('RESI',year,'Paris 14ᵉ',[source])
             text_line(2,'ADDR','43, rue de la Tombe-Issoire')
@@ -2725,7 +2753,12 @@ assert '2 DATE APR 1959' in records['@I965758@']
 assert '2 DATE 25 APR 1959' not in records['@I965758@']
 assert '2 DATE 21 FEB 1898' in records['@F974382@']
 assert '2 DATE 29 JUN 1934' in records['@I14@'] and '2 DATE 10 DEC 1936' in records['@I900102@']
-assert all(records[f'@I{i}@'].count('1 CENS')==7 for i in (974520,974537))
+assert records['@I974520@'].count('1 CENS')==7
+assert records['@I974537@'].count('1 CENS')==8
+assert all('2 SOUR @SEBL1@' in records[f'@I{i}@'] for i in [974569,974541,974571,974572])
+assert all('2 SOUR @SPOU97@' in records[f'@I{i}@'] for i in [965482,965483])
+assert all('1 OCCU Dentellière selon le relevé' in records[f'@I{i}@'] for i in (974537,974540,974541))
+assert {'2 DATE 1890','2 SOUR @SEBL5@','1 OCCU Clerc d’huissier chez Driesbach en 1906'}<=set(records['@I974572@'])
 assert '1 NATU' in records['@I974520@'] and '1 NATU' not in records['@I974537@']
 assert '1 BIRT' not in records['@I974542@'] and '1 BAPM' in records['@I974542@']
 for key,count in [(225,12),(935,10),(59,5),(974333,9),(974379,9),(974380,5),(974381,1)]:
