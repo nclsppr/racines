@@ -195,6 +195,8 @@ const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,eva
     for(const pic of ['roseGeorges','roseAlice','pragherPlace'])assert(images[pic]&&article.includes(images[pic]));
     assert.deepEqual(passagesDirects.garnier1920,['muller',50]);
     assert.deepEqual(passagesDirects.garnier1850,['muller',52]);
+    assert(article.includes(e(S.HLG20.url))&&article.includes(e(S.HLG10.url)));
+    assert(article.includes('Félicité est donc la demi-sœur de Victor.'));
     const winters=hiversFamille(data.people);
     assert.deepEqual(winters.map(x=>x.items.length),[0,1,0,2,1,1,3,0,2,0,7,1,0,2,0,2,0,0,0,1,1]);
     assert.deepEqual(winters[10].items.map(x=>x.p.id),[67,132,66,397,182,399,396]);
@@ -612,8 +614,8 @@ for(const [alias,keys] of Object.entries({
   garnier1920:['JGA1', 'JGA3', 'PMTV42', 'PMTV31', 'JGA2', 'PMTV40', 'JGA4'],
   jeannegaveriaux:['JGA2', 'JGA3', 'JGA1', 'JGA5', 'JGA6', 'VS80', 'JGA8'],
   garnier1850:['HLG3', 'HLG4', 'HLG5', 'PMTV27', 'PMTV25', 'PMTV17', 'PMTV18', 'PMTV16', 'PMT34', 'PMTV3'],
-  lecoquetier:['HLG1', 'HLG2', 'HLG6', 'HLG9', 'HLG12', 'PMTV25', 'PMTV26', 'HLG17', 'HLG18', 'HLG19'],
-  felicitegarnier:['HLG9', 'HLG10', 'HLG7', 'HLG8', 'PMTV24', 'HLG2', 'HLG1', 'HLG3', 'HLG13', 'HLG14', 'HLG15', 'HLG16'],
+  lecoquetier:['HLG1', 'HLG2', 'HLG6', 'HLG9', 'HLG12', 'PMTV25', 'PMTV26', 'HLG17', 'HLG18', 'HLG19', 'HLG20', 'HLG21', 'HLG22'],
+  felicitegarnier:['HLG9', 'HLG10', 'HLG7', 'HLG8', 'PMTV24', 'HLG2', 'HLG1', 'HLG3', 'HLG13', 'HLG14', 'HLG15', 'HLG16', 'HLG20', 'HLG21', 'HLG22'],
   troiswilliam:['MLD18', 'MLD1', 'MLD89', 'MLD92', 'MLD93', 'MLD94', 'MLD95', 'MLD96', 'MLD97', 'MLD98'],
   billprince:['MLD109', 'MLD108', 'MLD98', 'MLD101', 'MLD18', 'MLD92', 'MLD99'],
   plongeurs:['MLD102', 'MLD103', 'MLD104', 'MLD107', 'MLD98', 'MLD110'],

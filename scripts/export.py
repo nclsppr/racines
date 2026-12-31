@@ -1472,8 +1472,8 @@ relative_death_refs.update({974832:['BREI1994'],974833:['CIN1999'],974836:['PPI0
 relative_birth_refs[974796].append('JGA1')
 relative_birth_refs.update({974838:['JGA3'],974839:['JGA2','JGA1','VS80']})
 relative_death_refs.update({974837:['JGA3'],974838:['JGA3'],974839:['JGA2','VS80']})
-relative_birth_refs.update({974787:['HLG6','HLG2'],974841:['HLG3','HLG4','HLG5'],974847:['HLG17'],974843:['HLG13','HLG9']})
-relative_death_refs[974842]=['HLG14','HLG15','HLG16','HLG9']
+relative_birth_refs.update({974787:['HLG6','HLG20','HLG2'],974841:['HLG3','HLG4','HLG5'],974847:['HLG17'],974843:['HLG13','HLG9']})
+relative_death_refs[974842]=['HLG14','HLG15','HLG16','HLG9','HLG20']
 relative_birth_refs[974828]=['SHB18']
 relative_death_refs[974828]=['SHB19','SHB20']
 relative_birth_refs.update({974822:['TGS2','TGS3'],960368:['RMK4','RMI4','SAL32'],968001:['RMK4','RMI1','ROS1'],968002:['RMK1','ROS63','ROS65'],968006:['RMK1','ROS64','ROS65','RMI9']})
@@ -1822,9 +1822,15 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     elif i==974838:
         occupation('Ourdisseuse',['JGA2'],'23 OCT 1896','Paris 11ᵉ')
         occupation('Passementière',['JGA3'],'20 MAY 1920','Paris 20ᵉ')
+    elif i==974845:occupation(job,['HLG20'],'29 MAR 1826','Dainville-aux-Forges (Meuse)')
+    elif i==974787:event('BAPM','20 FEB 1790','Dainville-aux-Forges (Meuse)',['HLG6'])
     elif i==974786:
+        occupation('Cultivateur',['HLG13'],'2 JUL 1819','Badonvilliers (Meuse)')
+        occupation('Garde forestier',['HLG14'],'27 AUG 1825','Luméville-en-Ornois (Meuse)')
+        occupation('Garde forestier',['HLG20'],'29 MAR 1826','Luméville-en-Ornois (Meuse)')
         occupation('Garde forestier',['HLG17'],'12 MAY 1827','Horville (Meuse)')
         occupation('Garde forestier',['HLG1'],'8 JUN 1829','Horville (Meuse)')
+        occupation('Coquetier',['HLG9'],'23 JUL 1844','Luméville-en-Ornois (Meuse)')
         occupation('Coquetier',['HLG2'],'11 MAR 1847','Luméville-en-Ornois (Meuse)')
         occupation('Manouvrier',['PMTV25'],'5 NOV 1849','Luméville-en-Ornois (Meuse)')
     elif i in (974843,974844):occupation(job,['HLG9'],'23 JUL 1844','Luméville-en-Ornois (Meuse)')
@@ -2466,7 +2472,8 @@ for f,dad,mum,when,where,ref in parentes.unions:
         event('MARR',refs=ref.split())
         text_line(2,'NOTE','Époux aux naissances de 1885 et 1886. Vérifier leur identité au mariage de Falck.')
     if f==974595:
-        text_line(1,'NOTE','Le père de Félicité est l’époux de Marie Anne Pesey. Son identification au père de Victor Céleste est probable. Vérifier le mariage avec Magdelaine Courtois.')
+        event('MARR',refs=['HLG13','HLG14','HLG20'])
+        text_line(2,'NOTE','Joseph est veuf de sa première épouse, décédée le 27 août 1825, à son remariage. Date et lieu des premières noces à retrouver.')
     if f in (974591,974592):event('MARR',refs=['JGA3'])
     if f==974593:text_line(1,'NOTE','À dix heures quarante, sans contrat de mariage. Les témoins sont Alexandre Ribemont, machiniste, et Julien Jouve, limonadier.')
     if f==974575:
@@ -2878,6 +2885,9 @@ assert '2 DATE 21 SEP 1825' in records['@I974599@']
 assert '2 DATE 16 MAR 1850' in records['@I974841@'] and '1 DEAT' not in records['@I974841@']
 assert {'1 OCCU Coquetier','1 OCCU Garde forestier','1 OCCU Manouvrier'}<=set(records['@I974786@'])
 assert '2 DATE 23 JUL 1844' in records['@F974596@']
+assert {'2 DATE 29 MAR 1826','2 SOUR @SHLG20@','1 HUSB @I974786@','1 WIFE @I974787@'}<=set(records['@F974573@'])
+assert records['@I974787@'].count('2 DATE 20 FEB 1790')==2
+assert all('2 STAT challenged' not in records[f'@I{i}@'] for i in [974787,974843])
 assert '2 DATE 11 MAY 1827' in records['@I974847@'] and '2 DATE 12 MAY 1827' not in records['@I974847@']
 assert {'2 DATE 27 AUG 1825','2 SOUR @SHLG14@','1 NAME Marie Anne /PESEY/'}<=set(records['@I974842@'])
 assert {'2 DATE 3 DEC 1892','2 DATE 25 JUL 1894','2 SOUR @SPMTV41@'}<=set(records['@I974794@'])

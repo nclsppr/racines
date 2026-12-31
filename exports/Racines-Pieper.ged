@@ -90828,7 +90828,7 @@
 2 CONC e précise le n° 11 du canal de la Marne au Rhin. En 1861, à Mauvages, le père de Louis Isidore est encore sabotier. En 1892, il déclare la naissance de sa petite-fille Marie Marguerite puis assiste à la reconnaissance. À Mauvages
 2 CONC , les actes le disent sabotier dès juin 1856 et de nouveau en mai 1859. Né à Horville le 8 juin 1829 selon le mariage de 1849. Sabotier à vingt ans. Il est encore éclusier à 71 ans lorsqu’il déclare le décès de Victoire en 190
 2 CONC 1. Au décès de leur fils Paul en mai 1910, Victor est déjà mort. Sa date de décès reste à trouver. La naissance est confirmée à Horville le 8 juin 1829 à six heures du matin. En 1850, il déclare sa fille Marie Emélie avec Jea
-2 CONC n Baptiste Millet, probablement son beau-frère. Son nom suit celui de sa sœur aînée, Magdelaine Ursule, dans la table décennale.
+2 CONC n Baptiste Millet, probablement son beau-frère. Son nom suit celui de sa sœur aînée, Magdelaine Ursule, dans la table décennale. Le mariage de ses parents en 1826 permet de le relier à Félicité, sa demi-sœur.
 1 SOUR @SPMT34@
 1 SOUR @SPMT36@
 1 SOUR @SPMT35@
@@ -90854,6 +90854,7 @@
 1 SOUR @SHLG9@
 1 SOUR @SHLG17@
 1 SOUR @SHLG19@
+1 SOUR @SHLG20@
 0 @I974599@ INDI
 1 NAME Victoire Marguerite /SALME/
 2 GIVN Victoire Marguerite
@@ -92135,6 +92136,18 @@
 2 GIVN Joseph
 2 SURN GARNIER
 1 SEX M
+1 OCCU Cultivateur
+2 DATE 2 JUL 1819
+2 PLAC Badonvilliers (Meuse)
+2 SOUR @SHLG13@
+1 OCCU Garde forestier
+2 DATE 27 AUG 1825
+2 PLAC Luméville-en-Ornois (Meuse)
+2 SOUR @SHLG14@
+1 OCCU Garde forestier
+2 DATE 29 MAR 1826
+2 PLAC Luméville-en-Ornois (Meuse)
+2 SOUR @SHLG20@
 1 OCCU Garde forestier
 2 DATE 12 MAY 1827
 2 PLAC Horville (Meuse)
@@ -92143,6 +92156,10 @@
 2 DATE 8 JUN 1829
 2 PLAC Horville (Meuse)
 2 SOUR @SHLG1@
+1 OCCU Coquetier
+2 DATE 23 JUL 1844
+2 PLAC Luméville-en-Ornois (Meuse)
+2 SOUR @SHLG9@
 1 OCCU Coquetier
 2 DATE 11 MAR 1847
 2 PLAC Luméville-en-Ornois (Meuse)
@@ -92153,9 +92170,9 @@
 2 SOUR @SPMTV25@
 1 FAMS @F974573@
 1 FAMS @F974595@
-1 NOTE Domicilié à Luméville, âgé de 67 ans au mariage de son fils Victor. Garde forestier à Horville en 1829, il est coquetier à Luméville en 1847, puis manouvrier en 1849. Un Joseph Garnier du même âge et du même métier de coqueti
-2 CONC er est le père de Félicité en 1844. Son époux Millet est ensuite dit gendre par alliance au décès de Magdelaine. Retrouver le mariage Garnier et Courtois pour contrôler la première union. Le père de Félicité est cultivateur e
-2 CONC n 1819 puis garde forestier en 1825, le métier du père de Victor en 1829. Son âge varie un peu selon les actes. Il avait déjà déclaré Magdelaine Ursule à Horville le 12 mai 1827.
+1 NOTE Sa première femme, Marie Anne Pesey, meurt le 27 août 1825 à Luméville. Le 29 mars 1826, le garde forestier se remarie à Dainville avec Magdelaine Courtois. Le texte paraît renvoyer au 6 mars 1782 pour sa naissance, ce qui ferait 4
+2 CONC 4 ans au lieu des 45 indiqués. Lieu et jour à vérifier au baptême. Père de Félicité, puis de Magdelaine Ursule et de Victor Céleste. Cultivateur à Badonvilliers en 1819, garde forestier à Luméville puis à Horville, coquetie
+2 CONC r en 1844 et 1847, manouvrier au mariage de Victor en 1849.
 1 SOUR @SPMTV25@
 1 SOUR @SPMTV26@
 1 SOUR @SHLG1@
@@ -92168,15 +92185,19 @@
 1 SOUR @SHLG14@
 1 SOUR @SHLG15@
 1 SOUR @SHLG17@
+1 SOUR @SHLG20@
+1 SOUR @SHLG21@
+1 SOUR @SHLG22@
 0 @I974787@ INDI
 1 NAME Madelaine /COURTOIS/
 2 GIVN Madelaine
 2 SURN COURTOIS
 1 SEX F
 1 BIRT
-2 DATE 21 FEB 1790
+2 DATE 20 FEB 1790
 2 PLAC Dainville-aux-Forges (Meuse)
 2 SOUR @SHLG6@
+2 SOUR @SHLG20@
 2 SOUR @SHLG2@
 1 DEAT
 2 DATE 10 MAR 1847
@@ -92184,18 +92205,23 @@
 2 SOUR @SHLG2@
 2 SOUR @SPMTV25@
 2 SOUR @SPMTV26@
+1 BAPM
+2 DATE 20 FEB 1790
+2 PLAC Dainville-aux-Forges (Meuse)
+2 SOUR @SHLG6@
 1 FAMC @F974594@
-2 STAT challenged
 1 FAMS @F974573@
-1 NOTE Le mariage de Victor donne la date de décès de sa mère. Le dix mars est ajouté entre les lignes et approuvé page suivante. L’acte de décès confirme le 10 mars 1847 à trois heures du matin. Née à Dainville-aux-Forges, âgée d
-2 CONC e 57 ans. La Magdelaine née et baptisée sur place le 21 février 1790 aurait cet âge. Filiation et date de naissance probables, à vérifier au mariage avec Joseph. À Horville, sa fille Magdelaine Ursule porte son prénom et peut-êt
-2 CONC re celui de sa grand-mère maternelle.
+1 NOTE Sa naissance et son baptême à Dainville sont du 20 février 1790. À son mariage, le 29 mars 1826, on lit la même date et les mêmes parents. Son père Nicolas, son frère Pierre et son cousin Nicolas Henry sont présents. Elle décla
+2 CONC re ne pas savoir signer. Sa fille Magdelaine Ursule porte son prénom et celui de sa propre mère, Ursule Parmentier. Le décès à Luméville, le 10 mars 1847 à trois heures du matin, est aussi cité au mariage de son fils Victor.
 1 SOUR @SPMTV25@
 1 SOUR @SPMTV26@
 1 SOUR @SHLG1@
 1 SOUR @SHLG2@
 1 SOUR @SHLG6@
 1 SOUR @SHLG17@
+1 SOUR @SHLG20@
+1 SOUR @SHLG21@
+1 SOUR @SHLG22@
 0 @I974788@ INDI
 1 NAME Nicolas /SALME/
 2 GIVN Nicolas
@@ -93265,15 +93291,17 @@
 2 SOUR @SHLG15@
 2 SOUR @SHLG16@
 2 SOUR @SHLG9@
+2 SOUR @SHLG20@
 1 FAMS @F974595@
-1 NOTE À la naissance de Félicité en 1819 et à son mariage en 1844, le nom semble écrit Pezet. Le décès du 27 août 1825, rue de l’Église, et les deux tables donnent Pesey. Joseph Garnier, garde forestier, est son époux et le premie
-2 CONC r déclarant. Son remariage probable avec Magdelaine Courtois reste à vérifier.
+1 NOTE Marie Anne à la naissance de Félicité, Marianne au remariage de Joseph. Son nom se lit Pesey dans les tables de Luméville, Peset ou Pezet dans les actes de mariage. Le garde forestier déclare son décès rue de l’Église le 27 ao
+2 CONC ût 1825. À Dainville, il est à nouveau question du 27 août 1825 et de sa première femme.
 1 SOUR @SHLG8@
 1 SOUR @SHLG9@
 1 SOUR @SHLG13@
 1 SOUR @SHLG14@
 1 SOUR @SHLG15@
 1 SOUR @SHLG16@
+1 SOUR @SHLG20@
 0 @I974843@ INDI
 1 NAME Marie Félicité /GARNIER/
 2 GIVN Marie Félicité
@@ -93289,10 +93317,9 @@
 2 PLAC Luméville-en-Ornois (Meuse)
 2 SOUR @SHLG9@
 1 FAMC @F974595@
-2 STAT challenged
 1 FAMS @F974596@
-1 NOTE Elle signe Félicité Garnier à côté de son père. Le rapprochement de celui-ci avec le père de Victor est probable. À Badonvilliers, son père cultivateur la déclare le 2 juillet 1819, le lendemain de sa naissance. Le renvoi au 2
-2 CONC 7 août 1825 dans son mariage permet de retrouver sa mère sous la graphie Pesey.
+1 NOTE Déclarée par son père à Badonvilliers le 2 juillet 1819, le lendemain de sa naissance. Elle signe avec lui au mariage du 23 juillet 1844. Cet acte et celui du remariage de Joseph à Dainville renvoient tous deux au décès de sa mèr
+2 CONC e le 27 août 1825. Victor Céleste et Magdelaine Ursule sont ses demi-frère et demi-sœur.
 1 SOUR @SHLG7@
 1 SOUR @SHLG8@
 1 SOUR @SHLG9@
@@ -93303,6 +93330,7 @@
 1 SOUR @SHLG14@
 1 SOUR @SHLG15@
 1 SOUR @SHLG16@
+1 SOUR @SHLG20@
 0 @I974844@ INDI
 1 NAME Jean Baptiste /MILLET/
 2 GIVN Jean Baptiste
@@ -93313,30 +93341,38 @@
 2 PLAC Luméville-en-Ornois (Meuse)
 2 SOUR @SHLG9@
 1 FAMS @F974596@
-1 NOTE Il épouse Marie Félicité Garnier, le 23 juillet 1844 à dix heures. Un homonyme figure sous une autre date dans la table. Gendre par alliance de Magdelaine Courtois en 1847 et probablement témoin à la naissance de Marie Emélie.
+1 NOTE Il épouse Marie Félicité Garnier, le 23 juillet 1844 à dix heures. Un homonyme figure sous une autre date dans la table. Gendre par alliance de Magdelaine Courtois en 1847 et probablement témoin à la naissance de Marie Emélie. L
+2 CONC e remariage de Joseph explique le lien par alliance. Félicité est née de son premier mariage.
 1 SOUR @SHLG9@
 1 SOUR @SHLG10@
 1 SOUR @SPMTV24@
 1 SOUR @SHLG2@
 1 SOUR @SHLG3@
+1 SOUR @SHLG20@
 0 @I974845@ INDI
 1 NAME Nicolas /COURTOIS/
 2 GIVN Nicolas
 2 SURN COURTOIS
 1 SEX M
+1 OCCU Cultivateur
+2 DATE 29 MAR 1826
+2 PLAC Dainville-aux-Forges (Meuse)
+2 SOUR @SHLG20@
 1 FAMS @F974594@
-1 NOTE Dit le jeune. Père de l’enfant baptisée à Dainville le 21 février 1790.
+1 NOTE Nicolas le jeune au baptême de Magdelaine le 20 février 1790. Cultivateur, présent au mariage de sa fille en 1826 avec Pierre, le frère de la mariée.
 1 SOUR @SHLG6@
 1 SOUR @SHLG2@
+1 SOUR @SHLG20@
 0 @I974846@ INDI
 1 NAME Ursule /PARMENTIER/
 2 GIVN Ursule
 2 SURN PARMENTIER
 1 SEX F
 1 FAMS @F974594@
-1 NOTE Mère de l’enfant baptisée à Dainville le 21 février 1790.
+1 NOTE Son nom figure au baptême de sa fille Magdelaine le 20 février 1790 puis au mariage de celle-ci en 1826. Sa petite-fille née à Horville en 1827 porte le prénom d’Ursule en second.
 1 SOUR @SHLG6@
 1 SOUR @SHLG2@
+1 SOUR @SHLG20@
 0 @I974847@ INDI
 1 NAME Magdelaine Ursule /GARNIER/
 2 GIVN Magdelaine Ursule
@@ -93347,11 +93383,13 @@
 2 PLAC Horville (Meuse)
 2 SOUR @SHLG17@
 1 FAMC @F974573@
-1 NOTE Sa naissance est déclarée le 12 mai. Le père, garde forestier, précise que sa fille est née la veille à neuf heures du soir. Les tables donnent le jour de l’acte.
+1 NOTE Sa naissance est déclarée le 12 mai. Le père, garde forestier, précise que sa fille est née la veille à neuf heures du soir. Les tables donnent le jour de l’acte. Sa mère s’appelle Magdelaine, sa grand-mère maternelle Ursule.
 1 SOUR @SHLG17@
 1 SOUR @SHLG18@
 1 SOUR @SHLG19@
 1 SOUR @SHLG1@
+1 SOUR @SHLG20@
+1 SOUR @SHLG6@
 0 @I940026@ INDI
 1 NAME Thomas /ANDRES/
 2 GIVN Thomas
@@ -105867,11 +105905,15 @@
 1 WIFE @I974787@
 1 CHIL @I974598@
 1 CHIL @I974847@
-1 SOUR @SPMTV25@
-1 SOUR @SPMTV26@
-1 SOUR @SHLG1@
-1 SOUR @SHLG2@
-1 SOUR @SHLG17@
+1 MARR
+2 DATE 29 MAR 1826
+2 PLAC Dainville-aux-Forges (Meuse)
+2 SOUR @SHLG20@
+2 SOUR @SHLG21@
+2 SOUR @SHLG22@
+1 SOUR @SHLG20@
+1 SOUR @SHLG21@
+1 SOUR @SHLG22@
 0 @F974574@ FAM
 1 HUSB @I974788@
 1 WIFE @I974789@
@@ -106087,10 +106129,15 @@
 1 WIFE @I974846@
 1 CHIL @I974787@
 1 SOUR @SHLG6@
+1 SOUR @SHLG20@
 0 @F974595@ FAM
 1 HUSB @I974786@
 1 WIFE @I974842@
-1 NOTE Le père de Félicité est l’époux de Marie Anne Pesey. Son identification au père de Victor Céleste est probable. Vérifier le mariage avec Magdelaine Courtois.
+1 MARR Y
+2 SOUR @SHLG13@
+2 SOUR @SHLG14@
+2 SOUR @SHLG20@
+2 NOTE Joseph est veuf de sa première épouse, décédée le 27 août 1825, à son remariage. Date et lieu des premières noces à retrouver.
 1 CHIL @I974843@
 1 SOUR @SHLG9@
 1 SOUR @SHLG8@
@@ -106099,6 +106146,7 @@
 1 SOUR @SHLG14@
 1 SOUR @SHLG15@
 1 SOUR @SHLG16@
+1 SOUR @SHLG20@
 0 @F974596@ FAM
 1 HUSB @I974844@
 1 WIFE @I974843@
@@ -142946,7 +142994,7 @@
 1 TITL AD Meuse • Luméville, 1 E 313, vue 20, page de gauche, cinquième ligne. Naissance de Marie Emélie
 1 NOTE https://archives.meuse.fr/ark:/52669/6jbc3nwktf7v/c1800cda-f977-48de-bd66-e516efd5a499
 0 @SHLG6@ SOUR
-1 TITL AD Meuse • Dainville, 2 E 146 (1), vue 248 à droite. Naissance et baptême de Magdelaine Courtois le 21 février 1790
+1 TITL AD Meuse • Dainville, 2 E 146 (1), vue 248 à droite. Naissance et baptême de Magdelaine Courtois le 20 février 1790
 1 NOTE https://archives.meuse.fr/ark:/52669/zwv956f3bhgq/aeb1e47e-a40a-4e75-a071-566cdf7ec666
 0 @SHLG7@ SOUR
 1 TITL AD Meuse • Luméville, 2 E 317 (6), vue 35 à droite. Première publication de mariage de Jean Baptiste Millet et Marie Félicité Garnier
@@ -142984,4 +143032,13 @@
 0 @SHLG19@ SOUR
 1 TITL AD Meuse • Horville, 1 E 251, vue 12 à gauche, table décennale. Magdelaine Ursule puis Victor Céleste sur deux lignes consécutives
 1 NOTE https://archives.meuse.fr/ark:/52669/m5s7g124pzrq/ed44492d-5520-468f-be39-c97b652f80d1
+0 @SHLG20@ SOUR
+1 TITL AD Meuse • Dainville, 2 E 146 (5), vue 98. Mariage du 29 mars 1826, en bas à gauche puis en haut à droite. Joseph Garnier veuf de Marianne Peset, Magdelaine Courtois fille de Nicolas et Ursule Parmentier
+1 NOTE https://archives.meuse.fr/ark:/52669/jgb0s6r153wl/aa59cc9c-e7e7-42e0-bfc1-ba168cd525dd
+0 @SHLG21@ SOUR
+1 TITL AD Meuse • Dainville, 2 E 146 (5), vue 105 à droite. Table des mariages de 1826, quatrième ligne, Joseph Garnier et Magdelaine Courtois
+1 NOTE https://archives.meuse.fr/ark:/52669/jgb0s6r153wl/c8f8e0cb-bb50-48db-86fd-2854857197d9
+0 @SHLG22@ SOUR
+1 TITL AD Meuse • Dainville, 1 E 146, vue 31 à gauche. Table des mariages de 1823 à 1832, Joseph Garnier et Magdelaine Courtois le 29 mars 1826
+1 NOTE https://archives.meuse.fr/ark:/52669/hfntz5vlgdxw/48b696f0-e029-4966-aa32-ee3db04b9e19
 0 TRLR
