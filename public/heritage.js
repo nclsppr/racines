@@ -95,13 +95,15 @@ function atelierDeFrances(){
  return `<figure class="h-digital h-broadway">
   <fieldset>
    <legend>Malden · 5 janvier 1920</legend>
-   <input type="radio" name="h-broadway" id="h-frances" checked><label for="h-frances">Frances · 23</label>
-   <input type="radio" name="h-broadway" id="h-josephine"><label for="h-josephine">Josephine · 20</label>
+   <input type="radio" name="h-broadway" id="h-frances" checked><label for="h-frances">Frances<i aria-hidden="true"> · </i><span>23</span></label>
+   <input type="radio" name="h-broadway" id="h-josephine"><label for="h-josephine">Josephine<i aria-hidden="true"> · </i><span>20</span></label>
+   <input type="radio" name="h-broadway" id="h-anna"><label for="h-anna">Anna<i aria-hidden="true"> · </i><span>21</span></label>
    <div class="h-broadway-registre">
-    ${feuille('MLD89','broadwayNoms','Lignes 18 à 24. Josephine est la fille de Catherine Bruhmuller, Frances sa belle-fille.')}
-    ${feuille('MLD90','broadwayAtelier','Ligne 20, Ironer, repasseuse. Ligne 23, Fore-lady, contremaîtresse. Toutes deux dans la fabrication des cravates.')}
+    ${feuille('MLD89','broadwayNoms','Lignes 18 à 24. Josephine et Anna sont les filles de Catherine Bruhmuller, Frances sa belle-fille.')}
+    ${feuille('MLD90','broadwayAtelier','Ligne 20, Ironer, repasseuse. Ligne 21, Book keeper, tenue des comptes dans un bureau. Ligne 23, Fore-lady, contremaîtresse dans un atelier de cravates.')}
    </div>
    <div class="h-metier-frances"><b>Frances, la belle-fille</b> · <i>Fore-lady</i>, contremaîtresse. Dans la marge, le nombre 178 désigne le personnel d’encadrement.</div>
+   <div class="h-metier-anna"><b>Anna, la fille</b> · <i>Book keeper</i>. Elle tient les comptes d’un bureau. Le code 988 réunit les emplois de tenue des comptes et de caisse.</div>
    <div class="h-metier-josephine"><b>Josephine, la fille</b> · <i>Ironer</i>, repasseuse. À droite, le code 448 classe son emploi dans la confection.</div>
   </fieldset>
   <figcaption>${heritageLink('MLD1','Voir la feuille entière')} · Archives nationales des États-Unis, T625/713, feuille 4A, famille 62, lignes 18 à 24. ${heritageLink('MLD91','Lire les codes de 1920')}.</figcaption>
@@ -372,6 +374,7 @@ function heritagePage(){
  <p>En 1931, un apprenti ferblantier de Merlebach remporte le bronze. Quatre jours après le palmarès, le journal prévient qu’aucune médaille ne sera distribuée.</p>
  <div class="h-tools"><button class="btn" data-tour>Lire l’histoire ${ic('down')}</button><button data-heritage-copy>Partager</button><button data-act="print">Imprimer</button><span role="status" id="h-status"></span></div>
  <div role="navigation" class="h-picks h-digital" aria-label="Cinquante-deux histoires à découvrir">
+ <a href="#heritage-elisabeth"><span>1874</span>Trois mariages en 272 jours · piste côté Lucien ${ic('arrow')}</a>
  <a href="#heritage-hiver"><span>1814</span>Dix heures entre deux familles · Willy, Yvette et Lucien ${ic('arrow')}</a>
  <a href="#heritage-coldharbor"><span>1864</span>La lettre M sur la tombe de Martin · piste côté Liliane ${ic('arrow')}</a>
  <a href="#heritage-rombas"><span>1906</span>Les signatures de Rombas · piste côté Willy ${ic('arrow')}</a>
@@ -397,7 +400,6 @@ function heritagePage(){
  <a href="#heritage-hatice"><span>XVIIIᵉ</span>Les quatre-vingts diamants de Hatice, une piste côté Willy ${ic('arrow')}</a>
  <a href="#heritage-dries"><span>1906</span>Le futur peintre de la ligne 917, une piste côté Liliane ${ic('arrow')}</a>
  <a href="#heritage-dentelle"><span>1886</span>Les trois dentellières, une piste côté Liliane ${ic('arrow')}</a>
- <a href="#heritage-elisabeth"><span>1873</span>Le père d’Élisabeth est à la page suivante, une piste côté Lucien ${ic('arrow')}</a>
  <a href="#heritage-paula"><span>1925</span>Les quatre prénoms de la mariée, une piste côté Yvette ${ic('arrow')}</a>
  <a href="#heritage-bernard"><span>1889</span>Deux Marguerite, une signature, une piste côté Willy ${ic('arrow')}</a>
  <a href="#heritage-freres"><span>1947</span>Trois frères, trois Médailles militaires, une piste côté Liliane ${ic('arrow')}</a>
@@ -806,13 +808,17 @@ function heritagePage(){
  <div class="h-digital">${pompiersSchwarzenholz()}
  ${heritageProof('Les pistes à vérifier, de la signature aux deux photographies','SM1858 SWG28327 SWG27991 SFB283 SF3833 SWG29638 SWG29635 SWG28502 SHZ1758 SHZ1828 SWG29617 SHZF SHZMAN SWG30035 SWG30106 SWG28720')}</div>
  <p class="h-digital">Dans la liste manuscrite, repérez aussi ${heritagePassage('portelance','le premier porte-lance')}. En Lorraine, un autre palmarès de la branche de Lucien nous ramène à Moyeuvre. ${heritagePassage('palmareswendel','Qui a reçu une médaille pour quarante ans de travail en 1939 ?')}</p>
- <h3 class="h-digital" id="heritage-elisabeth" tabindex="-1">Le père d’Élisabeth est à la page suivante</h3>
+ <h3 class="h-digital" id="heritage-elisabeth" tabindex="-1">Trois mariages en 272 jours</h3>
  <p class="h-digital">À Falck, sur une branche probable de Lucien, Pierre Leidinger, l’ouvrier des forges de Stiring, a une sœur prénommée Élisabeth. Pour assister à son mariage, rendez-vous à Sarreguemines le 23 décembre 1873. La ${heritageLink('BEX15','table des mariages')} indique le numéro 77.</p>
  <div class="h-register h-digital"><div><b>${heritageLink('BEX16','Ouvrir le n° 77')}</b>20 décembre<br>Hasserick et Bauer</div><div><b>${heritageLink('BEX13','Tourner la page · n° 78')}</b>23 décembre<br>Defesche et Leidinger</div></div>
  <p class="h-digital">C’est un autre mariage, célébré trois jours plus tôt. Tournez la page. Il est onze heures du matin. Élisabeth est là, ouvrière d’usine, vingt-deux ans. Le marié vient de Beauraing, en Belgique. Il s’appelle Henri Defesche et travaille dans la faïencerie. Ses parents ont donné leur accord devant un notaire à Beauraing, un mois plus tôt.</p>
  <p class="h-digital">Le père d’Élisabeth, lui aussi prénommé Pierre, est présent. C’est le charpentier de Falck. Au cours de la cérémonie, on lit ${heritageLink('GA2','l’acte de décès de Marguerite Gaudron')}, la mère de la mariée. Élisabeth avait deux ans lorsqu’elle l’a perdue.</p>
- <p class="h-digital">Tout au bas de ${heritageLink('BEX13','la page')}, les deux époux signent, chacun en commençant par son nom. «&nbsp;Defesche Henri&nbsp;», «&nbsp;Leidinger Elisabeth&nbsp;». En dessous, une seconde main trace le même nom. Celle de son père.</p>
- <p class="h-digital">${heritagePassage('deuxleidinger','Lire les deux signatures')} · ${heritagePassage('registredefesche','Comparer les cinq mariages, du 75 au 79')}</p>
+ <p class="h-digital">Tout au bas de ${heritageLink('BEX13','la page')}, les deux époux signent, chacun en commençant par son nom. «&nbsp;Defesche Henri&nbsp;», «&nbsp;Leidinger Elisabeth&nbsp;». En dessous, une seconde main trace le même nom. ${heritagePassage('deuxleidinger','Celle de son père.')}</p>
+ <p class="h-digital"><strong>Entre les deux sœurs, il y a le mariage de leur frère.</strong> Le 12 février 1874, à Stiring-Wendel, ${heritageLink('LY27','Pierre Leidinger fils épouse Marguerite Schmitt')}. Retenez les deux noms. On va les retrouver en sens inverse.</p>
+ <p class="h-digital">Le 21 septembre 1874, à dix heures, le charpentier revient à Sarreguemines. <strong>Anne Leidinger épouse Johann Georg Schmitt.</strong> Le troisième mariage de la fratrie en 272 jours. La petite sœur d’Élisabeth a vingt ans, elle est servante à Sarreguemines. ${heritageLink('ANNL1','Dans la marge du n° 76')}, l’officier a noté la présence du père et la date du décès de la mère. Anne avait alors dix-sept jours.</p>
+ <p class="h-digital">Il y a donc deux mariages Leidinger et Schmitt en 1874. Pourtant, Johann Georg et Marguerite ont des parents différents. Descendez au bas de l’acte d’Anne. Après Schmitt, vous verrez deux fois Leidinger, côte à côte cette fois. ${heritagePassage('anneleidinger','Reconnaissez-vous la signature du charpentier ?')}</p>
+ <p class="h-digital">Douze jours après les noces d’Anne, ${heritageLink('LF1','Marie naît à Stiring-Wendel')}. La petite fille porte le nom de Leidinger. C’est chez Marguerite et Pierre que la famille vient de s’agrandir.</p>
+ <p class="h-digital">${heritagePassage('troisnoces','Les trois mariages et les deux familles Schmitt')} · ${heritagePassage('registredefesche','Comparer les cinq mariages, du 75 au 79')}</p>
  <h3 class="h-digital" id="heritage-beauraing" tabindex="-1">Était-ce notre Jules à la table des Degeimbre&nbsp;?</h3>
  <p class="h-digital">Sur cette branche probable de Lucien, Jules Defesche, petit-fils d’Élisabeth, avait dix-huit ans le soir où cinq enfants de Beauraing sont rentrés en courant, persuadés d’avoir vu la Vierge. C’était le 29 novembre 1932, le premier soir des apparitions de Beauraing. Un Jules Defesche figure dans deux récits de leur retour. On ignore encore si c’était bien lui.</p>
  <p class="h-digital">${heritageLink('BJD1','Vers six heures du soir')}, les enfants sont devant l’école des sœurs, route de Rochefort. Ils viennent chercher l’une des deux Gilberte à l’étude. Albert montre le pont du chemin de fer. C’est là, au-dessus du pont, qu’ils disent avoir vu une dame.</p>
@@ -851,11 +857,18 @@ function heritagePage(){
  ${heritageProof('La famille de Malden, la commande de l’arsenal et l’hôtel de Nassau','MLD19 MLD20 MLD17 MLD22 MLD18 MLD14 MLD15 MLD16 MLD24 MV32')}
  <h3 class="h-digital" id="heritage-cravates" tabindex="-1">Qui repassait les cravates à Malden&nbsp;?</h3>
  <p class="h-digital">À Malden, sur une branche possible de Lucien, ouvrez le recensement de janvier 1920. Entre deux William, vous trouverez Frances. Elle a vingt-huit ans. Le premier William est vraisemblablement son mari, le second a cinq ans. Et elle, que fait-elle de ses journées&nbsp;?</p>
- <p class="h-digital">Choisissez une des deux femmes pour suivre sa ligne d’un bout à l’autre de la page. À gauche, le recenseur note le lien avec Catherine, qui tient la maison. À droite, il écrit le métier.</p>
+ <p class="h-digital">Choisissez l’une des trois femmes pour suivre sa ligne d’un bout à l’autre de la page. À gauche, le recenseur note le lien avec Catherine, qui tient la maison. À droite, il écrit le métier.</p>
  ${atelierDeFrances()}
  <p class="h-digital">Deux fois, la même mention, <i>Necktie shop</i>. ${heritagePassage('ateliercravates','Frances et Josephine')} connaissent les cravates par cœur. On aimerait savoir si l’une dirigeait l’atelier où l’autre tenait le fer. La feuille ne donne aucun nom d’entreprise.</p>
- <p class="h-digital">Vingt ans plus tard, ${heritagePassage('pensionboston','une croix minuscule après William')} nous apprend qui a répondu aux questions du recenseur à Boston.</p>
- ${heritageProof('Les deux femmes de Broadway et la petite croix de Boston','MLD1 MLD89 MLD90 MLD91 MLD111 MLD112 MLD113 MLD18 MLD30 MV32')}
+ <p class="h-digital">Ligne 21, Anna, la sœur de Josephine, tient les comptes d’un bureau. Trente ans plus tard, on pourrait la perdre de vue. Les journaux l’appellent désormais «&nbsp;Mrs Roger Vint&nbsp;». ${heritagePassage('annavint','Comment retrouver Anna derrière le prénom de son mari&nbsp;?')}</p>
+ <figure class="h-double-entry h-digital h-vint">
+  <a href="${e(S.VNT2.url)}" target="_blank" rel="noopener noreferrer">Les noms · Lignes 19 et 20 ${img('vintNoms','Un prénom biffé, Roger réécrit au-dessus, puis Anna, épouse, cinquante ans.','width="1513" height="131" loading="lazy"')}</a>
+  <a href="${e(S.VNT3.url)}" target="_blank" rel="noopener noreferrer">Le travail · Les mêmes lignes ${img('vintMetier','Sur la première ligne, 40 heures et le métier de secrétaire à la Grande Loge. Sur la deuxième, H pour la tenue du foyer.','width="1960" height="134" loading="lazy"')}</a>
+  <figcaption>Au 70 Cedar Street, c’est le prénom de Roger qu’il a fallu réécrire. Celui d’Anna se lit juste en dessous. ${heritageLink('VNT1','Recensement américain de 1950')}, Malden, district 23-28, feuille 16, foyer 174. Archives nationales des États-Unis.</figcaption>
+ </figure>
+ <p class="h-digital">Les quarante heures de la première ligne sont celles de Roger. Il est secrétaire auprès des grands maîtres de la Grande Loge du Massachusetts. Le 22 septembre 1961, à Boston, l’un d’eux lui remet ${heritagePassage('medaillevint','la médaille Henry Price')}. Sur la seconde ligne, un H pour la tenue du foyer. Pour Anna, la case des heures reste vide.</p>
+ <p class="h-digital">À Boston, en 1940, ${heritagePassage('pensionboston','une croix minuscule après William')} nous apprend qui a répondu aux questions du recenseur.</p>
+ ${heritageProof('Les trois femmes de Broadway, la médaille et la petite croix de Boston','VNT1 VNT2 VNT3 VNT9 MLD17 MLD20 MLD21 MLD1 MLD89 MLD90 MLD91 MLD111 MLD112 MLD113 MLD18 MLD30 MV32')}
  <h3 class="h-digital" id="heritage-prince" tabindex="-1">Le marin qui sautait en parachute avec son chien</h3>
  <p class="h-digital">Si ${heritagePassage('malden','Catherine de Malden')} est bien Anne Catherine Leidinger de Falck, on tient peut-être un cousin de Lucien aux États-Unis. Il s’appelle Bill. ${heritageLink('MLD109','Ouvrez la page 7 et regardez la photo du bas')}. Juin 1967, à Little Creek. Un berger allemand galope dans l’herbe. À l’autre bout de la laisse, un homme en treillis, penché en avant, sourit. Ils rentrent de six mois dans le delta du Mékong.</p>
  <p class="h-digital">Prince a quatre ans. La police de Norfolk l’a confié aux nageurs de combat de la marine américaine. Il suit Bill à peu près partout. Mais pour sauter d’un avion, le berger a ses réserves. Bill ${heritageLink('MLD108','raconte au journaliste Orr Kelly')} qu’il fallait lui mettre une muselière. Une fois dans les airs, il lui parlait. Prince se calmait.</p>

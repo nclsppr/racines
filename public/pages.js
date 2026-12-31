@@ -200,12 +200,12 @@ function comingBlock(){
 }
 // For readers who come back, newest first: a day, a title, one line, then the story, the person or the page it opens. Add each publication at the top and keep six.
 const news=[
+ ['31 décembre 2026','Trois mariages en 272 jours','En moins de neuf mois, Élisabeth, Pierre puis Anne se marient. Deux Leidinger épousent des Schmitt. Les registres permettent de distinguer les deux familles.','troisnoces'],
+ ['31 décembre 2026','Anna et la médaille du secrétaire','À Malden, on retrouve Anna derrière le prénom de son mari. Une ligne du recensement mène à la médaille Henry Price, remise à Roger en 1961.','annavint'],
+ ['31 décembre 2026','Vingt jours entre deux cousins','Sur une piste de Rose Walter, deux frères ont chacun un fils en septembre 1829. Quatre ans plus tard, un prénom revient.','vingtjours'],
  ['31 décembre 2026','Quatre femmes en 93 jours','Chez de possibles parentes d’Yvette, Marie Louise aurait perdu deux tantes, sa mère puis sa sœur de dix-huit ans. Une page de 1835 nous invite à la prudence.','fillesklas'],
  ['31 décembre 2026','Des jumelles, puis des jumeaux ?','Deux filles à Fouligny en 1887. Un garçon et une fille à Stiring-Wendel en 1912. Il faut encore compter les actes.','deuxfoisjumeaux'],
- ['31 décembre 2026','Les deux signatures de Rose','En 1916, Rose signe sous sa fille Alice. En 1920, elle signe sous son fils Georges. Deux numéros dans le second acte expliquent qui se tient probablement à côté de lui.','garnier1920'],
- ['31 décembre 2026','Quatre bateaux à Sarrelouis','Suzanne Michel aurait perdu ses parents et son grand-père en dix jours. Deux récits décrivent la ville cet hiver-là.','decembre1813'],
- ['31 décembre 2026','Les deux 16 mars','Le sabotier de Luméville déclare sa fille Marie Emélie. Cinquante et un ans jour pour jour après sa naissance, il déclare la mort de sa femme à Vacon.','garnier1850'],
- ['31 décembre 2026','Un décès cité à deux mariages','Le garde forestier se remarie. Dix-huit ans plus tard, sa fille signe à côté de lui. Une date identique dans les deux actes explique qui est le « gendre par alliance ».','felicitegarnier']
+ ['31 décembre 2026','Les deux signatures de Rose','En 1916, Rose signe sous sa fille Alice. En 1920, elle signe sous son fils Georges. Deux numéros dans le second acte expliquent qui se tient probablement à côté de lui.','garnier1920']
 ];
 const newsPages={search:'data-act="search"',questions:'data-archive="3"',dossiers:'data-kin="1"',lucien:'data-act="story"'};
 const newsAction=to=>newsPages[to]?newsPages[to]:typeof to==='number'?`data-id="${to}"`:(([file,i])=>`data-dossier="${file}" data-section="${i}"`)(passagesDirects[to]);

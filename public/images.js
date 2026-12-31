@@ -128,3 +128,5 @@ images.roseAlice="assets/garnier-aubray-1916.jpg";
 images.roseGeorges="assets/garnier-aubray-1920.jpg";
 images.pragherPlace="assets/sarrelouis-pragher-1958.jpg";
 images.geislautern1810="assets/geislautern-1810.jpg";
+images.vintNoms="assets/vint-names-1950.jpg";
+images.vintMetier="assets/vint-jobs-1950.jpg";

@@ -4494,6 +4494,10 @@
 2 PLAC Falck
 2 SOUR @SBEX13@
 1 OCCU Charpentier
+2 DATE 21 SEP 1874
+2 PLAC Falck
+2 SOUR @SANNL1@
+1 OCCU Charpentier
 2 DATE 1848
 2 PLAC Falck
 2 SOUR @SLY30@
@@ -4504,7 +4508,7 @@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
 1 NOTE Charpentier à Falck. Le registre de naissance donne le 3 novembre 1819. Les mariages de 1848 et 1856 indiquent tous deux le 4 décembre. Veuf de Marguerite Gaudron, il épouse Catherine Decker le 12 mai 1856. Son décès du 7 octobre 18
 2 CONC 83 nomme Catherine et ses deux parents, Pierre Leidinger et Élisabeth Nessler. En décembre 1873, à Sarreguemines, il donne en personne son consentement au mariage de sa fille Élisabeth. Son nom se lit aussi sous la signature des mari
-2 CONC és.
+2 CONC és. Le charpentier est présent à Sarreguemines au mariage d’Élisabeth le 23 décembre 1873, puis à celui d’Anne le 21 septembre 1874. Au second, son consentement figure en marge.
 1 SOUR @SLY32@
 1 SOUR @SLY30@
 1 SOUR @SGA2@
@@ -4520,6 +4524,7 @@
 1 SOUR @SLY27@
 1 SOUR @SLY36@
 1 SOUR @SBEX13@
+1 SOUR @SANNL1@
 0 @I97@ INDI
 1 NAME Marguerite /GAUDRON/
 2 GIVN Marguerite
@@ -4534,6 +4539,7 @@
 2 PLAC Falck
 2 SOUR @SGA2@
 2 SOUR @SBEX13@
+2 SOUR @SANNL1@
 1 OCCU Repasseuse
 2 DATE 1848
 2 PLAC Falck
@@ -4544,7 +4550,7 @@
 1 NOTE Le chemin par Lucien dépend du rattachement d’Émile à Jean Leydinger et Marguerite Mohr, encore à confirmer.
 1 NOTE Marguerite naît le 18 mars 1820 à onze heures du soir. Son père la déclare le 19 à quatre heures de l’après-midi. Son mariage indique le 28 mars. Repasseuse en 1848, elle meurt le 22 janvier 1854 à trois heures de l’après-mid
 2 CONC i, dix-sept jours après la naissance de sa fille Anne. Son époux Pierre et un voisin déclarent le décès. À Sarreguemines en 1873, l’officier lit son acte de décès lors du mariage de sa fille Élisabeth. Le texte rappelle le 2
-2 CONC 2 janvier 1854 à Falck.
+2 CONC 2 janvier 1854 à Falck. Les dossiers de mariage de ses filles Élisabeth et Anne renvoient à son décès à Falck. Le second en précise à nouveau le jour.
 1 SOUR @SFK1@
 1 SOUR @SFK2@
 1 SOUR @SGA1@
@@ -4558,6 +4564,7 @@
 1 SOUR @SLY29@
 1 SOUR @SLY53@
 1 SOUR @SBEX13@
+1 SOUR @SANNL1@
 0 @I98@ INDI
 1 NAME Charles /SCHMITT/
 2 GIVN Charles
@@ -32923,17 +32930,32 @@
 2 GIVN Anne
 2 SURN LEIDINGER
 1 SEX F
+1 RESI
+2 DATE 21 SEP 1874
+2 PLAC Sarreguemines (Moselle)
+2 SOUR @SANNL1@
 1 BIRT
 2 DATE 5 JAN 1854
 2 PLAC Falck
 2 SOUR @SLF6@
 2 SOUR @SGA2@
-2 SOUR @SMV28@
+2 SOUR @SANNL1@
+1 OCCU Servante
+2 DATE 21 SEP 1874
+2 PLAC Sarreguemines (Moselle)
+2 SOUR @SANNL1@
 1 FAMC @F48@
-1 NOTE Née à huit heures du matin à Falck. Le registre de 1854 donne sa naissance sous le n° 1 et le décès de sa mère sous le n° 3.
+1 FAMS @F974602@
+1 NOTE Née à huit heures du matin à Falck. Le registre de 1854 donne sa naissance sous le n° 1 et le décès de sa mère sous le n° 3. Dans son mariage à Sarreguemines, le lieu et la date de naissance concordent. Servante à vingt ans, el
+2 CONC le épouse Johann Georg Schmitt à dix heures du matin. En marge, le rédacteur rappelle que son père consent en personne. Les enfants proposés à Éguelshardt restent à vérifier.
 1 SOUR @SLF6@
 1 SOUR @SGA2@
 1 SOUR @SMV28@
+1 SOUR @SANNL1@
+1 SOUR @SANNL2@
+1 SOUR @SANNL3@
+1 SOUR @SANNL4@
+1 SOUR @SANNL6@
 0 @I960021@ INDI
 1 NAME Catherine /DECKER/
 2 GIVN Catherine
@@ -74878,12 +74900,15 @@
 2 SURN SUHM
 1 SEX M
 1 OCCU Journalier à Oberdorf
-2 DATE FROM 1823 TO 1825
+2 DATE FROM 1823 TO 1829
 2 SOUR @SSFA4@
 2 SOUR @SSFA5@
+2 SOUR @SSFA9@
+2 SOUR @SSFA11@
 1 FAMC @F969433@
 1 FAMS @F969436@
-1 NOTE Le 4 novembre 1822, Martin Suhm est témoin à son mariage. Le témoin de Benedict en 1824 est un Joseph Suhm d’Oberdorf. Le père de Joseph et d’Euphrosina est journalier à Oberdorf.
+1 NOTE Le 4 novembre 1822, Martin Suhm est témoin à son mariage. Le témoin de Benedict en 1824 est un Joseph Suhm d’Oberdorf. Le père de Joseph et d’Euphrosina est journalier à Oberdorf. Le curé le dit encore journalier à Oberdorf au
+2 CONC x baptêmes de Bernhard et de Valentin. Le métier du père en 1831 demande une nouvelle lecture.
 1 SOUR @SSHT8@
 1 SOUR @SSHT9@
 1 SOUR @SKLS10@
@@ -74891,6 +74916,9 @@
 1 SOUR @SSFA4@
 1 SOUR @SSFA5@
 1 SOUR @SSFA1@
+1 SOUR @SSFA9@
+1 SOUR @SSFA11@
+1 SOUR @SSFA12@
 0 @I969766@ INDI
 1 NAME Theres /GEIGER/
 2 GIVN Theres
@@ -74909,7 +74937,8 @@
 1 FAMC @F969438@
 1 FAMS @F969436@
 1 NOTE Fille de Joseph Faist et de A. Maria Schwarz, de Hüttersbach, au mariage de 1822. Les deux baptêmes de 1823 et 1825 confirment la lecture du nom, également écrit Faißt. Bernhard en 1827, Valentin en 1829 et Peter en 1831 resten
-2 CONC t à contrôler. La mère de Michael en 1822 paraît être Franziska Gissler.
+2 CONC t à contrôler. La mère de Michael en 1822 paraît être Franziska Gissler. Elle et Joseph sont nommés aux baptêmes de Bernhard en 1827 et de Valentin en 1829. En 1831, pour lire son nom au baptême de Peter, il faut passer de la pag
+2 CONC e 24 à la page 25.
 1 SOUR @SSHT8@
 1 SOUR @SSFA1@
 1 SOUR @SSFA2@
@@ -74919,6 +74948,10 @@
 1 SOUR @SSFA6@
 1 SOUR @SSFA7@
 1 SOUR @SSFA8@
+1 SOUR @SSFA9@
+1 SOUR @SSFA10@
+1 SOUR @SSFA11@
+1 SOUR @SSFA12@
 0 @I969768@ INDI
 1 NAME Jakob /GEIGER/
 2 GIVN Jakob
@@ -74992,10 +75025,71 @@
 2 PLAC Gengenbach, Bade, Allemagne
 2 SOUR @SSFA5@
 1 FAMC @F969436@
-1 NOTE Née à deux heures de l’après-midi. Au baptême, le lendemain, la marraine Euphrosina Faißt est dite fille de Joseph à Hüttersbach. Vérifier si elle est la sœur de Franziska.
+1 NOTE Née à deux heures de l’après-midi. Au baptême, le lendemain, la marraine Euphrosina Faißt est dite fille de Joseph à Hüttersbach. Vérifier si elle est la sœur de Franziska. Au baptême de son petit frère Bernhard en 1827 on r
+2 CONC etrouve le nom de sa marraine.
 1 SOUR @SSFA5@
 1 SOUR @SWSGQ18@
 1 SOUR @SSFA6@
+1 SOUR @SSHT8@
+1 SOUR @SSFA9@
+0 @I969774@ INDI
+1 NAME Bernhard /SUHM/
+2 GIVN Bernhard
+2 SURN SUHM
+1 SEX M
+1 BIRT
+2 DATE 8 AUG 1827
+2 PLAC Oberdorf, Gengenbach, Bade, Allemagne
+2 SOUR @SSFA9@
+2 SOUR @SSFA10@
+1 BAPM
+2 DATE 8 AUG 1827
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SSFA9@
+1 FAMC @F969436@
+1 NOTE Le n° 111 commence tout en bas de la page 30 et se termine en haut de la page 31. Euphrosina Faißt de Hüttersbach, célibataire et majeure, est citée au baptême.
+1 SOUR @SSFA9@
+1 SOUR @SSFA10@
+1 SOUR @SSFA5@
+1 SOUR @SSHT8@
+0 @I969775@ INDI
+1 NAME Valentin /SUHM/
+2 GIVN Valentin
+2 SURN SUHM
+1 SEX M
+1 BIRT
+2 DATE 7 SEP 1829
+2 PLAC Oberdorf, Gengenbach, Bade, Allemagne
+2 SOUR @SSFA11@
+2 SOUR @SRHG119@
+1 BAPM
+2 DATE 7 SEP 1829
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SSFA11@
+1 FAMC @F969436@
+1 NOTE Fils de Joseph et de Franziska. Né à sept heures, baptisé le même jour à dix-sept heures. Ne pas le confondre avec son cousin Valentin, fils de Valentin et de M. Eva Braig, né en 1833.
+1 SOUR @SSFA11@
+1 SOUR @SRHG119@
+1 SOUR @SSHT8@
+1 SOUR @SSHT1@
+1 SOUR @SSHT2@
+0 @I969776@ INDI
+1 NAME Peter /SUHM/
+2 GIVN Peter
+2 SURN SUHM
+1 SEX M
+1 BIRT
+2 DATE 29 JUN 1831
+2 PLAC Oberdorf, Gengenbach, Bade, Allemagne
+2 SOUR @SSFA12@
+1 BAPM
+2 DATE 30 JUN 1831
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SSFA12@
+1 FAMC @F969436@
+1 NOTE Baptisé le lendemain. Peter Faißt de Hüttersbach figure déjà au baptême de Valentin en 1829.
+1 SOUR @SSFA12@
+1 SOUR @SSFA11@
 1 SOUR @SSHT8@
 0 @I965812@ INDI
 1 NAME Pierre /MANCK/
@@ -90649,11 +90743,15 @@
 2 SOUR @SBFL3@
 2 SOUR @SMLD27@
 2 SOUR @SNYB2@
+2 SOUR @SBQE1@
+2 SOUR @SBQE2@
+2 SOUR @SBQE3@
 1 FAMC @F974333@
 1 FAMS @F974378@
 1 NOTE La nécrologie de Sherbrooke le présente comme directeur d’une fabrique de tuyaux d’incendie à Coaticook. Novembre 1880 en Alsace-Lorraine selon le journal. Son emploi et ses liens familiaux sont documentés, la date d’installati
 2 CONC on à Coaticook reste à établir. Dans les annuaires textiles, la maison de Malden renvoie à Montréal en 1913 et 1914, puis à Coaticook en 1915. Ces notices décrivent la fabrique sans nommer son directeur local. Jean à Falck en 188
-2 CONC 0 et Johann, six ans, sur le Westernland en 1886 sont deux pistes concordantes. Son lieu exact de naissance manque.
+2 CONC 0 et Johann, six ans, sur le Westernland en 1886 sont deux pistes concordantes. Son lieu exact de naissance manque. En 1941 ses fils John et Edwin K. sont nommés. Les rapprochements proposés avec deux hommes de Stanstead restent à ét
+2 CONC ablir par les parents.
 1 SOUR @SMLD6@
 1 SOUR @SMLD10@
 1 SOUR @SMLD11@
@@ -90672,6 +90770,9 @@
 1 SOUR @SBFL3@
 1 SOUR @SMLD27@
 1 SOUR @SNYB2@
+1 SOUR @SBQE1@
+1 SOUR @SBQE2@
+1 SOUR @SBQE3@
 0 @I974266@ INDI
 1 RESN privacy
 1 NAME Jacob /BRUHMULLER/
@@ -90754,13 +90855,34 @@
 2 GIVN Anna
 2 SURN BRUHMULLER
 1 SEX F
+1 RESI
+2 DATE APR 1950
+2 PLAC Malden, Massachusetts, États-Unis
+2 SOUR @SVNT1@
+2 SOUR @SVNT2@
+1 OCCU Employée à la tenue des comptes
+2 DATE JAN 1920
+2 PLAC Malden, Massachusetts, États-Unis
+2 SOUR @SMLD1@
+2 SOUR @SMLD89@
+2 SOUR @SMLD90@
+2 SOUR @SMLD91@
 1 FAMC @F974333@
-1 NOTE Tient les livres de comptes d’un bureau en 1920. Anna Vint dans la presse en 1938, épouse de Roger Vint.
+1 FAMS @F974604@
+1 NOTE En 1920, elle tient les comptes d’un bureau, ligne 21, code 988. Le prénom Anna dans la presse de 1938 fait place à celui de Roger, son mari, à la même adresse en 1941. En 1950, on les retrouve au 70 Cedar Street, adresse confirmé
+2 CONC e en 1959. La notice de Roger en 1972 donne le nom de jeune fille d’Anna.
 1 SOUR @SMLD14@
 1 SOUR @SMLD1@
 1 SOUR @SMLD17@
 1 SOUR @SMLD18@
 1 SOUR @SMLD21@
+1 SOUR @SMLD89@
+1 SOUR @SMLD90@
+1 SOUR @SMLD91@
+1 SOUR @SVNT1@
+1 SOUR @SVNT2@
+1 SOUR @SVNT3@
+1 SOUR @SMLD20@
 0 @I974270@ INDI
 1 NAME Catherine /BRUHMULLER/
 2 GIVN Catherine
@@ -93938,6 +94060,194 @@
 1 SOUR @SWGN7@
 1 SOUR @SWGN6@
 1 SOUR @SWGN27@
+0 @I974873@ INDI
+1 NAME Johann Georg /SCHMITT/
+2 GIVN Johann Georg
+2 SURN SCHMITT
+1 SEX M
+1 RESI
+2 DATE 21 SEP 1874
+2 PLAC Sarreguemines (Moselle)
+2 SOUR @SANNL1@
+1 BIRT
+2 DATE 19 OCT 1850
+2 PLAC Éguelshardt (Moselle)
+2 SOUR @SANNL1@
+1 OCCU Journalier
+2 DATE 21 SEP 1874
+2 PLAC Sarreguemines (Moselle)
+2 SOUR @SANNL1@
+1 FAMC @F974603@
+1 FAMS @F974602@
+1 NOTE L’acte de mariage le domicilie à Sarreguemines. On lit Tagner pour le marié et son père, et Egelshardt pour le village d’origine. La date de naissance le situe à moins d’un mois de ses vingt-quatre ans.
+1 SOUR @SANNL1@
+1 SOUR @SANNL2@
+1 SOUR @SANNL3@
+1 SOUR @SANNL5@
+1 SOUR @SANNL6@
+1 SOUR @SANNL7@
+0 @I974874@ INDI
+1 NAME Johann Georg /SCHMITT/
+2 GIVN Johann Georg
+2 SURN SCHMITT
+1 SEX M
+1 DEAT
+2 DATE BEF 21 SEP 1874
+2 SOUR @SANNL1@
+1 OCCU Journalier
+2 DATE BEF 21 SEP 1874
+2 SOUR @SANNL1@
+1 FAMS @F974603@
+1 NOTE L’officier ajoute senior au nom du père. Le mariage de son fils le donne déjà décédé et cite Éguelshardt comme dernier domicile.
+1 SOUR @SANNL1@
+1 SOUR @SANNL5@
+1 SOUR @SANNL7@
+0 @I974875@ INDI
+1 NAME Magdalena /DILLMANN/
+2 GIVN Magdalena
+2 SURN DILLMANN
+1 SEX F
+1 DEAT
+2 DATE BEF 21 SEP 1874
+2 SOUR @SANNL1@
+1 FAMS @F974603@
+1 NOTE Le mariage du fils donne sa mère pour défunte. Après Magdalena on croit lire genannt Regina, dite Regina. Dernier domicile à Éguelshardt.
+1 SOUR @SANNL1@
+1 SOUR @SANNL5@
+0 @I974876@ INDI
+1 NAME Marie /SCHMITT/
+2 GIVN Marie
+2 SURN SCHMITT
+1 SEX F
+1 BIRT
+2 DATE 1875
+2 PLAC Éguelshardt (Moselle)
+2 SOUR @SANNL6@
+1 FAMC @F974602@
+2 STAT challenged
+1 NOTE Une autre Marie est signalée en 1881. Le relevé de décès ne permet pas de choisir entre les deux.
+1 SOUR @SANNL6@
+1 SOUR @SANNL1@
+0 @I974877@ INDI
+1 NAME Anne /SCHMITT/
+2 GIVN Anne
+2 SURN SCHMITT
+1 SEX F
+1 BIRT
+2 DATE 1877
+2 PLAC Éguelshardt (Moselle)
+2 SOUR @SANNL6@
+1 FAMC @F974602@
+2 STAT challenged
+1 NOTE Le relevé sous les noms des deux parents fait apparaître une fille qui porterait le prénom de sa mère.
+1 SOUR @SANNL6@
+1 SOUR @SANNL1@
+0 @I974878@ INDI
+1 NAME Georges /SCHMITT/
+2 GIVN Georges
+2 SURN SCHMITT
+1 SEX M
+1 BIRT
+2 DATE 1879
+2 PLAC Éguelshardt (Moselle)
+2 SOUR @SANNL6@
+1 FAMC @F974602@
+2 STAT challenged
+1 NOTE Année et filiation proposées à partir de la recherche par parents. Acte à contrôler.
+1 SOUR @SANNL6@
+1 SOUR @SANNL1@
+0 @I974879@ INDI
+1 NAME Marie /SCHMITT/
+2 GIVN Marie
+2 SURN SCHMITT
+1 SEX F
+1 BIRT
+2 DATE 1881
+2 PLAC Éguelshardt (Moselle)
+2 SOUR @SANNL6@
+1 FAMC @F974602@
+2 STAT challenged
+1 NOTE Seconde naissance sous le prénom Marie. Il faut relever les deux actes, de 1875 et de 1881, avant de rattacher un décès.
+1 SOUR @SANNL6@
+1 SOUR @SANNL1@
+0 @I974880@ INDI
+1 NAME Joséphine /SCHMITT/
+2 GIVN Joséphine
+2 SURN SCHMITT
+1 SEX F
+1 BIRT
+2 DATE 1883
+2 PLAC Éguelshardt (Moselle)
+2 SOUR @SANNL6@
+1 FAMC @F974602@
+2 STAT challenged
+1 NOTE Naissance proposée par le relevé associatif sous les noms du couple.
+1 SOUR @SANNL6@
+1 SOUR @SANNL1@
+0 @I974881@ INDI
+1 NAME Jean Baptiste /SCHMITT/
+2 GIVN Jean Baptiste
+2 SURN SCHMITT
+1 SEX M
+1 BIRT
+2 DATE 1884
+2 PLAC Éguelshardt (Moselle)
+2 SOUR @SANNL6@
+1 FAMC @F974602@
+2 STAT challenged
+1 NOTE Le relevé de naissance est distinct du relevé de décès. La date du décès reste à retrouver.
+1 SOUR @SANNL6@
+1 SOUR @SANNL1@
+0 @I974882@ INDI
+1 NAME Roger Alfred /VINT/
+2 GIVN Roger Alfred
+2 SURN VINT
+1 SEX M
+1 RESI
+2 DATE APR 1950
+2 PLAC Malden, Massachusetts, États-Unis
+2 SOUR @SVNT1@
+2 SOUR @SVNT2@
+1 BIRT
+2 DATE 1897
+2 PLAC Wakefield, Massachusetts, États-Unis
+2 SOUR @SVNT10@
+2 SOUR @SMLD21@
+1 DEAT
+2 DATE MAY 1972
+2 PLAC Malden, Massachusetts, États-Unis
+2 SOUR @SMLD21@
+2 SOUR @SVNT10@
+1 OCCU Secrétaire
+2 DATE APR 1950
+2 PLAC Massachusetts, États-Unis
+2 SOUR @SVNT1@
+2 SOUR @SVNT3@
+2 SOUR @SMLD21@
+1 EVEN
+2 DATE 22 SEP 1961
+2 SOUR @SVNT9@
+2 TYPE Médaille Henry Price
+2 NOTE Distinction maçonnique relatée dans la chronique du cinquantenaire de la loge, en 1976.
+1 FAMS @F974604@
+1 NOTE Époux d’Anna Bruhmuller. Le recensement donne son métier et la Grande Loge pour employeur. Le rapport de Wakefield donne Alfred Roger le 5 avril 1897, prénoms inversés. Le jour et la filiation restent à confirmer. Le journal du lu
+2 CONC ndi 22 mai 1972 le dit mort le dimanche, vraisemblablement le 21. Le 14 juin est la date de la séance qui lui rend hommage.
+1 SOUR @SMLD21@
+1 SOUR @SVNT1@
+1 SOUR @SVNT2@
+1 SOUR @SVNT3@
+1 SOUR @SVNT9@
+1 SOUR @SVNT10@
+1 SOUR @SVNT11@
+1 SOUR @SVNT4@
+1 SOUR @SVNT5@
+1 SOUR @SVNT6@
+1 SOUR @SVNT7@
+1 SOUR @SVNT8@
+1 SOUR @SMLD33@
+1 SOUR @SMLD17@
+1 SOUR @SMLD18@
+1 SOUR @SMLD20@
 0 @I940026@ INDI
 1 NAME Thomas /ANDRES/
 2 GIVN Thomas
@@ -103580,6 +103890,9 @@
 1 WIFE @I969767@
 1 CHIL @I969772@
 1 CHIL @I969773@
+1 CHIL @I969774@
+1 CHIL @I969775@
+1 CHIL @I969776@
 1 MARR
 2 DATE 4 NOV 1822
 2 PLAC Gengenbach, Bade, Allemagne
@@ -103587,10 +103900,20 @@
 2 SOUR @SSFA1@
 2 SOUR @SSFA2@
 2 SOUR @SSFA3@
+2 SOUR @SSFA4@
+2 SOUR @SSFA5@
+2 SOUR @SSFA9@
+2 SOUR @SSFA11@
+2 SOUR @SSFA12@
 1 SOUR @SSHT8@
 1 SOUR @SSFA1@
 1 SOUR @SSFA2@
 1 SOUR @SSFA3@
+1 SOUR @SSFA4@
+1 SOUR @SSFA5@
+1 SOUR @SSFA9@
+1 SOUR @SSFA11@
+1 SOUR @SSFA12@
 0 @F969437@ FAM
 1 HUSB @I969768@
 1 WIFE @I969769@
@@ -106803,6 +107126,42 @@
 1 SOUR @SWGN6@
 1 SOUR @SWGN7@
 1 SOUR @SWGN27@
+0 @F974602@ FAM
+1 HUSB @I974873@
+1 WIFE @I960020@
+1 CHIL @I974876@
+1 CHIL @I974877@
+1 CHIL @I974878@
+1 CHIL @I974879@
+1 CHIL @I974880@
+1 CHIL @I974881@
+1 MARR
+2 DATE 21 SEP 1874
+2 PLAC Sarreguemines (Moselle)
+2 SOUR @SANNL1@
+2 SOUR @SANNL2@
+2 SOUR @SANNL3@
+2 SOUR @SANNL4@
+2 NOTE À dix heures. Le père de la mariée est présent et consent. Voir aussi la mention en marge.
+1 SOUR @SANNL1@
+1 SOUR @SANNL2@
+1 SOUR @SANNL3@
+1 SOUR @SANNL4@
+0 @F974603@ FAM
+1 HUSB @I974874@
+1 WIFE @I974875@
+1 CHIL @I974873@
+1 SOUR @SANNL1@
+1 SOUR @SANNL5@
+0 @F974604@ FAM
+1 HUSB @I974882@
+1 WIFE @I974269@
+1 SOUR @SMLD21@
+1 SOUR @SVNT1@
+1 SOUR @SVNT2@
+1 SOUR @SMLD17@
+1 SOUR @SMLD18@
+1 SOUR @SMLD20@
 0 @F940036@ FAM
 1 HUSB @I940036@
 1 WIFE @I197@
@@ -108431,6 +108790,7 @@
 1 SOUR @SLY27@
 1 SOUR @SLY36@
 1 SOUR @SBEX13@
+1 SOUR @SANNL1@
 1 SOUR @SFK1@
 1 SOUR @SFK2@
 1 SOUR @SGA1@
@@ -109283,6 +109643,7 @@
 2 SOUR @SLY29@
 2 SOUR @SLY53@
 2 SOUR @SBEX13@
+2 SOUR @SANNL1@
 1 SOUR @SFK18@
 1 SOUR @SFK1@
 1 SOUR @SFK2@
@@ -135440,7 +135801,7 @@
 1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1624, fin du baptême de Franz Xaver Walter, 14 décembre 1829, p. 42
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482256-575
 0 @SRHG119@ SOUR
-1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1624, table des naissances de 1829, Franz Xaver Walter • Suhm Martin, p. 31
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1624, table des naissances de 1829, Franz Xaver Walter • Suhm Martin, p. 31 • Suhm Valentin, p. 29
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482256-577
 0 @SRHG120@ SOUR
 1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1625, Josef Walter, 9 avril 1839, n° 66 p. 338
@@ -140491,7 +140852,7 @@
 1 TITL NARA • Recensement de 1950, Massachusetts, Malden, Middlesex, district 23-73, feuille 15 commencée le 28 avril, logement 127, lignes 14–15 et complément 15, image 2302697
 1 NOTE https://1950census.archives.gov/iiif/2/1950census%2F43290879-Massachusetts%2F43290879-Massachusetts-165886%2F43290879-Massachusetts-165886-0016.jpg/full/3200,/0/default.jpg
 0 @SMLD33@ SOUR
-1 TITL U.S. Census Bureau • 1950, instructions aux agents, § 128 et 204 à 212, frontières, pays de naissance des parents et scolarité, transcription IPUMS
+1 TITL U.S. Census Bureau • 1950, instructions aux agents, § 68, 122, 128 et 204 à 212, date de référence, âge, frontières, pays de naissance des parents et scolarité, transcription IPUMS
 1 NOTE https://usa.ipums.org/usa/voliii/inst1950.shtml
 0 @SMLD34@ SOUR
 1 TITL National Archives • Recensement de 1950, questionnaire P1 vierge, trente lignes principales et six lignes supplémentaires
@@ -142233,7 +142594,7 @@
 1 TITL NARA • Malden, même feuille de janvier 1920, lignes 18–24, colonnes des métiers et codes en marge, détail de MLD1
 1 NOTE https://iiif.archive.org/image/iiif/3/14thcensusofpopu713unit%2f14thcensusofpopu713unit_jp2.zip%2f14thcensusofpopu713unit_jp2%2f14thcensusofpopu713unit_0781.jp2/6144,2620,1510,570/max/0/default.jpg
 0 @SMLD91@ SOUR
-1 TITL IPUMS USA • 1920 Occupation Codes, 178 pour l’encadrement en manufacture, 448 pour les autres fabriques de vêtements, 791 pour la vente en magasin
+1 TITL IPUMS USA • 1920 Occupation Codes, 178 pour l’encadrement en manufacture, 448 pour les autres fabriques de vêtements, 791 pour la vente en magasin, 988 pour les emplois de tenue des comptes et de caisse
 1 NOTE https://usa.ipums.org/usa/volii/occ1920.shtml
 0 @SMLD92@ SOUR
 1 TITL FamilySearch • Arbre partagé, William Nicholas Bruhmuller, G4XT-S3T, 1914–1974, Frances G Whall et Marion Schmidt à vérifier
@@ -143832,4 +144193,82 @@
 0 @SWGN36@ SOUR
 1 TITL GénéaNied • Bibliothèque, ouvrages en allemand, Karlsbrunn de 1717 à 1900, Treinen et Weiter, notice du livre
 1 NOTE https://www.geneanied.fr/Biblioth%C3%A8que_en_Allemand.php
+0 @SANNL1@ SOUR
+1 TITL Archives municipales de Sarreguemines • 9E/6, vue 77, mariage Schmitt et Leidinger du 21 septembre 1874, n° 76, texte, renvoi en marge et signatures
+1 NOTE https://archives.sarreguemines.fr/ark:/84138/vn2lzrbdq458/03190389-543c-4041-bab5-5fc324d4d15d
+0 @SANNL2@ SOUR
+1 TITL Archives municipales de Sarreguemines • 9E/6, vue 106, table annuelle des mariages de 1874, n° 76
+1 NOTE https://archives.sarreguemines.fr/ark:/84138/vn2lzrbdq458/cae4c965-b877-4d8b-b2f2-11470d395a3c
+0 @SANNL3@ SOUR
+1 TITL Archives municipales de Sarreguemines • 13E/8, vue 187, table décennale, p. 46, Schmitt et Leidinger, n° 76
+1 NOTE https://archives.sarreguemines.fr/ark:/84138/2t5jdzk0c9hg/7221e397-feaa-43d7-88f9-2a654dc92483
+0 @SANNL4@ SOUR
+1 TITL Filae • Relevés associatifs, extraits publics, mariage d’Anne Leidinger en 1874 à Sarreguemines, père Pierre, mère Gaudron
+1 NOTE https://www.filae.com/search?ln=Leidinger&fn=Anne&ffn=Pierre&mln=Gaudron&sy=1874&ey=1874&lon=7.06747&lat=49.10995&gid=2975964&fc=PPLA3&di=2991627&ri=11071622&pn=Sarreguemines%2C+Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SANNL5@ SOUR
+1 TITL Filae • Relevés associatifs, extraits publics, Jean Georges Schmitt, recherche avec les parents Jean Georges et Madeleine Dillmann
+1 NOTE https://www.filae.com/search?ln=Schmitt&fn=Jean+Georges&ffn=Jean+Georges&mln=Dillmann&mfn=Madeleine&sy=1850&ey=1874
+0 @SANNL6@ SOUR
+1 TITL Filae • Relevés associatifs, extraits publics, Éguelshardt, 1874–1899, naissances Schmitt sous les critères Jean Georges et Anne Leidinger
+1 NOTE https://www.filae.com/search?ln=Schmitt&ffn=Jean+Georges&mln=Leidinger&mfn=Anne&sy=1874&ey=1899&lon=7.49190&lat=49.01890&gid=6437483&fc=ADM4&di=2991627&ri=11071622&pn=%C3%89guelshardt%2C+Moselle%2C+Grand+Est%2C+France&pf=1
+0 @SANNL7@ SOUR
+1 TITL Bayerische Akademie der Wissenschaften • Bayerns Dialekte Online, Tagner, journalier
+1 NOTE https://bdo.badw.de/suche?lemma=Tagner&options%5Bcase%5D=1&options%5Bexact%5D=1
+0 @SSFA9@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1624, 1827, p. 30–31, n° 111, Bernhard Suhm, deux côtés de la double page
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482256-512
+0 @SSFA10@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1624, table de 1827, Bernhard Suhm, renvoi à la page 30
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482256-523
+0 @SSFA11@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1624, 1829, p. 29 en bas à droite, n° 146, Valentin Suhm et sa marraine Magdalena Faißt
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482256-567
+0 @SSFA12@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1625, p. 24–25, n° 93, naissance et baptême de Peter Suhm
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482257-52
+0 @SVNT1@ SOUR
+1 TITL NARA • Malden, Massachusetts, recensement de 1950, district 23-28, feuille 16, foyer 174, lignes 19 et 20
+1 NOTE https://1950census.archives.gov/iiif/2/1950census%2F43290879-Massachusetts%2F43290879-Massachusetts-165841%2F43290879-Massachusetts-165841-0017.jpg/full/3200,/0/default.jpg
+0 @SVNT2@ SOUR
+1 TITL NARA • Malden, 1950, district 23-28, feuille 16, détail des noms de Roger et Anna Vint
+1 NOTE https://1950census.archives.gov/iiif/2/1950census%2F43290879-Massachusetts%2F43290879-Massachusetts-165841%2F43290879-Massachusetts-165841-0017.jpg/357,2566,1513,131/full/0/default.jpg
+0 @SVNT3@ SOUR
+1 TITL NARA • Malden, 1950, district 23-28, feuille 16, détail des colonnes du travail
+1 NOTE https://1950census.archives.gov/iiif/2/1950census%2F43290879-Massachusetts%2F43290879-Massachusetts-165841%2F43290879-Massachusetts-165841-0017.jpg/1811,2550,1960,134/full/0/default.jpg
+0 @SVNT4@ SOUR
+1 TITL Ville de Wakefield • Annual Report, état civil de 1897, p. 102, deuxième naissance d’avril, Alfred Roger Vint
+1 NOTE https://archive.org/details/annualreportof189799wake/page/n491/mode/1up
+0 @SVNT5@ SOUR
+1 TITL Ville de Wakefield • Annual Report, 1914, p. 248, programme de la remise des diplômes du 25 juin
+1 NOTE https://archive.org/details/annualreportofto1914wake/page/248/mode/1up
+0 @SVNT6@ SOUR
+1 TITL Ville de Wakefield • Annual Report, 1914, p. 250, trois filières, Roger Alfred Vint dans la colonne de droite
+1 NOTE https://archive.org/details/annualreportofto1914wake/page/250/mode/1up
+0 @SVNT7@ SOUR
+1 TITL Ville de Wakefield • Annual Report, 1918, p. 38, présentation du tableau d’honneur des mobilisés
+1 NOTE https://archive.org/details/annualreportofto1918wake/page/38/mode/1up
+0 @SVNT8@ SOUR
+1 TITL Ville de Wakefield • Annual Report, 1918, p. 46, colonne de gauche, Vint, Roger A.
+1 NOTE https://archive.org/details/annualreportofto1918wake/page/46/mode/1up
+0 @SVNT9@ SOUR
+1 TITL Major General Henry Knox Lodge • Historique du cinquantenaire, mars 1976, installation de Roger A. Vint et médaille Henry Price, transcription MasonicGenealogy
+1 NOTE https://masonicgenealogy.com/MediaWiki/index.php?title=MajorGeneralHenryKnox
+0 @SVNT10@ SOUR
+1 TITL MasonicGenealogy • Index des notices, Roger Alfred Vint, 1897–1972, séance du 14 juin 1972, p. 180
+1 NOTE https://www.masonicgenealogy.com/MediaWiki/index.php/MANecrologiesSZ
+0 @SVNT11@ SOUR
+1 TITL MasonicGenealogy • Travaux de la Grande Loge du Massachusetts, séance de juin 1972, renvoi à la page 180
+1 NOTE https://www.masonicgenealogy.com/MediaWiki/index.php?title=MassachusettsYear1972
+0 @SVNT12@ SOUR
+1 TITL George Washington Masonic National Memorial • Catalogue des comptes rendus du Massachusetts, volumes de 1972 et 1976 à consulter
+1 NOTE https://gwmemorial.org/pages/massachusetts-proceedings
+0 @SBQE1@ SOUR
+1 TITL Crystal Lake Cemetery • Stanstead, relevé, entrées Brandon, Jean, et Bruhmuller, John H., conjoints cités réciproquement
+1 NOTE https://www.interment.net/data/canada/qc/stanstead/crystal/crystal_ac.htm
+0 @SBQE2@ SOUR
+1 TITL Nos Origines • Famille Boucher, fiche 2058174, Christ Church, Stanstead, 1947, index des mariages du Québec cité
+1 NOTE https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Boucher_Evelyn-Ella&pid=2058174
+0 @SBQE3@ SOUR
+1 TITL Nos Origines • Fiche 2058175, Edwin Kenneth et Coaticook, même contribution que la fiche Boucher, parents du mari absents
+1 NOTE https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Bruhmuller_Edwin&pid=2058175
 0 TRLR

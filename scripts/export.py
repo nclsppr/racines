@@ -128,7 +128,7 @@ birth_refs[357]=['RW3','RW15']
 death_refs.update({197:['SC28','SC29'],394:['SC26','SC27'],395:['SC26','SC27'],1421:['RW28'],1423:['RW27'],1422:['HB1422','RW22']})
 marriage_refs.update({178:['RW10','RW11','RW15'],356:['RW12','RW13'],361:['WX42','WX43'],725:['WX49','WX50','WX51','WX52'],363:['WX20','WX37','WX38']})
 birth_refs.update({97:['GA1'],199:['SC30']})
-death_refs.update({24:['LY26','MV1'],96:['LF10','MV24'],97:['GA2','BEX13'],193:['LF9','MV33'],195:['LY31'],398:['SC31'],399:['SC32'],392:['SC33'],394:['SC34','SC35']})
+death_refs.update({24:['LY26','MV1'],96:['LF10','MV24'],97:['GA2','BEX13','ANNL1'],193:['LF9','MV33'],195:['LY31'],398:['SC31'],399:['SC32'],392:['SC33'],394:['SC34','SC35']})
 for n in (50,51,102,103,204,205,206,207,412,413,415):
     birth_refs[n]=death_refs[n]=[k for k in ppl[n]['sources'] if k.startswith(('SW','MV'))]
 marriage_refs.update({25:['MV3','MV4'],51:['SW2','SW3','SW8','SW9'],102:['RSRT544','SW10','SW11','TWE2'],103:['SW6','SW7'],206:['SW12','SW13','SW14']})
@@ -707,6 +707,7 @@ for n in sorted(ppl):
     if n==96:
         occupation('Charpentier',['LF7'],'12 MAY 1856','Falck')
         occupation('Charpentier',['BEX13'],'23 DEC 1873','Falck')
+        occupation('Charpentier',['ANNL1'],'21 SEP 1874','Falck')
     if n==192:occupation('Charpentier',['LF9'],'13 MAR 1860','Falck')
     if n==194:occupation('Tisserand',['GA1'],'19 MAR 1820','Falck')
     if n==101:event('RESI','3 JUN 1858','Schwarzenholz (Sarre)',['SM1858'])
@@ -1483,6 +1484,12 @@ relative_death_refs.update({
     971558:['KGE1','KGE3'],971564:['KGE1','KGE3'],971566:['KGE1'],974848:['KGE1'],974849:['KGE1','KGE2'],974853:['KGE2'],
     968409:['WGN1'],968412:['WGN8','WGN28'],968413:['WGN9','WGN31'],974860:['WGN3','WGN24'],
     974861:['WGN10','WGN32'],974865:['WGN14','WGN34'],974868:['WGN17'],974870:['WGN18'],974871:['BREI1994','WGN20']})
+relative_birth_refs[960020]=['LF6','GA2','ANNL1']
+relative_birth_refs[974873]=['ANNL1']
+for i in (974874,974875):relative_death_refs[i]=['ANNL1']
+for i in range(974876,974882):relative_birth_refs[i]=['ANNL6']
+relative_birth_refs[974882]=['VNT10','MLD21']
+relative_death_refs[974882]=['MLD21','VNT10']
 relative_birth_refs[974828]=['SHB18']
 relative_death_refs[974828]=['SHB19','SHB20']
 relative_birth_refs.update({974822:['TGS2','TGS3'],960368:['RMK4','RMI4','SAL32'],968001:['RMK4','RMI1','ROS1'],968002:['RMK1','ROS63','ROS65'],968006:['RMK1','ROS64','ROS65','RMI9']})
@@ -1512,6 +1519,8 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
         text_line(2,'TYPE','Passage à la frontière')
     if i in (974740,974741,974591):event('RESI','21 MAY 1918','Kreuznach (Allemagne)',['AVS31'])
     if i in (902137,902107,902113):event('RESI','14 FEB 1885','6 rue des Amandiers, Paris 20ᵉ',['PMT8'])
+    if i in (974269,974882):event('RESI','APR 1950','Malden, Massachusetts, États-Unis',['VNT1','VNT2'])
+    if i in (960020,974873):event('RESI','21 SEP 1874','Sarreguemines (Moselle)',['ANNL1'])
     if i in (960019,970001):event('RESI','23 DEC 1873','Sarreguemines (Moselle)',['BEX13'])
     if i in (970096,970097):event('RESI','23 DEC 1873','Beauraing, Belgique',['BEX13'])
     if i in (902107,902113):event('RESI','31 JAN 1891','41 rue des Amandiers, Paris 20ᵉ',['PMT4'])
@@ -1851,7 +1860,7 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
         occupation('Manouvrier',['PMTV25'],'5 NOV 1849','Luméville-en-Ornois (Meuse)')
     elif i in (974843,974844):occupation(job,['HLG9'],'23 JUL 1844','Luméville-en-Ornois (Meuse)')
     elif i in (974788,974789):occupation(job,['PMTV25'],'5 NOV 1849','Luméville-en-Ornois (Meuse)')
-    elif i==969765:occupation(job,['SFA4','SFA5'],'FROM 1823 TO 1825')
+    elif i==969765:occupation(job,['SFA4','SFA5','SFA9','SFA11'],'FROM 1823 TO 1829')
     elif i==974828:occupation(job,['SHB18','SHB19','SHB20'],'1864')
     elif i==974822:occupation(job,['TGS2','TGS3'],'1918')
     elif i==968006:occupation(job,['ROS73'])
@@ -1890,6 +1899,14 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     elif i==974602:
         occupation(job,['PMT28'],'1931','Void (Meuse)')
         occupation('Propriétaire cultivateur',['PMTV6'],'1936','Void (Meuse)')
+    elif i==974269:occupation(job,['MLD1','MLD89','MLD90','MLD91'],'JAN 1920','Malden, Massachusetts, États-Unis')
+    elif i==974882:
+        occupation(job,['VNT1','VNT3','MLD21'],'APR 1950','Massachusetts, États-Unis')
+        event('EVEN','22 SEP 1961','',['VNT9'])
+        text_line(2,'TYPE','Médaille Henry Price')
+        text_line(2,'NOTE','Distinction maçonnique relatée dans la chronique du cinquantenaire de la loge, en 1976.')
+    elif i in (960020,974873):occupation(job,['ANNL1'],'21 SEP 1874','Sarreguemines (Moselle)')
+    elif i==974874:occupation(job,['ANNL1'],'BEF 21 SEP 1874')
     elif i in (960019,970001):occupation(job,['BEX13'],'23 DEC 1873','Sarreguemines (Moselle)')
     elif i==970096:occupation(job,['BEX13'],'23 DEC 1873','Beauraing, Belgique')
     elif i==974509:
@@ -2555,6 +2572,8 @@ for f,dad,mum,when,where,ref in parentes.unions:
     if f==974370:text_line(2,'NOTE','Mention marginale du 1er septembre 1921 sur la naissance de Maria Margaretha Pieper. Lire Mothern après correction du lieu.')
     if when and 974598<=f<=974601:
         text_line(2,'NOTE','Mariage proposé à partir de relevés et de généalogies. Vérifier le registre.')
+    if f==974602:
+        text_line(2,'NOTE','À dix heures. Le père de la mariée est présent et consent. Voir aussi la mention en marge.')
     if f==974597:
         text_line(1,'NOTE','Union proposée. Deux arbres indiquent le 5 février 1811 à Völklingen. À vérifier dans DezTab 63 puis sur l’acte.')
     if when and (971700<=f<=971761 or f in (964287,964288)):
@@ -3242,6 +3261,13 @@ for a,b,first,second,ref in parentes.relations:
         row=records[f'@I{source}@']
         assert row[row.index(f'1 ASSO @I{dest}@')+1]=='2 RELA '+role
 assert not any(item.startswith(('1 WIFE','1 MARR')) for item in records['@F960013@'])
+assert {'1 OCCU Secrétaire','2 DATE 22 SEP 1961','2 TYPE Médaille Henry Price','2 DATE MAY 1972'}<=set(records['@I974882@'])
+assert '2 DATE 5 APR 1897' not in records['@I974882@']
+assert '1 OCCU Employée à la tenue des comptes' in records['@I974269@']
+assert '2 DATE 30 JUN 1831' in records['@I969776@']
+assert {'2 DATE 21 SEP 1874','1 HUSB @I974873@','1 WIFE @I960020@','2 SOUR @SANNL1@'}<=set(records['@F974602@'])
+assert {'1 OCCU Servante','2 DATE 5 JAN 1854','2 SOUR @SANNL1@'}<=set(records['@I960020@'])
+assert {'2 DATE 23 DEC 1873','2 DATE 21 SEP 1874'}<=set(records['@I96@'])
 assert '2 DATE 23 DEC 1873' in records['@F970001@'] and '2 SOUR @SBEX13@' in records['@F970001@']
 assert '2 DATE NOV 1847' in records['@I970001@'] and '1 WIFE @I960019@' in records['@F970001@']
 assert '2 DATE 27 SEP 1851' in records['@I960019@'] and '1 OCCU Ouvrière d’usine' in records['@I960019@']

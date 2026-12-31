@@ -621,6 +621,12 @@ figure.mang-dates figcaption{font:600 25px/1.05 var(--big);margin:0 0 10px;color
 .vol-verdun ul{margin:0 0 12px;padding-left:22px;columns:2 145px}
 .vol-verdun li{break-inside:avoid}
 .vol-verdun small{display:block;color:var(--muted);margin-top:6px;font-size:15px}
+.local-tree.wakefield>a{flex-direction:row;align-items:center;justify-content:center;gap:6px;min-height:44px}
+.local-tree.wakefield>a::before,.local-tree.wakefield>a::after{content:none}
+.local-tree.wakefield>div{display:grid;grid-template-columns:6.7em minmax(0,1fr) 1.5em;gap:.45em;align-items:center;margin:.65em 0;text-align:left}
+.wakefield meter{display:block;width:100%;height:1.45em}
+.wakefield meter::-webkit-meter-optimum-value{background:var(--link)}
+.wakefield meter::-moz-meter-bar{background:var(--link)}
 .deux-sources dl{margin:12px 0;text-align:left}
 .deux-sources dl>div{display:grid;grid-template-columns:6.4em minmax(0,1fr);gap:12px;padding:13px 0;border-top:1px solid var(--line)}
 .deux-sources dt{font-weight:600;color:var(--link)}
@@ -2018,14 +2024,25 @@ main :focus:not(:focus-visible){outline:none}
 .h-broadway-feuille:after{content:'';position:absolute;inset:calc(71% + var(--ligne,0%)) 0 auto;height:14%;background:#dfaa4948;box-shadow:inset 0 1px #885710a8,inset 0 -1px #885710a8;pointer-events:none}
 #h-josephine:checked~.h-broadway-registre{--ligne:-42%}
 .h-broadway-feuille+.h-broadway-feuille:after{top:calc(68% + var(--ligne,0%))}
-.h-metier-frances,.h-metier-josephine{display:none;text-align:left}
+#h-anna:checked~.h-broadway-registre{--ligne:-28%}
+#h-anna:checked~.h-metier-anna{display:block}
+.h-metier-frances,.h-metier-josephine,.h-metier-anna{display:none;text-align:left}
 #h-frances:checked~.h-metier-frances,#h-josephine:checked~.h-metier-josephine{display:block}
 .h-promotion{text-align:center;border-block:1px solid var(--line);padding:16px 0}
 .h-promotion strong{font:600 clamp(18px,4vw,23px)/1.2 Barlow,Arial,sans-serif}
 .h-promotion>div{display:grid;grid-template-columns:repeat(26,1fr);gap:clamp(3px,.85vw,6px);max-width:426px;margin:17px auto 9px}
 .h-promotion i,.h-promotion span{display:block;border-radius:50%;aspect-ratio:1;border:1px solid var(--muted,currentColor);opacity:.55}
 .h-promotion i{background:var(--link);border-color:var(--link);opacity:1}
-@media(max-width:375px){.h-broadway fieldset{font-size:14px}.h-broadway input{margin-left:3px}}
+@media(max-width:460px){
+ .h-broadway fieldset{font-size:15px}
+ .h-broadway input{position:absolute;height:1px;width:1px;opacity:0}
+ .h-broadway input:focus-visible+label{outline:2px solid var(--link);outline-offset:1px}
+ .h-broadway label{display:inline-flex;width:31%;min-height:48px;box-sizing:border-box;align-items:center;flex-direction:column;justify-content:center;padding:5px 0;border-radius:4px}
+ .h-broadway input:checked+label{background:var(--raised);font-weight:600;box-shadow:inset 0 -2px var(--link);text-decoration:none}
+ .h-broadway label span{font-size:13px;font-weight:400}
+ .h-broadway label span::before{content:'Ligne '}
+ .h-broadway label i{display:none}
+}
 
 .h-pourpre{max-width:390px;margin:26px auto}
 .h-pourpre img{display:block;width:100%;height:auto}
