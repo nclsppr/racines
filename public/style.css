@@ -2120,3 +2120,13 @@ figure.h-donnelay figcaption span,figure.h-donnelay p{display:block;color:var(--
 .h-donnelay .centenaire b{background:#be8636}
 .h-donnelay .centenaire strong,.h-donnelay .centenaire span{font-weight:700;color:var(--link)}
 @media(max-width:420px){.h-donnelay ol{font-size:14px}.h-donnelay ol li{gap:.4em}}
+
+figure.h-tenon{clear:both;margin:1.55em 0;padding:1.1em 0 .25em;border-block:1px solid #b5905366}
+figure.h-tenon figcaption{font:600 1.12em/1.26 Georgia,serif;color:inherit;text-align:left;margin:0}
+figure.h-tenon figcaption span,.h-tenon li span,.h-tenon small{display:block;color:var(--muted);font:400 15px/1.4 Barlow,Arial,sans-serif}
+figure.h-tenon figcaption span{margin-top:5px}
+.h-tenon ol{list-style:none;padding:0;margin:1em 0}
+.h-tenon ol li{display:grid;grid-template-columns:8.7em 1fr;gap:.8em;margin:0;padding:7px 0;font:500 17px/1.35 Barlow,Arial,sans-serif}
+.h-tenon ol li span{font-variant-numeric:tabular-nums;padding-top:1px}
+.h-tenon ol li+li{border-top:1px solid #b5905333}
+@media(max-width:450px){.h-tenon ol li{grid-template-columns:39% 1fr;gap:.6em;font-size:16px}.h-tenon li span,.h-tenon small{font-size:14px}}

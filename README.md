@@ -4,6 +4,9 @@ Arbre généalogique de la famille de Gérard et Chantal Pieper.
 
 ## À lire
 
+- [Elle signe Victoire](https://racines.pieper.fr/recits/willy#heritage-victoire). Du mariage de deux jeunes gens de Luméville à [quatre décès à la même adresse](https://racines.pieper.fr/recits/muller#quatretenon) dans les familles des deux épouses de Jean Baptiste Hector. Une piste du côté de Willy.
+- [Une tache sur le prénom](https://racines.pieper.fr/recits/sarrelouis#encrechalons). Dans les registres de Châlons, le baptême de Pierre Marie et celui de son frère éclairent la piste des verres gravés.
+
 - [Les deux centenaires de Donnelay](https://racines.pieper.fr/recits/willy#heritage-donnelay). Une parenté probable du côté de Liliane. [Huit naissances et trois actes du Rhône](archives/Donnelay.md) pour retrouver Marie et Claire et distinguer deux Paul. [Le train n° 34](https://racines.pieper.fr/recits/crouvoisier#train34) reste une piste.
 
 - [Les deux vagues du Westernland](https://racines.pieper.fr/recits/willy#heritage-westernland). Une piste côté Lucien. [Cinq voyageurs](https://archive.org/details/passengerlistsof0501unit/page/n832/mode/1up), [le récit du second officier](https://delawarecountyhistory.com/documents/ChesterTimesDec1886OCR.pdf#page=11) et [le dossier retrouvé d’August](https://catalog.archives.gov/id/58890195). Le bateau paraît très probable. Le prénom de la passagère et la date d’arrivée posent encore question.
@@ -243,8 +246,8 @@ Le fichier `data.js` réunit les ascendants, sources, positions géographiques e
 
 ## Exports et sauvegarde
 
-- [Index des 8448 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
-- [GEDCOM de travail](exports/Racines-Pieper.ged) avec 4538 fiches, dont 1429 dans l’ascendance et 3109 parmi les proches, réparties sur 1689 familles
+- [Index des 8480 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
+- [GEDCOM de travail](exports/Racines-Pieper.ged) avec 4555 fiches, dont 1429 dans l’ascendance et 3126 parmi les proches, réparties sur 1694 familles
 - [Documents de famille](archives/fonds/Famille/README.md), [23 tirages photographiques](archives/fonds/Famille/Photographies.md) et [extraits des deux actes](archives/fonds/Famille/Filiation.pdf)
 - [Fonds de recherche en clair](archives/fonds/README.md) et [inventaire des 886 fichiers](archives/fonds/Inventaire.csv)
 - [Notes de recherche et illustrations originales](archives/README.md)

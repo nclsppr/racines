@@ -32982,10 +32982,16 @@
 2 SOUR @SBFL2@
 2 SOUR @SNYB2@
 2 SOUR @SBFL8@
+1 ASSO @I974799@
+2 RELA Identité possible
+2 SOUR @SBFL1@
+2 SOUR @SBFL13@
+2 SOUR @SBFL14@
+2 SOUR @SMV29@
 1 NOTE À distinguer de Catherine, née en 1857. À New York, la mère de Julius J. Bruhmuller est nommée Catherine Lidenger en 1938. Dans le journal de Malden du 8 avril 1941, on lit Ledinger pour le décès de son frère William. Cette Cathe
 2 CONC rine a sa propre fiche. Le recensement de 1900 donne janvier et un âge de 38 ans. La fiche de Thomas Breu propose le 27 janvier 1862, sans identifier ses parents. Vogt donne le 28 pour Anne Catherine. Chercher à Falck les actes des deu
 2 CONC x jours et la filiation au mariage attribué au 4 septembre 1879. Le lien avec les Bruhmuller de Malden reste à établir. Un relevé de mariage de Falck en 1879 correspond aux prénoms des deux mariés et aux filtres Pierre Leidinger e
-2 CONC t Catherine Decker. Les actes lorrains restent nécessaires, surtout pour expliquer la naissance indexée en 1892 après le départ supposé.
+2 CONC t Catherine Decker. Le relevé de 1892 est sans confirmation. Katharina Leidinger, épouse de Wilhelm Brühmüller à Moyeuvre en 1885 et 1886, reste une identification possible. Les naissances ne donnent pas les parents de Katharina.
 1 SOUR @SMV29@
 1 SOUR @SMV32@
 1 SOUR @SMLD1@
@@ -33010,6 +33016,8 @@
 1 SOUR @SBFL8@
 1 SOUR @SNYB2@
 1 SOUR @SNYB3@
+1 SOUR @SBFL13@
+1 SOUR @SBFL14@
 0 @I960025@ INDI
 1 NAME Léon /MANK/
 2 GIVN Léon
@@ -64018,6 +64026,7 @@
 1 DEAT
 2 DATE 13 FEB 1945
 2 PLAC Dachau, Allemagne
+2 SOUR @SROS73@
 2 SOUR @SROS64@
 2 SOUR @SROS65@
 1 EVEN
@@ -64027,9 +64036,12 @@
 2 SOUR @SROS67@
 2 TYPE Immatriculation au camp de Natzweiler
 2 NOTE Matricule 7078 sous le prénom Lucien.
+1 OCCU Fonctionnaire de justice (Justizoberinspektor)
+2 SOUR @SROS73@
 1 FAMS @F968102@
 1 NOTE Stanislas au Service historique de la Défense, Stanislas Lucien dans le Journal officiel. Le Livre-Mémorial donne Lucien, matricule 7078 le 22 janvier 1944 à Natzweiler, avec les mêmes dates de naissance et de décès. Mariage à Rom
-2 CONC bas selon Philippe Pillet.
+2 CONC bas selon Philippe Pillet. Le mémorial de Dachau donne Luzian, né et domicilié à Metz, Justizoberinspektor. La date de naissance, le lieu et la date du décès concordent avec le dossier de Caen. Ne pas confondre avec Lucien né en 1
+2 CONC 908 à Saint-Avold.
 1 SOUR @SROS6@
 1 SOUR @SROS2@
 1 SOUR @SROS64@
@@ -64037,6 +64049,9 @@
 1 SOUR @SROS72@
 1 SOUR @SROS66@
 1 SOUR @SROS67@
+1 SOUR @SROS73@
+1 SOUR @SROS74@
+1 SOUR @SROS75@
 0 @I968007@ INDI
 1 NAME Marcel Mathias Augustin /KIEFFER/
 2 GIVN Marcel Mathias Augustin
@@ -64578,15 +64593,18 @@
 2 SOUR @SGOU1@
 1 SEX M
 1 BIRT
-2 DATE 19 NOV 1735
+2 DATE 21 NOV 1735
 2 PLAC Châlons-en-Champagne, Marne, France
-2 SOUR @SGOU22@
-2 SOUR @SGOU23@
+2 SOUR @SCHAL2@
 1 DEAT
 2 DATE 1 MAR 1789
 2 PLAC Valognes
 2 SOUR @SGOU21@
 2 SOUR @SGOU22@
+1 BAPM
+2 DATE 21 NOV 1735
+2 PLAC Saint-Alpin, Châlons-en-Champagne, Marne, France
+2 SOUR @SCHAL2@
 1 OCCU Probablement quartier-maître trésorier au régiment de la Reine
 2 DATE 1780
 2 SOUR @SGOU1@
@@ -64616,10 +64634,8 @@
 1 FAMC @F968302@
 2 STAT challenged
 1 FAMS @F968301@
-1 NOTE Goussiez dans le relevé du mariage. Les arbres donnent Saint-Alpin pour le baptême, le 21 novembre selon sichel57. Le relevé de m1803 cite Pierre Goussier et Marie Anne Charlier comme parrain et marraine. Roger Ladrat situe son inhuma
-2 CONC tion le 3 mars 1789 à Valognes. Quatre annuaires nomment M. Goussiez à ce poste. Deux verres gravés, datés de 1781 et 1784, réunissent le régiment, le nom de Goussiez et celui de son épouse Marie Anne Hentz. Son prénom à lui vie
-2 CONC nt du relevé de Thionville. Pour relier le couple à Charlotte, retrouver le baptême de Valognes. Pour 1789, la transcription de l’annuaire donne Cherbourg pour le régiment, Le Passepoil indique Valognes. Aucune de ces indications n
-2 CONC e localise personnellement Goussiez le 1er mars.
+1 NOTE Le registre de Saint-Alpin donne le 21 novembre 1735 à la fois pour la naissance et le baptême. Pierre Goussier est parrain et Marianne Charlier marraine. Le relevé du mariage du quartier-maître à Thionville cite Charles Goussier e
+2 CONC t Anne Jeanne Lemoine, quand le baptême dit Jeanne. Vérifier l’identité sur ce mariage et le décès proposé à Valognes. Les annuaires ne précisent pas le prénom.
 1 SOUR @SGOU1@
 1 SOUR @SGOU21@
 1 SOUR @SGOU22@
@@ -64634,6 +64650,11 @@
 1 SOUR @SGOB1786@
 1 SOUR @SGOB1789@
 1 SOUR @SGOB1934@
+1 SOUR @SCHAL2@
+1 SOUR @SCHAL3@
+1 SOUR @SCHAL5@
+1 SOUR @SCHAL1@
+1 SOUR @SCHAL4@
 0 @I968202@ INDI
 1 NAME Anne Marie /HENTZ/
 2 GIVN Anne Marie
@@ -64727,13 +64748,20 @@
 2 PLAC Reims, Marne, France
 2 SOUR @SGOU28@
 2 SOUR @SGOU35@
+1 OCCU Maître teinturier
+2 DATE 9 DEC 1736
+2 PLAC Châlons-en-Champagne, Marne, France
+2 SOUR @SCHAL4@
 1 FAMC @F968304@
 2 STAT challenged
 1 FAMS @F968302@
-1 NOTE Le mariage de Pierre Marie nomme le père Charles. L’identification au marié de Saint-Sulpice et au défunt de Reims est à vérifier.
+1 NOTE De la paroisse Saint-Alpin en 1735. Maître teinturier au baptême de son second fils connu en 1736. Son père est déjà défunt lors du mariage à Saint-Sulpice. Décès proposé à Reims à confirmer.
 1 SOUR @SGOU1@
 1 SOUR @SGOU28@
 1 SOUR @SGOU35@
+1 SOUR @SCHAL1@
+1 SOUR @SCHAL2@
+1 SOUR @SCHAL4@
 0 @I968206@ INDI
 1 NAME Anne Jeanne /LEMOINE/
 2 GIVN Anne Jeanne
@@ -64750,10 +64778,14 @@
 1 FAMC @F968305@
 2 STAT challenged
 1 FAMS @F968302@
-1 NOTE Anne Jeanne Lemoine dans le relevé du mariage de Pierre Marie. Jeanne Le Moyne à Châlons selon m1803. Vérifier le rapprochement dans les registres de Saint-Sulpice et Saint-Alpin.
+1 NOTE Jeanne Lemoine au mariage de 1735. Elle signe Jeanne Lemoyne. Le prénom Anne du relevé de Thionville et la date de décès proposée à Reims restent à vérifier.
 1 SOUR @SGOU1@
 1 SOUR @SGOU29@
 1 SOUR @SGOU36@
+1 SOUR @SCHAL1@
+1 SOUR @SCHAL2@
+1 SOUR @SCHAL4@
+1 SOUR @SCHAL5@
 0 @I968207@ INDI
 1 NAME Nicolas /HENTZ/
 2 GIVN Nicolas
@@ -64897,15 +64929,20 @@
 1 SOUR @SGOU15@
 1 SOUR @SGOU16@
 0 @I968215@ INDI
-1 RESN privacy
 1 NAME Charles /GOUSSIER/
 2 GIVN Charles
 2 SURN GOUSSIER
 1 SEX M
+1 DEAT
+2 DATE BEF 14 FEB 1735
+2 SOUR @SCHAL1@
+1 OCCU Maître teinturier
+2 SOUR @SCHAL1@
 1 FAMS @F968304@
-1 NOTE Père présumé de Charles, époux de Jeanne Cordier selon deux arbres.
+1 NOTE Feu Charles Goussier, maître teinturier, au mariage de son fils à Saint-Sulpice.
 1 SOUR @SGOU28@
 1 SOUR @SGOU35@
+1 SOUR @SCHAL1@
 0 @I968216@ INDI
 1 RESN privacy
 1 NAME Jeanne /CORDIER/
@@ -64913,25 +64950,26 @@
 2 SURN CORDIER
 1 SEX F
 1 FAMS @F968304@
-1 NOTE Mère présumée de Charles selon deux arbres.
+1 NOTE Mère de Charles d’après le mariage de 1735 à Saint-Sulpice.
 1 SOUR @SGOU28@
 1 SOUR @SGOU35@
+1 SOUR @SCHAL1@
 0 @I968217@ INDI
 1 NAME Pierre /LEMOINE/
 2 GIVN Pierre
 2 SURN LEMOINE
 1 SEX M
 1 DEAT
-2 DATE 13 JAN 1740
-2 PLAC Châlons-en-Champagne, Marne, France
-2 SOUR @SGOU33@
+2 DATE BEF 14 FEB 1735
+2 SOUR @SCHAL1@
 1 OCCU Tanneur selon Philippe Pillet
 2 SOUR @SGOU33@
 1 FAMS @F968305@
-1 NOTE Le Moyne chez m1803. L’identification à Pierre Lemoine de Châlons reste à contrôler.
+1 NOTE Le 14 février 1735, le prêtre dit que le père de la mariée est déjà mort. La date du 13 janvier 1740 proposée dans un arbre est incompatible avec cette mention. Contrôler aussi le mariage proposé en 1710.
 1 SOUR @SGOU29@
 1 SOUR @SGOU33@
 1 SOUR @SGOU36@
+1 SOUR @SCHAL1@
 0 @I968218@ INDI
 1 NAME Marie Anne /CHARLIER/
 2 GIVN Marie Anne
@@ -64942,11 +64980,13 @@
 2 PLAC Châlons-en-Champagne, Marne, France
 2 SOUR @SGOU34@
 1 FAMS @F968305@
-1 NOTE Baptême proposé à Châlons le 4 juin 1682. La marraine attribuée à Pierre Marie Goussier en 1735 porte ces mêmes prénoms et nom. Le lien de grand-mère reste à prouver.
+1 NOTE Nommée au mariage de sa fille en 1735. Marianne Charlier est marraine de Pierre Marie, sans mention de parenté. Vérifier les dates proposées à Châlons.
 1 SOUR @SGOU29@
 1 SOUR @SGOU34@
 1 SOUR @SGOU36@
 1 SOUR @SGOU23@
+1 SOUR @SCHAL1@
+1 SOUR @SCHAL2@
 0 @I968219@ INDI
 1 RESN privacy
 1 NAME Nicolas Joseph /HENTZ/
@@ -89644,10 +89684,18 @@
 2 SOUR @SBFL2@
 2 SOUR @SNYB2@
 2 SOUR @SBFL8@
+1 ASSO @I974799@
+2 RELA Identité possible
+2 SOUR @SBFL13@
+2 SOUR @SBFL14@
+2 SOUR @SMLD14@
+2 SOUR @SMLD15@
+2 SOUR @SMLD30@
 1 FAMS @F974333@
 1 NOTE Lidenger dans le certificat du fils Julius, Ledinger dans la presse au décès de William N. Le journal situe sa mort à l’hôpital de Melrose, les avis la situent à Malden. L’identité avec Anne Catherine Leidinger de Falck rest
 2 CONC e à établir. La colonne de naissance donne l’Allemagne en 1900 et 1910, puis la France en 1920. On lit aussi France pour la mère de Catherine Cure en 1950. Aucune de ces indications ne précise la commune. En 1910 elle déclare onz
-2 CONC e enfants, dont neuf en vie. Deux décès précoces dans les relevés lorrains rendraient ce compte possible, mais un troisième enfant apparaît à Moyeuvre en 1892. Comparer les actes avant de rattacher ces enfants.
+2 CONC e enfants, dont neuf en vie. Deux décès précoces dans les relevés lorrains rendraient ce compte possible, le cas de Frédéric en 1892 reste sans confirmation. Katharina Leidinger apparaît dans deux naissances en Moselle en 1885 e
+2 CONC t 1886. Pour identifier les deux femmes, il manque une pièce américaine donnant la commune ou les parents.
 1 SOUR @SMLD30@
 1 SOUR @SMLD18@
 1 SOUR @SMLD14@
@@ -89670,6 +89718,8 @@
 1 SOUR @SNYB2@
 1 SOUR @SNYB3@
 1 SOUR @SMLD27@
+1 SOUR @SBFL13@
+1 SOUR @SBFL14@
 0 @I974261@ INDI
 1 NAME William /BRUHMULLER/
 2 GIVN William
@@ -89680,9 +89730,16 @@
 2 PLAC Massachusetts, États-Unis
 2 SOUR @SMLD7@
 2 SOUR @SMLD9@
+1 ASSO @I974798@
+2 RELA Identité possible
+2 SOUR @SBFL13@
+2 SOUR @SBFL14@
+2 SOUR @SMLD14@
+2 SOUR @SMLD15@
 1 FAMS @F974333@
 1 NOTE Le journal annonce son décès à Roxbury et son inhumation à Holy Cross. Son fils Julius rentre de Saratoga. En 1920 le père de Catherine Cure est inscrit comme né dans le Michigan, en désaccord avec l’Allemagne en 1910 et en 1950
-2 CONC . Le prénom et l’âge concordent avec Guillaume de Falck. Le relevé de Moyeuvre donne Guillaume Jean Philippe. Le départ familial reste une hypothèse.
+2 CONC . Le prénom et l’âge concordent avec Guillaume de Falck. Le relevé de Moyeuvre donne Guillaume Jean Philippe. Le départ familial reste une hypothèse. Dans les deux actes de naissance de Moyeuvre, le mineur signe Wilhelm Brühmüll
+2 CONC er. Son identité avec William reste à établir.
 1 SOUR @SMLD30@
 1 SOUR @SMLD7@
 1 SOUR @SMLD8@
@@ -89696,6 +89753,8 @@
 1 SOUR @SBFL11@
 1 SOUR @SBFL12@
 1 SOUR @SNYB2@
+1 SOUR @SBFL13@
+1 SOUR @SBFL14@
 0 @I974262@ INDI
 1 NAME Julius J. /BRUHMULLER/
 2 GIVN Julius J.
@@ -89929,8 +89988,15 @@
 2 SURN BRUHMULLER
 1 SEX M
 1 FAMC @F974333@
+1 ASSO @I974801@
+2 RELA Identité possible
+2 SOUR @SBFL14@
+2 SOUR @SMLD14@
+2 SOUR @SMLD15@
+2 SOUR @SMLD27@
 1 NOTE Jacob dans les recensements de Malden. Les avis de la famille citent un frère Frank J. à Auburn, dans le Maine. Un ancien soldat Frank Jacob Bruhmuller est inhumé dans cet État à Togus. Aucun acte consulté ne relie les trois noms a
-2 CONC vec certitude. Juin 1885 en 1900, contre une naissance de Jacques indexée en 1886 à Moyeuvre. En 1910, Jacob a 23 ans. Vérifier la date sur son acte avant de conclure.
+2 CONC vec certitude. Le 22 juin 1886 à Moyeuvre naît un Jacob Brühmüller, fils de Wilhelm et Katharina Leidinger. Il aurait 23 ans en avril 1910 comme celui de Malden. Le recensement de 1900 indique en revanche juin 1885. Il faut un acte a
+2 CONC méricain donnant date et filiation.
 1 SOUR @SMLD14@
 1 SOUR @SMLD15@
 1 SOUR @SMLD6@
@@ -89940,6 +90006,7 @@
 1 SOUR @SBFL7@
 1 SOUR @SMLD27@
 1 SOUR @SNYB2@
+1 SOUR @SBFL14@
 0 @I974267@ INDI
 1 RESN privacy
 1 NAME Josephine /BRUHMULLER/
@@ -90115,6 +90182,21 @@
 2 PLAC Écluse n° 11, Vacon (Meuse)
 2 SOUR @SPMT36@
 2 SOUR @SPMT34@
+1 BIRT
+2 DATE 8 JUN 1829
+2 PLAC Horville (Meuse)
+2 SOUR @SPMTV25@
+1 DEAT
+2 DATE BEF 29 MAY 1910
+2 SOUR @SPMTV31@
+1 OCCU Sabotier
+2 DATE 5 NOV 1849
+2 PLAC Luméville-en-Ornois (Meuse)
+2 SOUR @SPMTV25@
+1 OCCU Éclusier
+2 DATE 16 MAR 1901
+2 PLAC Vacon (Meuse)
+2 SOUR @SPMTV27@
 1 OCCU Sabotier
 2 DATE 7 JUN 1856
 2 PLAC Mauvages (Meuse)
@@ -90144,10 +90226,12 @@
 2 PLAC Vacon (Meuse)
 2 SOUR @SPMT34@
 2 SOUR @SPMT36@
+1 FAMC @F974573@
 1 FAMS @F974410@
 1 NOTE À l’écluse n° 11 de Vacon avec Victoire Marguerite en mai 1896. Le frère de la mariée, Louis Garnier, est éclusier à Mauvages. Les actes de naissance de ses filles le disent déjà éclusier en 1864 et en 1866. En 1864 le mair
 2 CONC e précise le n° 11 du canal de la Marne au Rhin. En 1861, à Mauvages, le père de Louis Isidore est encore sabotier. En 1892, il déclare la naissance de sa petite-fille Marie Marguerite puis assiste à la reconnaissance. À Mauvages
-2 CONC , les actes le disent sabotier dès juin 1856 et de nouveau en mai 1859.
+2 CONC , les actes le disent sabotier dès juin 1856 et de nouveau en mai 1859. Né à Horville le 8 juin 1829 selon le mariage de 1849. Sabotier à vingt ans. Il est encore éclusier à 71 ans lorsqu’il déclare le décès de Victoire en 190
+2 CONC 1. Au décès de leur fils Paul en mai 1910, Victor est déjà mort. Sa date de décès reste à trouver.
 1 SOUR @SPMT34@
 1 SOUR @SPMT36@
 1 SOUR @SPMT35@
@@ -90161,6 +90245,11 @@
 1 SOUR @SPMTV17@
 1 SOUR @SPMTV18@
 1 SOUR @SPMTV19@
+1 SOUR @SPMTV25@
+1 SOUR @SPMTV26@
+1 SOUR @SPMTV27@
+1 SOUR @SPMTV29@
+1 SOUR @SPMTV31@
 0 @I974599@ INDI
 1 NAME Victoire Marguerite /SALME/
 2 GIVN Victoire Marguerite
@@ -90171,9 +90260,25 @@
 2 PLAC Écluse n° 11, Vacon (Meuse)
 2 SOUR @SPMT36@
 2 SOUR @SPMT34@
+1 BIRT
+2 DATE 21 SEP 1825
+2 PLAC Luméville-en-Ornois (Meuse)
+2 SOUR @SPMTV22@
+2 SOUR @SPMTV25@
+1 DEAT
+2 DATE 16 MAR 1901
+2 PLAC Vacon (Meuse)
+2 SOUR @SPMTV27@
+2 SOUR @SPMTV28@
+1 OCCU Manouvrière
+2 DATE 5 NOV 1849
+2 PLAC Luméville-en-Ornois (Meuse)
+2 SOUR @SPMTV25@
+1 FAMC @F974574@
 1 FAMS @F974410@
 1 NOTE Domiciliée à l’écluse n° 11. Présente et consentante à Vacon au mariage de sa fille Amélie Eugénie le 23 mai 1896. Les deux naissances de Vacon la donnent âgée de 38 ans en mai 1864 et de 41 ans en novembre 1866. Isidore Salm
-2 CONC e, garde-pont à Houdelaincourt, est nommé oncle maternel de Louis Isidore dans le mariage du 23 janvier 1892. Les actes de Marie Augustine en 1856 et Paul Victor en 1859 portent à cinq le nombre de ses enfants identifiés.
+2 CONC e, garde-pont à Houdelaincourt, est nommé oncle maternel de Louis Isidore dans le mariage du 23 janvier 1892. Les actes de Marie Augustine en 1856 et Paul Victor en 1859 portent à cinq le nombre de ses enfants identifiés. Née Margue
+2 CONC rite Victoire le 21 septembre 1825 selon la naissance et le mariage. Elle signe Victoire Salme le 5 novembre 1849. Le décès de 1901 donne Victoire Marguerite et inverse les chiffres du jour de naissance, le 12 au lieu du 21.
 1 SOUR @SPMT34@
 1 SOUR @SPMT35@
 1 SOUR @SPMT36@
@@ -90187,6 +90292,14 @@
 1 SOUR @SPMTV17@
 1 SOUR @SPMTV18@
 1 SOUR @SPMTV19@
+1 SOUR @SPMTV22@
+1 SOUR @SPMTV23@
+1 SOUR @SPMTV24@
+1 SOUR @SPMTV25@
+1 SOUR @SPMTV26@
+1 SOUR @SPMTV27@
+1 SOUR @SPMTV28@
+1 SOUR @SPMTV31@
 0 @I974600@ INDI
 1 NAME Antoine /WERNET/
 2 GIVN Antoine
@@ -90268,7 +90381,7 @@
 1 FAMC @F974410@
 1 FAMS @F974561@
 1 NOTE Naissance à 23 h 45 le 5, déclaration le 6 à midi. Le mariage de janvier 1892 donne la même date et les mêmes parents. En septembre, l’acte de reconnaissance de sa nièce le nomme en toutes lettres et le dit frère d’Amélie. En
-2 CONC core manœuvre à Vacon en 1892, il est éclusier à Mauvages au mariage de sa sœur en 1896.
+2 CONC core manœuvre à Vacon en 1892, il est éclusier à Mauvages au mariage de sa sœur en 1896. Manœuvre à Vacon lors de la déclaration de naissance de Nathalie le 9 janvier 1893.
 1 SOUR @SPMTV16@
 1 SOUR @SPMTV13@
 1 SOUR @SPMTV14@
@@ -90278,6 +90391,7 @@
 1 SOUR @SPMTV5@
 1 SOUR @SPMT35@
 1 SOUR @SPMT34@
+1 SOUR @SPMTV29@
 0 @I974604@ INDI
 1 NAME Jean André /HECTOR/
 2 GIVN Jean André
@@ -90902,20 +91016,31 @@
 2 SURN BRUHMULLER
 1 SEX M
 1 BIRT
-2 DATE ABT 1914
+2 DATE 27 AUG 1914
 2 PLAC Massachusetts, États-Unis
-2 SOUR @SMLD1@
+2 SOUR @SBVA1@
+2 SOUR @SMLD92@
 2 SOUR @SMLD93@
 1 RESI
 2 DATE 5 JAN 1920
 2 PLAC Malden, Massachusetts, États-Unis
 2 SOUR @SMLD1@
 2 SOUR @SMLD89@
+1 DEAT
+2 DATE 13 OCT 1974
+2 SOUR @SBVA1@
+2 SOUR @SMLD92@
+1 EVEN
+2 DATE FROM 2 NOV 1942 TO 7 DEC 1945
+2 SOUR @SBVA1@
+2 SOUR @SMLD93@
+2 TYPE Service militaire
 1 FAMC @F974550@
 2 STAT challenged
 1 FAMS @F974551@
 1 NOTE Le journal de 1941 donne le fils et le petit-fils de William N. Le garçon de cinq ans qui suit Frances en 1920 est très probablement ce fils. Un soldat du même nom est inscrit à Boston le 2 novembre 1942. Ni sa femme ni ses parents n
-2 CONC e sont nommés sur cette fiche. L’arbre partagé propose une naissance le 27 août 1914 à Boston et un décès le 13 octobre 1974 à Medford. À vérifier par les actes.
+2 CONC e sont nommés sur cette fiche. L’arbre partagé propose une naissance le 27 août 1914 à Boston et un décès le 13 octobre 1974 à Medford. Le BIRLS donne les 27 août 1914 et 13 octobre 1974. L’entrée du 2 novembre 1942 correspo
+2 CONC nd à la fiche de Boston. Fin du service actif le 7 décembre 1945. Les lieux précis et la filiation restent à vérifier par l’état civil.
 1 SOUR @SMLD1@
 1 SOUR @SMLD89@
 1 SOUR @SMLD18@
@@ -90925,6 +91050,7 @@
 1 SOUR @SMLD96@
 1 SOUR @SMLD97@
 1 SOUR @SMLD92@
+1 SOUR @SBVA1@
 0 @I974752@ INDI
 1 NAME William N. III /BRUHMULLER/
 2 GIVN William N. III
@@ -90934,12 +91060,17 @@
 2 DATE 10 AUG 1935
 2 PLAC Malden, Massachusetts, États-Unis
 2 SOUR @SMLD98@
+2 SOUR @SBVA1@
 1 DEAT
 2 DATE 23 SEP 2016
 2 PLAC Atlanta, Géorgie, États-Unis
 2 SOUR @SMLD98@
 2 SOUR @SMLD99@
 2 SOUR @SMLD101@
+1 EVEN
+2 DATE FROM 12 JAN 1953 TO 16 MAR 1978
+2 SOUR @SBVA1@
+2 TYPE Service actif dans la marine américaine
 1 OCCU Nageur de combat et maître-chien dans la marine américaine
 2 SOUR @SMLD98@
 2 SOUR @SMLD99@
@@ -90974,7 +91105,8 @@
 1 FAMC @F974551@
 2 STAT challenged
 1 NOTE Bill est très probablement le petit-fils nommé dans le journal de Malden en 1941. Le lieu de naissance, le nom avec son initiale et le suffixe III concordent. Vérifier la filiation sur l’acte de naissance. Le lien de son arrière-gr
-2 CONC and-mère présumée, Catherine de Malden, avec les Leidinger de Falck reste une autre question.
+2 CONC and-mère présumée, Catherine de Malden, avec les Leidinger de Falck reste une autre question. Dans le BIRLS, le marin est entré dans la Navy le 12 janvier 1953 et a quitté le service actif le 16 mars 1978. La date de décès du 27 s
+2 CONC eptembre 2016 diffère de celle publiée dans l’avis et reprise par les plongeurs. Nous retenons le 23 en attendant l’acte.
 1 SOUR @SMLD98@
 1 SOUR @SMLD99@
 1 SOUR @SMLD101@
@@ -90988,6 +91120,7 @@
 1 SOUR @SMLD107@
 1 SOUR @SMLD108@
 1 SOUR @SMLD109@
+1 SOUR @SBVA1@
 0 @I974760@ INDI
 1 NAME Marie Marguerite /GARNIER/
 2 GIVN Marie Marguerite
@@ -91024,10 +91157,12 @@
 2 PLAC Clermont-en-Argonne (Meuse)
 2 SOUR @SPMTV13@
 1 FAMS @F974561@
-1 NOTE Fille de Pierre Nicolas Thiébaut, propriétaire, et de Marie Thiébaut. Tous deux assistent au mariage à Vacon. Jules Evrard, marchand de fromages, est témoin et ami de l’épouse.
+1 NOTE Fille de Pierre Nicolas Thiébaut, propriétaire, et de Marie Thiébaut. Tous deux assistent au mariage à Vacon. Jules Evrard, marchand de fromages, est témoin et ami de l’épouse. Mère de Nathalie Céleste Suzanne le 9 janvier 189
+2 CONC 3 à Vacon.
 1 SOUR @SPMTV13@
 1 SOUR @SPMTV14@
 1 SOUR @SPMTV5@
+1 SOUR @SPMTV29@
 0 @I974762@ INDI
 1 NAME Joseph Nicolas /JOLY/
 2 GIVN Joseph Nicolas
@@ -91073,11 +91208,55 @@
 2 DATE 11 MAY 1859
 2 PLAC Mauvages (Meuse)
 2 SOUR @SPMTV18@
-2 SOUR @SPMTV19@
+2 SOUR @SPMTV31@
+1 DEAT
+2 DATE 28 MAY 1910
+2 PLAC Paris 20ᵉ
+2 SOUR @SPMTV31@
+1 OCCU Gardien de la paix
+2 DATE 13 JUN 1889
+2 PLAC Paris 12ᵉ
+2 SOUR @SPMTV32@
+1 OCCU Gardien de la paix
+2 DATE 13 FEB 1891
+2 PLAC Paris 13ᵉ
+2 SOUR @SPMTV37@
+1 OCCU Gardien de la paix
+2 DATE 5 DEC 1892
+2 PLAC Paris 13ᵉ
+2 SOUR @SPMTV38@
+1 OCCU Gardien de la paix
+2 DATE 25 JUL 1894
+2 PLAC Paris 13ᵉ
+2 SOUR @SPMTV41@
+1 OCCU Gardien de la paix
+2 DATE 22 NOV 1896
+2 PLAC Paris 13ᵉ
+2 SOUR @SPMTV39@
+1 OCCU Gardien de la paix
+2 DATE 1 APR 1901
+2 PLAC Paris 13ᵉ
+2 SOUR @SPMTV40@
+1 OCCU Journalier
+2 DATE 28 MAY 1910
+2 PLAC Paris 20ᵉ
+2 SOUR @SPMTV31@
 1 FAMC @F974410@
-1 NOTE Né à deux heures de l’après-midi, rue sous l’Église, déclaré trois heures après. Un menuisier et un bourrelier, tous deux amis du père, sont témoins.
+1 FAMS @F974575@
+1 NOTE Né à deux heures de l’après-midi, rue sous l’Église, déclaré trois heures après. Un menuisier et un bourrelier, tous deux amis du père, sont témoins. Gardien de la paix avenue Ledru-Rollin en 1889, journalier en 1910. L’ac
+2 CONC te de décès nomme ses parents et donne sa date de naissance exacte à Mauvages. Il meurt à Tenon le 28 mai à 19 heures. Son épouse Rose Aubray est concierge. Quatre naissances de 1891 à 1901 situent le ménage rue des Gobelins, a
+2 CONC u 9 puis au 12 puis au 15. Émile meurt au n° 12 en juillet 1894.
 1 SOUR @SPMTV18@
 1 SOUR @SPMTV19@
+1 SOUR @SPMTV31@
+1 SOUR @SPMTV32@
+1 SOUR @SPMTV36@
+1 SOUR @SPMT3@
+1 SOUR @SPMTV37@
+1 SOUR @SPMTV38@
+1 SOUR @SPMTV39@
+1 SOUR @SPMTV40@
+1 SOUR @SPMTV41@
 0 @I974770@ INDI
 1 NAME Maurice Octave /CROSNIER/
 2 GIVN Maurice Octave
@@ -91258,6 +91437,317 @@
 1 SOUR @SRHO2@
 1 SOUR @SRHO8@
 1 SOUR @SRHO9@
+0 @I974785@ INDI
+1 NAME Jean Charles Simon /GOUSSIER/
+2 GIVN Jean Charles Simon
+2 SURN GOUSSIER
+1 SEX M
+1 BIRT
+2 DATE 8 DEC 1736
+2 PLAC Châlons-en-Champagne, Marne, France
+2 SOUR @SCHAL4@
+1 BAPM
+2 DATE 9 DEC 1736
+2 PLAC Saint-Alpin, Châlons-en-Champagne, Marne, France
+2 SOUR @SCHAL4@
+1 FAMC @F968302@
+1 NOTE Baptisé à Saint-Alpin le 9 décembre. Une tache masque une partie des prénoms, lisibles en marge. Son parrain Simon Goussier est dit son oncle.
+1 SOUR @SCHAL4@
+1 SOUR @SCHAL5@
+1 SOUR @SCHAL1@
+1 SOUR @SCHAL2@
+0 @I974786@ INDI
+1 NAME Joseph /GARNIER/
+2 GIVN Joseph
+2 SURN GARNIER
+1 SEX M
+1 OCCU Manouvrier
+2 DATE 5 NOV 1849
+2 PLAC Luméville-en-Ornois (Meuse)
+2 SOUR @SPMTV25@
+1 FAMS @F974573@
+1 NOTE Domicilié à Luméville, âgé de 67 ans au mariage de son fils Victor.
+1 SOUR @SPMTV25@
+1 SOUR @SPMTV26@
+0 @I974787@ INDI
+1 NAME Madelaine /COURTOIS/
+2 GIVN Madelaine
+2 SURN COURTOIS
+1 SEX F
+1 DEAT
+2 DATE 10 MAR 1847
+2 PLAC Luméville-en-Ornois (Meuse)
+2 SOUR @SPMTV25@
+2 SOUR @SPMTV26@
+1 FAMS @F974573@
+1 NOTE Le mariage de Victor donne la date de décès de sa mère. Le dix mars est ajouté entre les lignes et approuvé page suivante.
+1 SOUR @SPMTV25@
+1 SOUR @SPMTV26@
+0 @I974788@ INDI
+1 NAME Nicolas /SALME/
+2 GIVN Nicolas
+2 SURN SALME
+1 SEX M
+1 OCCU Cloutier
+2 DATE 5 NOV 1849
+2 PLAC Luméville-en-Ornois (Meuse)
+2 SOUR @SPMTV25@
+1 FAMS @F974574@
+1 NOTE Il déclare la naissance de Marguerite Victoire en 1825 et signe au mariage en 1849.
+1 SOUR @SPMTV22@
+1 SOUR @SPMTV25@
+1 SOUR @SPMTV26@
+1 SOUR @SPMTV27@
+0 @I974789@ INDI
+1 NAME Jeanne /BUSSY/
+2 GIVN Jeanne
+2 SURN BUSSY
+1 SEX F
+1 OCCU Cloutière
+2 DATE 5 NOV 1849
+2 PLAC Luméville-en-Ornois (Meuse)
+2 SOUR @SPMTV25@
+1 FAMS @F974574@
+1 NOTE Âgée de 28 ans à la naissance de sa fille en 1825. Au mariage de 1849, le mot cloutiers s’applique aux deux parents. Elle signe Jeanne Bussy.
+1 SOUR @SPMTV22@
+1 SOUR @SPMTV25@
+1 SOUR @SPMTV26@
+1 SOUR @SPMTV27@
+0 @I974790@ INDI
+1 NAME Rose /AUBRAY/
+2 GIVN Rose
+2 SURN AUBRAY
+1 SEX F
+1 BIRT
+2 DATE ABT 1864
+2 SOUR @SPMTV32@
+2 SOUR @SPMTV31@
+1 OCCU Concierge
+2 DATE 29 MAY 1910
+2 PLAC Paris 20ᵉ
+2 SOUR @SPMTV31@
+1 OCCU Concierge
+2 DATE 12 AUG 1916
+2 PLAC Paris 20ᵉ
+2 SOUR @SPMTV42@
+1 FAMS @F974575@
+1 NOTE Elle a 25 ans en juin 1889, à la naissance de sa fille, et 46 au décès de Paul en mai 1910. Sans profession en 1889, elle est concierge en 1910, au 3 rue des Mûriers à Paris. Quatre naissances de 1891 à 1901 situent le ménage ru
+2 CONC e des Gobelins, au 9 puis au 12 puis au 15. Émile meurt au n° 12 en juillet 1894. En août 1916, veuve et toujours concierge à la même adresse, elle signe au mariage d’Alice.
+1 SOUR @SPMTV32@
+1 SOUR @SPMTV31@
+1 SOUR @SPMTV36@
+1 SOUR @SPMTV37@
+1 SOUR @SPMTV38@
+1 SOUR @SPMTV39@
+1 SOUR @SPMTV40@
+1 SOUR @SPMTV41@
+1 SOUR @SPMTV42@
+0 @I974791@ INDI
+1 NAME Marie Amélie Eugénie /GARNIER/
+2 GIVN Marie Amélie Eugénie
+2 SURN GARNIER
+1 SEX F
+1 BIRT
+2 DATE 11 JUN 1889
+2 PLAC Paris 12ᵉ
+2 SOUR @SPMTV32@
+1 FAMC @F974575@
+1 NOTE Née à vingt heures au 30 avenue Ledru-Rollin. Déclarée par son père le 13 juin. La table annuelle ne donne que ses deux premiers prénoms.
+1 SOUR @SPMTV32@
+1 SOUR @SPMTV33@
+1 SOUR @SPMTV34@
+1 SOUR @SPMTV36@
+0 @I974792@ INDI
+1 NAME Nathalie Céleste Suzanne /GARNIER/
+2 GIVN Nathalie Céleste Suzanne
+2 SURN GARNIER
+1 SEX F
+1 BIRT
+2 DATE 9 JAN 1893
+2 PLAC Vacon (Meuse)
+2 SOUR @SPMTV29@
+1 DEAT
+2 DATE 18 JUL 1971
+2 PLAC Chauny, Aisne, France
+2 SOUR @SPMTV29@
+2 SOUR @SPFD11@
+1 FAMC @F974561@
+1 NOTE Née à cinq heures du matin. Son grand-père Victor figure comme témoin. La mention marginale de Chauny et le fichier de 1971 concordent.
+1 SOUR @SPMTV29@
+1 SOUR @SPMTV30@
+1 SOUR @SPFD11@
+1 SOUR @SPMTV13@
+0 @I974793@ INDI
+1 NAME Eugène Paul Louis /GARNIER/
+2 GIVN Eugène Paul Louis
+2 SURN GARNIER
+1 SEX M
+1 BIRT
+2 DATE 10 FEB 1891
+2 PLAC Paris 13ᵉ
+2 SOUR @SPMTV37@
+1 FAMC @F974575@
+1 NOTE Né à vingt-deux heures au 9 rue des Gobelins. Le 13 février, son père et les deux témoins sont tous trois gardiens de la paix.
+1 SOUR @SPMTV37@
+1 SOUR @SPMTV36@
+0 @I974794@ INDI
+1 NAME Émile /GARNIER/
+2 GIVN Émile
+2 SURN GARNIER
+1 SEX M
+1 BIRT
+2 DATE 3 DEC 1892
+2 PLAC Paris 14ᵉ
+2 SOUR @SPMTV38@
+1 DEAT
+2 DATE 25 JUL 1894
+2 PLAC Paris 13ᵉ
+2 SOUR @SPMTV41@
+1 FAMC @F974575@
+1 NOTE Né à quatre heures du matin, faubourg Saint-Jacques. L’acte du 5 porte « le trois courant ». Mort à une heure du matin au 12 rue des Gobelins, à près de vingt mois. Son père déclare le décès avec un mégissier de la même ma
+2 CONC ison.
+1 SOUR @SPMTV38@
+1 SOUR @SPMTV41@
+1 SOUR @SPMTV36@
+0 @I974795@ INDI
+1 NAME Alice Sarah /GARNIER/
+2 GIVN Alice Sarah
+2 SURN GARNIER
+1 SEX F
+1 BIRT
+2 DATE 19 NOV 1896
+2 PLAC Paris 14ᵉ
+2 SOUR @SPMTV39@
+2 SOUR @SPMTV42@
+1 FAMC @F974575@
+1 FAMS @F974576@
+1 NOTE Née à deux heures du matin au 123 boulevard de Port-Royal. La marge signale son mariage avec Alexandre Ribemont le 12 août 1916 à Paris 20ᵉ. Lors de son mariage, elle habite avec sa mère au 3 rue des Mûriers. Le jugement de divor
+2 CONC ce du 29 mars 1933 est transcrit le 2 septembre suivant.
+1 SOUR @SPMTV39@
+1 SOUR @SPMTV36@
+1 SOUR @SPMTV42@
+0 @I974796@ INDI
+1 NAME Georges Joseph /GARNIER/
+2 GIVN Georges Joseph
+2 SURN GARNIER
+1 SEX M
+1 BIRT
+2 DATE 29 MAR 1901
+2 PLAC Paris 14ᵉ
+2 SOUR @SPMTV40@
+1 DEAT
+2 DATE 13 SEP 1947
+2 PLAC Bagnolet, Seine-Saint-Denis, France
+2 SOUR @SPMTV40@
+1 FAMC @F974575@
+1 NOTE Né à onze heures et demie du matin au 123 boulevard de Port-Royal. La mention en marge donne son décès à Bagnolet en 1947.
+1 SOUR @SPMTV40@
+1 SOUR @SPMTV36@
+0 @I974797@ INDI
+1 NAME Alexandre /RIBEMONT/
+2 GIVN Alexandre
+2 SURN RIBEMONT
+1 SEX M
+1 BIRT
+2 DATE 1 JAN 1890
+2 PLAC Paris 10ᵉ
+2 SOUR @SPMTV42@
+1 OCCU Machiniste
+2 DATE 12 AUG 1916
+2 PLAC Paris 20ᵉ
+2 SOUR @SPMTV42@
+1 FAMS @F974576@
+1 NOTE Le mariage le dit fils de Benoît Joseph Ribemont, journalier, et d’Adélaïde Uhl. Il habite avec eux rue des Lyanes. Le divorce du 29 mars 1933 est inscrit en marge.
+1 SOUR @SPMTV42@
+0 @I974798@ INDI
+1 NAME Wilhelm /BRÜHMÜLLER/
+2 GIVN Wilhelm
+2 SURN BRÜHMÜLLER
+1 SEX M
+1 OCCU Ouvrier mineur
+2 DATE 5 MAR 1885
+2 PLAC Moyeuvre-Grande (Moselle)
+2 SOUR @SBFL13@
+1 OCCU Mineur
+2 DATE 22 JUN 1886
+2 PLAC Moyeuvre-Grande (Moselle)
+2 SOUR @SBFL14@
+1 ASSO @I974261@
+2 RELA Identité possible
+2 SOUR @SBFL13@
+2 SOUR @SBFL14@
+2 SOUR @SMLD14@
+2 SOUR @SMLD15@
+1 FAMS @F974577@
+1 NOTE Il déclare ses deux fils à Gross-Moyeuvre. Les deux actes portent sa signature. Guillaume de Falck et William de Malden restent deux rapprochements à vérifier.
+1 SOUR @SBFL13@
+1 SOUR @SBFL14@
+1 SOUR @SBFL1@
+1 SOUR @SBFL10@
+1 SOUR @SMLD14@
+0 @I974799@ INDI
+1 NAME Katharina /LEIDINGER/
+2 GIVN Katharina
+2 SURN LEIDINGER
+1 SEX F
+1 ASSO @I960024@
+2 RELA Identité possible
+2 SOUR @SBFL1@
+2 SOUR @SBFL13@
+2 SOUR @SBFL14@
+2 SOUR @SMV29@
+1 ASSO @I974260@
+2 RELA Identité possible
+2 SOUR @SBFL13@
+2 SOUR @SBFL14@
+2 SOUR @SMLD14@
+2 SOUR @SMLD15@
+2 SOUR @SMLD30@
+1 FAMS @F974577@
+1 NOTE Ses deux fils naissent chez elle à Gross-Moyeuvre. Les deux actes la disent sans profession. La filiation de Katharina ne figure dans aucun des deux actes. Les liens avec Falck et Malden sont hypothétiques.
+1 SOUR @SBFL13@
+1 SOUR @SBFL14@
+1 SOUR @SBFL1@
+1 SOUR @SMV29@
+1 SOUR @SMLD14@
+1 SOUR @SMLD15@
+0 @I974800@ INDI
+1 NAME Johann Wilhelm /BRÜHMÜLLER/
+2 GIVN Johann Wilhelm
+2 SURN BRÜHMÜLLER
+1 SEX M
+1 BIRT
+2 DATE 4 MAR 1885
+2 PLAC Moyeuvre-Grande (Moselle)
+2 SOUR @SBFL13@
+1 FAMC @F974577@
+1 NOTE Né à six heures et demie du matin, déclaré le lendemain. Jean Guillaume dans le relevé. Décès possible la même année, acte à retrouver. Il est trop jeune pour être le Johann de six ans du Westernland.
+1 SOUR @SBFL13@
+1 SOUR @SBFL6@
+1 SOUR @SMLD27@
+0 @I974801@ INDI
+1 NAME Jacob /BRÜHMÜLLER/
+2 GIVN Jacob
+2 SURN BRÜHMÜLLER
+1 SEX M
+1 BIRT
+2 DATE 22 JUN 1886
+2 PLAC Moyeuvre-Grande (Moselle)
+2 SOUR @SBFL14@
+1 FAMC @F974577@
+1 ASSO @I974266@
+2 RELA Identité possible
+2 SOUR @SBFL14@
+2 SOUR @SMLD14@
+2 SOUR @SMLD15@
+2 SOUR @SMLD27@
+1 NOTE Né à une heure du matin. Jacques dans le relevé, Jacob dans le texte et en marge. L’âge convient au nourrisson du Westernland. Le Jacob de Malden est donné né un an plus tôt en 1900. Ne compter qu’une seule naissance en Mosell
+2 CONC e.
+1 SOUR @SBFL14@
+1 SOUR @SBFL7@
+1 SOUR @SMLD27@
+1 SOUR @SMLD14@
+1 SOUR @SMLD15@
 0 @I940026@ INDI
 1 NAME Thomas /ANDRES/
 2 GIVN Thomas
@@ -98971,6 +99461,7 @@
 1 HUSB @I968205@
 1 WIFE @I968206@
 1 CHIL @I968201@
+1 CHIL @I974785@
 1 MARR
 2 DATE 14 FEB 1735
 2 PLAC Châlons-en-Champagne, Marne, France
@@ -98978,11 +99469,19 @@
 2 SOUR @SGOU29@
 2 SOUR @SGOU35@
 2 SOUR @SGOU36@
+2 SOUR @SCHAL1@
+2 SOUR @SCHAL2@
+2 SOUR @SCHAL4@
+2 SOUR @SCHAL5@
 2 NOTE Mariage à confirmer sur le registre. Date proposée par les arbres en ligne.
 1 SOUR @SGOU28@
 1 SOUR @SGOU29@
 1 SOUR @SGOU35@
 1 SOUR @SGOU36@
+1 SOUR @SCHAL1@
+1 SOUR @SCHAL2@
+1 SOUR @SCHAL4@
+1 SOUR @SCHAL5@
 0 @F968303@ FAM
 1 HUSB @I968207@
 1 WIFE @I968208@
@@ -99004,6 +99503,7 @@
 1 CHIL @I968205@
 1 SOUR @SGOU28@
 1 SOUR @SGOU35@
+1 SOUR @SCHAL1@
 0 @F968305@ FAM
 1 HUSB @I968217@
 1 WIFE @I968218@
@@ -99013,9 +99513,11 @@
 2 PLAC Châlons-en-Champagne, Marne, France
 2 SOUR @SGOU33@
 2 SOUR @SGOU34@
+2 SOUR @SCHAL1@
 2 NOTE Mariage à confirmer sur le registre. Date proposée par les arbres en ligne.
 1 SOUR @SGOU33@
 1 SOUR @SGOU34@
+1 SOUR @SCHAL1@
 0 @F968306@ FAM
 1 HUSB @I968219@
 1 WIFE @I968220@
@@ -103462,6 +103964,22 @@
 1 CHIL @I974691@
 1 CHIL @I974763@
 1 CHIL @I974764@
+1 MARR
+2 DATE 5 NOV 1849
+2 PLAC Luméville-en-Ornois (Meuse)
+2 SOUR @SPMT34@
+2 SOUR @SPMT36@
+2 SOUR @SPMTV17@
+2 SOUR @SPMTV18@
+2 SOUR @SPMTV16@
+2 SOUR @SPMTV1@
+2 SOUR @SPMTV3@
+2 SOUR @SPMTV13@
+2 SOUR @SPMTV15@
+2 SOUR @SPMTV25@
+2 SOUR @SPMTV26@
+2 SOUR @SPMTV24@
+2 SOUR @SPMTV27@
 1 SOUR @SPMT34@
 1 SOUR @SPMT36@
 1 SOUR @SPMTV17@
@@ -103471,6 +103989,10 @@
 1 SOUR @SPMTV3@
 1 SOUR @SPMTV13@
 1 SOUR @SPMTV15@
+1 SOUR @SPMTV25@
+1 SOUR @SPMTV26@
+1 SOUR @SPMTV24@
+1 SOUR @SPMTV27@
 0 @F974411@ FAM
 1 HUSB @I974600@
 1 WIFE @I974601@
@@ -103588,6 +104110,7 @@
 0 @F974561@ FAM
 1 HUSB @I974603@
 1 WIFE @I974761@
+1 CHIL @I974792@
 1 MARR
 2 DATE 23 JAN 1892
 2 PLAC Vacon (Meuse)
@@ -103633,6 +104156,59 @@
 1 SOUR @SRHO1@
 1 SOUR @SRHO2@
 1 SOUR @SRHO3@
+0 @F974573@ FAM
+1 HUSB @I974786@
+1 WIFE @I974787@
+1 CHIL @I974598@
+1 SOUR @SPMTV25@
+1 SOUR @SPMTV26@
+0 @F974574@ FAM
+1 HUSB @I974788@
+1 WIFE @I974789@
+1 CHIL @I974599@
+1 SOUR @SPMTV22@
+1 SOUR @SPMTV25@
+1 SOUR @SPMTV26@
+0 @F974575@ FAM
+1 HUSB @I974764@
+1 WIFE @I974790@
+1 MARR Y
+2 SOUR @SPMTV32@
+2 SOUR @SPMTV31@
+2 NOTE Époux selon les actes de 1889 et de 1910. Lieu et date à rechercher.
+1 CHIL @I974791@
+1 CHIL @I974793@
+1 CHIL @I974794@
+1 CHIL @I974795@
+1 CHIL @I974796@
+1 SOUR @SPMTV32@
+1 SOUR @SPMTV31@
+0 @F974576@ FAM
+1 HUSB @I974797@
+1 WIFE @I974795@
+1 MARR
+2 DATE 12 AUG 1916
+2 PLAC Paris 20ᵉ
+2 SOUR @SPMTV42@
+2 SOUR @SPMTV39@
+1 DIV
+2 DATE 29 MAR 1933
+2 PLAC Tribunal civil de la Seine
+2 SOUR @SPMTV42@
+2 NOTE Transcrit le 2 septembre 1933, selon la mention marginale du mariage.
+1 SOUR @SPMTV42@
+1 SOUR @SPMTV39@
+0 @F974577@ FAM
+1 HUSB @I974798@
+1 WIFE @I974799@
+1 MARR Y
+2 SOUR @SBFL13@
+2 SOUR @SBFL14@
+2 NOTE Époux aux naissances de 1885 et 1886. Vérifier leur identité au mariage de Falck.
+1 CHIL @I974800@
+1 CHIL @I974801@
+1 SOUR @SBFL13@
+1 SOUR @SBFL14@
 0 @F940036@ FAM
 1 HUSB @I940036@
 1 WIFE @I197@
@@ -139585,13 +140161,13 @@
 1 TITL Filae, relevés associatifs, Falck 1884. Auguste Bruhmuller, filtres Guillaume et Catherine Leidinger. Résultat filtré à contrôler sur le registre
 1 NOTE https://www.filae.com/search?ln=Bruhmuller&fn=Auguste&mln=Leidinger&ffn=Guillaume&mfn=Catherine&lon=6.63373&lat=49.22695&gid=3019110&fc=PPL&di=2991627&ri=11071622&pn=Falck%2C+Moselle%2C+Grand+Est%2C+France&pf=1&sy=1884&ey=1884&yf=5
 0 @SBFL6@ SOUR
-1 TITL Filae, relevés associatifs, Moyeuvre-Grande 1885. Jean Guillaume Bruhmuller, deux retours, naissance et décès, filtre Leidinger. Résultat filtré à contrôler sur le registre
+1 TITL Filae, relevés associatifs, Moyeuvre-Grande 1885. Jean Guillaume Bruhmuller, deux retours, naissance et décès, filtre Leidinger. Naissance contrôlée, décès à vérifier
 1 NOTE https://www.filae.com/search?ln=Bruhmuller&fn=Jean+Guillaume&mln=Leidinger&lon=6.0333&lat=49.2507&gid=2991264&fc=PPL&di=2991627&ri=11071622&pn=Moyeuvre-Grande%2C+Moselle%2C+Grand+Est%2C+France&pf=1&sy=1885&ey=1885&yf=5
 0 @SBFL7@ SOUR
-1 TITL Filae, relevés associatifs, Moyeuvre-Grande 1886. Jacques Bruhmuller, filtre Catherine Leidinger. Résultat filtré à contrôler sur le registre
+1 TITL Filae, relevés associatifs, Moyeuvre-Grande 1886. Jacques Bruhmuller, filtre Catherine Leidinger. Jacob dans l’acte n° 102
 1 NOTE https://www.filae.com/search?ln=Bruhmuller&fn=Jacques&mln=Leidinger&mfn=Catherine&lon=6.0333&lat=49.2507&gid=2991264&fc=PPL&di=2991627&ri=11071622&pn=Moyeuvre-Grande%2C+Moselle%2C+Grand+Est%2C+France&pf=1&sy=1886&ey=1886&yf=5
 0 @SBFL8@ SOUR
-1 TITL Filae, relevés associatifs, Moyeuvre-Grande 1892. Frédéric Bruhmuller, filtres Guillaume et Catherine Leidinger. Résultat filtré à contrôler sur le registre
+1 TITL Filae, relevés associatifs, Moyeuvre-Grande 1892. Frédéric Bruhmuller, filtres Guillaume et Catherine Leidinger. Résultat filtré, naissance introuvable lors du contrôle, attribution écartée en l’état
 1 NOTE https://www.filae.com/search?ln=Bruhmuller&fn=Frédéric&mln=Leidinger&mfn=Catherine&ffn=Guillaume&lon=6.0333&lat=49.2507&gid=2991264&fc=PPL&di=2991627&ri=11071622&pn=Moyeuvre-Grande%2C+Moselle%2C+Grand+Est%2C+France&pf=1&sy=1892&ey=1892
 2 CONC &yf=5
 0 @SBFL9@ SOUR
@@ -139805,4 +140381,100 @@
 0 @SLIH15@ SOUR
 1 TITL CICR • Prisonniers de 1914–1918, P 5743. Contre-épreuve. Un autre Paul Provot du 158ᵉ à Bressuire
 1 NOTE https://grandeguerre.icrc.org/fr/List/1341580/897/5743/
+0 @SCHAL1@ SOUR
+1 TITL AD Marne • Châlons, Saint-Sulpice, GG 126, vue 115/180, en bas à gauche puis en haut à droite, f° 116. Charles Goussier et Jeanne Lemoine, mariage du 14 février 1735
+1 NOTE https://archives.marne.fr/ark:/86869/42nbvj1tr3mc/4107633c-b8e3-45ff-90ee-9e316afde766
+0 @SCHAL2@ SOUR
+1 TITL AD Marne • Châlons, Saint-Alpin, GG 8, vue 370/398, en bas à gauche. Naissance et baptême de Pierre Marie Goussier le 21 novembre 1735
+1 NOTE https://archives.marne.fr/ark:/86869/315qkdvw7pcr/43349360-322d-45fe-a8c8-4f28a48842af
+0 @SCHAL3@ SOUR
+1 TITL AD Marne • Châlons, Saint-Alpin, GG 8, vue 369/398. Baptême du 19 novembre 1735 en bas à droite, contrôle de la chronologie
+1 NOTE https://archives.marne.fr/ark:/86869/315qkdvw7pcr/f32a95a3-bc4e-44f7-8afb-40788b85965b
+0 @SCHAL4@ SOUR
+1 TITL AD Marne • Châlons, Saint-Alpin, GG 8, vue 397/398, à droite. Jean Charles Simon Goussier né le 8 décembre 1736 et baptisé le 9, inscription en marge
+1 NOTE https://archives.marne.fr/ark:/86869/315qkdvw7pcr/53e94a28-44ad-4ca5-8643-069000e595b3
+0 @SCHAL5@ SOUR
+1 TITL AD Marne • Châlons, Saint-Alpin, 2 E 788/4, table des baptêmes 1724–1781, vue 49/124. Goussier, dernière ligne de gauche et suite à droite
+1 NOTE https://archives.marne.fr/ark:/86869/gpsvbx9t403q/38c8e922-db55-4e6d-9768-e858e520615a
+0 @SROS73@ SOUR
+1 TITL KZ-Gedenkstätte Dachau • Livre des morts, Luzian Kieffer, 15 avril 1882 – 13 février 1945. Ouvrir « weitere Informationen » pour le métier et le domicile
+1 NOTE https://gedenkbuch.kz-gedenkstaette-dachau.de/de/memorial-interpretations/list?search=Kieffer
+0 @SROS74@ SOUR
+1 TITL Fondation pour la mémoire de la déportation • I.74, convoi du 24 janvier 1943. Homonyme Lucien Kieffer, né à Saint-Avold le 24 juillet 1908, matricule 59346 à Sachsenhausen
+1 NOTE https://www.bddm.org/liv/details.php?id=I.74.#KIEFFER
+0 @SROS75@ SOUR
+1 TITL KZ-Gedenkstätte Dachau • Le projet de livre numérique des morts du camp et de ses annexes
+1 NOTE https://www.kz-gedenkstaette-dachau.de/forschung-und-sammlung/digitales-gedenkbuch/
+0 @SBVA1@ SOUR
+1 TITL Department of Veterans Affairs • BIRLS via Reclaim The Records. Rechercher Bruhmuller, déplier les deux William N. nés en 1914 et 1935 pour comparer les états de service
+1 NOTE https://www.birls.org/#search
+0 @SPMTV22@ SOUR
+1 TITL AD Meuse • Luméville-en-Ornois, 2 E 317 (4), vue 185, n° 3 en bas à gauche. Naissance de Marguerite Victoire Salme le 21 septembre 1825
+1 NOTE https://archives.meuse.fr/ark:/52669/dkg2rnc8h5f7/8c8f64da-d680-480a-9a7d-de6466341e2e
+0 @SPMTV23@ SOUR
+1 TITL AD Meuse • Luméville-en-Ornois, 2 E 317 (4), vue 186. Table annuelle des naissances de 1825
+1 NOTE https://archives.meuse.fr/ark:/52669/dkg2rnc8h5f7/ea605350-b710-452e-a931-a2cbcae845eb
+0 @SPMTV24@ SOUR
+1 TITL AD Meuse • Luméville-en-Ornois, 1 E 313, vue 21, première ligne à droite. Table des mariages, Garnier et Salme
+1 NOTE https://archives.meuse.fr/ark:/52669/6jbc3nwktf7v/447cfa91-3e67-4571-adff-1b553d3de698
+0 @SPMTV25@ SOUR
+1 TITL AD Meuse • Luméville-en-Ornois, 2 E 317 (6), vue 130 à droite, mariage n° 4 du 5 novembre 1849. Dates de naissance et parents de Victor et Marguerite Victoire
+1 NOTE https://archives.meuse.fr/ark:/52669/z419gsl0qmt3/2d999608-83bf-4975-a44b-1a1714266df2
+0 @SPMTV26@ SOUR
+1 TITL AD Meuse • Luméville-en-Ornois, 2 E 317 (6), vue 131 à gauche. Suite du mariage n° 4, les signatures de Victoire Salme et Jeanne Bussy
+1 NOTE https://archives.meuse.fr/ark:/52669/z419gsl0qmt3/01f93e67-ded3-4831-b602-6531c147dd73
+0 @SPMTV27@ SOUR
+1 TITL AD Meuse • Vacon, 2 E 537 (9), vue 133, décès n° 3 le 16 mars 1901, en haut à gauche. Victoire Marguerite Salme à l’écluse n° 11
+1 NOTE https://archives.meuse.fr/ark:/52669/b4q286np139z/83058237-fd0e-4127-aa4e-09ef4afb3945
+0 @SPMTV28@ SOUR
+1 TITL AD Meuse • Vacon, 1 E 529, vue 42, avant-dernière ligne de gauche. Table des décès, Salme
+1 NOTE https://archives.meuse.fr/ark:/52669/zb0nqpr76v3h/e657d30a-5ac3-4363-b26a-397cf0bbc83b
+0 @SPMTV29@ SOUR
+1 TITL AD Meuse • Vacon, 2 E 537 (9), vue 1 à droite, naissance n° 1 du 9 janvier 1893. Nathalie Céleste Suzanne Garnier, décès en marge
+1 NOTE https://archives.meuse.fr/ark:/52669/b4q286np139z/70b3f902-1654-4c5d-a1a2-c269a6590035
+0 @SPMTV30@ SOUR
+1 TITL Insee via MatchID • Nathalie Céleste Suzanne Garnier, fichier de 1971 ligne 97 900. Chauny, 18 juillet 1971, n° 136
+1 NOTE https://deces.matchid.io/deces/api/v1/search?lastName=Garnier&birthDate=09%2F01%2F1893&size=10&fuzzy=false
+0 @SPMTV31@ SOUR
+1 TITL Archives de Paris • Paris 20ᵉ, 20D 230, vue 22 en bas à droite. Décès de Paul Victor Garnier le 28 mai 1910, acte n° 2284 du lendemain
+1 NOTE https://archives.paris.fr/_recherche-images/show/420878/image/297999/21/full/2670,/0/default.jpg
+0 @SPMTV32@ SOUR
+1 TITL Archives de Paris • Paris 12ᵉ, V4E 6722, vue 17 en bas à gauche, n° 1424 du 13 juin 1889. Marie Amélie Eugénie Garnier, née le 11, fille de Paul Victor et Rose Aubray
+1 NOTE https://archives.paris.fr/_recherche-images/show/390685/image/267806/16/full/3300,/0/default.jpg
+0 @SPMTV33@ SOUR
+1 TITL Archives de Paris • Paris 12ᵉ, V4E 6722, table alphabétique, vue 4, en bas à gauche. Garnier Marie Amélie, n° 1424
+1 NOTE https://archives.paris.fr/_recherche-images/show/390687/image/267808/3/full/2380,/0/default.jpg
+0 @SPMTV34@ SOUR
+1 TITL Archives de Paris • Paris 12ᵉ, D1M9 145, vue 4 à gauche, table décennale. Garnier Marie Amélie Eugénie, 13 juin 1889, date de déclaration
+1 NOTE https://archives.paris.fr/_recherche-images/show/7528/image/7458/3/full/2700,/0/default.jpg
+0 @SPMTV35@ SOUR
+1 TITL BIU Santé, collection de cartes postales, CISA0951, n° 1036. Hôpital Tenon, vue panoramique, cachet de 1908. Licence Ouverte 1.0, via Wikimedia Commons
+1 NOTE https://commons.wikimedia.org/wiki/File:H%C3%B4pital_Tenon_XXe_s_vue_panoramique-CISA0951.jpg
+0 @SPMTV36@ SOUR
+1 TITL Filae • Pistes de naissance, rôles des parents Paul Garnier et Rose Aubray. Ouvrir les actes pour chaque enfant, sans additionner les mentions
+1 NOTE https://www.filae.com/search?ln=Garnier&ffn=Paul&mln=Aubray&sy=1880&ey=1910&yf=5
+0 @SPMTV37@ SOUR
+1 TITL Archives de Paris • 13ᵉ, V4E 6867, vue 15, en haut à gauche, n° 430. Eugène Paul Louis Garnier, né le 10 février 1891, déclaré le 13
+1 NOTE https://archives.paris.fr/_recherche-images/show/391492/image/268613/14/full/2730,/0/default.jpg
+0 @SPMTV38@ SOUR
+1 TITL Archives de Paris • 14ᵉ, V4E 7033, vue 20, en bas à gauche, n° 7058. Émile Garnier, né le 3 décembre 1892, déclaré le 5
+1 NOTE https://archives.paris.fr/_recherche-images/show/392432/image/269553/19/full/2690,/0/default.jpg
+0 @SPMTV39@ SOUR
+1 TITL Archives de Paris • 14ᵉ, V4E 9676, vue 18, en haut à droite, n° 7685. Alice Sarah Garnier, née le 19 novembre 1896, déclarée le 22. Mariage en marge
+1 NOTE https://archives.paris.fr/_recherche-images/show/406024/image/283145/17/full/2580,/0/default.jpg
+0 @SPMTV40@ SOUR
+1 TITL Archives de Paris • 14ᵉ, V4E 9785, vue 12, au milieu à gauche, n° 2812. Georges Joseph Garnier, né le 29 mars 1901, déclaré le 1ᵉʳ avril. Mariage et décès en marge
+1 NOTE https://archives.paris.fr/_recherche-images/show/406617/image/283738/11/full/2720,/0/default.jpg
+0 @SPMTV41@ SOUR
+1 TITL Archives de Paris • 13ᵉ, V4E 9506, vue 16, en haut à droite, n° 1605. Émile Garnier, décès du 25 juillet 1894 au 12 rue des Gobelins
+1 NOTE https://archives.paris.fr/_recherche-images/show/405191/image/282312/15/full/2830,/0/default.jpg
+0 @SPMTV42@ SOUR
+1 TITL Archives de Paris • 20ᵉ, 20M 312, vue 20, en bas à gauche puis en haut à droite, n° 803. Alexandre Ribemont et Alice Sarah Garnier, mariage du 12 août 1916. Signatures de la fille et de la mère, jugement de 1933 en marge
+1 NOTE https://archives.paris.fr/_recherche-images/show/448633/image/325754/19/full/2840,/0/default.jpg
+0 @SBFL13@ SOUR
+1 TITL Moyeuvre-Grande, naissances de Gross-Moyeuvre, 1885, n° 25 du 5 mars. Johann Wilhelm Brühmüller, né le 4. Relevé de l’acte
+1 NOTE https://github.com/nclsppr/racines/blob/main/archives/Moyeuvre-Bruehmueller.md#johann-wilhelm
+0 @SBFL14@ SOUR
+1 TITL Moyeuvre-Grande, naissances de Gross-Moyeuvre, 1886, n° 102 du 22 juin. Jacob Brühmüller, né le jour même. Relevé de l’acte
+1 NOTE https://github.com/nclsppr/racines/blob/main/archives/Moyeuvre-Bruehmueller.md#jacob
 0 TRLR

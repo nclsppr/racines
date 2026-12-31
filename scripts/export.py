@@ -1462,11 +1462,16 @@ relative_birth_refs.update({974701:['MEL1','MZ25'],974702:['MZ46','MEL5'],974704
 relative_death_refs.update({974701:['MEL1'],974702:['MEL5','MEL6'],974703:['MEL8'],974704:['MEL8'],974705:['MEL8'],974706:['MEL12']})
 relative_birth_refs.update({965461:['EG8','RHO7'],965459:['CIN1974','GHC41_41'],965477:['GHC44_37','DNE3'],974780:['CIN1977'],974781:['CIN1982','RHO8'],974782:['CIN2022','RHO10']})
 relative_death_refs.update({965461:['EG8'],965459:['CIN1974'],974780:['CIN1977','RHO1'],974781:['CIN1982','RHO2'],974782:['CIN2022','RHO3','DNE6','RHO6']})
+relative_birth_refs.update({968201:['CHAL2'],974785:['CHAL4'],974598:['PMTV25'],974599:['PMTV22','PMTV25'],974764:['PMTV18','PMTV31'],974790:['PMTV32','PMTV31'],974791:['PMTV32'],974792:['PMTV29'],974751:['BVA1','MLD92','MLD93'],974752:['MLD98','BVA1']})
+relative_death_refs.update({968215:['CHAL1'],968217:['CHAL1'],968006:['ROS73','ROS64','ROS65'],974598:['PMTV31'],974599:['PMTV27','PMTV28'],974764:['PMTV31'],974787:['PMTV25','PMTV26'],974792:['PMTV29','PFD11'],974751:['BVA1','MLD92']})
+relative_birth_refs.update({974793:['PMTV37'],974794:['PMTV38'],974795:['PMTV39','PMTV42'],974796:['PMTV40'],974797:['PMTV42']})
+relative_death_refs.update({974794:['PMTV41'],974796:['PMTV40']})
+relative_birth_refs.update({974800:['BFL13'],974801:['BFL14']})
 relative_birth_refs[969358]=['BAW4','BAW17']
 for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     refs=sources.split()
     person(i,g,s,sex,private=(960025<=i<=960038 or i>=960075 and i!=960160 and not 960443<=i<=960456 and not 960460<=i<=960477 and not 960480<=i<=960526 and not 965081<=i<=965595 and not 965609<=i<=965678 and not 965710<=i<=965761 and not 969300<=i<=969689 and not 969700<=i<=969763 and not 965812<=i<=965948 and not 971500<=i<=971683
-            and i not in (974783,974784,974740,974741,960319,967051,967052,974015,974016,974281,974407,974450,974451,974452,974464,974466,974471,974473,974475,974517,974519,974529,974530,974542,974543,974544,974545,974546,974575,974595,974598,974599,974600,974601,974603) and not 970118<=i<=970162 and not birth) and not death)
+            and i not in (974798,974799,974786,974787,974788,974789,974783,974784,974740,974741,960319,967051,967052,974015,974016,974281,974407,974450,974451,974452,974464,974466,974471,974473,974475,974517,974519,974529,974530,974542,974543,974544,974545,974546,974575,974595,974598,974599,974600,974601,974603) and not 970118<=i<=970162 and not birth) and not death)
     if i in (974591,974554):
         event('RESI','1937','Francfort-sur-le-Main (Allemagne)',['MYT6','MYT7','MYT8'])
         text_line(2,'NOTE','Dernière résidence indiquée sur les documents de passage en Amérique du Nord.')
@@ -1699,6 +1704,14 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
         text_line(2,'NOTE','Transcription publiée par Stanko Vurnik, p. 123–124. Jean et Marie Melling, enfants de sa sœur, héritent à parts égales. Cankar et la Galerie nationale nomment Agnès.')
     if i==960364:text_line(2,'NOTE','Mort à 20 h. Acte n° 9 du 15 avril 1890.')
     if i==960369:text_line(2,'NOTE','Morte à 18 h. Acte n° 35 du 12 décembre 1890.')
+    if i==968201:event('BAPM','21 NOV 1735','Saint-Alpin, Châlons-en-Champagne (Marne)',['CHAL2'])
+    if i==974785:event('BAPM','9 DEC 1736','Saint-Alpin, Châlons-en-Champagne (Marne)',['CHAL4'])
+    if i==974751:
+        event('EVEN','FROM 2 NOV 1942 TO 7 DEC 1945','',['BVA1','MLD93'])
+        text_line(2,'TYPE','Service militaire')
+    if i==974752:
+        event('EVEN','FROM 12 JAN 1953 TO 16 MAR 1978','',['BVA1'])
+        text_line(2,'TYPE','Service actif dans la marine américaine')
     if i==968006:
         event('EVEN','22 JAN 1944','Natzweiler-Struthof (Bas-Rhin)',['ROS66','ROS67'])
         text_line(2,'TYPE','Immatriculation au camp de Natzweiler')
@@ -1739,7 +1752,29 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     elif i==974595:
         occupation('Laboureur',['PMT41'],'10 SEP 1859','Farschviller (Moselle)')
         occupation('Cultivateur',['PMT34'],'23 MAY 1896','Farschviller (Moselle)')
+    elif i==974599:occupation(job,['PMTV25'],'5 NOV 1849','Luméville-en-Ornois (Meuse)')
+    elif i==974764:
+        occupation('Gardien de la paix',['PMTV32'],'13 JUN 1889','Paris 12ᵉ')
+        occupation('Gardien de la paix',['PMTV37'],'13 FEB 1891','Paris 13ᵉ')
+        occupation('Gardien de la paix',['PMTV38'],'5 DEC 1892','Paris 13ᵉ')
+        occupation('Gardien de la paix',['PMTV41'],'25 JUL 1894','Paris 13ᵉ')
+        occupation('Gardien de la paix',['PMTV39'],'22 NOV 1896','Paris 13ᵉ')
+        occupation('Gardien de la paix',['PMTV40'],'1 APR 1901','Paris 13ᵉ')
+        occupation('Journalier',['PMTV31'],'28 MAY 1910','Paris 20ᵉ')
+    elif i==974798:
+        occupation(job,['BFL13'],'5 MAR 1885','Moyeuvre-Grande (Moselle)')
+        occupation('Mineur',['BFL14'],'22 JUN 1886','Moyeuvre-Grande (Moselle)')
+    elif i==974790:
+        occupation(job,['PMTV31'],'29 MAY 1910','Paris 20ᵉ')
+        occupation(job,['PMTV42'],'12 AUG 1916','Paris 20ᵉ')
+    elif i==974797:occupation(job,['PMTV42'],'12 AUG 1916','Paris 20ᵉ')
+    elif i in (974786,974788,974789):occupation(job,['PMTV25'],'5 NOV 1849','Luméville-en-Ornois (Meuse)')
+    elif i==968006:occupation(job,['ROS73'])
+    elif i==968205:occupation(job,['CHAL4'],'9 DEC 1736','Châlons-en-Champagne (Marne)')
+    elif i==968215:occupation(job,['CHAL1'])
     elif i==974598:
+        occupation('Sabotier',['PMTV25'],'5 NOV 1849','Luméville-en-Ornois (Meuse)')
+        occupation('Éclusier',['PMTV27'],'16 MAR 1901','Vacon (Meuse)')
         occupation('Sabotier',['PMTV17'],'7 JUN 1856','Mauvages (Meuse)')
         occupation('Sabotier',['PMTV18'],'11 MAY 1859','Mauvages (Meuse)')
         occupation('Sabotier',['PMTV16'],'6 NOV 1861','Mauvages (Meuse)')
@@ -2341,6 +2376,12 @@ for f,dad,mum,when,where,ref in parentes.unions:
     if f in (974460,974472):
         event('MARR',refs=ref.split())
         text_line(2,'NOTE','Épouse dans le recensement de 1936. Date et lieu du mariage à retrouver.' if f==974460 else 'Époux dans l’acte de mariage de leur fille en 1819. Date et lieu de leur mariage à retrouver.')
+    if f==974577:
+        event('MARR',refs=ref.split())
+        text_line(2,'NOTE','Époux aux naissances de 1885 et 1886. Vérifier leur identité au mariage de Falck.')
+    if f==974575:
+        event('MARR',refs=['PMTV32','PMTV31'])
+        text_line(2,'NOTE','Époux selon les actes de 1889 et de 1910. Lieu et date à rechercher.')
     if f==974572:
         event('MARR',refs=['RHO1','RHO2'])
         text_line(2,'NOTE','Époux selon les décès de 1977 et 1982. L’attribution du mariage de 1919 à ce couple dépend encore de la vérification des prénoms.')
@@ -2434,6 +2475,9 @@ for f,dad,mum,when,where,ref in parentes.unions:
         text_line(2,'NOTE','13 ventôse an II. Anne Hentz est veuve de Pierre Marie Goussier.')
         event('DIV','24 MAR 1795','Paris',['GOU51','GOU50','GOU45','GOU39'])
         text_line(2,'NOTE','4 germinal an III. La pièce de divorce est citée dans le mariage de Metz.')
+    if f==974576:
+        event('DIV','29 MAR 1933','Tribunal civil de la Seine',['PMTV42'])
+        text_line(2,'NOTE','Transcrit le 2 septembre 1933, selon la mention marginale du mariage.')
     if f==968309:text_line(2,'NOTE','8 pluviôse an V.')
     if f in (964239,964240) or 964244<=f<=964252:text_line(2,'NOTE','Mariage à confirmer sur le registre.')
     if f==964274:text_line(2,'NOTE','Suftgen, n° 6 de 1920, d’après l’acte de décès de Glatz. Le jour pourrait être le 19. À vérifier sur le mariage.')
@@ -2734,6 +2778,19 @@ assert '1 MARR Y' in records['@F974398@'] and '1 CHIL @I974574@' in records['@F9
 assert '2 DATE 5 APR 1884' in records['@I974608@'] and '1 CHIL @I974608@' in records['@F974390@']
 assert '2 DATE 11 AUG 1903' in records['@F974530@'] and records['@F974530@'].count('1 MARR')==1
 assert '2 DATE 4 MAR 1878' in records['@I974730@']
+assert {'2 DATE 21 NOV 1735','2 SOUR @SCHAL2@','1 BAPM'}<=set(records['@I968201@'])
+assert '2 DATE BEF 14 FEB 1735' in records['@I968217@']
+assert '2 DATE 5 NOV 1849' in records['@F974410@']
+assert '2 DATE 21 SEP 1825' in records['@I974599@']
+assert {'2 DATE 3 DEC 1892','2 DATE 25 JUL 1894','2 SOUR @SPMTV41@'}<=set(records['@I974794@'])
+assert '2 DATE 13 SEP 1947' in records['@I974796@']
+assert {'2 DATE 12 AUG 1916','1 DIV','2 DATE 29 MAR 1933','2 SOUR @SPMTV42@'}<=set(records['@F974576@'])
+assert {'2 DATE 4 MAR 1885','2 SOUR @SBFL13@','1 FAMC @F974577@'}<=set(records['@I974800@'])
+assert {'2 DATE 22 JUN 1886','2 SOUR @SBFL14@','1 FAMC @F974577@'}<=set(records['@I974801@'])
+assert '1 ASSO @I974801@' in records['@I974266@'] and '1 FAMC @F974577@' not in records['@I974266@']
+assert '2 DATE 11 JUN 1889' in records['@I974791@']
+assert '2 DATE 13 OCT 1974' in records['@I974751@']
+assert '2 DATE 23 SEP 2016' in records['@I974752@']
 assert '1 MARR Y' in records['@F974572@'] and '1 CHIL @I974782@' in records['@F974572@']
 assert '1 DEAT' not in records['@I965477@'] and '2 DATE 1 MAR 1977' in records['@I974780@']
 assert '2 DATE 26 JUL 1895' in records['@I974781@'] and '2 DATE 19 APR 1922' in records['@I974782@']

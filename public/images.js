@@ -119,3 +119,4 @@ images.paquebot="assets/westernland.jpg";
 images.manifeste1886="assets/westernland-1886.jpg";
 images.valleeLyngdal="assets/lyngdal.jpg";
 images.cheminDonnelay="assets/donnelay-2017.jpg";
+images.tenon1908="assets/tenon-1908.jpg";
