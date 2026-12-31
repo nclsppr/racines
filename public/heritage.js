@@ -4,6 +4,17 @@ const heritageTitle='La médaille de papier de Willy Pieper';
 const heritageDays=['lundi','mardi','mercredi','jeudi','vendredi','samedi','dimanche'];
 const heritagePhoto=(n,alt)=>`<button data-photo="${n}" aria-label="Agrandir · ${e(alt)}">${img(gallery[n][0],alt,'loading="lazy"')}</button>`;
 const heritageLink=(key,label)=>`<a href="${e(S[key].url)}" target="_blank" rel="noopener noreferrer">${label}</a>`;
+function photoLampes(){
+ return `<figure class="rol-hall">
+  <a href="${e(S.ROL99586.url)}" target="_blank" rel="noopener noreferrer">
+   <img src="${e(images.rolHall)}" width="1280" height="923" loading="lazy" alt="Dans le hall de paie, la foule entoure les cercueils couverts de fleurs. L’autel se dresse à droite, entre les sapins.">
+   <img src="${e(images.rolLampes)}" width="1230" height="733" loading="lazy" alt="Détail à droite. Deux lampes de mineur à crochet au milieu des couronnes, entre les cierges.">
+  </a>
+  <figcaption>Merlebach, le 30 mars 1925. Le hall de paie et un détail du même cliché.
+   <small>${heritageLink('ROL99586','Agence Rol, n° 99586')} · BnF, via Wikimedia Commons · Domaine public</small>
+  </figcaption>
+ </figure>`;
+}
 const bilanHudnut=()=>{
  const morts=125+94, blesses=255, captifs=28, doubles=5+6;
  const seuls=captifs-doubles, total=morts+blesses+seuls;
@@ -385,11 +396,11 @@ function heritagePage(){
  <h1 id="h-title">La médaille de papier de Willy Pieper</h1>
  <p>En 1931, un apprenti ferblantier de Merlebach remporte le bronze. Quatre jours après le palmarès, le journal prévient qu’aucune médaille ne sera distribuée.</p>
  <div class="h-tools"><button class="btn" data-tour>Lire l’histoire ${ic('down')}</button><button data-heritage-copy>Partager</button><button data-act="print">Imprimer</button><span role="status" id="h-status"></span></div>
- <div role="navigation" class="h-picks h-digital" aria-label="Cinquante-neuf histoires à découvrir">
+ <div role="navigation" class="h-picks h-digital" aria-label="Soixante histoires à découvrir">
  <a href="#heritage-panoyaux"><span>1915</span>La femme qui signait Émilie · piste côté Willy ${ic('arrow')}</a>
  <a href="#heritage-dentellemoncourt"><span>1914</span>Les cartes que Marie Eugénie a gardées · piste côté Liliane ${ic('arrow')}</a>
  <a href="#heritage-toul"><span>1904</span>Le chauffeur né un 29 février · piste côté Liliane ${ic('arrow')}</a>
- <a href="#heritage-lampes"><span>1925</span>Les trente-deux lampes de Reumaux · piste côté Lucien ${ic('arrow')}</a>
+ <a href="#heritage-lampes"><span>1925</span>Les lampes de Reumaux en images · piste côté Lucien ${ic('arrow')}</a>
  <a href="#heritage-weyer"><span>1695</span>Les prénoms d’Anna Maria et de Brigitte · piste côté Yvette ${ic('arrow')}</a>
  <a href="#heritage-bouquenom"><span>1674</span>Un Tyrolien et deux marques · piste côté Yvette ${ic('arrow')}</a>
  <a href="#heritage-eugenie"><span>1915</span>Les quatre témoins d’Eugénie · piste côté Willy ${ic('arrow')}</a>
@@ -1004,6 +1015,8 @@ function heritagePage(){
  <h3 id="heritage-lampes" tabindex="-1">Les trente-deux lampes de Reumaux</h3>
  <p>Le lundi 30 mars 1925, à Merlebach, tous les magasins sont fermés. ${heritageLink('PXR42','Même les réverbères portent le deuil')}. Au puits Reumaux, les familles entrent dans le hall où les mineurs viennent chercher leur paie. Les places de droite leur sont réservées. Sous la verrière, trente-deux cercueils de bois clair. Sur chacun, ${heritagePassage('lampesreumaux','une lampe de mineur allumée')}.</p>
  <p>Quatre jours plus tôt, la cage du puits est tombée. Parmi les morts, ${heritagePassage('puitsreumaux','Adolphe Lehmann et son fils Charles')}. Le drame a peut-être déjà touché la famille de Lucien, trente-sept ans avant son sauvetage. Françoise Wussler, la femme d’Adolphe, pourrait être une tante de Rose, la mère de Lucien.</p>
+ ${photoLampes()}
+ <p>Regardez en bas à droite du cliché, entre les grands cierges. Sur la lampe du premier rang, on voit même le crochet qui permettait de la suspendre. La photographie ne dit ni le nom des mineurs sous les fleurs ni combien de lampes brûlaient. Pour comprendre le décompte, revenons aux ${heritageLink('PXR34','journaux du lendemain')}.</p>
  <p>Dans la dépêche de Metz, datée de ce même lundi, on lit déjà cinquante-quatre morts. Pourquoi, alors, trente-deux lampes&nbsp;? ${heritageLink('PXR41','Un journal luxembourgeois donne la réponse')}. La veille des obsèques, vingt-deux des mineurs avaient été ramenés au pays.</p>
  <dl class="h-lampes" aria-label="Le décompte du 30 mars 1925">
  <div><dt>Cercueils dans le hall</dt><dd>32</dd></div>
@@ -1015,7 +1028,7 @@ function heritagePage(){
  <p>Sur le ${heritagePassage('bilanreumaux','tableau du souvenir')} du 5 avril, un seul nom sépare le fils du père. C’est celui de Joseph Schnur. Lui aussi venait de Berghaupten.</p>
  <p>Et le gendre&nbsp;? Le 30 mars, ${heritageLink('PXR40','l’Obermosel-Zeitung')} annonce que les Lehmann ont perdu un père, un fils et un gendre. Le lendemain, ${heritageLink('PXR10','le Badischer Beobachter')} reprend presque mot pour mot la même nouvelle. On ne peut donc pas compter deux témoignages indépendants. ${heritagePassage('gendrelehmann','Le troisième homme reste à identifier.')}</p>
  </div>
- ${heritageProof('Le sauvetage de Lucien et les familles de 1925','R1 R2 R4 R7 R8 R9 R10 R11 R14 LY3 LMP2 L9 LMP5 PXR1 PXR3 PXR5 PXR7 PXR34 PXR35 PXR36 PXR37 PXR38 PXR39 PXR40 PXR41 PXR42 PXR10 PXR8 EXN14 LMW18 LMW19 LMW6 LMW26 BAW3 WUS2')}
+ ${heritageProof('Le sauvetage de Lucien et les familles de 1925','R1 R2 R4 R7 R8 R9 R10 R11 R14 LY3 LMP2 L9 LMP5 PXR1 PXR3 PXR5 PXR7 PXR34 PXR35 PXR36 PXR37 ROL99586 ROL99580 ROL99579 ROL1925 PXR38 PXR39 PXR40 PXR41 PXR42 PXR10 PXR8 EXN14 LMW18 LMW19 LMW6 LMW26 BAW3 WUS2')}
  </section>
 
  <section class="h-leaf h-paint" id="chapitre-4">
@@ -1309,6 +1322,7 @@ function heritagePage(){
  </div>
  <p class="h-digital">L’année suivante, Serafine ${heritageLink('VWS19','ouvre la liste des anniversaires')}. Les six femmes se suivent dans le même ordre ${heritageLink('VWS23','à Offenbourg')}. Sur six ans, de 1950 à 1955, on a retrouvé ${heritagePassage('dixmars','sept annonces pour cinq anniversaires')}. Seul 1953 nous échappe. Les cinq âges ramènent au même jour, le <strong>10 mars 1874</strong>.</p>
  <p class="h-digital">À treize ans, Serafine était entrée à ${heritageLink('VWL9','la fabrique de cigares de Gengenbach')}. Elle y a travaillé des dizaines d’années. Pour ses 80 ans, ${heritagePassage('serafinelehmann','Serafine')} reçoit des vœux et des cadeaux. Elle tient à remercier tout le monde. Le 13 mars 1954, dans ${heritageLink('VWS2','un petit cadre noir')}, elle signe de son nom et ajoute un seul mot pour adresse. Brückenhäuser, son quartier. Dans les décès du même mois, à Berghaupten, on retrouve ${heritagePassage('deuxserafine','une autre Serafine née Walter')}. Celle de Heiligenreute avait fêté ${heritageLink('VWS9','ses 75 ans le 20 septembre précédent')}. En mars 1955, le journal annonce à quelques jours d’intervalle ${heritageLink('VWS3','les 81 ans de l’une')} et ${heritageLink('VWS11','la messe anniversaire de l’autre')}.</p>
+ <p class="h-digital">Serafine et Franziska Walter auraient-elles épousé deux cousins&nbsp;? Dans les registres d’Oberdorf, on trouve deux petites filles à neuf ans d’intervalle. ${heritageLink('SVL1','Maria Anna')} et ${heritageLink('KLS8','Carolina')} sont cousines germaines. Leurs pères sont frères. Or ce sont les noms de ces deux femmes qui ressortent quand on cherche les mères des deux mariés. ${heritagePassage('cousinesoberdorf','Suivre les deux familles jusqu’aux noces de 1886 et de 1899.')} Il reste à lire les deux actes en entier.</p>
  <p>Et Chantal&nbsp;? Son quatrième prénom est Rose. La mère de Lucien, celle qu’on est allé chercher au huitième rang de la liste de bronze, est là aussi, dans le prénom de sa petite-fille.</p>
  <p>Il reste une place à prendre dans l’album. Celle d’une feuille de papier, peut-être rangée sous un nom que personne ne pense à chercher. Si vous ouvrez un vieux carton et que vous tombez sur un diplôme d’apprenti ferblantier, regardez la date, puis le prénom.</p>
  <p class="h-finish">Merlebach, 1931.<br>Cherchez Guillaume. C’est Willy.</p>

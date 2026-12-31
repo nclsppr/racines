@@ -2289,3 +2289,15 @@ figure.h-francis{clear:both;margin:1.55em auto;max-width:620px}
 .h-weyer li a:hover span{text-decoration-thickness:2px}
 .h-weyer figcaption{font:400 16px/1.45 Barlow,Arial,sans-serif;color:var(--muted);margin:10px 0 0}
 @media(max-width:600px){.h-weyer ol{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+
+.rol-hall,.rol-sortie{margin:1.55rem auto 1.25rem;break-inside:avoid}
+.rol-hall>a,.rol-sortie>div{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;align-items:center}
+.rol-hall>a{grid-template-columns:1fr 1.21fr}
+@media screen{.heritage .rol-hall>a{grid-template-columns:1fr}}
+.rol-hall img,.rol-sortie img{display:block;width:100%;height:auto}
+.rol-hall figcaption,.rol-sortie figcaption{font:400 16px/1.45 var(--read);text-align:left;color:inherit;margin:10px 0}
+.rol-hall small,.rol-sortie small{display:block;font:400 14px/1.44 Barlow,Arial,sans-serif;color:var(--muted);margin:4px 0 0}
+@media(max-width:680px){
+ .rol-hall>a,.rol-sortie>div{grid-template-columns:1fr}
+}

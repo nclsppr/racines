@@ -1573,6 +1573,7 @@ relative_death_refs[960293]=['CIN1996']
 relative_death_refs[974942]=['BIR66']
 relative_death_refs[974943]=['BIR66']
 relative_birth_refs[968426]=['SHB27']
+relative_birth_refs[974267]=['MLD14', 'MLD15', 'MLD1']
 relative_birth_refs[974882]=['VNT10','MLD21']
 relative_death_refs[974882]=['MLD21','VNT10']
 relative_birth_refs[974828]=['SHB18']
@@ -3428,8 +3429,12 @@ assert {'2 DATE 29 JUN 1934','2 SOUR @SJCR19@'}<=set(records['@I14@'])
 assert '2 DATE 5 APR 1897' not in records['@I974882@']
 assert '1 OCCU Employée à la tenue des comptes' in records['@I974269@']
 assert {'2 DATE 20 MAY 1842','2 DATE 29 MAY 1842','1 FAMC @F969435@'}<=set(records['@I969778@'])
+assert {'2 DATE 29 MAR 1826','1 FAMC @F969435@','1 FAMS @F969334@'}<=set(records['@I969347@'])
+assert {'2 DATE 10 JUL 1829','2 DATE 13 JUL 1829'}<=set(records['@I969346@'])
 assert '2 DATE 21 FEB 1840' in records['@I969777@']
 assert '1 OCCU Affûteur d’outils' in records['@I974516@']
+assert {'2 DATE APR 1893','1 OCCU Repasseuse dans un atelier de cravates','1 SOUR @SJMS5@'}<=set(records['@I974267@'])
+assert all('1 DEAT' not in records[f'@I{i}@'] for i in (974876,974879,974880,974881))
 assert all('1 DEAT' not in records['@I%d@'%i] for i in (974267,974928,969777))
 assert '2 DATE 15 JAN 1907' in records['@F974621@']
 assert '2 DATE 3 JUN 1972' in records['@I974929@']

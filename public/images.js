@@ -156,3 +156,13 @@ images.panoyaux1931="assets/panoyaux-1931.jpg";
 images.panoyaux1936="assets/panoyaux-1936.jpg";
 
 images.plaqueJouve="assets/jouve-douaumont.jpg";
+
+images.rolHall="assets/merlebach-rol-99586.jpg";
+
+images.rolEntree="assets/merlebach-rol-99580.jpg";
+
+images.rolCortege="assets/merlebach-rol-99579.jpg";
+
+images.rolLampes="assets/merlebach-rol-99586-detail.jpg";
+
+images.boulangerieMalden="assets/malden-1950-boulangerie.jpg";

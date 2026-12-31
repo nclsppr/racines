@@ -29,8 +29,8 @@ people = [
     (969309,969303,False,'Otto','VOLLMER','M',None,None,'Soldat','VOG15 VOG0 VWL12 VWL13 VWL14','Le 30 septembre 1954, l’avis de décès de sa mère Marie le donne disparu en Russie. Trois annonces d’offices pour un soldat disparu du même nom concordent. La famille avait perdu un autre garçon en bas âge.'),
     (969310,969430,True,'Valentin','LEHMANN','M',None,None,'Affûteur de scies','VWL8 VWL9 VWL4 WSM3 WSM4 WSM5 WSM6 WSM7 WSM8 WSM9 WSM10 VWS24 VWS25 KLS14 KLS15 KLS1','Le portrait publié pour les 80 ans de Serafine donne le 8 octobre 1899 pour date de leur mariage et cite un fils à Gengenbach. Les rubriques d’anniversaires situent la naissance du Valentin Lehmann des Brückenhäuser le 7 janvier 1877. Le quartier est celui de Serafine. Il manque le nom de son épouse dans les annonces pour retenir cette date. Le baptême indexé en 1877 et le mariage de 1899 avec Seraphine Walter ressortent tous deux avec Karl comme prénom du père et Suhm comme nom de la mère. Les filtres ne donnent pas la date complète ni la transcription des actes. Le prénom de la mère concorde aussi, Caroline au baptême et Karoline au mariage. Le couple marié à Gengenbach en 1869 est donc proposé comme parents de Valentin. Il reste à vérifier la filiation sur les actes de 1877 et de 1899.'),
 
-    (969346,None,False,'Johann Paul','VOLLMER','M',None,None,'','VWL32 VWL33 VWL34 VWL37 VWL20 VWL36','Le premier mariage de 1853 à Gengenbach occupe deux pages. En octobre 1854, un Paul Vollmer et Anna Maria Suhm ont un fils, Franz Xaver.'),
-    (969347,None,False,'Anna Maria','SUHM','F',None,None,'','VWL33 VWL32 VWL37 VWL20 VWL22','Elle figure en haut de la page 436. Un an et neuf mois après le mariage, son nom se retrouve au baptême de Franz Xaver. Le lien avec les Suhm de Haigerach reste inconnu.'),
+    (969346,None,False,'Johann Paul','VOLLMER','M',('10 JUL 1829','Oberdorf, Gengenbach, Bade, Allemagne'),None,'','VWL32 VWL33 VWL34 VWL37 VWL20 VWL36 SVL2 RHG119','Le premier mariage de 1853 à Gengenbach occupe deux pages. En octobre 1854, un Paul Vollmer et Anna Maria Suhm ont un fils, Franz Xaver. La table de 1829 renvoie à la page 23. Le n° 111 distingue sa naissance, le 10 juillet, de son baptême, le 13.'),
+    (969347,969435,False,'Anna Maria','SUHM','F',('29 MAR 1826','Oberdorf, Gengenbach, Bade, Allemagne'),None,'','VWL33 VWL32 VWL37 VWL20 VWL22 SVL1 WSGQ20 SHT9 KLS10 KLS8','M. Anna à sa naissance, Maria Anna au mariage et Anna Maria dans le relevé. La date du 29 mars 1826, Benedict Suhm et Theresia Geiger permettent de la reconnaître. Elle est la cousine germaine de Karoline Suhm par leurs pères. Le lien avec les Suhm de Haigerach reste à établir.'),
 
     # Deux couples à Berghaupten, deux autres à Haigerach et Schwärzenbach.
     (969311,None,False,'Joseph','WALTER','M',None,None,'Cultivateur','BWJ10 BGE1 BGE5 BWJ11 RHG161 RHG162 RHG124 RHG176 RHG259 RHG266 AMW2','Deux de ses fils se marient le même matin à Berghaupten, le 5 février 1821. Franziska se marie en 1825, puis Maria Anna et Joseph le même jour en 1826. On ignore s’il est aussi le veuf qui épouse Agnes Schmid en 1818. Le remariage de Georg à Gengenbach en 1861 rappelle qu’il était citoyen et cultivateur à Berghaupten.'),
@@ -1066,7 +1066,7 @@ birth_refs[969751]=['WHK70','WHK71']
 # La filiation de Valentin reste conditionnelle. Les trois mariages sont documentés.
 people.extend([
     (969752,969431,False,'Karl','LEHMANN','M',('18 JUL 1845',G),None,'Journalier','KLS1 KLS2 KLS4 SWN16 KLS5 KLS6 KLS7 KLS14 KLS15','Baptisé sous le nom de Carl Müller, fils de Magdalena. La marge donne son nouveau nom, Lehmann. Son mariage indique le 18 juillet 1845 et nomme ses deux parents. Un autre Carl Lehmann est baptisé en mai de la même année.'),
-    (969753,969432,False,'Karoline','SUHM','F',('17 OCT 1835','Oberdorf, Gengenbach, Bade, Allemagne'),None,'','KLS1 KLS3 KLS8 WHK52 KLS9 KLS10 KLS11 KLS14 KLS15 KLS16 KLS17 SHT1 SHT2 KLS11','Carolina au baptême, Caroline dans la table des mariages et Karoline dans l’acte de 1869. Le baptême et le mariage concordent sur sa naissance en 1835 et sur ses parents. Le relevé du mariage donne 1845 à tort. Le nom de Benedict Suhm revient au mariage de ses parents et aux baptêmes de Martin, de Valentin et de Carolina.'),
+    (969753,969432,False,'Karoline','SUHM','F',('17 OCT 1835','Oberdorf, Gengenbach, Bade, Allemagne'),None,'','KLS1 KLS3 KLS8 WHK52 KLS9 KLS10 KLS11 KLS14 KLS15 KLS16 KLS17 SHT1 SHT2 SHT9 SVL1 VWL33','Carolina au baptême, Caroline dans la table des mariages et Karoline dans l’acte de 1869. Le baptême et le mariage concordent sur sa naissance en 1835 et sur ses parents. Le relevé du mariage donne 1845 à tort. Le nom de Benedict Suhm revient au mariage de ses parents et aux baptêmes de Martin, de Valentin et de Carolina. Son père Valentin et celui de sa cousine M. Anna, Benedict, sont frères.'),
     (969754,None,False,'Ambros','LEHMANN','M',None,None,'Journalier','KLS6 KLS7 KLS4 KLS1','Il épouse Magdalena Müller le 3 juillet 1848. Son nom apparaît en marge du baptême de Carl, puis dans le mariage de son fils en 1869.'),
     (969755,None,False,'Magdalena','MÜLLER','F',None,None,'','KLS4 KLS6 KLS7 KLS1','En 1845, son fils Carl est inscrit sous son nom à elle. Trois ans plus tard, elle épouse Ambros Lehmann.'),
     (969756,969433,False,'Valentin','SUHM','M',None,None,'Journalier','KLS10 KLS11 KLS13 KLS8 KLS1 SHT1 SHT2 SHT3 SHT4','Époux de M. Eva Braig en 1829. Son prénom figure au baptême de Carolina en 1835 et au mariage de sa fille en 1869. L’acte de mariage le dit fils de Martin Suhm et de Magdalena Schönle. Le registre de 1829 lui donne un fils Martin et celui de 1833 un fils Valentin. Les dates de naissance du père et du fils ne doivent pas être confondues.'),
@@ -1099,15 +1099,15 @@ events.update({969762:[('BAPM','27 SEP 1829',G,['SHT1'])],969763:[('BAPM','11 FE
 
 # Trois mariages donnent le même couple de parents à Oberdorf. Les témoins homonymes ne sont pas assimilés aux époux.
 people.extend([
-    (969764,969433,False,'Benedict','SUHM','M',None,None,'','SHT9 SHT8 KLS10 KLS11 SFA13 SFA15 SFA16','Frère de Joseph Alois et de Valentin. Le témoin et le parrain homonymes pourraient être cet oncle. À Oberdorf, son fils Benedict porte son prénom. Le petit Ciprian meurt à neuf jours en mai 1842.'),
+    (969764,969433,False,'Benedict','SUHM','M',None,None,'','SHT9 SHT8 KLS10 KLS11 SFA13 SFA15 SFA16 SVL1 VWL33','Frère de Joseph Alois et de Valentin. Le témoin et le parrain homonymes pourraient être cet oncle. À Oberdorf, son fils Benedict porte son prénom. Le petit Ciprian meurt à neuf jours en mai 1842. Sa fille M. Anna naît en 1826. Les noms des deux parents reparaissent à son mariage en 1853.'),
     (969765,969433,False,'Joseph Alois','SUHM','M',None,None,'Journalier à Oberdorf','SHT8 SHT9 KLS10 KLS11 SFA4 SFA5 SFA1 SFA9 SFA11 SFA12', 'Le 4 novembre 1822, Martin Suhm est témoin à son mariage. Le témoin de Benedict en 1824 est un Joseph Suhm d’Oberdorf. Le père de Joseph et d’Euphrosina est journalier à Oberdorf. Le curé le dit encore journalier à Oberdorf aux baptêmes de Bernhard et de Valentin. Le métier du père en 1831 demande une nouvelle lecture.'),
-    (969766,969437,False,'Theres','GEIGER','F',None,None,'','SHT9 SHT10 SFA13 SFA15 SFA16','À son mariage, la famille Geiger est d’Ohlsbach. Le relevé aide à lire le nom de sa mère. Appelée Theresia dans les actes des deux garçons, elle est à Oberdorf en 1840 et en 1842.'),
+    (969766,969437,False,'Theres','GEIGER','F',None,None,'','SHT9 SHT10 SFA13 SFA15 SFA16 SVL1 VWL33','À son mariage, la famille Geiger est d’Ohlsbach. Le relevé aide à lire le nom de sa mère. Appelée Theresia dans les actes des deux garçons, elle est à Oberdorf en 1840 et en 1842. Le curé la nomme déjà au baptême de sa fille M. Anna en mars 1826.'),
     (969767,969438,False,'M. Franziska','FAIST','F',None,None,'','SHT8 SFA1 SFA2 SFA3 SFA4 SFA5 SFA6 SFA7 SFA8 SFA9 SFA10 SFA11 SFA12', 'Fille de Joseph Faist et de A. Maria Schwarz, de Hüttersbach, au mariage de 1822. Les deux baptêmes de 1823 et 1825 confirment la lecture du nom, également écrit Faißt. Bernhard en 1827, Valentin en 1829 et Peter en 1831 restent à contrôler. La mère de Michael en 1822 paraît être Franziska Gissler. Elle et Joseph sont nommés aux baptêmes de Bernhard en 1827 et de Valentin en 1829. En 1831, pour lire son nom au baptême de Peter, il faut passer de la page 24 à la page 25.'),
     (969768,None,False,'Jakob','GEIGER','M',None,None,'','SHT9 SHT10','Père de Theres, mariée à Gengenbach en 1824.'),
     (969769,None,False,'Theres','LEHMANN','F',None,None,'','SHT9 SHT10','Mère de Theres Geiger. Aucune parenté établie avec les autres Lehmann du récit.')
 ])
 unions.extend([
-    (969435,969764,969766,'25 NOV 1824',G,'SHT9 SHT10 SFA13 SFA15 SFA16'),
+    (969435,969764,969766,'25 NOV 1824',G,'SHT9 SHT10 SVL1 VWL33 SFA13 SFA15 SFA16'),
     (969436,969765,969767,'4 NOV 1822',G,'SHT8 SFA1 SFA2 SFA3 SFA4 SFA5 SFA9 SFA11 SFA12'),
     (969437,969768,969769,None,None,'SHT9 SHT10')
 ])
@@ -1142,3 +1142,9 @@ people.extend([
 birth_refs.update({969777:['SFA13','SFA14'],969778:['SFA15','AMW61']})
 death_refs[969778]=['SFA16','BLB30']
 events[969777]=[('BAPM','21 FEB 1840',G,['SFA13'])]
+
+
+# Dates du registre des naissances recoupées avec le mariage du 10 janvier 1853.
+birth_refs.update({969346:['SVL2','RHG119','VWL32'],969347:['SVL1','WSGQ20','VWL33']})
+events[969346]=[('BAPM','13 JUL 1829',G,['SVL2'])]
+events[969347]=[('BAPM','29 MAR 1826',G,['SVL1'])]
