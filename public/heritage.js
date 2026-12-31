@@ -17,6 +17,12 @@ const bilanHudnut=()=>{
  </details>`;
 };
 const heritageProof=(title,keys)=>`<details class="h-proof"><summary>${title}</summary>${keys.split(' ').map(ref).join('')}</details>`;
+function registreTogus(){
+ return `<figure class="h-digital h-francis">
+  <a href="${e(S.TGS3.url)}" target="_blank" rel="noopener noreferrer"><img src="${e(images.francisMaine)}" width="785" height="340" loading="lazy" alt="Francis J. Bruhmuller, né à Ausable, Michigan, le 22 juin 1886. La dernière ligne le nomme Frank J. Bruhmuller."/></a>
+  <figcaption>${heritageLink('TGS3','Registre des soldats du Maine, 1929, p. 247')}, troisième notice à gauche. James W. Hanson, vol. 1, State Library of Pennsylvania, via Internet Archive. Domaine public aux États-Unis.</figcaption>
+ </figure>`;
+}
 const heritagePassage=(key,label)=>{
  const [book,i]=passagesDirects[key];
  return `<button class="h-link" data-dossier="${book}" data-section="${i}">${label}</button>`;
@@ -319,7 +325,9 @@ function heritagePage(){
  <h1 id="h-title">La médaille de papier de Willy Pieper</h1>
  <p>En 1931, un apprenti ferblantier de Merlebach remporte le bronze. Quatre jours après le palmarès, le journal prévient qu’aucune médaille ne sera distribuée.</p>
  <div class="h-tools"><button class="btn" data-tour>Lire l’histoire ${ic('down')}</button><button data-heritage-copy>Partager</button><button data-act="print">Imprimer</button><span role="status" id="h-status"></span></div>
- <div role="navigation" class="h-picks h-digital" aria-label="Quarante-neuf histoires à découvrir">
+ <div role="navigation" class="h-picks h-digital" aria-label="Cinquante et une histoires à découvrir">
+ <a href="#heritage-rombas"><span>1906</span>Les signatures de Rombas · piste côté Willy ${ic('arrow')}</a>
+ <a href="#heritage-togus"><span>1886</span>La date gravée à Togus · piste côté Lucien ${ic('arrow')}</a>
  <a href="#heritage-maykemper"><span>1926</span>La voiture qui repliait ses ailes · piste côté Yvette ${ic('arrow')}</a>
  <a href="#heritage-merker"><span>1951</span>Les deux noms de Maria · piste côté Yvette ${ic('arrow')}</a>
  <a href="#heritage-barriere"><span>1886</span>Qui gardait la barrière&nbsp;? · piste côté Yvette ${ic('arrow')}</a>
@@ -397,6 +405,14 @@ function heritagePage(){
  <p class="h-digital">Suzanne Michel, l’arrière-grand-mère de Willy du côté des Pieper, était couturière à Sarrelouis. Son père Antoine était cordonnier. Et Christian, le père présumé de son mari Joachim Pieper&nbsp;? Les généalogistes en font un autre cordonnier, à Lenzen sur l’Elbe. On espérait le reconnaître à son métier. Puis on a ouvert un livre de 1804 et lu, au milieu d’une longue liste, ${heritagePassage('christianpieper','«&nbsp;45 Schuster&nbsp;»')}. Quarante-cinq cordonniers pour 2&#8239;095 habitants.</p>
  ${heritageProof('La couturière et les cordonniers de Lenzen','SAL1 P1 P2 PLZ1 PLZ2 PLZ15 PLZ13 PLZ14')}
  ${heritageProof('Le palmarès, le rectificatif et les artisans','PP1 PPM20 PPM21 PPM22 PPM23 PPM24 PPM19 PPM1 PPM18 PPM32 PPM33 PPM2 PPM30 PPM31 PPM7 PPM25 PPM26 PPM27 PPM28')}
+ <h3 class="h-digital" id="heritage-rombas" tabindex="-1">Elle écrit les deux noms</h3>
+ <p class="h-digital">À Rombas, le 31 juillet 1906, Maria signe juste sous le nom de son mari. Elle est la petite-fille de Gertrude Pieper, peut-être la sœur de Guillaume, notre ancêtre du côté de Willy.</p>
+ <p class="h-digital">Au premier feuillet, le greffier qu’elle épouse s’appelle <i>Stanislaus Luzian Kieffer</i>. En bas du second, il a signé <i>Lucien Kieffer</i>. Sur la ligne au-dessous, Maria écrit ${heritageLink('RMK2','<strong>Kieffer Michel</strong>')}. Suivent les signatures d’un ouvrier des forges et d’un instituteur. Franz et Edmund, eux aussi, ont choisi leur prénom français. François et Edmond.</p>
+ <p class="h-digital">En janvier 1919, une main a barré trente-neuf mots allemands sur un formulaire de la mairie. Dans les blancs, on a écrit en français que Félix Michel, le père de Maria, est mort la veille à sept heures du soir. Le secrétaire du tribunal venu déclarer le décès signe ${heritageLink('RMK3','<i>L. Kieffer</i>')}. Tout porte à croire que c’est Lucien.</p>
+ <p class="h-digital">Leurs noms sont à nouveau côte à côte dans le ${heritageLink('ROS65','<i>Journal officiel</i> du 11 janvier 1995')}. Pour retrouver Maria, il faut lire «&nbsp;Marie&nbsp;». Sa ligne s’achève à Ravensbrück, le 23 janvier 1945. La ligne suivante, celle de Stanislas Lucien, s’achève à Dachau, le 13 février. <strong>Trois semaines, jour pour jour.</strong></p>
+ <p class="h-digital">L’arrêté leur reconnaît à tous deux la mention «&nbsp;Mort en déportation&nbsp;». Il ne dit pas quand ils se sont vus pour la dernière fois. De toutes ces lignes, celle où Maria a écrit elle-même ses deux noms est celle à laquelle on revient.</p>
+ <p class="h-digital">${heritagePassage('signaturesrombas','Les quatre signatures')} · ${heritagePassage('motsrayes','Les quatre prénoms de sa mère')} · ${heritagePassage('dixmichel','Les deux petits garçons aux prénoms inversés')}</p>
+ ${heritageProof('Les deux actes de Rombas, la table de 1882, les dossiers de Caen et l’arrêté','RMK1 RMK2 RMK3 RMK4 ROS63 ROS64 ROS65 ROS73 SAL28 PLG4')}
  <h3 class="h-digital" id="heritage-gobelets" tabindex="-1">Elle a son verre aussi</h3>
  <p class="h-digital">Une piste encore incertaine du côté de Willy nous mène à Drouot, à Paris. Le 1<sup>er</sup> juin 2012, deux petits gobelets passent en vente ensemble. Huit centimètres et sept millimètres de haut. Quelques éclats. Sur la photo, celui de gauche est un peu en retrait. C’est lui qui va nous donner la clé.</p>
  ${verresGoussiez()}
@@ -740,6 +756,15 @@ function heritagePage(){
  <p class="h-digital">Est-ce bien August Bruhmuller, le futur inventeur de Malden&nbsp;? Sa ${heritageLink('NYB3','demande de naturalisation')} donne Anvers, New York, décembre 1886. À une lettre près, le bateau aussi. Mais il y est écrit <i>Westerland</i> et la date d’arrivée tombe quatre jours trop tard. Quant à la ligne où l’on espérait lire Catherine, le prénom de sa mère, on déchiffre «&nbsp;Elisab.&nbsp;». Voilà pourquoi ces ${heritagePassage('augustboston','cinq lignes restent une piste')}. Rien ne nous dit où étaient les enfants quand les vagues ont frappé.</p>
  <p class="h-digital">Catherine, elle, a laissé deux chiffres au ${heritageLink('MLD15','recenseur de 1910')}. Onze enfants mis au monde. Neuf encore en vie. En Moselle, les relevés font apparaître ${heritageLink('BFL4','une petite Marie morte à Falck')} et ${heritageLink('BFL6','un décès au nom de Jean Guillaume à Moyeuvre')}. Si ces enfants sont bien les siens, le compte serait bon. La naissance d’un Frédéric que suggérait un index en 1892 reste introuvable.</p>
  <p class="h-digital">Un prénom nous ramène à la dernière des cinq lignes du bateau. À Moyeuvre, quinze mois après la naissance de ${heritageLink('BFL13','Johann Wilhelm')}, le mineur Wilhelm Brühmüller déclare que sa femme, Katharina Leidinger, vient de mettre au monde un garçon. Il était une heure du matin quand est né ${heritageLink('BFL14','Jacob, le 22 juin 1886')}. Le jour des deux vagues, il aurait eu <strong>cinq mois et cinq jours</strong>. L’âge d’un nourrisson, comme à la ligne 457. Mais à Malden, ${heritagePassage('enfantsfalck','deux recensements se contredisent')} sur son âge.</p>
+ <h3 class="h-digital" id="heritage-togus" tabindex="-1">La date que la pierre avait gardée</h3>
+ <p class="h-digital">Sur la piste encore incertaine de la famille de Lucien, une tombe nous attend dans le Maine. À ${heritageLink('TGS1','la rubrique de la naissance de Frank Jacob Bruhmuller')}, le cimetière américain de Togus affiche <i>Not Available</i>. Date inconnue.</p>
+ <p class="h-digital">Un peu plus bas, ouvrez ${heritageLink('TGS2','la photographie de la stèle')}. Passez la croix, les trois lignes du nom, le grade, la compagnie. L’avant-dernière ligne se lit sans peine.</p>
+ <p class="h-digital"><strong>June 22 1886.</strong> Le 22 juin 1886. Au jour près, la naissance de ${heritageLink('BFL14','Jacob Brühmüller à Moyeuvre')}, le fils de Katharina Leidinger.</p>
+ <p class="h-digital">Il reste à ouvrir le registre des soldats du Maine. Lisez la deuxième ligne.</p>
+ ${registreTogus()}
+ <p class="h-digital"><i>Ausable, Mich.</i> Le registre du Maine fait naître le soldat dans le Michigan. La date et l’unité concordent avec la pierre. Et la ligne de démobilisation nous apprend que Francis portait aussi le prénom de <strong>Frank</strong>.</p>
+ <p class="h-digital">Le Michigan, c’est justement là que ${heritageLink('MLD14','le recenseur de Malden')} fait naître les trois enfants qui suivent Jacob dans la liste. Pour Jacob lui-même, il a écrit Allemagne. En 1886, c’était bien le pays de Moyeuvre. Mais il a écrit aussi juin 1885. ${heritagePassage('frankjacob','Laquelle de ces lignes appartient au bébé du bateau')}&nbsp;? Pour en avoir le cœur net, il nous manque encore le nom des parents du soldat.</p>
+ ${heritageProof('Le registre du Maine, la stèle et les deux recensements','TGS1 TGS2 TGS3 TGS6 BFL14 MLD14 MLD15 MLD17 MLD18 MLD27 TGS4 TGS5')}
  <h3 class="h-digital" id="heritage-august" tabindex="-1">Les 90 000 bouchons d’August</h3>
  <p class="h-digital">Sur la piste des Leydinger de Falck, on a rencontré un inventeur. Sa mère, Catherine, pourrait être la demi-sœur de Pierre Leidinger, l’ouvrier des forges de Stiring. En 1900, August Bruhmuller a seize ans. À Malden, près de Boston, le recenseur note qu’il travaille dans une fabrique de chaussures en caoutchouc. Dix ans plus tard, il travaille le bois dans une fabrique de brosses.</p>
  <p class="h-digital">Juillet 1944. À l’arsenal de Charlestown, August a une commande de 90&nbsp;000 bouchons en bois sur les bras. L’atelier en sort 300 par jour. À ce rythme, il faudrait 300 jours de travail. August imagine une lame qui descend le long d’un guide et taille le bouchon en cône d’un seul geste. La cadence monte à ${heritagePassage('atelieraugust','1 400 par jour')}. Sur le même chantier, deux de ses fils travaillent, l’un à la peinture, l’autre à la tôlerie. ${heritagePassage('deuxateliers','Six ans plus tard, on croit reconnaître Harold et Joseph.')}</p>

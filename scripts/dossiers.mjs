@@ -190,8 +190,8 @@ const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,eva
     assert(article.includes(e(S.PCH7.url))&&article.includes('≈ 7 s')&&article.includes('25 s'));
     const sommaire=article.split('class="h-picks ')[1].split('</div>')[0];
     const ancres=[...sommaire.matchAll(/href="#(heritage-[^"]+)"/g)].map(m=>m[1]);
-    assert.equal(ancres.length,49);
-    assert.equal(new Set(ancres).size,49);
+    assert.equal(ancres.length,51);
+    assert.equal(new Set(ancres).size,51);
     for(const id of ancres)assert(article.includes('id="'+id+'"'),id);
     assert(article.includes('id="heritage-victoire"')&&article.includes('href="#heritage-victoire"'));
     for(const k of ['PMTV25','PMTV26','PMTV27','PMTV32','PMTV31','PMTV35','CHAL2'])assert(article.includes(e(S[k].url)));
@@ -552,7 +552,7 @@ for(const [alias,keys] of Object.entries({
   pensionboston:['MLD111', 'MLD112', 'MLD113', 'MLD18', 'MLD14'],
   tempete:['NYB7', 'NYB8', 'MLD25', 'MLD26', 'MLD27', 'NYB6', 'NYB9', 'NYB10', 'NYB2', 'NYB11', 'NYB12', 'MLD28'],
   augustboston:['NYB1', 'NYB2', 'NYB3', 'NYB4', 'NYB5', 'MLD25', 'MLD26', 'MLD27', 'MLD14', 'MLD16', 'BFL5', 'NYB8', 'NYB9'],
-  enfantsfalck:['MLD15', 'BFL1', 'BFL2', 'BFL3', 'BFL4', 'BFL5', 'BFL6', 'BFL7', 'BFL8', 'BFL9', 'BFL10', 'BFL11', 'BFL12', 'MLD14', 'MV29', 'MV32', 'NYB2', 'BFL13', 'BFL14', 'MLD27'],
+  enfantsfalck:['MLD15', 'BFL1', 'BFL2', 'BFL3', 'BFL4', 'BFL5', 'BFL6', 'BFL7', 'BFL8', 'BFL9', 'BFL10', 'BFL11', 'BFL12', 'MLD14', 'MV29', 'MV32', 'NYB2', 'BFL13', 'BFL14', 'MLD27', 'TGS2', 'TGS3'],
   carlmuller:['VWL8', 'VWL9', 'KLS14', 'KLS15', 'KLS1', 'KLS2', 'SWN16', 'KLS5', 'KLS4', 'KLS6', 'KLS7'],
   carolinasuhm:['KLS17', 'KLS9', 'SWN16', 'KLS1', 'KLS3', 'KLS8', 'WHK52', 'KLS16', 'KLS10', 'KLS11', 'KLS12', 'KLS13'],
   benedictsuhm:['KLS10', 'KLS11', 'SHT1', 'RHG119', 'SHT2', 'HGA2', 'KLS8', 'KLS14', 'KLS15'],
@@ -564,7 +564,7 @@ for(const [alias,keys] of Object.entries({
   paulcrovisier:['LIH9', 'LIH10', 'LIH6', 'LIH7', 'LIH8', 'ICR1', 'ICR2', 'ICR3', 'CIN1977', 'CIV29P', 'GHC44_37'],
   encrechalons:['CHAL4', 'CHAL5', 'CHAL1', 'CHAL2'],
   signatureschalons:['CHAL2', 'CHAL3', 'CHAL1', 'CHAL4', 'CHAL5', 'GOU1', 'GOU22', 'GOU23', 'GOB1', 'GOU33'],
-  luziankieffer:['ROS73', 'ROS75', 'ROS64', 'ROS65', 'ROS66', 'ROS74', 'ROS67', 'ROS6', 'ROS2', 'ROS63'],
+  luziankieffer:['ROS73', 'ROS75', 'ROS64', 'ROS65', 'ROS66', 'ROS74', 'ROS67', 'ROS6', 'ROS2', 'ROS63', 'RMK1', 'RMK2'],
   deuxservices:['BVA1', 'MLD93', 'MLD92', 'MLD98', 'MLD99', 'MLD101', 'MLD18'],
   victoiresalme:['PMTV26', 'PMTV25', 'PMTV24', 'PMTV22', 'PMTV23', 'PMT34', 'PMTV1', 'PMTV27'],
   vingtetunseptembre:['PMTV27', 'PMTV28', 'PMTV22', 'PMTV23', 'PMTV25', 'PMTV26', 'PMTV1', 'PMTV3'],
@@ -580,6 +580,12 @@ for(const [alias,keys] of Object.entries({
   gardebarriere:['TEIL2', 'CHMZ1', 'TEIL1', 'GAT1', 'GAT2', 'AVM4', 'AVM1', 'TEIL4', 'GAT9'],
   septsemaines:['TEIL4', 'TEIL5', 'TEIL1', 'TEIL2', 'TEIL3', 'TEIL6'],
   louisadinan:['GAT2', 'GAT3', 'CHMZ9', 'CHMZ6', 'AVM4', 'AVT1', 'AVT2', 'GAT10', 'GAT11', 'GAT4', 'GAT17', 'GAT20', 'GAT21', 'TEIL2', 'CHMZ1', 'GAT1'],
+  frankjacob:['TGS2', 'TGS1', 'TGS6', 'TGS3', 'TGS4', 'TGS5', 'BFL14', 'MLD14', 'MLD15', 'MLD17', 'MLD18', 'MLD31', 'MLD27'],
+  mineslens:['LEN1', 'LEN2', 'LEN3', 'LMP5', 'LEN4', 'HBL1', 'HBL2'],
+  freressuhm:['SHT9', 'SHT8', 'SHT10', 'KLS10', 'KLS11', 'SHT1', 'SHT2', 'KLS8'],
+  signaturesrombas:['RMK1', 'RMK2', 'ROS65', 'ROS63', 'ROS64', 'ROS6', 'RMI9', 'RMI10', 'RMI11', 'RMI6', 'SAL39', 'ROS62'],
+  motsrayes:['RMK3', 'RMK1', 'RMK2', 'RMK4', 'RMI1', 'RMI2', 'RMI3', 'RMI4', 'RMI12', 'RMI13', 'SAL32', 'PLG4', 'SAL28'],
+  dixmichel:['RMI5', 'RMI6', 'RMI7', 'RMI8', 'SAL28', 'PLG4', 'PLG5'],
   troiswilliam:['MLD18', 'MLD1', 'MLD89', 'MLD92', 'MLD93', 'MLD94', 'MLD95', 'MLD96', 'MLD97', 'MLD98'],
   billprince:['MLD109', 'MLD108', 'MLD98', 'MLD101', 'MLD18', 'MLD92', 'MLD99'],
   plongeurs:['MLD102', 'MLD103', 'MLD104', 'MLD107', 'MLD98', 'MLD110'],
@@ -739,7 +745,7 @@ assert.match(letters[9],/24139\/1 und 24138/);
 for (const [anchor,ref] of Object.entries({joachimpieper:'PLJ5',baptemelenzen:'PLZ3',christianpieper:'PLZ12',
     rheinsberg:'PLR2',pieperrheinsberg:'PLR7',livrespieper:'CGPM54',gertrudepieper:'PLG4',catherinefelicie:'PLG5',
     valeriemichel:'ROS2',mariemichel:'ROS63',stanislaskieffer:'ROS66',michelriche:'ROS52',
-    encrechalons:'CHAL4',signatureschalons:'CHAL2',luziankieffer:'ROS73',gobelets:'GOB1',garnisongoussiez:'GOB1783',briestiel:'ROS19',charlottegoussier:'PLG4',reinegoussier:'GOU2',nicolashentz:'GOU3',
+    encrechalons:'CHAL4',signatureschalons:'CHAL2',luziankieffer:'ROS73',signaturesrombas:'RMK1',motsrayes:'RMK3',dixmichel:'RMI5',gobelets:'GOB1',garnisongoussiez:'GOB1783',briestiel:'ROS19',charlottegoussier:'PLG4',reinegoussier:'GOU2',nicolashentz:'GOU3',
     anneparis:'GOU51',demorlant:'GOU50',annemetz:'GOU39',poinsignon:'GOU38',
     ferdinandpoinsignon:'GOU54',annamariamuller:'PLS1',louismercerie:'PLU2',ludwigannuaire:'PLU3',pieperdillingen:'PLU26'})){
   const [key,index]=passagesDirects[anchor];
@@ -760,7 +766,7 @@ for (const [anchor,ref] of Object.entries({
     enfantsaugustin:'PKT268',freresaugustin:'PAU16',pachtenaugustin:'PKT80',angelikabalzer:'PAU1',
     articlepachten:'PKH84',laliberte:'PAU21',bernhardwalter:'BWF1',luisewalter:'BWF3',
     lettremartin:'VSO13',bubenbach:'VSO15',forbachschmitt:'VSO16',malden:'MLD1',
-    melrose:'MLD6',coaticook:'MLD11',atelieraugust:'MLD19',royalvictoria:'MLD17',deuxservices:'BVA1',tempete:'NYB7',augustboston:'NYB1',enfantsfalck:'MLD15',westernland:'MLD27',silverstreet:'MLD14',soeursmalden:'MLD17',mullermathieu:'PMH1',merchen:'GHM1',
+    melrose:'MLD6',coaticook:'MLD11',atelieraugust:'MLD19',royalvictoria:'MLD17',deuxservices:'BVA1',frankjacob:'TGS2',mineslens:'LEN1',freressuhm:'SHT9',tempete:'NYB7',augustboston:'NYB1',enfantsfalck:'MLD15',westernland:'MLD27',silverstreet:'MLD14',soeursmalden:'MLD17',mullermathieu:'PMH1',merchen:'GHM1',
     beninghamann:'GHM13',moulinhamann:'GHM62',gaspardfrison:'GHM77'
 })){
   const [book,i]=passagesDirects[anchor];

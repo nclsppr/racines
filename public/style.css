@@ -2146,3 +2146,9 @@ figure.h-teille{clear:both;margin:1.55em 0;max-width:100%}
 .h-teille tbody tr:nth-child(2){background:#b5905324;font-weight:700}
 .h-teille figcaption a{color:inherit;text-decoration:underline;text-underline-offset:.16em}
 @media(max-width:370px){.h-teille table{font-size:14px}.h-teille :is(th,td):nth-child(3){padding-right:.44em}}
+
+figure.h-francis{clear:both;margin:1.55em auto;max-width:620px}
+.h-francis>a,.h-francis img{display:block;width:100%;height:auto}
+.h-francis>a{background:#fffcf6;padding:2%;box-sizing:border-box;cursor:zoom-in;border:1px solid #b5905366}
+.h-francis figcaption{font:400 16px/1.38 Barlow,Arial,sans-serif;margin-top:.7em}
+.h-francis figcaption a{color:inherit;text-decoration:underline;text-underline-offset:.16em}

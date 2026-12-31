@@ -59357,7 +59357,7 @@
 2 STAT challenged
 1 FAMS @F960088@
 1 NOTE Les actes de Rosselange la nomment épouse de Jacques Charles Michel en avril 1890 et mère survivante de Catherine Félicie en décembre. Les arbres la disent sœur de Guillaume, mariée le 8 avril 1848 à son cousin et morte le 1er fé
-2 CONC vrier 1903. Ces trois points restent à vérifier.
+2 CONC vrier 1903. Ces trois points restent à vérifier. À la déclaration du décès de Félix en 1919, son nom se lit Pieper. La table de son mariage porte la variante Piefer.
 1 SOUR @SSAL28@
 1 SOUR @SPLG2@
 1 SOUR @SPLG3@
@@ -59365,6 +59365,11 @@
 1 SOUR @SPLG5@
 1 SOUR @SCGPM53@
 1 SOUR @SPLG6@
+1 SOUR @SRMK3@
+1 SOUR @SRMK4@
+1 SOUR @SRMI3@
+1 SOUR @SRMI5@
+1 SOUR @SRMI6@
 0 @I960362@ INDI
 1 NAME Charlotte Louise Nicole /GOUSSIER/
 2 GIVN Charlotte Louise Nicole
@@ -59432,12 +59437,15 @@
 1 FAMS @F960088@
 1 NOTE Son fils Louis déclare le décès. L’acte n° 9 du 15 avril 1890 le dit né à Rosselange et mort le 13 à 20 h. Il nomme Gertrude Pieper, son épouse, Jacques Michel et Louise Charlotte Nicole Goussier, ses parents décédés. Pour l
 2 CONC e 24 juillet 1821, laureu indique Boulange, Philippe Pillet Rosselange. L’acte de décès donne 69 ans, contre 68 si cette date de naissance est exacte. Sans profession à son décès, il est dit ouvrier aux forges dans celui de sa fil
-2 CONC le.
+2 CONC le. Dans l’acte de décès de Félix en 1919, son père est désigné comme Jacques Michel, contremaître.
 1 SOUR @SSAL30@
 1 SOUR @SSAL28@
 1 SOUR @SPLG4@
 1 SOUR @SPLG5@
 1 SOUR @SROS61@
+1 SOUR @SRMK3@
+1 SOUR @SRMK4@
+1 SOUR @SRMI3@
 0 @I960365@ INDI
 1 NAME Félix /MICHEL/
 2 GIVN Félix
@@ -59476,22 +59484,34 @@
 1 BIRT
 2 DATE 26 DEC 1848
 2 PLAC Rosselange
+2 SOUR @SRMK4@
+2 SOUR @SRMI4@
 2 SOUR @SSAL32@
-2 SOUR @SSAL28@
 1 DEAT
 2 DATE 17 JAN 1919
 2 PLAC Rombas
+2 SOUR @SRMK3@
+1 OCCU Ouvrier des forges
 2 SOUR @SSAL32@
 2 SOUR @SSAL28@
-1 OCCU Forgeron
-2 SOUR @SSAL32@
-2 SOUR @SSAL28@
+2 SOUR @SRMK3@
+2 SOUR @SRMK1@
+2 SOUR @SRMK4@
+2 SOUR @SRMI3@
+2 SOUR @SRMI4@
+2 SOUR @SRMI5@
 1 FAMC @F960088@
-2 STAT challenged
 1 FAMS @F968101@
-1 NOTE Enfant de Jacques Charles Michel et de Gertrude Pieper selon Philippe Pillet.
+1 NOTE Félix dans les actes de 1906 et 1919. Le prénom supplémentaire Auguste vient de Philippe Pillet. La table de 1882 indique sa date de naissance et ses parents, avec la variante Piefer. Ouvrier des forges en 1906, pensionné à son déc
+2 CONC ès à 19 h le 17 janvier 1919. Le lendemain, Lucien Kieffer le déclare fils de Jacques Michel et Gertrude Pieper.
 1 SOUR @SSAL32@
 1 SOUR @SSAL28@
+1 SOUR @SRMK3@
+1 SOUR @SRMK1@
+1 SOUR @SRMK4@
+1 SOUR @SRMI3@
+1 SOUR @SRMI4@
+1 SOUR @SRMI5@
 0 @I960369@ INDI
 1 NAME Catherine Félicie /MICHEL/
 2 GIVN Catherine Félicie
@@ -59633,11 +59653,14 @@
 1 FAMC @F960088@
 2 STAT challenged
 1 FAMS @F968106@
-1 NOTE Deux arbres situent son mariage avec Marie Marguerite Jacquin à Rombas le 2 mai 1892. Confirmer sa filiation et celle de ses quatre enfants à partir des actes.
+1 NOTE Deux arbres situent son mariage avec Marie Marguerite Jacquin à Rombas le 2 mai 1892. Confirmer sa filiation et celle de ses quatre enfants à partir des actes. À 41 ans, un Franz Michel de Rosselange signe Michel François au mariag
+2 CONC e de Maria en 1906. C’est un âge compatible avec celui de son oncle présumé.
 1 SOUR @SSAL39@
 1 SOUR @SSAL28@
 1 SOUR @SROS62@
 1 SOUR @SROS40@
+1 SOUR @SRMK2@
+1 SOUR @SRMI6@
 0 @I960376@ INDI
 1 NAME Charles Louis /MICHEL/
 2 GIVN Charles Louis
@@ -63945,15 +63968,24 @@
 1 BIRT
 2 DATE 20 DEC 1852
 2 PLAC Rombas
+2 SOUR @SRMK4@
+2 SOUR @SRMI1@
 2 SOUR @SROS1@
 1 DEAT
 2 DATE 30 JAN 1929
 2 PLAC Metz
 2 SOUR @SROS1@
+1 FAMC @F974586@
 1 FAMS @F968101@
-1 NOTE Union indiquée par Philippe Pillet, à confirmer.
+1 NOTE Anne Marie Marguerite Schmitt dans la table de 1882. Le relevé de naissance de Rombas réunit les quatre prénoms sous la forme Schmit. Augustine Schmitt au mariage de sa fille en 1906 et au décès de son mari en 1919. Le décès à Me
+2 CONC tz reste à vérifier.
 1 SOUR @SROS1@
 1 SOUR @SSAL32@
+1 SOUR @SRMK4@
+1 SOUR @SRMI1@
+1 SOUR @SRMI2@
+1 SOUR @SRMK1@
+1 SOUR @SRMK3@
 0 @I968002@ INDI
 1 NAME Maria Julie Valérie /MICHEL/
 2 GIVN Maria Julie Valérie
@@ -63962,6 +63994,7 @@
 1 BIRT
 2 DATE 27 AUG 1884
 2 PLAC Rombas
+2 SOUR @SRMK1@
 2 SOUR @SROS63@
 2 SOUR @SROS65@
 1 DEAT
@@ -63970,10 +64003,9 @@
 2 SOUR @SROS63@
 2 SOUR @SROS65@
 1 FAMC @F968101@
-2 STAT challenged
 1 FAMS @F968102@
 1 NOTE Marie Kieffer née Michel dans l’arrêté, Maria Julie Valérie chez Philippe Pillet. Le Service historique de la Défense et le Journal officiel concordent sur le 27 août 1884 et le 23 janvier 1945. Les variantes du 25 août et du 2
-2 CONC 3 mars sont écartées. Fille présumée de Félix Auguste Michel et d’Anne Schmit. Une autre enfant porte les mêmes prénoms en 1889.
+2 CONC 3 mars sont écartées. Au mariage, Maria Michel est fille de Félix et d’Augustine Schmitt. Son lieu et sa date de naissance permettent de la distinguer de l’enfant de 1889.
 1 SOUR @SROS2@
 1 SOUR @SSAL32@
 1 SOUR @SROS1@
@@ -63983,6 +64015,9 @@
 1 SOUR @SROS68@
 1 SOUR @SROS69@
 1 SOUR @SROS70@
+1 SOUR @SRMK1@
+1 SOUR @SRMK2@
+1 SOUR @SRMK3@
 0 @I968003@ INDI
 1 NAME Marie Félicie /MICHEL/
 2 GIVN Marie Félicie
@@ -64045,8 +64080,10 @@
 1 BIRT
 2 DATE 15 APR 1882
 2 PLAC Metz
+2 SOUR @SRMK1@
 2 SOUR @SROS64@
 2 SOUR @SROS65@
+2 SOUR @SRMI9@
 1 DEAT
 2 DATE 13 FEB 1945
 2 PLAC Dachau, Allemagne
@@ -64062,10 +64099,11 @@
 2 NOTE Matricule 7078 sous le prénom Lucien.
 1 OCCU Fonctionnaire de justice (Justizoberinspektor)
 2 SOUR @SROS73@
+1 FAMC @F974585@
 1 FAMS @F968102@
-1 NOTE Stanislas au Service historique de la Défense, Stanislas Lucien dans le Journal officiel. Le Livre-Mémorial donne Lucien, matricule 7078 le 22 janvier 1944 à Natzweiler, avec les mêmes dates de naissance et de décès. Mariage à Rom
-2 CONC bas selon Philippe Pillet. Le mémorial de Dachau donne Luzian, né et domicilié à Metz, Justizoberinspektor. La date de naissance, le lieu et la date du décès concordent avec le dossier de Caen. Ne pas confondre avec Lucien né en 1
-2 CONC 908 à Saint-Avold.
+1 NOTE Stanislas au Service historique de la Défense, Stanislas Lucien dans le Journal officiel. Le Livre-Mémorial donne Lucien, matricule 7078 le 22 janvier 1944 à Natzweiler, avec les mêmes dates de naissance et de décès. Stanislaus Luz
+2 CONC ian, greffier à Rombas au mariage de 1906. Il signe Lucien Kieffer. Le mémorial de Dachau donne Luzian, né et domicilié à Metz, Justizoberinspektor. La date de naissance, le lieu et la date du décès concordent avec le dossier de C
+2 CONC aen. Ne pas confondre avec Lucien né en 1908 à Saint-Avold. En 1919, le déclarant du décès de Félix est probablement son gendre.
 1 SOUR @SROS6@
 1 SOUR @SROS2@
 1 SOUR @SROS64@
@@ -64076,6 +64114,10 @@
 1 SOUR @SROS73@
 1 SOUR @SROS74@
 1 SOUR @SROS75@
+1 SOUR @SRMK1@
+1 SOUR @SRMK2@
+1 SOUR @SRMK3@
+1 SOUR @SRMI9@
 0 @I968007@ INDI
 1 NAME Marcel Mathias Augustin /KIEFFER/
 2 GIVN Marcel Mathias Augustin
@@ -74525,11 +74567,14 @@
 2 SURN SUHM
 1 SEX M
 1 FAMS @F969433@
-1 NOTE Père de Valentin au mariage de 1829. Le nom de son épouse et Oberdorf concordent avec le décès de Magdalena en 1823. À distinguer du petit Martin né en 1829.
+1 NOTE Père de Valentin au mariage de 1829. Le nom de son épouse et Oberdorf concordent avec le décès de Magdalena en 1823. À distinguer du petit Martin né en 1829. Les mariages de Joseph Alois en 1822 et de Benedict en 1824 nomment le m
+2 CONC ême couple à Oberdorf.
 1 SOUR @SKLS10@
 1 SOUR @SSHT3@
 1 SOUR @SSHT4@
 1 SOUR @SSHT5@
+1 SOUR @SSHT8@
+1 SOUR @SSHT9@
 0 @I969759@ INDI
 1 NAME Magdalena /SCHÖNLE/
 2 GIVN Magdalena
@@ -74545,12 +74590,15 @@
 2 SOUR @SSHT3@
 2 SOUR @SBGE23@
 1 FAMS @F969433@
-1 NOTE La table renvoie à la page 38. Le registre lui donne 65 ans et nomme son mari Martin Suhm. L’année de naissance est déduite de l’âge au décès. Il reste à retrouver le baptême.
+1 NOTE La table renvoie à la page 38. Le registre lui donne 65 ans et nomme son mari Martin Suhm. L’année de naissance est déduite de l’âge au décès. Il reste à retrouver le baptême. Les mariages de Joseph Alois en 1822 et de Benedi
+2 CONC ct en 1824 nomment le même couple à Oberdorf.
 1 SOUR @SSHT3@
 1 SOUR @SBGE23@
 1 SOUR @SKLS10@
 1 SOUR @SSHT4@
 1 SOUR @SSHT5@
+1 SOUR @SSHT8@
+1 SOUR @SSHT9@
 0 @I969760@ INDI
 1 NAME Joseph /BRAIG/
 2 GIVN Joseph
@@ -74614,6 +74662,65 @@
 1 SOUR @SHGA2@
 1 SOUR @SKLS10@
 1 SOUR @SKLS11@
+0 @I969764@ INDI
+1 NAME Benedict /SUHM/
+2 GIVN Benedict
+2 SURN SUHM
+1 SEX M
+1 FAMC @F969433@
+1 FAMS @F969435@
+1 NOTE Frère de Joseph Alois et de Valentin. Le témoin et le parrain homonymes pourraient être cet oncle.
+1 SOUR @SSHT9@
+1 SOUR @SSHT8@
+1 SOUR @SKLS10@
+1 SOUR @SKLS11@
+0 @I969765@ INDI
+1 NAME Joseph Alois /SUHM/
+2 GIVN Joseph Alois
+2 SURN SUHM
+1 SEX M
+1 FAMC @F969433@
+1 FAMS @F969436@
+1 NOTE Le 4 novembre 1822, Martin Suhm est témoin à son mariage. Le témoin de Benedict en 1824 est un Joseph Suhm d’Oberdorf.
+1 SOUR @SSHT8@
+1 SOUR @SSHT9@
+1 SOUR @SKLS10@
+1 SOUR @SKLS11@
+0 @I969766@ INDI
+1 NAME Theres /GEIGER/
+2 GIVN Theres
+2 SURN GEIGER
+1 SEX F
+1 FAMC @F969437@
+1 FAMS @F969435@
+1 NOTE À son mariage, la famille Geiger est d’Ohlsbach. Le relevé aide à lire le nom de sa mère.
+1 SOUR @SSHT9@
+1 SOUR @SSHT10@
+0 @I969767@ INDI
+1 NAME M. Franziska
+2 GIVN M. Franziska
+1 SEX F
+1 FAMS @F969436@
+1 NOTE Mariée à Joseph Alois Suhm. Nom de famille à déchiffrer sur la page 11.
+1 SOUR @SSHT8@
+0 @I969768@ INDI
+1 NAME Jakob /GEIGER/
+2 GIVN Jakob
+2 SURN GEIGER
+1 SEX M
+1 FAMS @F969437@
+1 NOTE Père de Theres, mariée à Gengenbach en 1824.
+1 SOUR @SSHT9@
+1 SOUR @SSHT10@
+0 @I969769@ INDI
+1 NAME Theres /LEHMANN/
+2 GIVN Theres
+2 SURN LEHMANN
+1 SEX F
+1 FAMS @F969437@
+1 NOTE Mère de Theres Geiger. Aucune parenté établie avec les autres Lehmann du récit.
+1 SOUR @SSHT9@
+1 SOUR @SSHT10@
 0 @I965812@ INDI
 1 NAME Pierre /MANCK/
 2 GIVN Pierre
@@ -90244,9 +90351,19 @@
 2 SOUR @SMLD14@
 2 SOUR @SMLD15@
 2 SOUR @SMLD27@
+1 ASSO @I974822@
+2 RELA Identité possible
+2 SOUR @SMLD14@
+2 SOUR @SMLD15@
+2 SOUR @SMLD17@
+2 SOUR @SMLD18@
+2 SOUR @STGS1@
+2 SOUR @STGS2@
+2 SOUR @STGS3@
 1 NOTE Jacob dans les recensements de Malden. Les avis de la famille citent un frère Frank J. à Auburn, dans le Maine. Un ancien soldat Frank Jacob Bruhmuller est inhumé dans cet État à Togus. Aucun acte consulté ne relie les trois noms a
 2 CONC vec certitude. Le 22 juin 1886 à Moyeuvre naît un Jacob Brühmüller, fils de Wilhelm et Katharina Leidinger. Il aurait 23 ans en avril 1910 comme celui de Malden. Le recensement de 1900 indique en revanche juin 1885. Il faut un acte a
-2 CONC méricain donnant date et filiation.
+2 CONC méricain donnant date et filiation. Les avis donnent Frank J. à Auburn. La stèle de Frank Jacob à Togus porte justement la date du 22 juin 1886. Mais le registre des soldats le fait naître dans le Michigan. La filiation serait déci
+2 CONC sive.
 1 SOUR @SMLD14@
 1 SOUR @SMLD15@
 1 SOUR @SMLD6@
@@ -90257,6 +90374,9 @@
 1 SOUR @SMLD27@
 1 SOUR @SNYB2@
 1 SOUR @SBFL14@
+1 SOUR @STGS1@
+1 SOUR @STGS2@
+1 SOUR @STGS3@
 0 @I974267@ INDI
 1 RESN privacy
 1 NAME Josephine /BRUHMULLER/
@@ -92055,13 +92175,21 @@
 2 SOUR @SMLD14@
 2 SOUR @SMLD15@
 2 SOUR @SMLD27@
+1 ASSO @I974822@
+2 RELA Identité possible
+2 SOUR @SBFL14@
+2 SOUR @STGS2@
+2 SOUR @STGS3@
 1 NOTE Né à une heure du matin. Jacques dans le relevé, Jacob dans le texte et en marge. L’âge convient au nourrisson du Westernland. Le Jacob de Malden est donné né un an plus tôt en 1900. Ne compter qu’une seule naissance en Mosell
-2 CONC e.
+2 CONC e. Le 22 juin 1886 est aussi la date gravée à Togus pour Frank Jacob Bruhmuller. Le registre militaire du Maine lui donne une autre origine, Ausable dans le Michigan. Comparer les indications portées sur sa carte de recensement milita
+2 CONC ire.
 1 SOUR @SBFL14@
 1 SOUR @SBFL7@
 1 SOUR @SMLD27@
 1 SOUR @SMLD14@
 1 SOUR @SMLD15@
+1 SOUR @STGS2@
+1 SOUR @STGS3@
 0 @I974802@ INDI
 1 NAME Jean /FRITZ/
 2 GIVN Jean
@@ -92414,6 +92542,117 @@
 1 SOUR @SGAT14@
 1 SOUR @SGAT15@
 1 SOUR @SGAT10@
+0 @I974822@ INDI
+1 NAME Frank Jacob /BRUHMULLER/
+2 GIVN Frank Jacob
+2 SURN BRUHMULLER
+1 SEX M
+1 BIRT
+2 DATE 22 JUN 1886
+2 SOUR @STGS2@
+2 SOUR @STGS3@
+1 DEAT
+2 DATE 1 JUL 1955
+2 SOUR @STGS1@
+2 SOUR @STGS2@
+1 RESI
+2 DATE 1918
+2 PLAC Lewiston (Maine, États-Unis)
+2 SOUR @STGS3@
+1 EVEN
+2 DATE 28 MAY 1918
+2 PLAC Auburn (Maine, États-Unis)
+2 SOUR @STGS3@
+2 TYPE Incorporation
+2 NOTE Francis J. Bruhmuller, matricule 2723677. 10e compagnie de la 151e brigade de dépôt.
+1 EVEN
+2 DATE 4 DEC 1918
+2 SOUR @STGS3@
+2 TYPE Démobilisation au nom de Frank J. Bruhmuller
+1 BURI
+2 PLAC Togus National Cemetery, Maine, États-Unis
+2 SOUR @STGS1@
+2 SOUR @STGS2@
+2 SOUR @STGS6@
+2 NOTE Section U, emplacement 5028. Date d’inhumation inconnue.
+1 OCCU Soldat dans l’armée américaine
+2 DATE 1918
+2 SOUR @STGS2@
+2 SOUR @STGS3@
+1 ASSO @I974801@
+2 RELA Identité possible
+2 SOUR @SBFL14@
+2 SOUR @STGS2@
+2 SOUR @STGS3@
+1 ASSO @I974266@
+2 RELA Identité possible
+2 SOUR @SMLD14@
+2 SOUR @SMLD15@
+2 SOUR @SMLD17@
+2 SOUR @SMLD18@
+2 SOUR @STGS1@
+2 SOUR @STGS2@
+2 SOUR @STGS3@
+1 NOTE Francis J. à l’entrée du registre, Frank J. à sa démobilisation, Frank Jacob à Togus. Même unité et même date de naissance. En 1918 il réside à Lewiston. La notice publiée en 1929 donne Ausable, Michigan. Un Jacob Brühmüll
+2 CONC er est né ce jour-là à Moyeuvre. Ni les parents du soldat ni son lieu de décès ne sont établis. La sépulture est à Togus, section U, n° 5028.
+1 SOUR @STGS1@
+1 SOUR @STGS2@
+1 SOUR @STGS3@
+1 SOUR @STGS6@
+1 SOUR @SMLD31@
+1 SOUR @SBFL14@
+1 SOUR @SMLD14@
+1 SOUR @SMLD15@
+1 SOUR @SMLD17@
+1 SOUR @SMLD18@
+1 SOUR @STGS4@
+1 SOUR @STGS5@
+0 @I974823@ INDI
+1 NAME Mathias /KIEFFER/
+2 GIVN Mathias
+2 SURN KIEFFER
+1 SEX M
+1 OCCU Chef d’atelier
+2 SOUR @SRMK1@
+2 SOUR @SRMI10@
+2 SOUR @SRMI11@
+1 FAMS @F974585@
+1 NOTE Domicilié à Metz au mariage de son fils. Le mariage indexé en 1877 à Metz reste à vérifier.
+1 SOUR @SRMK1@
+1 SOUR @SRMI10@
+1 SOUR @SRMI11@
+0 @I974824@ INDI
+1 NAME Margaretha /STAAR/
+2 GIVN Margaretha
+2 SURN STAAR
+1 SEX F
+1 FAMS @F974585@
+1 NOTE Mère de Stanislaus Luzian, à Metz en 1906. Marguerite dans un relevé de mariage de 1877.
+1 SOUR @SRMK1@
+1 SOUR @SRMI10@
+1 SOUR @SRMI11@
+0 @I974825@ INDI
+1 NAME Jean /SCHMITT/
+2 GIVN Jean
+2 SURN SCHMITT
+1 SEX M
+1 FAMS @F974586@
+1 NOTE Père de la mariée dans la table de 1882. Comparer avec le mariage Schmit et Royer relevé à Rombas en 1848.
+1 SOUR @SRMK4@
+1 SOUR @SRMI2@
+1 SOUR @SRMI12@
+1 SOUR @SRMI13@
+0 @I974826@ INDI
+1 NAME Anne Marie /ROYER/
+2 GIVN Anne Marie
+2 SURN ROYER
+1 SEX F
+1 FAMS @F974586@
+1 NOTE Mère d’Anne Marie Marguerite Schmitt. La mariée de Rombas en 1848 est indexée Marie. Il faut vérifier son identité.
+1 SOUR @SRMK4@
+1 SOUR @SRMI2@
+1 SOUR @SRMI12@
+1 SOUR @SRMI13@
 0 @I940026@ INDI
 1 NAME Thomas /ANDRES/
 2 GIVN Thomas
@@ -99359,10 +99598,18 @@
 2 PLAC Saarlouis, Sarre, Allemagne
 2 SOUR @SSAL28@
 2 SOUR @SSAL30@
+2 SOUR @SRMK3@
+2 SOUR @SRMK4@
+2 SOUR @SRMI5@
+2 SOUR @SRMI6@
 1 SOUR @SPLG4@
 1 SOUR @SPLG5@
 1 SOUR @SSAL28@
 1 SOUR @SSAL30@
+1 SOUR @SRMK3@
+1 SOUR @SRMK4@
+1 SOUR @SRMI5@
+1 SOUR @SRMI6@
 0 @F960089@ FAM
 1 HUSB @I960378@
 1 WIFE @I960373@
@@ -99976,9 +100223,19 @@
 2 PLAC Rombas
 2 SOUR @SSAL32@
 2 SOUR @SROS1@
+2 SOUR @SRMK4@
+2 SOUR @SRMI2@
+2 SOUR @SRMI3@
+2 SOUR @SRMK1@
+2 SOUR @SRMK3@
 2 NOTE Mariage à confirmer sur le registre. Date proposée par les arbres en ligne.
 1 SOUR @SSAL32@
 1 SOUR @SROS1@
+1 SOUR @SRMK4@
+1 SOUR @SRMI2@
+1 SOUR @SRMI3@
+1 SOUR @SRMK1@
+1 SOUR @SRMK3@
 0 @F968102@ FAM
 1 HUSB @I968006@
 1 WIFE @I968002@
@@ -99989,9 +100246,13 @@
 2 PLAC Rombas
 2 SOUR @SROS2@
 2 SOUR @SROS6@
+2 SOUR @SRMK1@
+2 SOUR @SRMK2@
 2 NOTE Mariage à confirmer sur le registre. Date proposée par les arbres en ligne.
 1 SOUR @SROS2@
 1 SOUR @SROS6@
+1 SOUR @SRMK1@
+1 SOUR @SRMK2@
 0 @F968103@ FAM
 1 HUSB @I968009@
 1 WIFE @I968003@
@@ -101981,9 +102242,13 @@
 1 HUSB @I969758@
 1 WIFE @I969759@
 1 CHIL @I969756@
+1 CHIL @I969764@
+1 CHIL @I969765@
 1 SOUR @SKLS10@
 1 SOUR @SSHT3@
 1 SOUR @SSHT4@
+1 SOUR @SSHT8@
+1 SOUR @SSHT9@
 0 @F969434@ FAM
 1 HUSB @I969760@
 1 WIFE @I969761@
@@ -101991,6 +102256,30 @@
 1 SOUR @SKLS11@
 1 SOUR @SSHT6@
 1 SOUR @SSHT7@
+0 @F969435@ FAM
+1 HUSB @I969764@
+1 WIFE @I969766@
+1 MARR
+2 DATE 25 NOV 1824
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SSHT9@
+2 SOUR @SSHT10@
+1 SOUR @SSHT9@
+1 SOUR @SSHT10@
+0 @F969436@ FAM
+1 HUSB @I969765@
+1 WIFE @I969767@
+1 MARR
+2 DATE 4 NOV 1822
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SSHT8@
+1 SOUR @SSHT8@
+0 @F969437@ FAM
+1 HUSB @I969768@
+1 WIFE @I969769@
+1 CHIL @I969766@
+1 SOUR @SSHT9@
+1 SOUR @SSHT10@
 0 @F964276@ FAM
 1 HUSB @I965815@
 1 WIFE @I965818@
@@ -104976,6 +105265,17 @@
 1 SOUR @SGAT14@
 1 SOUR @SGAT15@
 1 SOUR @SGAT10@
+0 @F974585@ FAM
+1 HUSB @I974823@
+1 WIFE @I974824@
+1 CHIL @I968006@
+1 SOUR @SRMK1@
+0 @F974586@ FAM
+1 HUSB @I974825@
+1 WIFE @I974826@
+1 CHIL @I968001@
+1 SOUR @SRMK4@
+1 SOUR @SRMI2@
 0 @F940036@ FAM
 1 HUSB @I940036@
 1 WIFE @I197@
@@ -141463,4 +141763,97 @@
 1 NOTE https://github.com/nclsppr/racines/blob/main/archives/Donnelay.md#deux-douaniers
 0 @SFOS2@ SOUR
 1 TITL Fos-sur-Mer, état civil, décès de 2019, acte n° 113, Patrick Jean-Pierre Leydinger. Copie intégrale consultée. Les deux parents y sont nommés.
+0 @STGS1@ SOUR
+1 TITL U.S. Department of Veterans Affairs • Veterans Legacy Memorial. Frank Jacob Bruhmuller, cimetière national de Togus, Maine, section Est. Décès le 1er juillet 1955. La date de naissance n’est pas renseignée dans la fiche
+1 NOTE https://www.vlm.cem.va.gov/FRANKJACOBBRUHMULLER/C9AEF7B
+0 @STGS2@ SOUR
+1 TITL Veterans Legacy Memorial • Togus National Cemetery, section U, emplacement 5028. Photographie de la face de la stèle de Frank Jacob Bruhmuller. Nom, unité et deux dates
+1 NOTE https://www.vlm.cem.va.gov/h/822-U-0-0-5028_F.jpg
+0 @STGS3@ SOUR
+1 TITL James W. Hanson (dir.) • Roster of Maine in the Military Service of the United States and Allies in the World War, 1917–1919. Augusta, 1929, vol. 1, p. 247, colonne gauche, troisième notice. Francis J. Bruhmuller, 2723677
+1 NOTE https://archive.org/details/rosterofmaineinm01main/page/247/mode/1up
+0 @STGS4@ SOUR
+1 TITL NARA, RG 163 • M1509, p. 55. Androscoggin County, bureau n° 2, A–M, bobine ME2. Piste de consultation, fiche de Frank non retrouvée
+1 NOTE https://www.archives.gov/files/research/military/ww1/draft-registration/m1509.pdf#page=55
+0 @STGS5@ SOUR
+1 TITL NARA • World War I Draft Registration Cards. Enregistrement et incorporation sont deux opérations distinctes
+1 NOTE https://www.archives.gov/research/military/ww1/draft-registration
+0 @STGS6@ SOUR
+1 TITL U.S. Department of Veterans Affairs • Nationwide Gravesite Locator. Chercher Bruhmuller, Frank Jacob, section U, emplacement 5028. Même administration que le mémorial
+1 NOTE https://gravelocator.cem.va.gov/ngl/index.jsp
+0 @SLEN1@ SOUR
+1 TITL Exils intérieurs, Sorbonne Université Presses, sources p. 320, vue 66, § 4. Centre historique minier de Lewarde, Mines de Lens, L 1421, ouvriers de Sarre et Moselle en 1939 et 1940. Référence au dossier, contenu à vérifier
+1 NOTE https://sup.sorbonne-universite.fr/commerce-file/6974/download#page=66
+0 @SLEN2@ SOUR
+1 TITL Annales des mines • Élie Reumaux, notice biographique. Les deux présidences figurent en tête de la page
+1 NOTE https://www.annales.org/archives/x/reumaux.html
+0 @SLEN3@ SOUR
+1 TITL Archives du Pas-de-Calais • Ernest Cuvelette, à la direction de Lens en 1919 puis administrateur délégué de Sarre et Moselle en 1922
+1 NOTE https://www.archivespasdecalais.fr/Recherche-par-commune/Lettre-L/Lens/Anniversaires-et-evenements/Naissance-d-Ernest-Cuvelette-directeur-des-Mines-de-Lens
+0 @SLEN4@ SOUR
+1 TITL Philippe Wilmouth • Thèse, vol. 1, p. 118, notes 573 à 575. Scolarisation des évacués dans le Pas-de-Calais. AD Moselle, 29 J 2110, rapport de l’abbé Adam du 29 décembre 1939. Contexte collectif
+1 NOTE https://docnum.univ-lorraine.fr/public/DDOC_T_2014_0349_WILMOUTH_vol1.pdf#page=119
+0 @SSHT8@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 Nr. 1626, 1822, p. 11, acte 31, à droite. Joseph Alois Suhm, ses parents et le témoin Martin Suhm
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482258-147
+0 @SSHT9@ SOUR
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 Nr. 1626, 1824, p. 14, acte 35, à gauche. Benedict Suhm et Theres Geiger, leurs parents et le témoin Joseph Suhm
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482258-174
+0 @SSHT10@ SOUR
+1 TITL Filae • Gengenbach, 1824. Theres Geiger, filtres sur le père Jakob, la mère Theres Lehmann et le conjoint Suhm. Résultats publics filtrés, vérifier les actes
+1 NOTE https://www.filae.com/search?ln=Geiger&fn=Theres&ffn=Jakob&mln=Lehmann&mfn=Theres&pln=Suhm&sy=1824&ey=1824&yf=0&lon=8.01433&lat=48.40476&gid=2921355&fc=PPL&di=2925180&ri=2953481&pn=Gengenbach%2C+District+de+Fribourg%2C+Bade-Wurtemberg%2
+2 CONC C+Allemagne&pf=1
+0 @SRMK1@ SOUR
+1 TITL État civil de Rombas • Mariages, acte 21 du 31 juillet 1906, premier feuillet. Stanislaus Luzian Kieffer et Maria Michel. Relevé de lecture
+1 NOTE https://github.com/nclsppr/racines/blob/main/archives/Rombas-Michel.md#le-mariage-de-1906
+0 @SRMK2@ SOUR
+1 TITL État civil de Rombas • Mariages, acte 21 de 1906, second feuillet. Témoins et signatures. Relevé de lecture
+1 NOTE https://github.com/nclsppr/racines/blob/main/archives/Rombas-Michel.md#les-signatures
+0 @SRMK3@ SOUR
+1 TITL État civil de Rombas • Décès, acte 10 du 18 janvier 1919. Félix Michel et déclaration de Lucien Kieffer. Relevé de lecture
+1 NOTE https://github.com/nclsppr/racines/blob/main/archives/Rombas-Michel.md#le-registre-de-1919
+0 @SRMK4@ SOUR
+1 TITL État civil de Rombas • Table des mariages, 1882. Michel et Schmitt, relevé indirect, jour à vérifier. Relevé de lecture
+1 NOTE https://github.com/nclsppr/racines/blob/main/archives/Rombas-Michel.md#la-table-de-1882
+0 @SRMI1@ SOUR
+1 TITL Filae • Rombas, 1852. Naissance d’Anne Marie Marguerite Augustine Schmit. Résultats publics filtrés, vérifier les actes
+1 NOTE https://www.filae.com/search?ln=Schmit&fn=Augustine&lon=6.09429&lat=49.24911&gid=2983005&fc=PPL&di=2991627&ri=11071622&pn=Rombas%2C+Moselle%2C+Grand+Est%2C+France&pf=1&sy=1852&ey=1852&yf=5
+0 @SRMI2@ SOUR
+1 TITL Filae • Rombas, mariage de 1882, filtres Schmitt, Michel, Jean et Anne Marie Royer. Résultats publics filtrés, vérifier les actes
+1 NOTE https://www.filae.com/search?ln=Schmitt&fn=Anne+Marie+Marguerite&ffn=Jean&mln=Royer&mfn=Anne+Marie&pln=Michel&pfn=Felix&lon=6.09429&lat=49.24911&gid=2983005&fc=PPL&di=2991627&ri=11071622&pn=Rombas%2C+Moselle%2C+Grand+Est%2C+France&pf=1&
+2 CONC sy=1882&ey=1882&yf=5
+0 @SRMI3@ SOUR
+1 TITL Filae • Rombas, mariage de 1882, filtres Michel, Schmitt, Jacques Charles et Gertrude Piefer. Résultats publics filtrés, vérifier les actes
+1 NOTE https://www.filae.com/search?ln=Michel&fn=Felix&ffn=Jacques+Charles&mln=Piefer&mfn=Gertrude&pln=Schmitt&pfn=Anne+Marie+Marguerite&lon=6.09429&lat=49.24911&gid=2983005&fc=PPL&di=2991627&ri=11071622&pn=Rombas%2C+Moselle%2C+Grand+Est%2C+Fr
+2 CONC ance&pf=1&sy=1882&ey=1882&yf=5
+0 @SRMI4@ SOUR
+1 TITL Filae • Rosselange, 1848. Naissance de Félix Michel. Résultats publics filtrés, vérifier les actes
+1 NOTE https://www.filae.com/search?ln=Michel&fn=Felix&lon=6.06993&lat=49.25583&gid=2982733&fc=PPL&di=2991627&ri=11071622&pn=Rosselange%2C+Moselle%2C+Grand+Est%2C+France&pf=1&sy=1848&ey=1848&yf=5
+0 @SRMI5@ SOUR
+1 TITL Filae • Rosselange, Michel, père Jacques Charles et mère Gertrude Pieper, 1848 à 1859. Résultats publics filtrés, vérifier les actes
+1 NOTE https://www.filae.com/search?ln=Michel&ffn=Jacques+Charles&mln=Pieper&mfn=Gertrude&lon=6.06993&lat=49.25583&gid=2982733&fc=PPL&di=2991627&ri=11071622&pn=Rosselange%2C+Moselle%2C+Grand+Est%2C+France&pf=1&sy=1848&ey=1859&yf=5
+0 @SRMI6@ SOUR
+1 TITL Filae • Rosselange, Michel, père Jacques Charles et mère Gertrude Pieper, 1860 à 1876. Résultats publics filtrés, vérifier les actes
+1 NOTE https://www.filae.com/search?ln=Michel&ffn=Jacques+Charles&mln=Pieper&mfn=Gertrude&lon=6.06993&lat=49.25583&gid=2982733&fc=PPL&di=2991627&ri=11071622&pn=Rosselange%2C+Moselle%2C+Grand+Est%2C+France&pf=1&sy=1860&ey=1876&yf=5
+0 @SRMI7@ SOUR
+1 TITL Filae • Rosselange, naissance de Caroline Louise Michel en 1853, parents à vérifier. Résultats publics filtrés, vérifier les actes
+1 NOTE https://www.filae.com/search?ln=Michel&fn=Caroline&lon=6.06993&lat=49.25583&gid=2982733&fc=PPL&di=2991627&ri=11071622&pn=Rosselange%2C+Moselle%2C+Grand+Est%2C+France&pf=1&sy=1853&ey=1853&yf=5
+0 @SRMI8@ SOUR
+1 TITL Filae • Rosselange, Gertrude Pieper comme mère en 1853. Résultats publics filtrés, vérifier les actes
+1 NOTE https://www.filae.com/search?ln=Pieper&fn=Gertrude&pln=Michel&pfn=Jacques+Charles&lon=6.06993&lat=49.25583&gid=2982733&fc=PPL&di=2991627&ri=11071622&pn=Rosselange%2C+Moselle%2C+Grand+Est%2C+France&pf=1&sy=1853&ey=1853&yf=5
+0 @SRMI9@ SOUR
+1 TITL Filae • Metz, naissance de Stanislas Kieffer en 1882. Résultats publics filtrés, vérifier les actes
+1 NOTE https://www.filae.com/search?ln=Kieffer&fn=Stanislas&lon=6.17269&lat=49.11911&gid=2994160&fc=PPL&di=2991627&ri=11071622&pn=Metz%2C+Moselle%2C+Grand+Est%2C+France&pf=1&sy=1882&ey=1882&yf=5
+0 @SRMI10@ SOUR
+1 TITL Filae • Metz, mariage de Marguerite Staar, époux Mathias Kieffer, 1877. Résultats publics filtrés, vérifier les actes
+1 NOTE https://www.filae.com/search?ln=Staar&fn=Marguerite&pln=Kieffer&pfn=Mathias&lon=6.17269&lat=49.11911&gid=2994160&fc=PPL&di=2991627&ri=11071622&pn=Metz%2C+Moselle%2C+Grand+Est%2C+France&pf=1&sy=1877&ey=1877&yf=5
+0 @SRMI11@ SOUR
+1 TITL Filae • Metz, mariage de Mathias Kieffer, épouse Marguerite Staar, 1877. Résultats publics filtrés, vérifier les actes
+1 NOTE https://www.filae.com/search?ln=Kieffer&fn=Mathias&pln=Staar&pfn=Marguerite&lon=6.17269&lat=49.11911&gid=2994160&fc=PPL&di=2991627&ri=11071622&pn=Metz%2C+Moselle%2C+Grand+Est%2C+France&pf=1&sy=1877&ey=1877&yf=5
+0 @SRMI12@ SOUR
+1 TITL Filae • Rombas, 1848. Jean Schmit et Marie Royer, homonymes à départager. Résultats publics filtrés, vérifier les actes
+1 NOTE https://www.filae.com/search?ln=Schmit&fn=Jean&pln=Royer&lon=6.09429&lat=49.24911&gid=2983005&fc=PPL&di=2991627&ri=11071622&pn=Rombas%2C+Moselle%2C+Grand+Est%2C+France&pf=1&sy=1848&ey=1848&yf=5
+0 @SRMI13@ SOUR
+1 TITL Filae • Rombas, 1848. Marie Royer et Jean Schmit, recherche inverse. Résultats publics filtrés, vérifier les actes
+1 NOTE https://www.filae.com/search?ln=Royer&fn=Marie&pln=Schmit&pfn=Jean&lon=6.09429&lat=49.24911&gid=2983005&fc=PPL&di=2991627&ri=11071622&pn=Rombas%2C+Moselle%2C+Grand+Est%2C+France&pf=1&sy=1848&ey=1848&yf=5
 0 TRLR

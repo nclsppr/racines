@@ -1082,17 +1082,32 @@ events.update({969752:[('BAPM','18 JUL 1845',G,['KLS4'])],969753:[('BAPM','18 OC
 
 # Les parents de Valentin Suhm et de M. Eva Braig et deux autres enfants du couple.
 people.extend([
-    (969758,None,False,'Martin','SUHM','M',None,None,'','KLS10 SHT3 SHT4 SHT5','Père de Valentin au mariage de 1829. Le nom de son épouse et Oberdorf concordent avec le décès de Magdalena en 1823. À distinguer du petit Martin né en 1829.'),
-    (969759,None,False,'Magdalena','SCHÖNLE','F',('ABT 1758',''),('25 OCT 1823','Oberdorf, Gengenbach, Bade, Allemagne'),'','SHT3 BGE23 KLS10 SHT4 SHT5','La table renvoie à la page 38. Le registre lui donne 65 ans et nomme son mari Martin Suhm. L’année de naissance est déduite de l’âge au décès. Il reste à retrouver le baptême.'),
+    (969758,None,False,'Martin','SUHM','M',None,None,'','KLS10 SHT3 SHT4 SHT5 SHT8 SHT9','Père de Valentin au mariage de 1829. Le nom de son épouse et Oberdorf concordent avec le décès de Magdalena en 1823. À distinguer du petit Martin né en 1829. Les mariages de Joseph Alois en 1822 et de Benedict en 1824 nomment le même couple à Oberdorf.'),
+    (969759,None,False,'Magdalena','SCHÖNLE','F',('ABT 1758',''),('25 OCT 1823','Oberdorf, Gengenbach, Bade, Allemagne'),'','SHT3 BGE23 KLS10 SHT4 SHT5 SHT8 SHT9','La table renvoie à la page 38. Le registre lui donne 65 ans et nomme son mari Martin Suhm. L’année de naissance est déduite de l’âge au décès. Il reste à retrouver le baptême. Les mariages de Joseph Alois en 1822 et de Benedict en 1824 nomment le même couple à Oberdorf.'),
     (969760,None,False,'Joseph','BRAIG','M',None,('BEF 15 JAN 1829',''),'','KLS11 KLS10 SHT6 SHT7','Au mariage de sa fille M. Eva, la mention seligen indique que Joseph est déjà décédé.'),
     (969761,None,False,'A. Maria','HIMPPELE','F',None,None,'','KLS11 KLS10 SHT6 SHT7','Mère de M. Eva Braig, citée à la page 2 du registre de 1829. L’index permet de proposer la lecture Himppele, encore à contrôler sur un second acte. On conserve l’initiale du premier prénom.'),
     (969762,969432,False,'Martin','SUHM','M',('27 SEP 1829','Oberdorf, Gengenbach, Bade, Allemagne'),None,'','SHT1 RHG119 KLS10 KLS11','Il porte le prénom de son grand-père paternel. Le registre place son baptême à cinq heures du soir le jour de sa naissance.'),
     (969763,969432,False,'Valentin','SUHM','M',('10 FEB 1833','Oberdorf, Gengenbach, Bade, Allemagne'),None,'','SHT2 HGA2 KLS10 KLS11','Il porte le prénom de son père. Le curé distingue sa naissance le 10 février du baptême le 11.')
 ])
 unions.extend([
-    (969433,969758,969759,None,None,'KLS10 SHT3 SHT4'),
+    (969433,969758,969759,None,None,'KLS10 SHT3 SHT4 SHT8 SHT9'),
     (969434,969760,969761,None,None,'KLS11 SHT6 SHT7')
 ])
 birth_refs.update({969759:['SHT3','SHT5'],969762:['SHT1'],969763:['SHT2']})
 death_refs.update({969759:['SHT3','BGE23'],969760:['KLS11']})
 events.update({969762:[('BAPM','27 SEP 1829',G,['SHT1'])],969763:[('BAPM','11 FEB 1833',G,['SHT2'])]})
+
+# Trois mariages donnent le même couple de parents à Oberdorf. Les témoins homonymes ne sont pas assimilés aux époux.
+people.extend([
+    (969764,969433,False,'Benedict','SUHM','M',None,None,'','SHT9 SHT8 KLS10 KLS11','Frère de Joseph Alois et de Valentin. Le témoin et le parrain homonymes pourraient être cet oncle.'),
+    (969765,969433,False,'Joseph Alois','SUHM','M',None,None,'','SHT8 SHT9 KLS10 KLS11','Le 4 novembre 1822, Martin Suhm est témoin à son mariage. Le témoin de Benedict en 1824 est un Joseph Suhm d’Oberdorf.'),
+    (969766,969437,False,'Theres','GEIGER','F',None,None,'','SHT9 SHT10','À son mariage, la famille Geiger est d’Ohlsbach. Le relevé aide à lire le nom de sa mère.'),
+    (969767,None,False,'M. Franziska','','F',None,None,'','SHT8','Mariée à Joseph Alois Suhm. Nom de famille à déchiffrer sur la page 11.'),
+    (969768,None,False,'Jakob','GEIGER','M',None,None,'','SHT9 SHT10','Père de Theres, mariée à Gengenbach en 1824.'),
+    (969769,None,False,'Theres','LEHMANN','F',None,None,'','SHT9 SHT10','Mère de Theres Geiger. Aucune parenté établie avec les autres Lehmann du récit.')
+])
+unions.extend([
+    (969435,969764,969766,'25 NOV 1824',G,'SHT9 SHT10'),
+    (969436,969765,969767,'4 NOV 1822',G,'SHT8'),
+    (969437,969768,969769,None,None,'SHT9 SHT10')
+])

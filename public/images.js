@@ -121,3 +121,4 @@ images.valleeLyngdal="assets/lyngdal.jpg";
 images.cheminDonnelay="assets/donnelay-2017.jpg";
 images.tenon1908="assets/tenon-1908.jpg";
 images.mariaCongres="assets/maykemper-congres-1951.png";
+images.francisMaine="assets/francis-maine-1929.png";
