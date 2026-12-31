@@ -10,7 +10,7 @@ Le [registre des décès, n° 9][PLG4], porte deux dates. Jacques Charles Michel
 
 Le [n° 35][PLG5] est daté du 12 décembre 1890. Louis déclare que sa sœur Catherine Félicie est morte le **11 décembre à 18 h**, à 39 ans. L’acte nomme Jacques Charles, ouvrier aux forges décédé, et Gertrude Michel née Pieper, encore en vie. Les copies des deux feuillets se trouvent sur [la fiche de Gertrude publiée par laureu][PLG3]. Louis ne donne pas de second prénom dans ces actes. Son identification au Louis Charles de la fratrie reste à vérifier.
 
-Pour Gertrude, la naissance du 19 juin 1830 à Sarrelouis, le mariage du 8 avril 1848, la parenté avec [Guillaume][PLG1] et le décès du 1er février 1903 à Rosselange proviennent encore de généalogies publiées, dont [Pillet][SAL28] et [nadine35135][PLG2]. Le [catalogue de Yutz][PLG6] recense un volume couvrant Rosselange de 1655 à 1906. [À Metz][CGPM53], le livre de Carole Pochon est coté E6. Le contenu de ces ouvrages reste à consulter.
+Pour Gertrude, la naissance du 19 juin 1830 à Sarrelouis, le mariage du 8 avril 1848 et la parenté avec [Guillaume][PLG1] proviennent encore de généalogies publiées, dont [Pillet][SAL28] et [nadine35135][PLG2]. Le [décès n° 5 de Rosselange](Rombas-Michel.md#les-parents-de-gertrude) établit en revanche qu’elle est morte le 1ᵉʳ février 1903 à 18 heures. L’acte donne 73 ans, un an de plus que ne le permet la date de naissance proposée. Il nomme Johann Pieper et Nanette Michel. Leur identification à Joachim et Suzanne reste à prouver. Le [catalogue de Yutz][PLG6] recense un volume couvrant Rosselange de 1655 à 1906. [À Metz][CGPM53], le livre de Carole Pochon est coté E6. Le contenu de ces ouvrages reste à consulter.
 
 ## Sept fiches pour Joachim et deux dates de naissance
 

@@ -60120,18 +60120,22 @@
 2 DATE 26 JAN 1860
 2 PLAC Rosselange
 2 SOUR @SSAL33@
-2 SOUR @SSAL28@
+2 SOUR @SMGR1@
 1 DEAT
 2 DATE 26 MAY 1940
 2 PLAC Dieuze
 2 SOUR @SSAL33@
-2 SOUR @SSAL28@
 1 FAMC @F960088@
 2 STAT challenged
 1 FAMS @F960089@
-1 NOTE Elle porte le prénom de son arrière-grand-mère Apolline Kreutzer, morte à Sarrelouis en 1813.
+1 NOTE Elle porte le prénom de son arrière-grand-mère Apolline Kreutzer, morte à Sarrelouis en 1813. Les relevés de Rosselange donnent Apolline à la naissance sous les noms de ses deux parents en 1860, puis Appoline au mariage en 1885. Qu
+2 CONC atre naissances la citent comme mère sous la graphie Apolline. Vérifier les prénoms et les dates sur les actes.
 1 SOUR @SSAL33@
 1 SOUR @SSAL28@
+1 SOUR @SMGR1@
+1 SOUR @SMGR2@
+1 SOUR @SMGR3@
+1 SOUR @SMGR4@
 0 @I960374@ INDI
 1 NAME Joseph Hyacinthe /MICHEL/
 2 GIVN Joseph Hyacinthe
@@ -60239,10 +60243,14 @@
 2 PLAC Rosselange
 2 SOUR @SROS48@
 1 FAMS @F960089@
-1 NOTE Époux présumé d’Appoline Michel. Dates données par Philippe Pillet.
+1 NOTE Époux présumé d’Appoline Michel. Dates données par Philippe Pillet. Le relevé du mariage de 1885 ressort avec les noms des deux conjoints. Quatre mentions de la mère sont indexées parmi les naissances à Rosselange de 1886 à 19
+2 CONC 04.
 1 SOUR @SSAL33@
 1 SOUR @SSAL34@
 1 SOUR @SROS48@
+1 SOUR @SMGR2@
+1 SOUR @SMGR3@
+1 SOUR @SMGR4@
 0 @I960379@ INDI
 1 NAME Ernest Constant /MANGENOT/
 2 GIVN Ernest Constant
@@ -60252,6 +60260,7 @@
 2 DATE 31 AUG 1886
 2 PLAC Rosselange
 2 SOUR @SROS45@
+2 SOUR @SMGR3@
 1 DEAT
 2 DATE 25 DEC 1964
 2 PLAC Fameck
@@ -60261,9 +60270,14 @@
 1 FAMC @F960089@
 2 STAT challenged
 1 FAMS @F968108@
-1 NOTE Selon Philippe Pillet, mariage à Fameck le 28 novembre 1911 avec Marie Anne Schwenck. Actes à vérifier.
+1 NOTE Selon Philippe Pillet, mariage à Fameck le 28 novembre 1911 avec Marie Anne Schwenck. Actes à vérifier. Le relevé du mariage de 1911 donne Ernest Constant né en 1886. À Thionville, un Ernest Mangenot est indexé dans la classe 1906
+2 CONC . Comparer les parents et la naissance sur la fiche avant de lui attribuer un parcours.
 1 SOUR @SSAL33@
 1 SOUR @SROS45@
+1 SOUR @SMGR3@
+1 SOUR @SMGR7@
+1 SOUR @SMGR8@
+1 SOUR @SMGR12@
 0 @I960380@ INDI
 1 NAME François /MANGENOT/
 2 GIVN François
@@ -60273,15 +60287,20 @@
 2 DATE 23 MAR 1888
 2 PLAC Rosselange
 2 SOUR @SROS47@
+2 SOUR @SMGR6@
 1 FAMC @F960089@
 2 STAT challenged
 1 FAMS @F968110@
 1 NOTE Mariage proposé à Fontoy le 2 février 1914 avec Pauline Julienne Donnen. Un Franz Mangenot de Rosselange, dragon au 13ᵉ régiment, est porté disparu en décembre 1914, puis de retour à la troupe en octobre 1916. C’est probableme
-2 CONC nt lui.
+2 CONC nt lui. Les relevés rapprochent le mariage de 1914 de la naissance en 1888. À Thionville, comparer les parents avec ceux du François Mangenot de la classe 1908. François Louis figure dans la classe suivante.
 1 SOUR @SSAL33@
 1 SOUR @SROS47@
 1 SOUR @SVLW13@
 1 SOUR @SVLW14@
+1 SOUR @SMGR6@
+1 SOUR @SMGR10@
+1 SOUR @SMGR11@
+1 SOUR @SMGR13@
 0 @I960381@ INDI
 1 NAME Ernestine Marie Louise /MANGENOT/
 2 GIVN Ernestine Marie Louise
@@ -60291,6 +60310,7 @@
 2 DATE 21 SEP 1890
 2 PLAC Rosselange
 2 SOUR @SROS46@
+2 SOUR @SMGR3@
 1 DEAT
 2 DATE 13 MAY 1971
 2 PLAC Dieuze
@@ -60298,9 +60318,14 @@
 1 FAMC @F960089@
 2 STAT challenged
 1 FAMS @F968109@
-1 NOTE Philippe Pillet la dit mariée à Rosselange le 25 juillet 1911 avec Marie Louis René About. Le décès reste à contrôler dans le registre de Dieuze.
+1 NOTE Philippe Pillet la dit mariée à Rosselange le 25 juillet 1911 avec Marie Louis René About. Le décès reste à contrôler dans le registre de Dieuze. Le relevé de 1890 donne les trois prénoms. Au décès de René About-Bour, n
+2 CONC é à Dieuze, sa mère est Ernestine Mangenot. Au décès de Marie-Louise Marguerite, elle est Marie-Louise Mangenot, veuve de Louis About à Dieuze. Le mariage de 1911 et les naissances de 1912 et 1916 permettraient de vérifier cette i
+2 CONC dentité.
 1 SOUR @SSAL33@
 1 SOUR @SROS46@
+1 SOUR @SMGR3@
+1 SOUR @SABJ1@
+1 SOUR @SABJ3@
 0 @I960382@ INDI
 1 NAME Félix /MANGENOT/
 2 GIVN Félix
@@ -60310,14 +60335,18 @@
 2 DATE 30 MAY 1895
 2 PLAC Rosselange
 2 SOUR @SSAL34@
+2 SOUR @SMGR5@
 1 DEAT
 2 DATE 18 APR 1918
 2 PLAC Ath, Belgique
 2 SOUR @SSAL34@
 1 FAMC @F960089@
 2 STAT challenged
-1 NOTE Filiation, dates et service militaire proposés par Philippe Pillet. Le décès à l’hôpital n° 668 d’Ath reste à vérifier dans le registre de 1918, puis à rapprocher de la naissance de Rosselange.
+1 NOTE Filiation, dates et service militaire proposés par Philippe Pillet. Le décès à l’hôpital n° 668 d’Ath reste à vérifier dans le registre de 1918, puis à rapprocher de la naissance de Rosselange. Le relevé de naissance sous l
+2 CONC es noms de François Mangenot et d’Apolline Michel conforte le lieu et l’année 1895. Aucun renseignement sur Ath dans ce relevé.
 1 SOUR @SSAL34@
+1 SOUR @SMGR5@
+1 SOUR @SMGR4@
 0 @I960383@ INDI
 1 NAME Élisabeth /LEIDINGER/
 2 GIVN Élisabeth
@@ -65052,9 +65081,12 @@
 2 PLAC Fameck
 2 SOUR @SROS26@
 1 FAMS @F968108@
-1 NOTE Union indiquée par Philippe Pillet, à confirmer.
+1 NOTE Union indiquée par Philippe Pillet, à confirmer. La recherche du mariage en 1911 fait apparaître Marie Marie Schwenck. Le second prénom Anne reste à contrôler sur l’original, ainsi que sur la naissance de François Paul.
 1 SOUR @SROS26@
 1 SOUR @SROS45@
+1 SOUR @SMGR7@
+1 SOUR @SMGR8@
+1 SOUR @SMGR9@
 0 @I968027@ INDI
 1 NAME François Paul /MANGENOT/
 2 GIVN François Paul
@@ -65064,17 +65096,19 @@
 2 DATE 4 FEB 1915
 2 PLAC Fameck
 2 SOUR @SROS56@
+2 SOUR @SMGR9@
 1 DEAT
 2 DATE 12 OCT 1988
 2 PLAC Melun
 2 SOUR @SROS56@
 1 FAMC @F968108@
 2 STAT challenged
-1 NOTE Décès à Melun n° 320. La filiation vient de l’arbre de Philippe Pillet.
+1 NOTE Décès à Melun n° 320. La filiation vient de l’arbre de Philippe Pillet. Le relevé de naissance en 1915 ressort avec le nom de ses deux parents présumés. Le prénom de la mère reste à contrôler.
 1 SOUR @SROS27@
 1 SOUR @SROS45@
 1 SOUR @SROS26@
 1 SOUR @SROS56@
+1 SOUR @SMGR9@
 0 @I968028@ INDI
 1 NAME Marie Louis René /ABOUT/
 2 GIVN Marie Louis René
@@ -65091,9 +65125,11 @@
 1 OCCU Quincaillier
 2 SOUR @SROS28@
 1 FAMS @F968109@
-1 NOTE Union indiquée par Philippe Pillet, à confirmer.
+1 NOTE Union indiquée par Philippe Pillet, à confirmer. Les décès de René et de Marie-Louise Marguerite donnent Louis About pour père, déjà mort en 1954. Le mariage de Rosselange reste à lire pour vérifier les prénoms complets.
 1 SOUR @SROS28@
 1 SOUR @SROS46@
+1 SOUR @SABJ1@
+1 SOUR @SABJ3@
 0 @I968029@ INDI
 1 NAME Pauline Julienne /DONNEN/
 2 GIVN Pauline Julienne
@@ -65108,10 +65144,12 @@
 2 PLAC Villerupt
 2 SOUR @SROS58@
 1 FAMS @F968110@
-1 NOTE Insee, décès n° 70 à Villerupt le 26 novembre 1973. Philippe Pillet donne le 23.
+1 NOTE Insee, décès n° 70 à Villerupt le 26 novembre 1973. Philippe Pillet donne le 23. Le prénom double et l’année 1894 figurent dans le relevé du mariage de 1914 avec Mangenot.
 1 SOUR @SROS29@
 1 SOUR @SROS47@
 1 SOUR @SROS58@
+1 SOUR @SMGR10@
+1 SOUR @SMGR11@
 0 @I968030@ INDI
 1 NAME Joseph Ludovic /ARTISSON/
 2 GIVN Joseph Ludovic
@@ -94420,6 +94458,9 @@
 2 SOUR @SJVR32@
 2 SOUR @SJVR31@
 1 OCCU Teinturier
+2 DATE 26 NOV 1906
+2 PLAC Paris 11ᵉ
+2 SOUR @SJMO5@
 2 SOUR @SJVR31@
 1 OCCU Limonadier
 2 DATE 7 AUG 1915
@@ -94435,7 +94476,8 @@
 2 CONC s signatures se ressemblent. Il s’agit très probablement de lui. Le 2 mars 1907, un témoin du mariage de son frère Jean Paul Alphonse se nomme Julien Jouve, étireur au 26 rue Duris. Le témoin se voit donner 29 ans deux mois avan
 2 CONC t son anniversaire. À la classe 1898, Julien est teinturier. Le matricule 3671 donne le 26 rue Duris puis le 43 rue des Panoyaux. Sa campagne contre l’Allemagne est décomptée du 4 août 1914 au 30 janvier 1919. À son décès à hui
 2 CONC t heures quarante, il est manœuvre et veuf d’Eugénie Adolphine Richez. Son acte n° 175, dressé le 14 janvier, concorde avec le matricule et la table. Sa sœur Marie Antoinette se marie en janvier 1909. Julien, limonadier, signe au-
-2 CONC dessous d’Eugénie Richez. Il donne la même adresse qu’elle, 3 rue Élisa-Borey, déjà inscrite dans son registre militaire le 17 février 1908.
+2 CONC dessous d’Eugénie Richez. Il donne la même adresse qu’elle, 3 rue Élisa-Borey, déjà inscrite dans son registre militaire le 17 février 1908. Le 26 novembre 1906, teinturier, il déclare avec Paul le décès de leur beau-frèr
+2 CONC e Édouard Joseph Morel. Ils donnent tous deux le 26 rue Duris.
 1 SOUR @SJGA3@
 1 SOUR @SJGA1@
 1 SOUR @SJVR3@
@@ -94447,6 +94489,7 @@
 1 SOUR @SJVR33@
 1 SOUR @SJVR39@
 1 SOUR @SJVR40@
+1 SOUR @SJMO5@
 0 @I974841@ INDI
 1 NAME Marie Emélie /GARNIER/
 2 GIVN Marie Emélie
@@ -95815,7 +95858,7 @@
 2 CONC e Parent. Le n° 1639 est rappelé au mariage de Jean Paul Alphonse. Le matricule de Julien donne Jean Louis pour le père. Au mariage Jouve et Parent repéré sous les filtres Condat et 1863, le marié est indexé comme né en 1816. Cet
 2 CONC te année est compatible avec le décès de 1896. Vérifier le veuvage de Jeanne Bernard et le prénom Louis avant de fixer sa naissance. Trois déclarations du 20ᵉ, en 1864, 1868 et 1870, donnent Condat pour lieu du mariage. Les âge
 2 CONC s indiqués sont respectivement de 47, 54 et 58 ans pour Jean et de 24, 28 et 30 ans pour Anne. Le premier acte donne le métier de repasseur, les deux suivants celui d’émouleur. Ces trois âges conduiraient à trois années de naissa
-2 CONC nce différentes. Le lieu du mariage est désormais établi, son année reste à confirmer.
+2 CONC nce différentes. Le lieu du mariage est désormais établi, son année reste à confirmer. Le 15 décembre 1888, les deux parents, présents au mariage de leur fille Marie Antoinette, habitent au 16 passage Ménilmontant.
 1 SOUR @SJVR3@
 1 SOUR @SJVR1@
 1 SOUR @SJVR8@
@@ -95830,6 +95873,7 @@
 1 SOUR @SJVR37@
 1 SOUR @SJVR38@
 1 SOUR @SJVR39@
+1 SOUR @SJMO1@
 0 @I974908@ INDI
 1 NAME Anne /PARENT/
 2 GIVN Anne
@@ -95854,7 +95898,8 @@
 1 NOTE Âgée de 36 ans selon l’acte de naissance de son fils Julien en 1878. Les deux parents sont morts avant le mariage de 1915. À la naissance de Jean Paul Alphonse en 1880, le registre lui en donne 41. Son âge exact reste à vérifier
 2 CONC . En 1907, blanchisseuse et veuve, elle vit au 26 rue Duris avec Jean Paul Alphonse. Elle assiste à son mariage et déclare ne pas savoir signer. Le mariage Jouve et Parent ressort avec le filtre de Condat en 1863. L’année 1839 indiq
 2 CONC uée pour Anne est compatible avec les quarante et un ans de 1880. Vérifier son origine sur l’acte du mariage. Trois déclarations du 20ᵉ, en 1864, 1868 et 1870, donnent Condat pour lieu du mariage. Les âges indiqués sont respecti
-2 CONC vement de 47, 54 et 58 ans pour Jean et de 24, 28 et 30 ans pour Anne. Le mariage de Marie Antoinette en 1909 donne sa mère comme veuve et situe son domicile passage Ménilmontant.
+2 CONC vement de 47, 54 et 58 ans pour Jean et de 24, 28 et 30 ans pour Anne. Le mariage de Marie Antoinette en 1909 donne sa mère comme veuve et situe son domicile passage Ménilmontant. Le 15 décembre 1888, les deux parents, présents au ma
+2 CONC riage de leur fille Marie Antoinette, habitent au 16 passage Ménilmontant.
 1 SOUR @SJVR3@
 1 SOUR @SJVR1@
 1 SOUR @SJVR8@
@@ -95869,6 +95914,7 @@
 1 SOUR @SJVR37@
 1 SOUR @SJVR38@
 1 SOUR @SJVR39@
+1 SOUR @SJMO1@
 0 @I974909@ INDI
 1 NAME Marie /GARNIER/
 2 GIVN Marie
@@ -95968,7 +96014,8 @@
 1 FAMS @F974622@
 1 NOTE Né au 16 passage de Ménilmontant, comme son frère Julien. Le registre de recrutement a été indexé sous « Jena ». Le 2 mars 1907, il épouse Gabrielle Émilie Thomas. Il déclare Jeanne Henriette en 1908. Soldat du 320ᵉ régimen
 2 CONC t d’infanterie, mort pour la France à Vaux-Chapitre. En 1918, une rectification rétablit le 11ᵉ arrondissement de naissance, le nom de sa femme et le 56 rue des Panoyaux. Sa fiche militaire précise comment son corps a été identi
-2 CONC fié et transféré à Douaumont. Le Paul Jouve de vingt-huit ans qui signe chez sa sœur en janvier 1909 est très probablement Jean Paul Alphonse. Âge et métier de maroquinier concordent.
+2 CONC fié et transféré à Douaumont. Le Paul Jouve de vingt-huit ans qui signe chez sa sœur en janvier 1909 est très probablement Jean Paul Alphonse. Âge et métier de maroquinier concordent. Le 26 novembre 1906, Paul Jouve, employé d
+2 CONC e 26 ans, signe avec Julien la déclaration du décès de leur beau-frère Édouard Joseph Morel. L’âge, la parenté et le domicile au 26 rue Duris rendent l’identification très probable.
 1 SOUR @SJVR8@
 1 SOUR @SJVR3@
 1 SOUR @SJVR9@
@@ -95982,6 +96029,7 @@
 1 SOUR @SJVR28@
 1 SOUR @SJVR39@
 1 SOUR @SJVR40@
+1 SOUR @SJMO5@
 0 @I974914@ INDI
 1 NAME Jean Georges /WAGNER/
 2 GIVN Jean Georges
@@ -96311,7 +96359,8 @@
 1 FAMC @F974623@
 1 FAMS @F974622@
 1 NOTE Le 30 avril est le jour de la déclaration. Le 2 mars 1907, elle épouse Jean Paul Alphonse Jouve. Très probablement la blanchisseuse Émilie Jouve qui signe aux noces de Julien en 1915. La rectification de 1918 et trois recensements l
-2 CONC a relient au 56 rue des Panoyaux. Elle y meurt à soixante-sept ans.
+2 CONC a relient au 56 rue des Panoyaux. Elle y meurt à soixante-sept ans. Une Émilie Jouve, employée de 35 ans domiciliée 56 rue des Panoyaux, témoigne au mariage d’Yvonne Morel en mars 1919. Le prénom usuel, le nom marital, l’âge e
+2 CONC t l’adresse rendent l’identification probable.
 1 SOUR @SJVR10@
 1 SOUR @SJVR11@
 1 SOUR @SJVR9@
@@ -96323,6 +96372,7 @@
 1 SOUR @SJVR20@
 1 SOUR @SJVR21@
 1 SOUR @SJVR14@
+1 SOUR @SJMO12@
 0 @I974935@ INDI
 1 NAME Jeanne Henriette /JOUVE/
 2 GIVN Jeanne Henriette
@@ -96352,7 +96402,7 @@
 1 FAMS @F974625@
 1 NOTE Née à onze heures du matin au 53 rue des Panoyaux. Elle a huit ans quand son père meurt devant Verdun. L’adoption par la Nation du 12 avril 1918 est portée en marge de la naissance. À vingt-trois ans on la trouve comptable au 56
 2 CONC , avec sa mère. Son décès est inscrit à Lannion sous le n° 92. À cinquante et un ans, elle épouse René Désiré Duprey dans le 20ᵉ arrondissement de Paris. Les deux actes de naissance donnent le même jour de mariage, le 21 dé
-2 CONC cembre 1959.
+2 CONC cembre 1959. La Jeannette Jouve qui signe en 1936 au mariage d’Yvonne Morel a la même adresse et figure comme employée. C’est vraisemblablement sa cousine. Vérifier la signature.
 1 SOUR @SJVR15@
 1 SOUR @SJVR17@
 1 SOUR @SJVR19@
@@ -96360,6 +96410,7 @@
 1 SOUR @SJVR21@
 1 SOUR @SJVR25@
 1 SOUR @SJVR29@
+1 SOUR @SJMO13@
 0 @I974936@ INDI
 1 NAME Édouard Armand Antoine /THOMAS/
 2 GIVN Édouard Armand Antoine
@@ -96404,7 +96455,8 @@
 1 FAMC @F974640@
 1 FAMS @F974624@
 1 NOTE Au mariage de sa fille en décembre 1799 à Demange-aux-Eaux, il signe au bas de l’acte. Le 11 avril 1774, le couple fait baptiser Marie, l’aînée de Marie Anne. Les deux fiancés signent leur promesse et le mariage du 21 janvier 17
-2 CONC 72. Le curé rapporte une dispense d’affinité accordée le 15. Nicolas naît le 16 novembre.
+2 CONC 72. Le curé rapporte une dispense d’affinité accordée le 15. Nicolas naît le 16 novembre. Très probablement le parrain de Claude Pezet en novembre 1767 à Badonvilliers. Le nom de la marraine et les signatures concordent avec ceu
+2 CONC x du mariage de 1772. Le baptême ne donne pas les parents des signataires.
 1 SOUR @SHLG30@
 1 SOUR @SHLG28@
 1 SOUR @SHLG29@
@@ -96413,6 +96465,7 @@
 1 SOUR @SHLG36@
 1 SOUR @SHLG37@
 1 SOUR @SHLG38@
+1 SOUR @SHLG44@
 0 @I974939@ INDI
 1 NAME Marie Anne /ÉTIENNE/
 2 GIVN Marie Anne
@@ -96424,7 +96477,8 @@
 1 FAMC @F974641@
 1 FAMS @F974624@
 1 NOTE La mère de Marie Anne Pezet porte les mêmes prénoms que sa fille. Elle est déjà décédée au mariage de celle-ci en 1799. Le 11 avril 1774, le couple fait baptiser Marie, l’aînée de Marie Anne. Les deux fiancés signent leur pr
-2 CONC omesse et le mariage du 21 janvier 1772. Le curé rapporte une dispense d’affinité accordée le 15. Nicolas naît le 16 novembre.
+2 CONC omesse et le mariage du 21 janvier 1772. Le curé rapporte une dispense d’affinité accordée le 15. Nicolas naît le 16 novembre. En novembre 1767, une Marie Anne Étienne signe comme marraine de Claude Pezet à Badonvilliers. Le no
+2 CONC m du parrain, Éloy Pezet, et les deux signatures suggèrent le couple de 1772. La filiation de la marraine reste à vérifier.
 1 SOUR @SHLG30@
 1 SOUR @SHLG28@
 1 SOUR @SHLG29@
@@ -96433,6 +96487,7 @@
 1 SOUR @SHLG36@
 1 SOUR @SHLG37@
 1 SOUR @SHLG38@
+1 SOUR @SHLG44@
 0 @I974940@ INDI
 1 NAME Albert Michel Joseph /BABILON/
 2 GIVN Albert Michel Joseph
@@ -97251,14 +97306,28 @@
 2 SOUR @SJVR38@
 2 SOUR @SJVR39@
 2 SOUR @SJVR47@
+1 DEAT
+2 DATE BEF 22 MAY 1936
+2 SOUR @SJMO13@
+1 OCCU Plumassière
+2 DATE 15 DEC 1888
+2 PLAC Paris 11ᵉ
+2 SOUR @SJMO1@
 1 OCCU Plumassière
 2 DATE 7 JAN 1909
 2 PLAC Paris 11ᵉ
 2 SOUR @SJVR39@
+1 OCCU Marchande de vins
+2 DATE 29 MAR 1919
+2 PLAC Paris 19ᵉ
+2 SOUR @SJMO12@
 1 FAMC @F974611@
 1 FAMS @F974637@
+1 FAMS @F975005@
 1 NOTE Née à six heures du soir, déclarée le lendemain. Veuve d’Édouard Joseph Morel lors de ses noces avec Eugène Beauchet en 1909. Les âges, le nom Beauchet, le commerce du vin et la rue Mélingue la désignent très probablement com
-2 CONC me la première témoin de son frère Julien en 1915. En 1931, on retrouve à côté du marchand de vins une Marie née à Paris en 1870. La mention de son métier se lit vraisemblablement « plumassière », comme à son mariage.
+2 CONC me la première témoin de son frère Julien en 1915. En 1931, on retrouve à côté du marchand de vins une Marie née à Paris en 1870. La mention de son métier se lit vraisemblablement « plumassière », comme à son mariage. À dix
+2 CONC -huit ans, elle est déjà plumassière quand elle épouse Édouard Joseph Morel le 15 décembre 1888. On lit ce métier à chacune des cinq naissances retrouvées entre 1889 et 1901. Marchande de vins au 19 rue Mélingue en 1919, elle a
+2 CONC ssiste aux noces de sa fille Yvonne avec Eugène Beauchet pour témoin. En 1936, au remariage de sa fille, elle est dite décédée.
 1 SOUR @SJVR38@
 1 SOUR @SJVR47@
 1 SOUR @SJVR39@
@@ -97267,13 +97336,22 @@
 1 SOUR @SJVR41@
 1 SOUR @SJVR42@
 1 SOUR @SJVR43@
+1 SOUR @SJMO1@
+1 SOUR @SJMO5@
+1 SOUR @SJMO6@
+1 SOUR @SJMO7@
+1 SOUR @SJMO8@
+1 SOUR @SJMO9@
+1 SOUR @SJMO10@
+1 SOUR @SJMO12@
+1 SOUR @SJMO13@
 0 @I974983@ INDI
 1 NAME Eugène /BEAUCHET/
 2 GIVN Eugène
 2 SURN BEAUCHET
 1 SEX M
 1 BIRT
-2 DATE 1861
+2 DATE 23 SEP 1861
 2 PLAC Châteaurenard (Loiret)
 2 SOUR @SJVR39@
 2 SOUR @SJVR41@
@@ -97282,12 +97360,18 @@
 2 DATE 7 JAN 1909
 2 PLAC Paris 11ᵉ
 2 SOUR @SJVR39@
+1 OCCU Marchand de vins
+2 DATE 29 MAR 1919
+2 PLAC Paris 19ᵉ
+2 SOUR @SJMO12@
 1 FAMS @F974637@
-1 NOTE Veuf lors du mariage du 7 janvier 1909. Au 19 rue Mélingue en 1926 et en 1931, le département de naissance du marchand de vins est le Loiret. Son épouse est inscrite sous le prénom de Marie.
+1 NOTE Veuf lors du mariage du 7 janvier 1909. Au 19 rue Mélingue en 1926 et en 1931, le département de naissance du marchand de vins est le Loiret. Son épouse est inscrite sous le prénom de Marie. Le 29 mars 1919, il est témoin au mariag
+2 CONC e d’Yvonne Morel, fille de Marie Antoinette. Tous trois donnent le 19 rue Mélingue.
 1 SOUR @SJVR39@
 1 SOUR @SJVR41@
 1 SOUR @SJVR42@
 1 SOUR @SJVR43@
+1 SOUR @SJMO12@
 0 @I974984@ INDI
 1 NAME Madeleine /GAVÉRIAUX/
 2 GIVN Madeleine
@@ -97357,9 +97441,14 @@
 2 PLAC Paris 20ᵉ
 2 SOUR @SJGM4@
 1 FAMS @F974639@
-1 NOTE Le 4 août 1934, il épouse Madeleine Gavériaux à Paris. Son acte de mariage mentionne la troisième escadrille des formations aériennes d’Afrique occidentale, son domicile à Gao et l’autorisation de son commandant.
+1 NOTE Le 4 août 1934, il épouse Madeleine Gavériaux à Paris. Son acte de mariage mentionne la troisième escadrille des formations aériennes d’Afrique occidentale, son domicile à Gao et l’autorisation de son commandant. Il s’agit p
+2 CONC robablement de l’adjudant Lucien Eberhard que le Journal officiel du 10 février 1938 inscrit au tableau d’avancement de l’armée de l’air. Il porte le n° 18 parmi les mécaniciens d’avion brevetés du personnel non navigant
+2 CONC . Le numéro des 7 et 8 mars publie sa nomination au grade d’adjudant-chef avec prise de rang au 1ᵉʳ janvier 1938. Le nom, le prénom, le grade et l’armée concordent. Les listes ne donnent ni date de naissance ni matricule. So
+2 CONC n état de services permettrait de vérifier cette promotion.
 1 SOUR @SJGM4@
 1 SOUR @SJGM1@
+1 SOUR @SJGM9@
+1 SOUR @SJGM10@
 0 @I974987@ INDI
 1 NAME Pierre /GARNIER/
 2 GIVN Pierre
@@ -97763,6 +97852,264 @@
 1 SOUR @SGCE8@
 1 SOUR @SGCE9@
 1 SOUR @SAPC1@
+0 @I975010@ INDI
+1 NAME Édouard Joseph /MOREL/
+2 GIVN Édouard Joseph
+2 SURN MOREL
+1 SEX M
+1 BIRT
+2 DATE 15 OCT 1861
+2 PLAC Belfort
+2 SOUR @SJMO1@
+1 DEAT
+2 DATE 25 NOV 1906
+2 PLAC Paris 11ᵉ
+2 SOUR @SJMO5@
+2 SOUR @SJMO4@
+1 OCCU Homme de peine
+2 DATE 15 DEC 1888
+2 PLAC Paris 11ᵉ
+2 SOUR @SJMO1@
+1 OCCU Employé
+2 DATE 25 NOV 1906
+2 PLAC Paris 11ᵉ
+2 SOUR @SJMO5@
+1 FAMC @F975006@
+1 FAMS @F975005@
+1 NOTE À son mariage, il habite comme Marie Antoinette au 16 passage Ménilmontant. Il meurt à dix heures au 21, où vivait sa mère en 1888. Le remariage de sa veuve donne le 25 septembre 1906. La table et la déclaration du 26 novembre sign
+2 CONC ée par deux beaux-frères établissent le 25 novembre. L’épouse, les parents, Belfort et les âges concordent.
+1 SOUR @SJMO1@
+1 SOUR @SJMO2@
+1 SOUR @SJMO3@
+1 SOUR @SJMO4@
+1 SOUR @SJMO5@
+1 SOUR @SJVR39@
+1 SOUR @SJMO6@
+1 SOUR @SJMO7@
+1 SOUR @SJMO8@
+1 SOUR @SJMO9@
+1 SOUR @SJMO10@
+0 @I975011@ INDI
+1 RESN privacy
+1 NAME Jean Baptiste Édouard /MOREL/
+2 GIVN Jean Baptiste Édouard
+2 SURN MOREL
+1 SEX M
+1 OCCU Journalier
+2 DATE 15 DEC 1888
+2 PLAC Lens (Pas-de-Calais)
+2 SOUR @SJMO1@
+1 FAMS @F975006@
+1 NOTE À Lens en décembre 1888, il consent au mariage de son fils devant notaire. Il est encore en vie selon le décès du fils en 1906.
+1 SOUR @SJMO1@
+1 SOUR @SJMO5@
+0 @I975012@ INDI
+1 NAME Joséphine /BATTLOGG/
+2 GIVN Joséphine
+2 SURN BATTLOGG
+1 SEX F
+1 DEAT
+2 DATE BEF 26 NOV 1906
+2 SOUR @SJMO5@
+1 FAMS @F975006@
+1 NOTE Elle demeure au 21 passage Ménilmontant et assiste aux noces de son fils en 1888. Déjà décédée en novembre 1906. Graphie du patronyme à contrôler à Belfort.
+1 SOUR @SJMO1@
+1 SOUR @SJMO5@
+0 @I975013@ INDI
+1 NAME Marcelle /MOREL/
+2 GIVN Marcelle
+2 SURN MOREL
+1 SEX F
+1 BIRT
+2 DATE 21 AUG 1889
+2 PLAC Paris 11ᵉ
+2 SOUR @SJMO6@
+1 FAMC @F975005@
+1 NOTE Née au 25 passage Ménilmontant, fille de Marie Antoinette Jouve et d’Édouard Joseph Morel. Écarter la Marcelle née le 19 mai dans le même arrondissement, fille de Marie Morel.
+1 SOUR @SJMO6@
+1 SOUR @SJMO1@
+1 SOUR @SJMO11@
+0 @I975014@ INDI
+1 NAME Marcel /MOREL/
+2 GIVN Marcel
+2 SURN MOREL
+1 SEX M
+1 BIRT
+2 DATE 21 JAN 1891
+2 PLAC Paris 11ᵉ
+2 SOUR @SJMO7@
+1 FAMC @F975005@
+1 NOTE Déclaré le 24 janvier, trois jours après sa naissance au 25 passage Ménilmontant. Sa mère est plumassière.
+1 SOUR @SJMO7@
+1 SOUR @SJMO1@
+0 @I975015@ INDI
+1 NAME Fernand /MOREL/
+2 GIVN Fernand
+2 SURN MOREL
+1 SEX M
+1 BIRT
+2 DATE 29 AUG 1892
+2 PLAC Paris 11ᵉ
+2 SOUR @SJMO8@
+1 FAMC @F975005@
+1 NOTE Né au 18 passage Ménilmontant. À la naissance de Marcel en janvier 1891, le couple était au 25.
+1 SOUR @SJMO8@
+1 SOUR @SJMO1@
+0 @I975016@ INDI
+1 NAME Germaine /MOREL/
+2 GIVN Germaine
+2 SURN MOREL
+1 SEX F
+1 BIRT
+2 DATE 4 SEP 1898
+2 PLAC Paris 11ᵉ
+2 SOUR @SJMO9@
+1 FAMC @F975005@
+1 NOTE Née à sept heures du matin au 18 passage Ménilmontant et déclarée le 6 septembre.
+1 SOUR @SJMO9@
+1 SOUR @SJMO1@
+0 @I975017@ INDI
+1 NAME Yvonne /MOREL/
+2 GIVN Yvonne
+2 SURN MOREL
+1 SEX F
+1 BIRT
+2 DATE 30 JAN 1901
+2 PLAC Paris 11ᵉ
+2 SOUR @SJMO10@
+1 DEAT
+2 DATE 15 AUG 1989
+2 PLAC Avallon (Yonne)
+2 SOUR @SJMO10@
+2 SOUR @SJMO15@
+1 OCCU Employée de banque
+2 DATE 29 MAR 1919
+2 PLAC Paris 19ᵉ
+2 SOUR @SJMO12@
+1 OCCU Mécanicienne
+2 DATE 22 MAY 1936
+2 PLAC Paris 19ᵉ
+2 SOUR @SJMO13@
+1 FAMC @F975005@
+1 FAMS @F975007@
+1 FAMS @F975008@
+1 NOTE Née au 18 passage Ménilmontant. En 1919 elle vit avec sa mère au 19 rue Mélingue. Le divorce de 1932 figure en marge. En 1936 elle habite au 29 de la même rue et ses parents sont morts. Le décès à Avallon est inscrit en marge d
+2 CONC e la naissance. Le fichier des décès confirme le 15 août 1989 et donne le numéro 160.
+1 SOUR @SJMO10@
+1 SOUR @SJMO12@
+1 SOUR @SJMO13@
+1 SOUR @SJMO1@
+1 SOUR @SJMO15@
+0 @I975018@ INDI
+1 NAME Félix /FRELUPT/
+2 GIVN Félix
+2 SURN FRELUPT
+1 SEX M
+1 BIRT
+2 DATE 18 MAY 1895
+2 PLAC Saint-Mandé (Seine)
+2 SOUR @SJMO12@
+2 SOUR @SJMO14@
+1 DEAT
+2 DATE 10 NOV 1973
+2 PLAC Longjumeau (Essonne)
+2 SOUR @SJMO14@
+1 OCCU Employé de banque
+2 DATE 29 MAR 1919
+2 PLAC Paris 19ᵉ
+2 SOUR @SJMO12@
+1 FAMS @F975007@
+1 NOTE Félix dans son mariage de 1919 comme dans la mention portée en marge de la naissance d’Yvonne et dans le fichier des décès. La date et le lieu de naissance concordent. Le remariage d’Yvonne en 1936 le nomme Olivier Félix. L’or
+2 CONC igine de cet autre prénom reste à vérifier.
+1 SOUR @SJMO12@
+1 SOUR @SJMO13@
+1 SOUR @SJMO10@
+1 SOUR @SJMO14@
+0 @I975019@ INDI
+1 NAME Julien Auguste Irénée /BEAUVILAIN/
+2 GIVN Julien Auguste Irénée
+2 SURN BEAUVILAIN
+1 SEX M
+1 BIRT
+2 DATE 27 DEC 1907
+2 PLAC Caudry (Nord)
+2 SOUR @SJMO13@
+1 OCCU Comptable
+2 DATE 22 MAY 1936
+2 PLAC Paris 19ᵉ
+2 SOUR @SJMO13@
+1 FAMS @F975008@
+1 NOTE Au 29 rue Mélingue, comme Yvonne. Le divorce prononcé à Marseille en 1947 figure en marge du mariage.
+1 SOUR @SJMO13@
+0 @I975020@ INDI
+1 NAME René Marie Louis /ABOUT-BOUR/
+2 GIVN René Marie Louis
+2 SURN ABOUT-BOUR
+1 SEX M
+1 BIRT
+2 DATE 26 APR 1912
+2 PLAC Dieuze (Moselle)
+2 SOUR @SABJ1@
+2 SOUR @SABJ2@
+1 DEAT
+2 DATE 2 SEP 1974
+2 PLAC Chalon-sur-Saône (Saône-et-Loire)
+2 SOUR @SABJ1@
+2 SOUR @SABJ2@
+1 OCCU Maroquinier
+2 DATE 2 SEP 1974
+2 PLAC Chalon-sur-Saône (Saône-et-Loire)
+2 SOUR @SABJ1@
+1 FAMC @F968109@
+2 STAT challenged
+1 ASSO @I975022@
+2 RELA Père adoptif
+2 SOUR @SABJ1@
+1 NOTE L’acte 643 nomme Louis About et Ernestine Mangenot comme parents et Jean Nicolas Bour comme père adoptif. Il ne date pas l’adoption. L’identification au couple de Rosselange reste probable. Vérifier leurs prénoms complets et le
+2 CONC s mentions marginales à Dieuze.
+1 SOUR @SABJ1@
+1 SOUR @SABJ2@
+1 SOUR @SABJ3@
+1 SOUR @SROS28@
+1 SOUR @SROS46@
+0 @I975021@ INDI
+1 NAME Marie-Louise Marguerite /ABOUT-BOUR/
+2 GIVN Marie-Louise Marguerite
+2 SURN ABOUT-BOUR
+1 SEX F
+1 BIRT
+2 DATE 26 MAR 1916
+2 PLAC Dieuze (Moselle)
+2 SOUR @SABJ3@
+1 DEAT
+2 DATE 10 NOV 1954
+2 PLAC Paris 12ᵉ
+2 SOUR @SABJ3@
+2 SOUR @SABJ4@
+1 OCCU Assistante sociale
+2 DATE 10 NOV 1954
+2 PLAC Paris 12ᵉ
+2 SOUR @SABJ3@
+1 FAMC @F968109@
+2 STAT challenged
+1 NOTE Morte célibataire à 38 ans à Paris. L’acte nomme Louis About, décédé, et Marie-Louise Mangenot, sa veuve à Dieuze. L’identification au couple de Rosselange et la parenté avec René sont probables. Son propre acte ne dit rie
+2 CONC n d’une adoption.
+1 SOUR @SABJ3@
+1 SOUR @SABJ4@
+1 SOUR @SABJ1@
+1 SOUR @SROS28@
+1 SOUR @SROS46@
+0 @I975022@ INDI
+1 RESN privacy
+1 NAME Jean Nicolas /BOUR/
+2 GIVN Jean Nicolas
+2 SURN BOUR
+1 SEX M
+1 ASSO @I975020@
+2 RELA Fils adoptif
+2 SOUR @SABJ1@
+1 NOTE Nommé comme père adoptif de René Marie Louis About-Bour dans le décès n° 643 de 1974. La date de l’adoption est à rechercher dans les mentions de la naissance à Dieuze.
+1 SOUR @SABJ1@
 0 @I940026@ INDI
 1 NAME Thomas /ANDRES/
 2 GIVN Thomas
@@ -104802,7 +105149,9 @@
 2 DATE 14 SEP 1885
 2 PLAC Rosselange
 2 SOUR @SSAL33@
+2 SOUR @SMGR2@
 1 SOUR @SSAL33@
+1 SOUR @SMGR2@
 0 @F960090@ FAM
 1 HUSB @I960388@
 1 WIFE @I960387@
@@ -105505,12 +105854,18 @@
 2 PLAC Fameck
 2 SOUR @SROS45@
 2 SOUR @SROS26@
+2 SOUR @SMGR7@
+2 SOUR @SMGR8@
 2 NOTE Mariage à confirmer sur le registre. Date proposée par les arbres en ligne.
 1 SOUR @SROS45@
 1 SOUR @SROS26@
+1 SOUR @SMGR7@
+1 SOUR @SMGR8@
 0 @F968109@ FAM
 1 HUSB @I968028@
 1 WIFE @I960381@
+1 CHIL @I975020@
+1 CHIL @I975021@
 1 MARR
 2 DATE 25 JUL 1911
 2 PLAC Rosselange
@@ -105527,9 +105882,13 @@
 2 PLAC Fontoy
 2 SOUR @SROS47@
 2 SOUR @SROS29@
+2 SOUR @SMGR10@
+2 SOUR @SMGR11@
 2 NOTE Mariage à confirmer sur le registre. Date proposée par les arbres en ligne.
 1 SOUR @SROS47@
 1 SOUR @SROS29@
+1 SOUR @SMGR10@
+1 SOUR @SMGR11@
 0 @F968111@ FAM
 1 HUSB @I968030@
 1 WIFE @I960377@
@@ -111284,6 +111643,45 @@
 2 NOTE Année du relevé. Date complète et attribution à Hagondange à vérifier sur acte.
 1 SOUR @SHPA6@
 1 SOUR @SHPA7@
+0 @F975005@ FAM
+1 HUSB @I975010@
+1 WIFE @I974982@
+1 CHIL @I975013@
+1 CHIL @I975014@
+1 CHIL @I975015@
+1 CHIL @I975016@
+1 CHIL @I975017@
+1 MARR
+2 DATE 15 DEC 1888
+2 PLAC Paris 11ᵉ
+2 SOUR @SJMO1@
+2 SOUR @SJMO2@
+1 SOUR @SJMO1@
+1 SOUR @SJMO2@
+0 @F975006@ FAM
+1 HUSB @I975011@
+1 WIFE @I975012@
+1 CHIL @I975010@
+1 SOUR @SJMO1@
+1 SOUR @SJMO5@
+0 @F975007@ FAM
+1 HUSB @I975018@
+1 WIFE @I975017@
+1 MARR
+2 DATE 29 MAR 1919
+2 PLAC Paris 19ᵉ
+2 SOUR @SJMO12@
+2 SOUR @SJMO13@
+1 SOUR @SJMO12@
+1 SOUR @SJMO13@
+0 @F975008@ FAM
+1 HUSB @I975019@
+1 WIFE @I975017@
+1 MARR
+2 DATE 22 MAY 1936
+2 PLAC Paris 19ᵉ
+2 SOUR @SJMO13@
+1 SOUR @SJMO13@
 0 @F940036@ FAM
 1 HUSB @I940036@
 1 WIFE @I197@
@@ -149732,4 +150130,113 @@
 0 @SGRM31@ SOUR
 1 TITL Le Messin • 26 mai 1930, p. 4, col. 2, Dieuze sous Château-Salins, le mauvais temps fait reporter la remise au dimanche suivant
 1 NOTE https://rgw.atolcd.com/swift/v1/sillon_container_prod/entrepot/B574636101_P-REV35_19300526_0004.jpg
+0 @SJMO1@ SOUR
+1 TITL Archives de Paris • XIᵉ, V4E 6609, vue 13 à droite, n° 1969. Édouard Joseph Morel et Marie Antoinette Jouve, 15 décembre 1888
+1 NOTE https://archives.paris.fr/_recherche-images/show/390065/image/267186/12/full/3580,/0/default.jpg
+0 @SJMO2@ SOUR
+1 TITL Archives de Paris • XIᵉ, D1M9 512, vue 17 à droite. Table des mariages, entrée Morel et Jouve, 15 décembre 1888
+1 NOTE https://archives.paris.fr/_recherche-images/show/8853/image/8783/16/full/2420,/0/default.jpg
+0 @SJMO3@ SOUR
+1 TITL Archives de Paris • XIᵉ, D1M9 511, vue 9 à gauche. Table des mariages, entrée Jouve et Morel. Jour ambigu
+1 NOTE https://archives.paris.fr/_recherche-images/show/8848/image/8778/8/full/2310,/0/default.jpg
+0 @SJMO4@ SOUR
+1 TITL Archives de Paris • XIᵉ, V11E 262, vue 19 à gauche. Table des décès, Édouard Joseph Morel, novembre 1906
+1 NOTE https://archives.paris.fr/_recherche-images/show/88426/image/82961/18/full/1950,/0/default.jpg
+0 @SJMO5@ SOUR
+1 TITL Archives de Paris • XIᵉ, 11D 214, vue 6 à droite, n° 4263. Décès d’Édouard Joseph Morel le 25 novembre 1906, déclaré le 26 par ses beaux-frères Julien et Paul Jouve
+1 NOTE https://archives.paris.fr/_recherche-images/show/414452/image/291573/5/full/2360,/0/default.jpg
+0 @SJMO6@ SOUR
+1 TITL Archives de Paris • XIᵉ, V4E 6534, vue 9 à droite, n° 4216. Marcelle Morel, née le 21 août 1889, déclarée le 23
+1 NOTE https://archives.paris.fr/_recherche-images/show/389638/image/266759/8/full/2760,/0/default.jpg
+0 @SJMO7@ SOUR
+1 TITL Archives de Paris • XIᵉ, V4E 6545, vue 20 en bas à gauche, n° 467. Marcel Morel, né le 21 janvier 1891, déclaré le 24
+1 NOTE https://archives.paris.fr/_recherche-images/show/389703/image/266824/19/full/2890,/0/default.jpg
+0 @SJMO8@ SOUR
+1 TITL Archives de Paris • XIᵉ, V4E 6558, vue 19 en bas à droite, n° 4109. Fernand Morel, né le 29 août 1892, déclaré le 31
+1 NOTE https://archives.paris.fr/_recherche-images/show/389777/image/266898/18/full/2490,/0/default.jpg
+0 @SJMO9@ SOUR
+1 TITL Archives de Paris • XIᵉ, V4E 9226, vue 10 en bas à droite, n° 3655. Germaine Morel, née le 4 septembre 1898, déclarée le 6
+1 NOTE https://archives.paris.fr/_recherche-images/show/403739/image/280860/9/full/3260,/0/default.jpg
+0 @SJMO10@ SOUR
+1 TITL Archives de Paris • XIᵉ, V4E 9288, vue 19 à gauche, n° 473. Yvonne Morel, née le 30 janvier 1901, déclarée le 2 février. Mention du décès à Avallon
+1 NOTE https://archives.paris.fr/_recherche-images/show/404077/image/281198/18/full/2960,/0/default.jpg
+0 @SJMO11@ SOUR
+1 TITL Archives de Paris • XIᵉ, V4E 6532, vue 2 en bas à gauche, n° 2528. Homonyme à écarter, Marcelle Morel née le 19 mai 1889
+1 NOTE https://archives.paris.fr/_recherche-images/show/389626/image/266747/1/full/1920,/0/default.jpg
+0 @SJMO12@ SOUR
+1 TITL Archives de Paris • XIXᵉ, 19M 286, vue 11 en haut à gauche, n° 400. Félix Frelupt et Yvonne Morel, 29 mars 1919. Marie Antoinette Jouve, marchande de vins
+1 NOTE https://archives.paris.fr/_recherche-images/show/447838/image/324959/10/full/3190,/0/default.jpg
+0 @SJMO13@ SOUR
+1 TITL Archives de Paris • XIXᵉ, 19M 345, vue 27 en haut à droite, n° 583. Julien Auguste Irénée Beauvilain et Yvonne Morel, 22 mai 1936. Jeannette Jouve, témoin
+1 NOTE https://archives.paris.fr/_recherche-images/show/448106/image/325227/26/full/3210,/0/default.jpg
+0 @SHLG44@ SOUR
+1 TITL Archives départementales de la Meuse • Badonvilliers, E dépôt 18 (1 E 6), vue 21 sur 39, deuxième acte à droite. Baptême de Claude Pezet en novembre 1767, noms et signatures du parrain et de la marraine
+1 NOTE https://archives.meuse.fr/ark:/52669/rf43zxw260s1/5ef609f9-b33d-41d8-84b0-855e714beaa7
+0 @SJGM9@ SOUR
+1 TITL Journal officiel de la République française • 10 février 1938, p. 1679, col. 1 et 2. Armée de l’air, tableau d’avancement au grade d’adjudant-chef. Lucien Eberhard, n° 18 parmi les mécaniciens d’avion brevetés, personne
+2 CONC l non navigant
+1 NOTE https://www.retronews.fr/journal/journal-officiel-de-la-republique-francaise/10-fevrier-1938/47/bd19d6f1-55f9-4a97-8560-0e4e0c2eb0d1
+0 @SJGM10@ SOUR
+1 TITL Journal officiel de la République française • n° 56 des 7 et 8 mars 1938, p. 2662, col. 1 et 2. Armée de l’air, nomination de Lucien Eberhard au grade d’adjudant-chef avec prise de rang au 1ᵉʳ janvier 1938
+1 NOTE https://www.retronews.fr/journal/journal-officiel-de-la-republique-francaise/07-mars-1938/14/0a86292d-81c3-4ace-93ef-6d8120ebc7fc
+0 @SMGR1@ SOUR
+1 TITL Filae • État civil de Moselle, relevés associatifs. Naissance d’Apolline Michel en 1860, filtre Rosselange, Jacques Charles Michel et Gertrude Pieper
+1 NOTE https://www.filae.com/search?ln=Michel&fn=Apolline&ffn=Jacques+Charles&mln=Pieper&mfn=Gertrude&lon=6.06993&lat=49.25583&gid=2982733&fc=PPL&di=2991627&ri=11071622&pn=Rosselange%2C+Moselle%2C+Grand+Est%2C+France&pf=1&sy=1860&ey=1860&yf=5
+0 @SMGR2@ SOUR
+1 TITL Filae • État civil de Moselle, relevés associatifs. Mariage de 1885, filtre Rosselange, Appoline Michel née en 1860 et François Mangenot
+1 NOTE https://www.filae.com/search?ln=Michel&fn=Apolline&pln=Mangenot&pfn=Francois&lon=6.06993&lat=49.25583&gid=2982733&fc=PPL&di=2991627&ri=11071622&pn=Rosselange%2C+Moselle%2C+Grand+Est%2C+France&pf=1&sy=1885&ey=1885&yf=5
+0 @SMGR3@ SOUR
+1 TITL Filae • État civil de Moselle, relevés associatifs. Enfants de François Mangenot et d’Apolline Michel, filtre Rosselange. Dont Ernestine Marie Louise en 1890
+1 NOTE https://www.filae.com/search?ln=Mangenot&ffn=Francois&mln=Michel&mfn=Apolline&lon=6.06993&lat=49.25583&gid=2982733&fc=PPL&di=2991627&ri=11071622&pn=Rosselange%2C+Moselle%2C+Grand+Est%2C+France&pf=1&sy=1885&ey=1905&yf=0
+0 @SMGR4@ SOUR
+1 TITL Filae • État civil de Moselle, relevés associatifs. Quatre mentions d’Apolline Michel comme mère, conjoint Mangenot, filtre Rosselange de 1886 à 1904
+1 NOTE https://www.filae.com/search?ln=Michel&fn=Apolline&pln=Mangenot&pfn=Francois&lon=6.06993&lat=49.25583&gid=2982733&fc=PPL&di=2991627&ri=11071622&pn=Rosselange%2C+Moselle%2C+Grand+Est%2C+France&pf=1&sy=1886&ey=1904&yf=5
+0 @SMGR5@ SOUR
+1 TITL Filae • État civil de Moselle, relevés associatifs. Naissance de Félix Mangenot en 1895, filtre Rosselange, François et Apolline Michel
+1 NOTE https://www.filae.com/search?ln=Mangenot&fn=Felix&ffn=Francois&mln=Michel&mfn=Apolline&lon=6.06993&lat=49.25583&gid=2982733&fc=PPL&di=2991627&ri=11071622&pn=Rosselange%2C+Moselle%2C+Grand+Est%2C+France&pf=1&sy=1895&ey=1895&yf=5
+0 @SMGR6@ SOUR
+1 TITL Filae • État civil de Moselle, relevés associatifs. François Mangenot né en 1888, filtres Rosselange, père François et mère Michel
+1 NOTE https://www.filae.com/search?ln=Mangenot&fn=Francois&ffn=Francois&mln=Michel&lon=6.06993&lat=49.25583&gid=2982733&fc=PPL&di=2991627&ri=11071622&pn=Rosselange%2C+Moselle%2C+Grand+Est%2C+France&pf=1&sy=1888&ey=1888&yf=5
+0 @SMGR7@ SOUR
+1 TITL Filae • État civil de Moselle, relevés associatifs. Mariage Mangenot et Schwenck en 1911. Ernest Constant, né en 1886, filtres père François et mère Michel
+1 NOTE https://www.filae.com/search?ln=Mangenot&fn=Ernest+Constant&pln=Schwenck&pfn=Marie+Anne&ffn=Francois&mln=Michel&sy=1911&ey=1911&yf=5
+0 @SMGR8@ SOUR
+1 TITL Filae • État civil de Moselle, relevés associatifs. Mariage de 1911, recherche inverse. Marie Marie Schwenck dans le relevé, prénom à contrôler
+1 NOTE https://www.filae.com/search?ln=Schwenck&fn=Marie+Anne&pln=Mangenot&pfn=Ernest&sy=1911&ey=1911&yf=5
+0 @SMGR9@ SOUR
+1 TITL Filae • État civil de Moselle, relevés associatifs. Naissance de François Paul Mangenot en 1915, filtres Ernest Constant et Marie Anne Schwenck
+1 NOTE https://www.filae.com/search?ln=Mangenot&fn=Francois+Paul&mln=Schwenck&ffn=Ernest+Constant&mfn=Marie+Anne&sy=1915&ey=1915&yf=5
+0 @SMGR10@ SOUR
+1 TITL Filae • État civil de Moselle, relevés associatifs. Mariage de François Mangenot et Pauline Donnen en 1914, filtres père François et mère Michel
+1 NOTE https://www.filae.com/search?ln=Mangenot&fn=Francois&ffn=Francois&mln=Michel&pln=Donnen&pfn=Pauline&sy=1914&ey=1914&yf=5
+0 @SMGR11@ SOUR
+1 TITL Filae • État civil de Moselle, relevés associatifs. Mariage de 1914, recherche inverse. Pauline Julienne Donnen, née en 1894
+1 NOTE https://www.filae.com/search?ln=Donnen&pln=Mangenot&sy=1914&ey=1914&yf=5
+0 @SMGR12@ SOUR
+1 TITL AD Moselle • Thionville, classe 1906, 2 R 269, image 47. Ernest Mangenot selon l’index Neogenea, identité à contrôler
+1 NOTE https://www.archives57.com/ark:/23948/1231696.1916721/img:FRAD057_2R_269_0047
+0 @SMGR13@ SOUR
+1 TITL AD Moselle • Thionville, classe 1908, 2 R 291, image 505. François Mangenot selon l’index Neogenea, identité à contrôler
+1 NOTE https://www.archives57.com/ark:/23948/1231526.1916747/img:FRAD057_2R_291_0505
+0 @SABJ1@ SOUR
+1 TITL Archives de Chalon-sur-Saône • 4E 183, vue 52 sur 294, acte du haut. Décès n° 643 de René Marie Louis About-Bour, le 2 septembre 1974, dressé le 4. Filiation et adoption
+1 NOTE https://archives.chalon.fr/ark:/38990/s0064ca130aec840/64ca130b3afe1
+0 @SABJ2@ SOUR
+1 TITL Insee via MatchID • René Marie Louis About-Bour, né à Dieuze le 26 avril 1912, décès n° 643 à Chalon-sur-Saône
+1 NOTE https://deces.matchid.io/id/vWPkYwCSr7Sh
+0 @SABJ3@ SOUR
+1 TITL Archives de Paris • XIIᵉ, 12D 452, vue 25 à droite, n° 2832. Marie-Louise Marguerite About-Bour, assistante sociale, 10 novembre 1954
+1 NOTE https://archives.paris.fr/_recherche-images/show/423684/image/300805/24/full/3340,/0/default.jpg
+0 @SABJ4@ SOUR
+1 TITL Archives de Paris • XIIᵉ, V12E 528, table des décès de 1954, vue 1 à droite. About-Bour
+1 NOTE https://archives.paris.fr/_recherche-images/show/4981/image/4911/0/full/2330,/0/default.jpg
+0 @SABJ5@ SOUR
+1 TITL Insee via MatchID • Alice Pauline About-Bour, née à Dieuze le 16 décembre 1920, décès n° 382 à Metz le 12 février 2012. Filiation inconnue
+1 NOTE https://deces.matchid.io/id/AZvbbQrdJy37
+0 @SJMO14@ SOUR
+1 TITL Insee via MatchID • Félix Frelupt, né à Saint-Mandé le 18 mai 1895, décès n° 328 à Longjumeau le 10 novembre 1973
+1 NOTE https://deces.matchid.io/id/K0AmMzFcSvPz
+0 @SJMO15@ SOUR
+1 TITL Insee via MatchID • Yvonne Morel, née le 30 janvier 1901 à Paris XIᵉ, décès n° 160 à Avallon le 15 août 1989
+1 NOTE https://deces.matchid.io/id/OYHTPMqk_L6a
 0 TRLR

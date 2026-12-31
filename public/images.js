@@ -184,3 +184,7 @@ images.margueriteParis="assets/paris-hubsch-1923-stubel.jpg";
 images.marielouiseParis="assets/paris-hubsch-1923-letourneux.jpg";
 
 images.nocesParis="assets/paris-hubsch-1923-signatures.jpg";
+
+images.badon1767="assets/badonvilliers-1767.jpg";
+
+images.badon1772="assets/badonvilliers-1772.jpg";

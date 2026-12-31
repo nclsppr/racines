@@ -1652,6 +1652,31 @@ relative_death_refs[975004]=['HPA2']
 relative_death_refs[975005]=['HPA1']
 relative_death_refs[975008]=['EG10']
 relative_birth_refs[975009]=['GCE7', 'GCE8']
+relative_birth_refs[975010]=['JMO1']
+relative_birth_refs[975013]=['JMO6']
+relative_birth_refs[975014]=['JMO7']
+relative_birth_refs[975015]=['JMO8']
+relative_birth_refs[975016]=['JMO9']
+relative_birth_refs[975017]=['JMO10']
+relative_birth_refs[975019]=['JMO13']
+relative_death_refs[975010]=['JMO5', 'JMO4']
+relative_death_refs[975012]=['JMO5']
+relative_death_refs[975017]=['JMO10','JMO15']
+relative_death_refs[974982]=['JMO13']
+relative_birth_refs[975020]=['ABJ1', 'ABJ2']
+relative_birth_refs[975021]=['ABJ3']
+relative_birth_refs[960373]=['SAL33', 'MGR1']
+relative_birth_refs[960382]=['SAL34', 'MGR5']
+relative_birth_refs[960379]=['ROS45', 'MGR3']
+relative_birth_refs[960380]=['ROS47', 'MGR6']
+relative_birth_refs[960381]=['ROS46', 'MGR3']
+relative_birth_refs[968027]=['ROS56', 'MGR9']
+relative_death_refs[975020]=['ABJ1', 'ABJ2']
+relative_death_refs[975021]=['ABJ3', 'ABJ4']
+relative_death_refs[960373]=['SAL33']
+relative_death_refs[960382]=['SAL34']
+relative_birth_refs[975018]=['JMO12', 'JMO14']
+relative_death_refs[975018]=['JMO14']
 relative_birth_refs[974882]=['VNT10','MLD21']
 relative_death_refs[974882]=['MLD21','VNT10']
 relative_birth_refs[974828]=['SHB18']
@@ -2030,7 +2055,24 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
         occupation('Brunisseuse',['JGA1'],'14 AUG 1920','Paris 20ᵉ')
         occupation('Ouvrière',['JGM5'],'1931','Paris 20ᵉ')
         occupation('Concierge',['JGM6'],'1936','Paris 20ᵉ')
-    elif i in (974982,974983):occupation(job,['JVR39'],'7 JAN 1909','Paris 11ᵉ')
+    elif i==974982:
+        occupation('Plumassière',['JMO1'],'15 DEC 1888','Paris 11ᵉ')
+        occupation('Plumassière',['JVR39'],'7 JAN 1909','Paris 11ᵉ')
+        occupation('Marchande de vins',['JMO12'],'29 MAR 1919','Paris 19ᵉ')
+    elif i==974983:
+        occupation(job,['JVR39'],'7 JAN 1909','Paris 11ᵉ')
+        occupation(job,['JMO12'],'29 MAR 1919','Paris 19ᵉ')
+    elif i==975020:occupation(job,['ABJ1'],'2 SEP 1974','Chalon-sur-Saône (Saône-et-Loire)')
+    elif i==975021:occupation(job,['ABJ3'],'10 NOV 1954','Paris 12ᵉ')
+    elif i==975010:
+        occupation('Homme de peine',['JMO1'],'15 DEC 1888','Paris 11ᵉ')
+        occupation('Employé',['JMO5'],'25 NOV 1906','Paris 11ᵉ')
+    elif i==975011:occupation(job,['JMO1'],'15 DEC 1888','Lens (Pas-de-Calais)')
+    elif i==975017:
+        occupation('Employée de banque',['JMO12'],'29 MAR 1919','Paris 19ᵉ')
+        occupation('Mécanicienne',['JMO13'],'22 MAY 1936','Paris 19ᵉ')
+    elif i==975018:occupation(job,['JMO12'],'29 MAR 1919','Paris 19ᵉ')
+    elif i==975019:occupation(job,['JMO13'],'22 MAY 1936','Paris 19ᵉ')
     elif i==974984:
         occupation('Brunisseuse',['JGM3'],'7 JAN 1922','Paris 19ᵉ')
         occupation('Découpeuse',['JGM4'],'4 AUG 1934','Paris 20ᵉ')
@@ -2058,7 +2100,7 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     elif i==974936:occupation(job,['JVR10'],'30 APR 1883','Paris 11ᵉ')
     elif i==974938:occupation(job,['HLG28'],'21 DEC 1799','Demange-aux-Eaux (Meuse)')
     elif i==974840:
-        occupation('Teinturier',['JVR31'])
+        occupation('Teinturier',['JMO5','JVR31'],'26 NOV 1906','Paris 11ᵉ')
         occupation('Limonadier',['JVR1'],'7 AUG 1915','Paris 20ᵉ')
         occupation('Manœuvre',['JVR33'],'13 JAN 1926','Paris 20ᵉ')
     elif i==974837:
@@ -3691,6 +3733,11 @@ assert '1 BIRT' not in records['@I1472@'] and '1 BIRT' not in records['@I960463@
 assert {'1 BAPM','2 DATE 29 APR 1685','2 SOUR @SWYP2@','2 STAT challenged'}<=set(records['@I960463@'])
 assert {'1 MARR','2 DATE 1 APR 1704','2 SOUR @SWYP5@','1 CHIL @I960468@','1 CHIL @I960469@','1 CHIL @I960470@'}<=set(records['@F736@'])
 assert '2 STAT challenged' in records['@I960450@']
+assert {'2 DATE 25 NOV 1906','2 SOUR @SJMO5@'}<=set(records['@I975010@'])
+assert '2 DATE 25 SEP 1906' not in records['@I975010@']
+assert {'1 HUSB @I975010@','1 WIFE @I974982@','2 DATE 15 DEC 1888','2 SOUR @SJMO1@'}<=set(records['@F975005@'])
+assert {'1 ASSO @I975022@','2 RELA Père adoptif','2 STAT challenged','2 SOUR @SABJ1@'}<=set(records['@I975020@'])
+assert '2 STAT challenged' in records['@I975021@'] and '1 ASSO @I975022@' not in records['@I975021@']
 assert '2 STAT challenged' in records['@I960382@']
 for child in [41,83,166,333,974004,974005,974022,974025]:
     assert '2 STAT challenged' in records[f'@I{child}@']

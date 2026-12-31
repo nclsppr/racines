@@ -61,6 +61,18 @@ assert.equal(P[6168].burial,'12 janvier 1688');
 assert.equal(relatives[960444].baptism,'23 juillet 1658');
 assert.equal(kinship.get(6169).get(960450).role,'Fratrie');
 assert(disputed.has(960450));
+assert.equal(kinship.get(975020).get(975022).role,'Père adoptif');
+assert.equal(kinship.get(975022).get(975020).role,'Fils adoptif');
+assert(!kinship.get(975020).get(975022).possible);
+assert(!kinship.get(975021).has(975022));
+for(const child of [975020,975021]){
+ assert(disputed.has(child));
+ for(const parent of [960381,968028])assert(kinship.get(child).get(parent).possible);
+}
+for(const [i,child] of [975013,975014,975015,975016,975017].entries()){
+ assert.deepEqual(parentsOf(child),[975010,974982]);
+ assert(relatives[child].sources.includes('JMO'+(6+i)));
+}
 assert(disputed.has(960382)&&kinship.get(960373).get(960382).possible);
 assert(relatives[901007].sources.includes('PPM37'));
 for(const [slug,ref] of [['morgenster','MGS0'],['pompesmorgenster','MGS30'],['binaud','PFD67'],['zingueurs','PFD68'],['noelpieper','PLU19'],['pieperdillingen','PLU21'],['ludwigpieper','PLU10'],['alfredsaintrambert','ICR5'],['albertmichel','PPM37']]){
@@ -1043,6 +1055,9 @@ assert.deepEqual(parentsOf(974838),[974905,974906]);
 assert.deepEqual(parentsOf(974958),[974902,974903]);
 assert.deepEqual(parentsOf(974959),[974938,974939]);
 for(const i of [974980,974981,974982])assert.deepEqual(parentsOf(i),[974907,974908]);
+assert.equal(relatives[974986].occupation,'Adjudant');
+for(const k of ['JGM4','JGM9','JGM10'])assert(relatives[974986].sources.includes(k),k);
+assert.match(relatives[974986].note,/probablement.*état de services/);
 assert.deepEqual(parentsOf(974984),[974837,974838]);
 assert.deepEqual(parentsOf(974987),[974902,974903]);
 assert.deepEqual(parentsOf(974988),[974938,974939]);
