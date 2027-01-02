@@ -399,6 +399,9 @@ raw('2 FORM LINEAGE-LINKED')
 raw('1 CHAR UTF-8')
 raw('1 LANG French')
 text_line(1,'NOTE','Fichier de travail contenant des données de personnes vivantes et des hypothèses non vérifiées. Respecter les restrictions de chaque fiche.')
+text_line(2,'CONT','Source Acknowledgments · Guides de recherche du 2 janvier 2027')
+for credit in data['researchCredits']:
+    text_line(2,'CONT',credit)
 raw('0 @U1@ SUBM')
 raw('1 NAME Nicolas Pieper')
 # Additional siblings in the same register, kept apart when the given names differ.
@@ -414,6 +417,15 @@ rimelin_baptisms={
     940042:('Joannes Theobaldus','M','17 APR 1706','RM28','Le curé abrège Joannes en « Jo ». Joannes Krafft et Catharina Junckerin sont parrain et marraine.'),
     940043:('Joannes','M','7 JAN 1708','RM29','Premier baptême de 1708. À la ligne précédente, la mère porte le même nom, mais le père est Nicolas Korb.'),
     940044:('Josephus','M','9 JAN 1710','RM30','Premier baptême de 1710. Le nom de Catharina Junckerin revient parmi les marraines.')
+}
+# Même paroisse, registre précédent (EDEPOT/141/RP/1). Les décès sans
+# filiation et les confirmations restent des pistes distinctes du baptême.
+rimelin_older={
+    940045:('Catharina','F','OCT 1663','HBRP49','HBRP109','Le jour manque. Le 18 septembre 1664, le registre mentionne une Catharina de moins d’un an. Le nom est pâle et les parents manquent.'),
+    940046:('Maria','F','7 OCT 1664','HBRP49','','Le registre porte « 7mo 8bris ». Nicolaus et Catharina figurent aussi au baptême de sa sœur en 1663.'),
+    940047:('Anna','F','MAY 1669','HBRP51','','Le jour semble être le 25. La ligne précédente est datée de septembre de la même année.'),
+    940048:('Joannes Theobaldus','M','APR 1671','RM17','HBRP110 HBRP111','Il porte les prénoms de son père. Le jour semble être le 9. En avril 1675, le curé note la mort d’un enfant de quatre ans dont les prénoms et l’âge concordent. Les parents manquent.'),
+    940049:('Jacobus','M','9 NOV 1673','HBRP54','HBRP82 HBRP112','Le registre porte « 9no 9bris ». Une liste de 1679 distingue un Jacobus dit Junior. Rien ne permet encore de lui attribuer le décès du 17 octobre 1681.'),
 }
 other_children = [
     (940033,90,'Elisabeth','WACHS','F','11 JUN 1820','Großrosseln (Sarre)','WX9 WX10 WX11',True,'Mariage proposé à Ludweiler avec Nikolaus Kessler, le 29 septembre 1849.'),
@@ -446,7 +458,9 @@ other_children = [
     (940016,88,'Catherine','KUPPER','F','','Ormersviller','OR3 OR4 WRN2',False,'Épouse Frédéric Bour en 1814. Sa mère Cécile et elle font une croix au mariage. Albert Buchheit la fait naître vers 1786 et mourir à Ormersviller le 4 février 1868.'),
     (940018,192,'Anne Marie','LEIDINGER','F','11 SEP 1789','Téterchen','TE25 TE26',False,'Son père Peter Leidinger signe le baptême le jour même.'),
     *((i,716,name,'RIMELIN',sex,'','Heimsbrunn (Haut-Rhin)',source,False,note)
-      for i,(name,sex,_,source,note) in rimelin_baptisms.items())
+      for i,(name,sex,_,source,note) in rimelin_baptisms.items()),
+    *((i,1432,name,'RIMELIN',sex,'','Heimsbrunn (Haut-Rhin)',source,False,note)
+      for i,(name,sex,_,source,_,note) in rimelin_older.items())
 ]
 # Les mariages renseignés sur la fiche d’un enfant sont ceux de ses parents.
 for n,p in ppl.items():
@@ -813,8 +827,8 @@ for n in sorted(ppl):
         occupation('Laboureur',['VH1'],'','Ormersviller')
         occupation('Cordonnier',['HB710'])
     if n==1432:
-        event('BAPM','1667','Heimsbrunn (Haut-Rhin)',['RM16'])
-        text_line(2,'NOTE','Identification probable d’après le nom du père dans le mariage de 1692.')
+        event('BAPM','1666','Heimsbrunn (Haut-Rhin)',['RM16'])
+        text_line(2,'NOTE','5 octobre, année déduite des pages 96 et 97. Identification probable d’après le nom du père dans le mariage de 1692.')
     if n==1537:event('BAPM','23 JAN 1701','Téterchen',['TE11'])
     if n==2866:occupation('Juré',['RM14'],'1692','Heimsbrunn (Haut-Rhin)')
     if n==176:
@@ -1194,6 +1208,7 @@ for i,f,given,surname,sex,birth,town,refs,doubt,note in other_children:
         event('BAPM','DEC 1754',town,['TE21'])
         occupation('Tisserand',['TE4','TE16'],'1787','Falck')
     if i in rimelin_baptisms:event('BAPM',rimelin_baptisms[i][2],town,refs.split())
+    if i in rimelin_older:event('BAPM',rimelin_older[i][2],town,refs.split())
     if i==940019:event('DEAT','27 JUL 1886',town,['KG13'])
     if i==940020:event('DEAT','5 AUG 1887',town,['KG14'])
     if i==940003:event('NATU','10 SEP 1947',refs=['BJO3','BJO4','BJO5','BJO6'])
@@ -1217,6 +1232,7 @@ for i,f,given,surname,sex,birth,town,refs,doubt,note in other_children:
     text_line(1,'NOTE',note)
     cite(refs.split())
     if i==940040:cite(['RM31','RM32'])
+    if i in rimelin_older:cite(rimelin_older[i][4].split())
 # Distinguer les actes du mariage parisien et des décès du couple.
 relative_birth_refs={965039:['LIMB371','THAL522'],965044:['LIMB262'],965232:['SFW2','SF3760'],966049:['MZMPARIS','EG10'],966050:['MZMPARIS','MZM1991']}
 relative_death_refs={965039:['THAL522'],965232:['SFW2','SF3760'],966049:['EG10','MZM2003'],966050:['MZM1991']}
@@ -1532,7 +1548,11 @@ relative_death_refs[974904]=['JVR4', 'JVR5']
 relative_death_refs[974905]=['JVR1']
 relative_death_refs[974906]=['JVR1']
 relative_death_refs[974907]=['JVR12','JVR9']
-relative_death_refs[974908]=['JVR1']
+# L’acte du 15 reprend la naissance d’Anne et date son décès de la veille.
+relative_birth_refs[974908]=['PECN1','PECN10']
+relative_death_refs[974908]=['PECN1','PECN2']
+relative_death_refs[975210]=['PECN1']
+relative_death_refs[975211]=['PECN1']
 relative_birth_refs[974913]=['JVR8']
 relative_death_refs[974912]=['HLG24']
 relative_birth_refs[974909]=['HLG31','HLG32']
@@ -1660,9 +1680,11 @@ relative_birth_refs[975016]=['JMO9']
 relative_birth_refs[975017]=['JMO10']
 relative_birth_refs[975019]=['JMO13']
 relative_death_refs[975010]=['JMO5', 'JMO4']
-relative_death_refs[975012]=['JMO5']
+relative_birth_refs[975012]=['PECN7']
+relative_death_refs[975012]=['PECN7','PECN8','PECN9']
+relative_death_refs[975013]=['PECN5','PECN6']
 relative_death_refs[975017]=['JMO10','JMO15']
-relative_death_refs[974982]=['JMO13']
+relative_death_refs[974982]=['PECN3','PECN4']
 relative_birth_refs[975020]=['ABJ1', 'ABJ2']
 relative_birth_refs[975021]=['ABJ3']
 relative_birth_refs[960373]=['SAL33', 'MGR1']
@@ -1919,6 +1941,8 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
         text_line(2,'SURN',married)
         cite([{965949:'CIV29P',960263:'FAM4',960268:'FAM5',960283:'BRR25',960284:'BRR32',960287:'BRX6',965596:'BRX6',965598:'BRX6',965601:'YKM13',965700:'YKM36',960242:'BRX1'}.get(i,'FAM2')],2)
     if birth:event('BIRT',*birth,relative_birth_refs.get(i,refs))
+    if i==974908:text_line(2,'NOTE','Date et lieu déclarés par les fils en 1913. Seule l’année est lisible dans l’index. Vérifier la naissance à Saint-Amandin.')
+    if i==975012:text_line(2,'NOTE','Année estimée d’après les 60 ans déclarés au décès. Identité à confirmer à Belfort.')
     if i==971558:event('BAPM','1 OCT 1758','Völklingen (Sarre)',['KGE3'])
     if i==960305:
         event('BAPM','4 APR 1696','Saint-Avold',['MZF4'])
@@ -1958,6 +1982,7 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
         text_line(2,'TYPE','Emprunt de trente thalers')
         text_line(2,'NOTE','Michael Groß prête à Nikolaus Naumann de Neipel et à son épouse Anna Catharina Traud. Notariat de Schaumburg, 2/159–162, d’après le livre de Thalexweiler.')
     if death:event('DEAT',*death,relative_death_refs.get(i,refs))
+    if i==975012:text_line(2,'NOTE','Acte du 9 février, transcrit le 26 mai dans le 11ᵉ. Rapprochement très probable malgré la variante Edmond pour Édouard.')
     if i in (974450,974451):
         event('EVEN','6 SEP 1740','Bisping',['BIS1'])
         text_line(2,'TYPE',('Marraine' if i==974450 else 'Parrain')+' de Christophe Caps')
@@ -2091,6 +2116,7 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
         occupation('Plumassière',['JMO1'],'15 DEC 1888','Paris 11ᵉ')
         occupation('Plumassière',['JVR39'],'7 JAN 1909','Paris 11ᵉ')
         occupation('Marchande de vins',['JMO12'],'29 MAR 1919','Paris 19ᵉ')
+        occupation('Plumassière',['PECN3'],'25 OCT 1932','Paris 19ᵉ')
     elif i==974983:
         occupation(job,['JVR39'],'7 JAN 1909','Paris 11ᵉ')
         occupation(job,['JMO12'],'29 MAR 1919','Paris 19ᵉ')
@@ -2106,6 +2132,7 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
         occupation('Homme de peine',['JMO1'],'15 DEC 1888','Paris 11ᵉ')
         occupation('Employé',['JMO5'],'25 NOV 1906','Paris 11ᵉ')
     elif i==975011:occupation(job,['JMO1'],'15 DEC 1888','Lens (Pas-de-Calais)')
+    elif i==975012:occupation(job,['PECN7'],'8 FEB 1900','Paris 12ᵉ')
     elif i==975017:
         occupation('Employée de banque',['JMO12'],'29 MAR 1919','Paris 19ᵉ')
         occupation('Mécanicienne',['JMO13'],'22 MAY 1936','Paris 19ᵉ')
@@ -2127,6 +2154,7 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
         occupation('Journalière',['JVR37'],'11 AUG 1868','Paris 20ᵉ')
         occupation('Journalière',['JVR38'],'17 OCT 1870','Paris 20ᵉ')
         occupation(job,['JVR9'],'2 MAR 1907','Paris 20ᵉ')
+        occupation(job,['PECN1'],'14 DEC 1913','Paris 11ᵉ')
     elif i==974911:
         occupation('Cabaretier',['HLG33'],'23 OCT 1799','Montigny-lès-Vaucouleurs (Meuse)')
         occupation('Manœuvre',['HLG24'],'2 MAR 1823')
@@ -2139,6 +2167,7 @@ for i,f,doubt,g,s,sex,birth,death,job,sources,note in parentes.people:
     elif i==974938:occupation(job,['HLG28'],'21 DEC 1799','Demange-aux-Eaux (Meuse)')
     elif i==974840:
         occupation('Teinturier',['JMO5','JVR31'],'26 NOV 1906','Paris 11ᵉ')
+        occupation('Limonadier',['PECN1'],'15 DEC 1913','Paris 11ᵉ')
         occupation('Limonadier',['JVR1'],'7 AUG 1915','Paris 20ᵉ')
         occupation('Manœuvre',['JVR33'],'13 JAN 1926','Paris 20ᵉ')
     elif i==974837:
@@ -3098,13 +3127,17 @@ for (dad,mum),kids in links.items():
         raw('1 CHIL @I930004@')
         raw('1 CHIL @I920002@')
         raw('1 CHIL @I930003@')
-    for i,f,*_ in collateral+other_children:
-        if f==key:raw(f'1 CHIL @I{i}@')
-    if key==15:
-        raw('1 CHIL @I920006@')
-        raw('1 CHIL @I920007@')
-    if key==9:raw('1 CHIL @I902001@')
-    for ch in kids:raw(f'1 CHIL @I{ch}@')
+    siblings=[i for i,f,*_ in collateral+other_children if f==key]
+    if key==15:siblings.extend([920006,920007])
+    if key==9:siblings.append(902001)
+    # Les deux Rimelin déjà dans l’ascendance reprennent leur place entre les baptêmes.
+    if key in (716,1432):
+        before=940041 if key==716 else 940047
+        pos=siblings.index(before)
+        siblings[pos:pos]=kids
+    else:
+        siblings.extend(kids)
+    for ch in siblings:raw(f'1 CHIL @I{ch}@')
     if key==9:
         for i,*_ in muller[1:]:raw(f'1 CHIL @I{i}@')
 
@@ -3566,7 +3599,7 @@ assert {'2 DATE 18 SEP 1784','2 DATE 21 FEB 1851','2 DATE 24 FEB 1851'} <= set(r
 assert {'1 FAMC @F969341@','2 DATE 5 JAN 1824','2 SOUR @SWSGQ5@'} <= set(records['@I969464@'])
 assert '2 STAT challenged' not in records['@I969464@']
 assert '1 CHIL @I969468@' not in records['@F969341@']
-assert {'1 CHIL @I969478@','1 CHIL @I969479@','1 CHIL @I969480@','1 CHIL @I969481@'} <= set(records['@F969312@'])
+assert {'1 CHIL @I969478@','1 CHIL @I969479@','1 CHIL @I969480@','1 CHIL @I969481@','1 CHIL @I975112@','1 CHIL @I975110@','1 CHIL @I975111@'} <= set(records['@F969312@'])
 assert all('2 DATE 28 JAN 1847' in records[f'@F{n}@'] for n in (969350,969351))
 assert {'1 HUSB @I969367@','1 WIFE @I969366@','1 CHIL @I969516@','2 DATE 13 AUG 1827'} <= set(records['@F969321@'])
 assert {'1 HUSB @I969367@','1 WIFE @I969517@','2 DATE 27 MAY 1865'} <= set(records['@F969364@'])
@@ -3794,6 +3827,13 @@ assert {'1 MARR','2 DATE 1 APR 1704','2 SOUR @SWYP5@','1 CHIL @I960468@','1 CHIL
 assert '2 STAT challenged' in records['@I960450@']
 assert {'2 DATE 25 NOV 1906','2 SOUR @SJMO5@'}<=set(records['@I975010@'])
 assert '2 DATE 25 SEP 1906' not in records['@I975010@']
+# Dates des décès, distinctes des déclarations et des transcriptions.
+for i,day,source in [(974908,'14 DEC 1913','PECN1'),(974982,'25 OCT 1932','PECN3'),
+                  (975013,'27 AUG 1889','PECN5'),(975012,'8 FEB 1900','PECN7')]:
+    rows=records[f'@I{i}@']
+    pos=rows.index('1 DEAT')
+    assert rows[pos+1]=='2 DATE '+day and rows[pos+3]==f'2 SOUR @S{source}@'
+assert '2 STAT challenged' in records['@I975012@']
 assert {'1 HUSB @I975010@','1 WIFE @I974982@','2 DATE 15 DEC 1888','2 SOUR @SJMO1@'}<=set(records['@F975005@'])
 assert {'1 ASSO @I975022@','2 RELA Père adoptif','2 STAT challenged','2 SOUR @SABJ1@'}<=set(records['@I975020@'])
 assert '2 STAT challenged' in records['@I975021@'] and '1 ASSO @I975022@' not in records['@I975021@']
@@ -3842,10 +3882,15 @@ assert not any(item.startswith('1 WIFE') for item in records['@F930004@'])
 for i,f,_,_,_,_,_,_,doubt,_ in other_children:
     assert ('2 STAT challenged' in records[f'@I{i}@'])==doubt
     assert f'1 CHIL @I{i}@' in records[f'@F{f}@']
-for i in [*rimelin_baptisms,716]:
+for i in [*rimelin_baptisms,*rimelin_older,716,1432]:
     rec=records[f'@I{i}@']
     assert '1 BAPM' in rec and '1 BIRT' not in rec
-    assert ('2 STAT challenged' in rec)==(i==716)
+    assert ('2 STAT challenged' in rec)==(i in (716,1432))
+assert '2 DATE 1666' in records['@I1432@']
+for family,ordered in [(1432,[940045,940046,1432,940047,940048,940049]),
+                       (716,[940037,940038,940039,940017,940040,716,940041,940042,940043,940044])]:
+    assert [line for line in records[f'@F{family}@'] if line.startswith('1 CHIL ')]==[f'1 CHIL @I{i}@' for i in ordered]
+assert all('1 DEAT' not in records[f'@I{i}@'] for i in rimelin_older)
 assert '2 STAT challenged' in records['@I7207@']
 assert '2 STAT challenged' not in records['@I1433@']
 assert {'1 SOUR @SRM14@','1 SOUR @SRM23@'} <= set(records['@F1433@'])

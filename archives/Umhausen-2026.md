@@ -23,15 +23,20 @@ Registre catholique d’Umhausen, Tiroler Landesarchiv, MF 0793-5. Consultation 
 
 **La filiation de l’époux avec un Philipp Mang défunt d’Umhausen est explicite.** Sa mère n’est pas nommée. Deux fils de Philipp et Elisabeth portent ce prénom, Jacob (965847) baptisé le 10 juillet 1635 et Jacob (965848) le 14 février 1637. La répétition du prénom avec les mêmes parents et le même parrain Hans Finkh rend plausible que le cadet ait survécu et se soit marié en 1662. Aucun décès individualisé du premier ni âge de l’époux n’a été établi. Conserver cette attribution comme hypothèse. Le foyer de 1662 est décrit dans les récits associés aux deux fiches. Aucun troisième fils n’a été créé.
 
-### Cinq baptêmes de Jacob Mang et Catharina Perger(in)
+### Six baptêmes de Jacob Mang et Catharina Perger(in)
 
 | Baptême à Umhausen | Repère et lecture |
 |---|---|
+| [Septembre 1663 — Erhardus, vue 98](https://matriken.tirol.gv.at/view/699469) | À droite, première entrée sous « September », avant le 15. « 4[to] […] Erhardus legit. filius Jacobi Mang et Cathar. Pergerin. Patrini munus in se suscepit Erhardus Holzknecht […] ». Jour probable 4. |
 | [13 septembre 1665 — Maria, vue 101](https://matriken.tirol.gv.at/view/699485) | À droite, sous août. « 13 Septembris […] Maria Mangin […] Jacobi Mang et Catharinæ Pergerin ». La marge est pâlie. Le 1 pointé devant le 3 se compare aux deux 1 pointés du 11 août. L’année suivante débute [à droite en vue 102](https://matriken.tirol.gv.at/view/699491). |
 | [22 novembre 1666 — Daniel, vue 103](https://matriken.tirol.gv.at/view/699487) | À droite, entre le 18 novembre et le 1er décembre. « 22 Novemb. […] Daniel Jacobi Mang et Catharina Pergerin ». Le parrain paraît être Daniel Scheiber. |
 | [Juillet 1668 — Henricus, vue 107](https://matriken.tirol.gv.at/view/699501) | À gauche, entre les 7 et 27 juillet. « Henricus Mang […] Jacobi Mang et Catharinæ Pergerin ». Jour probable 15, lecture incertaine. Le parrain paraît être Erhard Holzknecht. |
 | [5 mars 1670 — Henricus, vue 111](https://matriken.tirol.gv.at/view/699514) | À gauche, vers le milieu. « 5 Martij […] Henricus Mang […] Jacobi Mang et Catharinæ Pergerin ». Même nom de parrain. Conserver deux baptêmes et ne déduire aucune date de décès du premier. |
 | [1er mars 1674 — Gertrudis, vue 121](https://matriken.tirol.gv.at/view/699541) | À droite, tout en haut, avant le 19 mars. « Die primo Martij […] Gertrudis fil. leg. […] Jacobi Mong et Catharinæ pergerin ». Graphie du patronyme proche de Mong. |
+
+**Relecture du 2 janvier 2027.** À la vue 98, le millésime 1663 figure en haut de la page, avant le titre *Augustus*. Le mot *baptiz.* situe la cérémonie. Le texte donne le père, la mère et le parrain, qui porte le même prénom que l’enfant. La même lecture du nom du parrain est plausible aux vues 107 et 111. Le nom de la mère distingue les deux foyers. Le nom du parrain renforce ce rapprochement sans établir le baptême du père. Le registre ne donne ici ni date de naissance ni nom d’un déclarant distinct.
+
+Dans les décès, les vues [247](https://matriken.tirol.gv.at/view/700309), [248](https://matriken.tirol.gv.at/view/700310), [249](https://matriken.tirol.gv.at/view/700312) et [250](https://matriken.tirol.gv.at/view/700320) couvrent notamment l’intervalle entre les deux baptêmes d’Henricus chez Catharina. Aucune mention lue ne permet d’attribuer un décès au garçon baptisé en juillet 1668. Des lignes sont pâlies et plusieurs entrées ne donnent aucune filiation.
 
 **Contre-épreuve.** Les enfants du couple Mang × Scheiber se rencontrent dans les mêmes pages. [Vue 97, à gauche](https://matriken.tirol.gv.at/view/699473), Maria en septembre 1662. [Vue 99, à droite](https://matriken.tirol.gv.at/view/699472), Maria en 1664. [Vue 107, à gauche en bas](https://matriken.tirol.gv.at/view/699501), un autre Henricus le **26 août 1668**, six semaines environ après celui du couple Mang × Perger. [Vue 111, à droite](https://matriken.tirol.gv.at/view/699514), Ursula le 9 juin 1670. [Vue 121, à gauche](https://matriken.tirol.gv.at/view/699541), Anna en février 1674. La concordance parfaite du nom de l’enfant, de celui du père, de l’année et de la paroisse ne suffit donc pas pour fusionner deux baptêmes.
 
@@ -77,4 +82,4 @@ Un Peter Mang était donc déjà père quand Philipp a épousé Elisabeth en [16
 
 Ces deux vérifications datent du 28 décembre 2026. La cote MF 0793-5 figure dans les répertoires du Tiroler Landesarchiv pour les baptêmes (6396), les décès (6405) et les mariages (6413). Les numéros de vues suivent les titres des documents numérisés. Les citations sont des lectures de travail.
 
-[Retour aux résultats et aux niveaux de preuve](Registres-2026-12-26.md)
+[Méthode et crédits de la relecture](Registres-2027-01-02.md#source-acknowledgments) · [Retour aux résultats et aux niveaux de preuve](Registres-2026-12-26.md)

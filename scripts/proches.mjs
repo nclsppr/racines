@@ -38,6 +38,13 @@ for (const id of rimelin) {
 assert.equal(relatives[940040].baptism,'22 septembre 1700');
 assert.equal(relatives[940041].baptism,'17 décembre 1704');
 assert(P[2866].sources.includes('RM23'));
+assert.equal(P[1432].baptism,'1666');
+for(const id of kinSections.octobrenicolas.slice(2)){
+ const child=P[id]||relatives[id];
+ assert(child.baptism&&!child.born&&!child.died,id);
+ for(const parent of [2864,2865])assert.equal(kinship.get(id).get(parent).possible,id===1432);
+}
+assert(familyDocument(...passagesDirects.octobrenicolas).includes(data.sources.RM16.url));
 assert(familyDocument(...passagesDirects.rimelin).includes(data.sources.RM23.url));
 for(const id of [965239,965240])assert(disputed.has(id));
 // Hargarten. Les deux demi-sœurs ont le même père et chacune sa mère.
@@ -81,6 +88,13 @@ for(const [i,child] of [975013,975014,975015,975016,975017].entries()){
  assert.deepEqual(parentsOf(child),[975010,974982]);
  assert(relatives[child].sources.includes('JMO'+(6+i)));
 }
+assert.deepEqual(parentsOf(974908),[975210,975211]);
+assert.deepEqual(parentsOf(975012),[975212]);
+assert(kinship.get(975012).get(975212).possible);
+for(const [id,date] of [[974908,'14 décembre 1913'],[975013,'27 août 1889'],[974982,'25 octobre 1932'],[975012,'8 février 1900']])
+ assert.equal(relatives[id].died,date);
+for(const [slug,ref] of [['filsanne','PECN1'],['augustemoulin','PECN5'],['deuxmelingue','PECN3'],['deuxbattlogg','PECN7'],['henricusmang','SFT98'],['baptemessuhm','GBSU3']])
+ assert(familyDocument(...passagesDirects[slug]).includes(e(data.sources[ref].url)),slug);
 assert(disputed.has(960382)&&kinship.get(960373).get(960382).possible);
 assert(relatives[901007].sources.includes('PPM37'));
 for(const [slug,ref] of [['morgenster','MGS0'],['pompesmorgenster','MGS30'],['binaud','PFD67'],['zingueurs','PFD68'],['noelpieper','PLU19'],['pieperdillingen','PLU21'],['ludwigpieper','PLU10'],['alfredsaintrambert','ICR5'],['albertmichel','PPM37']]){
@@ -576,8 +590,11 @@ assert.equal(childrenOf(969350).length,10);
 assert.equal(childrenOf(969006).length,5);
 assert.equal(childrenOf(969320).length,7);
 assert.equal(childrenOf(969450).length,9);
-assert.equal(childrenOf(969322).length,5);
-assert.deepEqual(childrenOf(969338),[969478,969479,969480,969481]);
+assert.equal(childrenOf(969322).length,8);
+assert.deepEqual(childrenOf(969338),[969478,969479,969480,969481,975112,975110,975111]);
+for(const child of [975112,975110,975111])assert.deepEqual(parentsOf(child),[969322,969338]);
+assert.equal(relatives[975111].born,'22 septembre 1832');
+assert.equal(relatives[975111].baptism,'23 septembre 1832');
 assert.equal(relatives[969322].born,'18 septembre 1784');
 assert.equal(relatives[969320].born,'29 septembre 1773');
 assert(!kinship.get(969450).get(969464).possible);
@@ -615,6 +632,11 @@ for(const id of [969320,969321,969322,969450,969451,969452,969453,969456,969457]
 const georgWithLeads=kinzigLine(969303);
 assert.equal(childrenOf(969430).length,5);
 assert.deepEqual(childrenOf(5409),[965846,965847,965848,2704,965849,974281]);
+// Les baptêmes Mang × Perger sont communs aux deux pistes, sans choisir le père.
+for(const jacob of [965847,965848]){
+ assert(relatives[jacob].sources.includes('SFT98'));
+ assert.deepEqual(childrenOf(jacob),[]);
+}
 assert.equal(relatives[974281].baptism,'1644');
 assert(kinship.get(5409).get(974281).possible);
 assert.deepEqual(parentsOf(965743),[974408,974409]);

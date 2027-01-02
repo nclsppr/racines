@@ -2,6 +2,7 @@
 
 ## Parcourir les documents
 
+- [Deux frères déclarants à Paris, sept enfants de Schwärzenbach et deux lectures de registres paroissiaux](Registres-2027-01-02.md) · [Le 5 octobre de Nicolas à Heimsbrunn](Heimsbrunn.md#le-5-octobre-de-nicolas) · [Erhardus à Umhausen](Umhausen-2026.md#six-baptêmes-de-jacob-mang-et-catharina-pergerin)
 - [La tante et la nièce du 148, avenue Jean-Jaurès](Dieuze-et-Auberive.md#les-deux-vendeuses) · [Le 45ᵉ et le 425ᵉ en 1918](Dieuze-et-Auberive.md#les-deux-régiments) · [La liste du maquis en 1944](Dieuze-et-Auberive.md#deux-périodes-pour-eugène)
 - [Reumaux, dix minutes entre le téléphone et le jour. Ce que disent les journaux d’avril 1962](Reumaux-1962.md)
 - [Les deux sœurs de Göttelborn, leurs sept enfants et la piste Langenfeld](Deux-soeurs-de-Goettelborn.md)
