@@ -224,9 +224,9 @@ const {data,images,dossiers,gallery,jobs,requests,albumOrder,passagesDirects,eva
     const bour=article.split('id="heritage-aboutbour"')[1].split('id="heritage-hatice"')[0];
     for(const k of ['ABJ1','ABJ3','MGR3'])assert(bour.includes(e(S[k].url)),k);
     assert(bour.includes('fils adoptif de Jean Nicolas Bour')&&bour.includes('probablement frère et sœur'));
-    for(const [place,key] of ['passagemorel','cinqplumes','temoinsyvonne'].entries())
+    for(const [place,key] of ['passagemorel','cinqplumes','temoinsyvonne','filsanne','augustemoulin','deuxmelingue','deuxbattlogg'].entries())
       assert.deepEqual(passagesDirects[key],['muller',82+place]);
-    for(const k of ['JMO1','JMO12'])assert(article.includes(e(S[k].url)),k);
+    for(const k of ['JMO1','JMO12','PECN3'])assert(article.includes(e(S[k].url)),k);
     const bapt=article.split('id="heritage-sagefemme"')[1].split('</figure>')[0];
     assert.equal((bapt.match(/<li[ >]/g)||[]).length,6);
     assert.equal((bapt.match(/class="h-marque-f/g)||[]).length,4);
@@ -923,6 +923,13 @@ for(const [alias,keys] of Object.entries({
   quatremaisons:['MLD17', 'MLD18', 'MSO1', 'MSO2', 'MSO3', 'JMS4', 'MLD112', 'MLD14', 'MLD15', 'MLD21', 'JMS1'],
   etudesmalden:['MSO5', 'MLD42', 'JMS4', 'MSO3', 'JMS5', 'MLD32', 'MSO4', 'MLD33', 'MLD112'],
   marycasey:['MSO2', 'MLD17', 'MLD18', 'MLD14', 'MLD15', 'MLD20', 'MSO6', 'MSO7', 'MSO8'],
+  filsanne:["PECN1", "PECN2", "JMO5", "JVR3", "JVR8", "JVR13", "JVR31", "PECN10"],
+  augustemoulin:["PECN5", "JMO6", "PECN6", "JMO11"],
+  deuxmelingue:["PECN3", "PECN4", "JVR38", "JVR39", "JVR43", "JMO12", "JMO13"],
+  deuxbattlogg:["PECN7", "PECN8", "PECN9", "PECN11", "JMO1", "JMO5", "JMO9"],
+  octobrenicolas:['RM16','HBRP49','HBRP51','RM17','HBRP54','HBRP110','HBRP111'],
+  henricusmang:['SFT98','SFT107','SFT111'],
+  baptemessuhm:['GBSU4','GBSU1','GBSU3','HSF5'],
   passagemorel:['JMO5', 'JMO4', 'JVR39', 'JMO1', 'JMO2', 'JMO3'],
   cinqplumes:['JMO6', 'JMO11', 'JMO7', 'JMO8', 'JMO9', 'JMO10', 'JMO1', 'JMO12', 'JVR1'],
   temoinsyvonne:['JMO12', 'JMO13', 'JVR19', 'JVR20', 'JVR21', 'JVR9', 'JVR10', 'JVR15'],
@@ -1422,7 +1429,7 @@ for(const [title,illustration,ids,,refs=[]] of jobs){
 }
 const lines=['# Histoires et parentés', '',
   'Ces récits complètent les fiches de l’arbre. Les numéros Sosa concernent les ascendants des quatre enfants de Gérard et Chantal. Les frères et sœurs des ascendants sont présentés avec leur famille. Les filiations présumées sont signalées dans l’arbre et les dossiers.', '',
-  '[Ouvrir les dossiers sur Racines](https://racines.pieper.fr/#dossiers) · [Le sauvetage de Lucien](https://racines.pieper.fr/#lucien) · [Consulter l’index des sources](../SOURCES.md)', ''];
+  '[Ouvrir les dossiers sur Racines](https://racines.pieper.fr/#dossiers) · [Le sauvetage de Lucien](https://racines.pieper.fr/#lucien) · [Consulter l’index des sources](../SOURCES.md) · [Registres et crédits de recherche](Registres-2027-01-02.md)', ''];
 let passages=0;
 for(const [key,d] of Object.entries(dossiers)){
   assert(/^[a-z]+$/.test(key));

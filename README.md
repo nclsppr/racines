@@ -4,6 +4,8 @@ Arbre généalogique de la famille de Gérard et Chantal Pieper.
 
 ## À lire
 
+- [Le 5 octobre de Nicolas](https://racines.pieper.fr/recits/siersthal#octobrenicolas). À Heimsbrunn, la page d’en face change la lecture d’un baptême. Dans le Bade, [le mariage de la marraine](https://racines.pieper.fr/recits/parentsrose#baptemessuhm) relie sept enfants. À Paris, [les deux fils d’Anne Parent](https://racines.pieper.fr/recits/muller#filsanne) signent à nouveau ensemble sept ans après la mort de leur beau-frère. [Les actes, les homonymes et les pistes à vérifier](archives/Registres-2027-01-02.md).
+
 - [Les deux mardis d’Élise et de Laurent](https://racines.pieper.fr/recits/willy#heritage-deuxmardis). En mai 1923, un frère et une sœur se marient à une semaine d’intervalle. La signature d’Alice corrige son nom et deux lignes du registre rapprochent les mères des mariés, l’une en Alsace, l’autre en Mayenne. [Les actes et les trois pistes militaires](archives/Dieuze-et-Auberive.md#les-deux-mardis).
 
 - [La voiture qui repliait ses ailes](https://racines.pieper.fr/recits/willy#heritage-maykemper) et [les deux noms de Maria](https://racines.pieper.fr/recits/willy#heritage-merker). Un bureau d’aviation à Francfort, un appareil absent au départ de Berlin et [deux lignes au Congrès américain](archives/Maria-Merker.md). Sur une piste d’Yvette Breyer.
@@ -250,8 +252,8 @@ Le fichier `data.js` réunit les ascendants, sources, positions géographiques e
 
 ## Exports et sauvegarde
 
-- [Index des 9315 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
-- [GEDCOM de travail](exports/Racines-Pieper.ged) avec 4822 fiches, dont 1429 dans l’ascendance et 3393 parmi les proches, réparties sur 1779 familles
+- [Index des 9340 références](SOURCES.md) et [correspondances entre sources et personnes](exports/sources.csv)
+- [GEDCOM de travail](exports/Racines-Pieper.ged) avec 4833 fiches, dont 1429 dans l’ascendance et 3404 parmi les proches, réparties sur 1781 familles
 - [Documents de famille](archives/fonds/Famille/README.md), [23 tirages photographiques](archives/fonds/Famille/Photographies.md) et [extraits des deux actes](archives/fonds/Famille/Filiation.pdf)
 - [Fonds de recherche en clair](archives/fonds/README.md) et [inventaire des 886 fichiers](archives/fonds/Inventaire.csv)
 - [Notes de recherche et illustrations originales](archives/README.md)
@@ -261,6 +263,8 @@ Le fichier `data.js` réunit les ascendants, sources, positions géographiques e
 Les scripts Python utilisent la bibliothèque standard de Python 3.9 ou ultérieur. Depuis la racine du dépôt, `python3 scripts/hors-ligne.py` produit le fichier autonome et le ZIP statique dans `dist`. La commande `python3 scripts/export.py` régénère le GEDCOM, le répertoire des proches dans `public/proches.js`, le CSV et le tableau de `SOURCES.md`. Avec Node.js, `node scripts/dossiers.mjs` produit `archives/Familles.md` depuis `public/branches.js` et vérifie les renvois aux sources, aux courriers et aux photographies. Ajouter `--check` pour contrôler le document sans le réécrire. La commande `node scripts/proches.mjs` vérifie les fiches et les liens réciproques à chaque mise à jour des fratries. Les dates issues des tableaux de famille et les filiations à confirmer sont signalées dans les notes du GEDCOM.
 
 ## Sources
+
+[Reprendre la recherche dans les registres](archives/Registres-2027-01-02.md#reprendre-la-recherche) explique comment choisir une collection, lire un acte et consigner les incertitudes. Le script facultatif [ressources.py](scripts/ressources.py) permet de consulter hors ligne le [répertoire de Dan Munz](https://gist.github.com/danmunz/85b7725536aed8730d5b7f25018d78c2) avec ses références et ses [crédits](archives/Registres-2027-01-02.md#source-acknowledgments).
 
 Les fiches distinguent l’état civil, les documents de famille, les témoignages et les arbres publiés. Plusieurs branches restent des pistes. Pour les sources, les précautions de lecture et les licences des bibliothèques, voir « Méthode et crédits » dans le site. Les illustrations de métiers et de paysages sont des scènes imaginées. La [revue des illustrations](archives/Revue-illustrations.md) permet de comparer les 17 scènes reprises et les [versions sauvegardées](backup/README.md). Les [six gravures des bannières](archives/Illustrations-bannieres.md) accompagnent les pages et la fin de la descente. Le [logo](archives/Logo.md) est un R en forme de chêne, avec quatre feuilles et deux racines. Vingt-trois tirages proviennent des documents familiaux. La [photographie du puits Reumaux](https://commons.wikimedia.org/wiki/File:Puits_de_Reumaux.jpg), prise le 3 octobre 2017 par Alain meier, est diffusée au format réduit sous [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Les photographies du journal restent consultables chez l’éditeur.
 

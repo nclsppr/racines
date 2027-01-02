@@ -28,3 +28,39 @@ Les deux baptêmes sont séparés de quatre ans. Le prénom a pu être redonné 
 Chaque baptême nomme ses deux parents. Le retour des mêmes parrains et marraines aide à distinguer les familles. Joannes Krafft est parrain en 1704, 1706 et 1708. Catharina Junckerin figure à ses côtés en 1706 et 1708 et revient au baptême de Josephus en 1710. La filiation de Maria Meyer avec Jean est directement attestée par le mariage et le baptême de 1692. Le nom de sa mère reste ouvert.
 
 Le registre établit la place de Vincentius dans cette famille. Pour identifier l’enfant de 1702 au Vincent Rimlinger de Siersthal (716), il manque toujours la lecture du mariage avec Anne Élisabeth Wurtz, donné au 15 février 1735. Le rattachement de la branche alsacienne à l’ascendance demeure donc proposé.
+
+## Le 5 octobre de Nicolas
+
+À Heimsbrunn, le curé a tracé un trait au-dessous du baptême de Nicolas. Sous ce trait, un « NB » et un millésime, 1667. En suivant la colonne des dates depuis le haut de la [page 96](https://archives68.alsace.eu/ark:/46858/053lwc6hb721/1dfacbe1-abb8-49e2-8e0d-151886a8e34c), on trouve « pro anno 1666 », le 3 janvier, puis mars, avril, mai, juin et, à la ligne de Nicolas, « Die 5to 8bris ». La page de droite reprend le 6 octobre sous le millésime 1666. Janvier 1667 vient plus bas.
+
+La première lecture de Racines rattachait le baptême au millésime placé sous le trait. La suite des actes indique plutôt le **5 octobre 1666**. L’année se déduit des pages 96 et 97. La fiche de Nicolas (1432) garde cette réserve, ainsi que celle sur son identification au marié de 1692. [Son mariage](https://archives68.alsace.eu/ark:/46858/pk124thc78qx/e9e00d6a-1574-45da-ac97-93dbd08fc18e) donne le même prénom au père, Jean Thiébaut.
+
+### Les six enfants de Jean Thiébaut et Madeleine
+
+Archives d’Alsace, site de Colmar, paroisse catholique Saint-Amarin de Heimsbrunn, [EDEPOT/141/RP/1](https://archives68.alsace.eu/ark:/46858/053lwc6hb721), relu le 2 janvier 2027. Dans les colonnes *Infans*, *Parentes*, *Patrini*, le curé distingue l’enfant, ses parents et les personnes qui le tiennent sur les fonts. Les six lignes donnent le même couple, *Joannes Theobaldus* (souvent abrégé) et *Magdalena*. Le nom se lit sous des formes proches de Rimelin et Rümelin. Le tableau donne les baptêmes. Ces lignes ne précisent ni le jour de la naissance ni l’identité d’un déclarant.
+
+| Baptême | Enfant | Vue et page | Repère de lecture |
+| --- | --- | --- | --- |
+| Octobre 1663 | Catharina | [49, p. 94](https://archives68.alsace.eu/ark:/46858/053lwc6hb721/6f6c4ef0-534c-4e7a-be62-246f3cd86796) | À gauche, sous Anna Maria. « Die … 8bris 1663 ». Le jour n’est pas lisible. |
+| 7 octobre 1664 | Maria | [49, p. 95](https://archives68.alsace.eu/ark:/46858/053lwc6hb721/6f6c4ef0-534c-4e7a-be62-246f3cd86796) | À droite, « Die 7mo 8bris ». On retrouve Nicolaus et Catharina dans la colonne des parrains et marraines. |
+| 5 octobre 1666, année déduite | Nicolaus | [50, p. 96–97](https://archives68.alsace.eu/ark:/46858/053lwc6hb721/1dfacbe1-abb8-49e2-8e0d-151886a8e34c) | À gauche, avant le trait. La précision « Valentini … filia » est dans la colonne de la marraine Catharina. |
+| Mai 1669 | Anna | [51, p. 99](https://archives68.alsace.eu/ark:/46858/053lwc6hb721/dd19de58-a7f5-44da-a49a-909f8f5d9d0b) | À droite, « Die 2[5 ?] Maij 1669 ». La ligne du dessus porte septembre de la même année. Le curé revient au mois de mai. |
+| Avril 1671 | Joannes Theobaldus | [52, p. 101](https://archives68.alsace.eu/ark:/46858/053lwc6hb721/3022e603-8d64-4d3b-8c91-4c52cf73df5d) | À droite, entre les 2 et 22 avril. Le jour semble être le 9. L’enfant porte les deux prénoms du père. |
+| 9 novembre 1673 | Jacobus | [54, p. 104](https://archives68.alsace.eu/ark:/46858/053lwc6hb721/427bcc2e-0977-4e5f-955e-118144b67763) | En haut à gauche, « Die 9no 9bris 73 ». Le second 9 désigne novembre. |
+
+Le [4 février 1663, p. 170](https://archives68.alsace.eu/ark:/46858/053lwc6hb721/c0554430-d97b-435b-81db-59255fc86be1), on lit « Joannes Theobaldus ex Heimsbrunn » puis « cum honesta Magdalena … ex Galfing ». La proximité du mariage et du baptême d’octobre rend le rapprochement plausible. La répétition du nom du père auprès du prénom de la mère dans les baptêmes ne suffit pas à restituer le nom de naissance de Madeleine.
+
+### Deux enfants dans le registre des morts
+
+- [Vue 109, p. 214, n° 16](https://archives68.alsace.eu/ark:/46858/053lwc6hb721/d21be070-8bc9-4b8c-ad11-98af0d288948). « Die 18 7bris 64 … Catharina Rimel[…] … nedum annum nata ». La ligne pâle donne le 18 septembre 1664 et indique que l’enfant n’avait pas encore un an. Cela convient à la fille baptisée en octobre 1663.
+- [Vue 110, p. 217](https://archives68.alsace.eu/ark:/46858/053lwc6hb721/4de79744-4d6d-4b0a-938e-6b355519b500) et [vue 111, p. 218](https://archives68.alsace.eu/ark:/46858/053lwc6hb721/7f2006ff-a45e-43dc-b42d-034f177a98bc). Le curé ouvre la liste par « Mortui tempore belli 1675 », les morts en temps de guerre. Après janvier, février et mars, on lit sous « Mense Aprili » les mots « obijt et Joa: Theobald[…] … 4 annos natus ». Le nom paraît être une variante de Rimelin. Le prénom double, le village et les quatre ans concordent avec le baptême d’avril 1671. La rubrique ne donne ni jour ni cause du décès.
+
+Les parents ne figurent dans aucune de ces deux mentions. Les rapprochements restent en note, sans date de décès attribuée aux enfants.
+
+### Le plus jeune des deux Jacob
+
+La [liste des confirmations de 1679, p. 158–159](https://archives68.alsace.eu/ark:/46858/053lwc6hb721/8ee968db-3cd2-47a9-9b35-9b197866325d) porte les prénoms Nicolaus et Hans avec des graphies voisines de Rimelin. Une autre liste commence le [13 septembre 1679, p. 160–161](https://archives68.alsace.eu/ark:/46858/053lwc6hb721/b371c04e-a558-4885-a9a0-9ae91e7fb07f). À droite on distingue « Jacobus Rim[…] Junior ». Dans les décès, un [Jacobus Rimeli[…], p. 220](https://archives68.alsace.eu/ark:/46858/053lwc6hb721/a7cfa354-29e5-4973-9104-ac93bf643b04), meurt le 17 octobre 1681. Le qualificatif *Junior* invite à chercher deux homonymes. Le décès ne donne ni âge ni parents. Rien ne permet encore de l’attribuer au garçon de 1673.
+
+La recherche a porté sur les baptêmes des vues 47 à 60, notamment de 1663 à 1684, les confirmations des vues 81 à 83, le mariage de la vue 87 et les sépultures des vues 108 à 113. Les graphies Rimeli, Rimelin et Rümelin et les prénoms latins ont servi au repérage. Des lignes sont pâles ou hors ordre. Cette liste des enfants peut être incomplète. Le passage de Heimsbrunn à Siersthal demeure à vérifier dans le mariage du 15 février 1735.
+
+[Méthode et crédits de la relecture du 2 janvier](Registres-2027-01-02.md#source-acknowledgments)

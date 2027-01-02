@@ -8,6 +8,16 @@
 1 CHAR UTF-8
 1 LANG French
 1 NOTE Fichier de travail contenant des données de personnes vivantes et des hypothèses non vérifiées. Respecter les restrictions de chaque fiche.
+2 CONT Source Acknowledgments · Guides de recherche du 2 janvier 2027
+2 CONT Dan Munz · genealogy-sources-by-country.json · https://gist.github.com/danmunz/85b7725536aed8730d5b7f25018d78c2/558fadce71c1674d21a7cc726ad9de84d453ba89
+2 CONT Maintainers and contributors of dogbowl2/Genealogy (https://github.com/dogbowl2/Genealogy).
+2 CONT Marc Lavallée and the lavallee/flip-genealogy contributors, via dogbowl2/Genealogy (https://github.com/lavallee/flip-genealogy).
+2 CONT Maintainers and contributors of ItIsCuthNotCup/genealogy-agent-skills (https://github.com/ItIsCuthNotCup/genealogy-agent-skills)
+2 CONT Maintainers and contributors of sliday/genealogy-research (https://github.com/sliday/genealogy-research)
+2 CONT Master Genealogist — creator and contributors (https://mastergenealogist.org/).
+2 CONT Maintainers and contributors of mattprusak/autoresearch-genealogy (https://github.com/mattprusak/autoresearch-genealogy)
+2 CONT Maintainers and contributors of sethladd/genealogy-workforce-antigravity-plugin (https://github.com/sethladd/genealogy-workforce-antigravity-plugin).
+2 CONT Maintainers and contributors of ParaProServices/open-genealogy-kit (https://github.com/ParaProServices/open-genealogy-kit).
 0 @U1@ SUBM
 1 NAME Nicolas Pieper
 0 @I1@ INDI
@@ -18027,16 +18037,16 @@
 2 SURN RIMELIN
 1 SEX M
 1 BAPM
-2 DATE 1667
+2 DATE 1666
 2 PLAC Heimsbrunn, Haut-Rhin, France
 2 SOUR @SRM16@
-2 NOTE Identification probable d’après le nom du père dans le mariage de 1692.
+2 NOTE 5 octobre, année déduite des pages 96 et 97. Identification probable d’après le nom du père dans le mariage de 1692.
 1 FAMC @F1432@
 2 STAT challenged
 1 FAMS @F716@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Le marié de 1692 et le baptisé de 1667 ont pour père Jean Thiébaut. Madeleine est la mère de l’enfant. Son nom de naissance n’est pas établi. Le 5 octobre 1667 est une lecture probable du registre. De 1692 à 1710, dix baptême
-2 CONC s à Heimsbrunn nomment les époux, dont deux pour des filles prénommées Catharina.
+1 NOTE Le mariage de 1692 et le baptême donnent le même prénom au père, Jean Thiébaut. La mère du baptisé s’appelle Madeleine. Le 5 octobre est inscrit dans la suite de 1666. Le millésime 1667 sous le trait appartient à une autre lig
+2 CONC ne. Un Nicolaus figure parmi les confirmés de 1679, sans filiation. De 1692 à 1710, dix baptêmes à Heimsbrunn nomment Nicolas et Maria Meyer.
 1 SOUR @SRM14@
 1 SOUR @SRM16@
 1 SOUR @SRM17@
@@ -18053,6 +18063,7 @@
 1 SOUR @SRM28@
 1 SOUR @SRM29@
 1 SOUR @SRM30@
+1 SOUR @SHBRP81@
 0 @I1433@ INDI
 1 NAME Maria /MEYER/
 2 GIVN Maria
@@ -22834,21 +22845,28 @@
 2 SURN RIMELIN
 1 SEX M
 1 FAMS @F1432@
-1 NOTE Père de Nicolas. Le mariage de 1692 à Heimsbrunn le nomme en latin, Joannis Theobaldi Rimelin.
+1 NOTE Le mariage de Nicolas à Heimsbrunn en 1692 nomme son père, Joannis Theobaldi Rimelin. De 1663 à 1673, le registre donne à Jean Thiébaut et Madeleine six enfants, dont un Nicolaus qui pourrait être le futur marié.
 1 SOUR @SRM14@
 1 SOUR @SRM16@
 1 SOUR @SRM17@
 1 SOUR @SRM18@
+1 SOUR @SHBRP49@
+1 SOUR @SHBRP51@
+1 SOUR @SHBRP54@
 0 @I2865@ INDI
 1 NAME Madeleine
 2 GIVN Madeleine
 1 SEX F
 1 FAMS @F1432@
 1 NOTE Filiation proposée par un arbre publié. Consulter les actes originaux pour la confirmer.
-1 NOTE Le prénom revient dans deux baptêmes à Heimsbrunn. Une Madeleine de Galfingue épouse un Jean Thiébaut de Heimsbrunn en 1663. Le nom de famille est difficile à attribuer dans cette ligne. Identification à confirmer.
+1 NOTE Son prénom revient dans six baptêmes à Heimsbrunn, de Catharina à Jacobus. Le 4 février 1663, une Madeleine de Galfingue épouse un Jean Thiébaut de Heimsbrunn. Ce mariage reste à attribuer et le nom de naissance de Madelein
+2 CONC e à établir.
 1 SOUR @SRM16@
 1 SOUR @SRM17@
 1 SOUR @SRM18@
+1 SOUR @SHBRP49@
+1 SOUR @SHBRP51@
+1 SOUR @SHBRP54@
 0 @I2866@ INDI
 1 NAME Jean /MEYER/
 2 GIVN Jean
@@ -32348,6 +32366,71 @@
 1 FAMC @F716@
 1 NOTE Premier baptême de 1710. Le nom de Catharina Junckerin revient parmi les marraines.
 1 SOUR @SRM30@
+0 @I940045@ INDI
+1 NAME Catharina /RIMELIN/
+2 GIVN Catharina
+2 SURN RIMELIN
+1 SEX F
+1 BAPM
+2 DATE OCT 1663
+2 PLAC Heimsbrunn, Haut-Rhin, France
+2 SOUR @SHBRP49@
+1 FAMC @F1432@
+1 NOTE Le jour manque. Le 18 septembre 1664, le registre mentionne une Catharina de moins d’un an. Le nom est pâle et les parents manquent.
+1 SOUR @SHBRP49@
+1 SOUR @SHBRP109@
+0 @I940046@ INDI
+1 NAME Maria /RIMELIN/
+2 GIVN Maria
+2 SURN RIMELIN
+1 SEX F
+1 BAPM
+2 DATE 7 OCT 1664
+2 PLAC Heimsbrunn, Haut-Rhin, France
+2 SOUR @SHBRP49@
+1 FAMC @F1432@
+1 NOTE Le registre porte « 7mo 8bris ». Nicolaus et Catharina figurent aussi au baptême de sa sœur en 1663.
+1 SOUR @SHBRP49@
+0 @I940047@ INDI
+1 NAME Anna /RIMELIN/
+2 GIVN Anna
+2 SURN RIMELIN
+1 SEX F
+1 BAPM
+2 DATE MAY 1669
+2 PLAC Heimsbrunn, Haut-Rhin, France
+2 SOUR @SHBRP51@
+1 FAMC @F1432@
+1 NOTE Le jour semble être le 25. La ligne précédente est datée de septembre de la même année.
+1 SOUR @SHBRP51@
+0 @I940048@ INDI
+1 NAME Joannes Theobaldus /RIMELIN/
+2 GIVN Joannes Theobaldus
+2 SURN RIMELIN
+1 SEX M
+1 BAPM
+2 DATE APR 1671
+2 PLAC Heimsbrunn, Haut-Rhin, France
+2 SOUR @SRM17@
+1 FAMC @F1432@
+1 NOTE Il porte les prénoms de son père. Le jour semble être le 9. En avril 1675, le curé note la mort d’un enfant de quatre ans dont les prénoms et l’âge concordent. Les parents manquent.
+1 SOUR @SRM17@
+1 SOUR @SHBRP110@
+1 SOUR @SHBRP111@
+0 @I940049@ INDI
+1 NAME Jacobus /RIMELIN/
+2 GIVN Jacobus
+2 SURN RIMELIN
+1 SEX M
+1 BAPM
+2 DATE 9 NOV 1673
+2 PLAC Heimsbrunn, Haut-Rhin, France
+2 SOUR @SHBRP54@
+1 FAMC @F1432@
+1 NOTE Le registre porte « 9no 9bris ». Une liste de 1679 distingue un Jacobus dit Junior. Rien ne permet encore de lui attribuer le décès du 17 octobre 1681.
+1 SOUR @SHBRP54@
+1 SOUR @SHBRP82@
+1 SOUR @SHBRP112@
 0 @I972001@ INDI
 1 NAME Gilbert Charles Émile /LEYDINGER/
 2 GIVN Gilbert Charles Émile
@@ -67569,6 +67652,9 @@
 2 SOUR @SWSGQ21@
 2 SOUR @SWSGQ17@
 2 SOUR @SWSGQ19@
+2 SOUR @SGBSU4@
+2 SOUR @SGBSU1@
+2 SOUR @SGBSU3@
 2 SOUR @SWSGQ10@
 2 SOUR @SWSGQ50@
 2 SOUR @SRHG45@
@@ -67591,8 +67677,8 @@
 1 FAMS @F969308@
 1 FAMS @F969312@
 1 NOTE Parrain de Felix Späth en 1813. En 1814, le prêtre nomme Michael Suhm avec le titre de Bürgermeister. En 1823, au baptême de Magdalena Wöhle, le même nom est suivi de celui de Vogt. Devenu veuf, il épouse Kreszentia, sœur de so
-2 CONC n filleul. Les registres de leurs enfants donnent sa fonction de Vogt. En 1851, il est encore désigné comme le mari de Kreszentia. Le mariage de 1805 suggère les mêmes parents que pour Theresia, la mère de Magnus. Les prénoms propo
-2 CONC sés dans les arbres divergent.
+2 CONC n filleul. Les actes de 1823 à 1826 le disent Vogt à Reichenbach. Aux baptêmes de Martin en 1827, de Wilhelm en 1830 et de Michael en 1832, le prêtre le désigne comme cultivateur à Schwärzenbach. En 1851, il est encore désigné c
+2 CONC omme le mari de Kreszentia. Le mariage de 1805 suggère les mêmes parents que pour Theresia, la mère de Magnus. Les prénoms proposés dans les arbres divergent.
 1 SOUR @SGSU1@
 1 SOUR @SBWJ12@
 1 SOUR @SRWG16@
@@ -67611,6 +67697,9 @@
 1 SOUR @SWSGQ21@
 1 SOUR @SWSGQ17@
 1 SOUR @SWSGQ19@
+1 SOUR @SGBSU4@
+1 SOUR @SGBSU1@
+1 SOUR @SGBSU3@
 1 SOUR @SWSGQ10@
 1 SOUR @SWSGQ50@
 1 SOUR @SRHG45@
@@ -67986,7 +68075,7 @@
 1 SEX F
 1 FAMC @F969307@
 1 FAMS @F969312@
-1 NOTE En 1820, elle épouse le veuf Michael Suhm. Lorsque la fille de Michael se marie en 1828 avec son frère Magnus, Kreszentia devient aussi sa belle-sœur.
+1 NOTE En 1820, elle épouse le veuf Michael Suhm. Lorsque la fille de Michael se marie en 1828 avec son frère Magnus, Kreszentia devient aussi sa belle-sœur. Sa sœur Jakobina est la marraine de ses fils Martin, Wilhelm et Michael.
 1 SOUR @SHSF1@
 1 SOUR @SHSF2@
 1 SOUR @SBWJ12@
@@ -67994,6 +68083,9 @@
 1 SOUR @SWSGQ23@
 1 SOUR @SWSGQ15@
 1 SOUR @SWSGQ48@
+1 SOUR @SGBSU4@
+1 SOUR @SGBSU1@
+1 SOUR @SGBSU3@
 0 @I969339@ INDI
 1 NAME Jakobina /SPÄTH/
 2 GIVN Jakobina
@@ -68001,7 +68093,8 @@
 1 SEX F
 1 FAMC @F969307@
 1 FAMS @F969313@
-1 NOTE Comme celui de Magnus l’année suivante, son mariage mentionne une dispense de parenté du deuxième degré. Les grands-parents communs restent inconnus. Elle est marraine de trois enfants de Magnus, dont la petite Jakobina en 1835.
+1 NOTE Comme celui de Magnus l’année suivante, son mariage mentionne une dispense de parenté du deuxième degré. Les grands-parents communs restent inconnus. Marraine des enfants de sa sœur Kreszentia, elle est désignée en 1825 par le n
+2 CONC om de son père, puis en 1827, 1830 et 1832 par celui de son mari. Elle est aussi marraine de trois enfants de Magnus, dont la petite Jakobina en 1835.
 1 SOUR @SHSF5@
 1 SOUR @SHSF6@
 1 SOUR @SHFI5@
@@ -68010,6 +68103,9 @@
 1 SOUR @SWSGQ15@
 1 SOUR @SWSGQ17@
 1 SOUR @SWSGQ19@
+1 SOUR @SGBSU4@
+1 SOUR @SGBSU1@
+1 SOUR @SGBSU3@
 1 SOUR @SHGA1@
 1 SOUR @SHGA3@
 1 SOUR @SHGA5@
@@ -75964,6 +76060,70 @@
 1 SOUR @SHGA2@
 1 SOUR @SSHT9@
 1 SOUR @SKLS11@
+0 @I975112@ INDI
+1 NAME Martin /SUHM/
+2 GIVN Martin
+2 SURN SUHM
+1 SEX M
+1 BIRT
+2 DATE 7 NOV 1827
+2 PLAC Schwärzenbach, Bade, Allemagne
+2 SOUR @SGBSU4@
+2 SOUR @SSFA10@
+1 BAPM
+2 DATE 7 NOV 1827
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SGBSU4@
+1 FAMC @F969312@
+1 NOTE Né le matin et baptisé à deux heures de l’après-midi. Le prêtre nomme ses parents Michael Suhm et Creszentia Späth. Sa marraine Jakobina Späth est mariée à Theodor Brüderle depuis six mois. Un autre Martin Suhm, né en 182
+2 CONC 9 à Oberdorf, est le fils de Valentin et de Maria Eva Braig.
+1 SOUR @SGBSU4@
+1 SOUR @SSFA10@
+1 SOUR @SHSF1@
+1 SOUR @SHSF5@
+1 SOUR @SSHT1@
+0 @I975110@ INDI
+1 NAME Wilhelm /SUHM/
+2 GIVN Wilhelm
+2 SURN SUHM
+1 SEX M
+1 BIRT
+2 DATE 31 MAY 1830
+2 PLAC Schwärzenbach, Bade, Allemagne
+2 SOUR @SGBSU1@
+2 SOUR @SGBSU2@
+1 BAPM
+2 DATE 31 MAY 1830
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SGBSU1@
+1 FAMC @F969312@
+1 NOTE Né à huit heures du matin, baptisé le même jour. Le prêtre nomme ses parents Michael Suhm, cultivateur à Schwärzenbach, et Kreszentia Späth. La marraine Jakobina Späth est désignée par le nom de son mari, Theodor Brüderle.
+1 SOUR @SGBSU1@
+1 SOUR @SGBSU2@
+1 SOUR @SHSF1@
+1 SOUR @SHSF5@
+0 @I975111@ INDI
+1 NAME Michael /SUHM/
+2 GIVN Michael
+2 SURN SUHM
+1 SEX M
+1 BIRT
+2 DATE 22 SEP 1832
+2 PLAC Schwärzenbach, Bade, Allemagne
+2 SOUR @SGBSU3@
+2 SOUR @SSWN6@
+1 BAPM
+2 DATE 23 SEP 1832
+2 PLAC Gengenbach, Bade, Allemagne
+2 SOUR @SGBSU3@
+1 FAMC @F969312@
+1 NOTE Né à cinq heures du soir, baptisé le lendemain. Dans le nom de la mère, on lit aussi Theresia avant Kreszentia Späth. Le mariage et le baptême de Wilhelm permettent de retenir Kreszentia. Le père Michael est cultivateur à Schwär
+2 CONC zenbach. La marraine est de nouveau Jakobina Späth, épouse de Theodor Brüderle.
+1 SOUR @SGBSU3@
+1 SOUR @SSWN6@
+1 SOUR @SGBSU1@
+1 SOUR @SHSF1@
+1 SOUR @SHSF5@
 0 @I965812@ INDI
 1 NAME Pierre /MANCK/
 2 GIVN Pierre
@@ -76601,13 +76761,15 @@
 2 PLAC Umhausen, Tyrol, Autriche
 2 SOUR @SSFT61@
 1 FAMC @F2704@
-1 NOTE Le premier des deux baptêmes au nom de Jacobus. Aucun décès de Jacob fils de Philipp n’a été identifié entre les deux baptêmes aux vues 237 et 238. Les cinq baptêmes du couple Mang et Perger de 1665 à 1674 restent à part. Han
-2 CONC s Finkh est inscrit comme parrain. Le mari de Catharina Perger, en janvier 1662, est dit fils de feu Philipp. Le baptême auquel le rattacher reste inconnu. Le parrain, Hans Finkh, porte aussi le nom relevé au baptême de Marcus.
+1 NOTE Le premier des deux baptêmes au nom de Jacobus. Aucun décès de Jacob fils de Philipp n’a été identifié entre les deux baptêmes aux vues 237 et 238. Les six baptêmes du couple Mang et Perger, d’Erhardus en septembre 1663 à Ge
+2 CONC rtrudis en mars 1674, restent à part. Hans Finkh est inscrit comme parrain. Le mari de Catharina Perger, en janvier 1662, est dit fils de feu Philipp. Le baptême auquel le rattacher reste inconnu. Le parrain, Hans Finkh, porte aussi l
+2 CONC e nom relevé au baptême de Marcus.
 1 SOUR @SSFT61@
 1 SOUR @SSFT64@
 1 SOUR @SSFT215@
 1 SOUR @SSFT237@
 1 SOUR @SSFT238@
+1 SOUR @SSFT98@
 1 SOUR @SSFT101@
 1 SOUR @SSFT103@
 1 SOUR @SSFT107@
@@ -76625,14 +76787,15 @@
 2 PLAC Umhausen, Tyrol, Autriche
 2 SOUR @SSFT64@
 1 FAMC @F2704@
-1 NOTE Nouvelle inscription au nom de Jacobus en 1637 avec les mêmes parents et le même nom de parrain. Aucun décès de Jacob fils de Philipp n’a été identifié entre les deux baptêmes aux vues 237 et 238. Les cinq baptêmes du couple M
-2 CONC ang et Perger de 1665 à 1674 restent à part. Le mari de Catharina Perger, en janvier 1662, est dit fils de feu Philipp. Le baptême auquel le rattacher reste inconnu. Le lieu qui suit les noms des parents ressemble à Farst. Le nom d
-2 CONC e Hans Finkh revient.
+1 NOTE Nouvelle inscription au nom de Jacobus en 1637 avec les mêmes parents et le même nom de parrain. Aucun décès de Jacob fils de Philipp n’a été identifié entre les deux baptêmes aux vues 237 et 238. Les six baptêmes du couple Ma
+2 CONC ng et Perger, d’Erhardus en septembre 1663 à Gertrudis en mars 1674, restent à part. Le mari de Catharina Perger, en janvier 1662, est dit fils de feu Philipp. Le baptême auquel le rattacher reste inconnu. Le lieu qui suit les nom
+2 CONC s des parents ressemble à Farst. Le nom de Hans Finkh revient.
 1 SOUR @SSFT64@
 1 SOUR @SSFT61@
 1 SOUR @SSFT215@
 1 SOUR @SSFT237@
 1 SOUR @SSFT238@
+1 SOUR @SSFT98@
 1 SOUR @SSFT101@
 1 SOUR @SSFT103@
 1 SOUR @SSFT107@
@@ -94773,6 +94936,10 @@
 2 SOUR @SJMO5@
 2 SOUR @SJVR31@
 1 OCCU Limonadier
+2 DATE 15 DEC 1913
+2 PLAC Paris 11ᵉ
+2 SOUR @SPECN1@
+1 OCCU Limonadier
 2 DATE 7 AUG 1915
 2 PLAC Paris 20ᵉ
 2 SOUR @SJVR1@
@@ -94787,7 +94954,7 @@
 2 CONC t son anniversaire. À la classe 1898, Julien est teinturier. Le matricule 3671 donne le 26 rue Duris puis le 43 rue des Panoyaux. Sa campagne contre l’Allemagne est décomptée du 4 août 1914 au 30 janvier 1919. À son décès à hui
 2 CONC t heures quarante, il est manœuvre et veuf d’Eugénie Adolphine Richez. Son acte n° 175, dressé le 14 janvier, concorde avec le matricule et la table. Sa sœur Marie Antoinette se marie en janvier 1909. Julien, limonadier, signe au-
 2 CONC dessous d’Eugénie Richez. Il donne la même adresse qu’elle, 3 rue Élisa-Borey, déjà inscrite dans son registre militaire le 17 février 1908. Le 26 novembre 1906, teinturier, il déclare avec Paul le décès de leur beau-frèr
-2 CONC e Édouard Joseph Morel. Ils donnent tous deux le 26 rue Duris.
+2 CONC e Édouard Joseph Morel. Ils donnent tous deux le 26 rue Duris. Le 15 décembre 1913, il signe de nouveau avec Paul, cette fois au décès de leur mère. Limonadier, il habite au 43 rue des Panoyaux.
 1 SOUR @SJGA3@
 1 SOUR @SJGA1@
 1 SOUR @SJVR3@
@@ -94800,6 +94967,7 @@
 1 SOUR @SJVR39@
 1 SOUR @SJVR40@
 1 SOUR @SJMO5@
+1 SOUR @SPECN1@
 0 @I974841@ INDI
 1 NAME Marie Emélie /GARNIER/
 2 GIVN Marie Emélie
@@ -96189,9 +96357,17 @@
 2 GIVN Anne
 2 SURN PARENT
 1 SEX F
+1 BIRT
+2 DATE 13 AUG 1839
+2 PLAC Saint-Amandin, Cantal, France
+2 SOUR @SPECN1@
+2 SOUR @SPECN10@
+2 NOTE Date et lieu déclarés par les fils en 1913. Seule l’année est lisible dans l’index. Vérifier la naissance à Saint-Amandin.
 1 DEAT
-2 DATE BEF 7 AUG 1915
-2 SOUR @SJVR1@
+2 DATE 14 DEC 1913
+2 PLAC Paris 11ᵉ
+2 SOUR @SPECN1@
+2 SOUR @SPECN2@
 1 OCCU Journalière
 2 DATE 11 AUG 1868
 2 PLAC Paris 20ᵉ
@@ -96204,12 +96380,16 @@
 2 DATE 2 MAR 1907
 2 PLAC Paris 20ᵉ
 2 SOUR @SJVR9@
+1 OCCU Blanchisseuse
+2 DATE 14 DEC 1913
+2 PLAC Paris 11ᵉ
+2 SOUR @SPECN1@
+1 FAMC @F975210@
 1 FAMS @F974611@
-1 NOTE Âgée de 36 ans selon l’acte de naissance de son fils Julien en 1878. Les deux parents sont morts avant le mariage de 1915. À la naissance de Jean Paul Alphonse en 1880, le registre lui en donne 41. Son âge exact reste à vérifier
-2 CONC . En 1907, blanchisseuse et veuve, elle vit au 26 rue Duris avec Jean Paul Alphonse. Elle assiste à son mariage et déclare ne pas savoir signer. Le mariage Jouve et Parent ressort avec le filtre de Condat en 1863. L’année 1839 indiq
-2 CONC uée pour Anne est compatible avec les quarante et un ans de 1880. Vérifier son origine sur l’acte du mariage. Trois déclarations du 20ᵉ, en 1864, 1868 et 1870, donnent Condat pour lieu du mariage. Les âges indiqués sont respecti
-2 CONC vement de 47, 54 et 58 ans pour Jean et de 24, 28 et 30 ans pour Anne. Le mariage de Marie Antoinette en 1909 donne sa mère comme veuve et situe son domicile passage Ménilmontant. Le 15 décembre 1888, les deux parents, présents au ma
-2 CONC riage de leur fille Marie Antoinette, habitent au 16 passage Ménilmontant.
+1 NOTE Les actes de 1864, 1868 et 1870 situent son mariage avec Jean Jouve à Condat. Un index le place en 1863, à vérifier. Au 16 passage Ménilmontant en 1888, elle vit en 1907 au 26 rue Duris avec Jean Paul Alphonse. Veuve et blanchisseuse
+2 CONC , elle assiste à son mariage et déclare ne pas savoir signer. Elle meurt le 14 décembre 1913 à 14 h au 21 passage Ménilmontant. Ses fils Julien et Paul signent le lendemain. L’acte la dit née le 13 août 1839 à Saint-Amandin d
+2 CONC e Jean Baptiste Parent et de Marie Bernard. Elle aurait donc eu 38 ans à la naissance de Julien en 1878, au lieu des 36 indiqués. Les 41 ans de septembre 1880 concordent. L’index de naissance donne 1839. Date et filiation à recoupe
+2 CONC r dans le Cantal.
 1 SOUR @SJVR3@
 1 SOUR @SJVR1@
 1 SOUR @SJVR8@
@@ -96225,6 +96405,9 @@
 1 SOUR @SJVR38@
 1 SOUR @SJVR39@
 1 SOUR @SJMO1@
+1 SOUR @SPECN1@
+1 SOUR @SPECN2@
+1 SOUR @SPECN10@
 0 @I974909@ INDI
 1 NAME Marie /GARNIER/
 2 GIVN Marie
@@ -96325,7 +96508,8 @@
 1 NOTE Né au 16 passage de Ménilmontant, comme son frère Julien. Le registre de recrutement a été indexé sous « Jena ». Le 2 mars 1907, il épouse Gabrielle Émilie Thomas. Il déclare Jeanne Henriette en 1908. Soldat du 320ᵉ régimen
 2 CONC t d’infanterie, mort pour la France à Vaux-Chapitre. En 1918, une rectification rétablit le 11ᵉ arrondissement de naissance, le nom de sa femme et le 56 rue des Panoyaux. Sa fiche militaire précise comment son corps a été identi
 2 CONC fié et transféré à Douaumont. Le Paul Jouve de vingt-huit ans qui signe chez sa sœur en janvier 1909 est très probablement Jean Paul Alphonse. Âge et métier de maroquinier concordent. Le 26 novembre 1906, Paul Jouve, employé d
-2 CONC e 26 ans, signe avec Julien la déclaration du décès de leur beau-frère Édouard Joseph Morel. L’âge, la parenté et le domicile au 26 rue Duris rendent l’identification très probable.
+2 CONC e 26 ans, signe avec Julien la déclaration du décès de leur beau-frère Édouard Joseph Morel. L’âge, la parenté et le domicile au 26 rue Duris rendent l’identification très probable. Le 15 décembre 1913, Paul, employé de 3
+2 CONC 3 ans, signe avec Julien au décès de leur mère. L’adresse du 56 rue des Panoyaux conforte cette identification.
 1 SOUR @SJVR8@
 1 SOUR @SJVR3@
 1 SOUR @SJVR9@
@@ -96340,6 +96524,7 @@
 1 SOUR @SJVR39@
 1 SOUR @SJVR40@
 1 SOUR @SJMO5@
+1 SOUR @SPECN1@
 0 @I974914@ INDI
 1 NAME Jean Georges /WAGNER/
 2 GIVN Jean Georges
@@ -97657,8 +97842,10 @@
 2 SOUR @SJVR39@
 2 SOUR @SJVR47@
 1 DEAT
-2 DATE BEF 22 MAY 1936
-2 SOUR @SJMO13@
+2 DATE 25 OCT 1932
+2 PLAC Paris 19ᵉ
+2 SOUR @SPECN3@
+2 SOUR @SPECN4@
 1 OCCU Plumassière
 2 DATE 15 DEC 1888
 2 PLAC Paris 11ᵉ
@@ -97671,13 +97858,17 @@
 2 DATE 29 MAR 1919
 2 PLAC Paris 19ᵉ
 2 SOUR @SJMO12@
+1 OCCU Plumassière
+2 DATE 25 OCT 1932
+2 PLAC Paris 19ᵉ
+2 SOUR @SPECN3@
 1 FAMC @F974611@
 1 FAMS @F974637@
 1 FAMS @F975005@
-1 NOTE Née à six heures du soir, déclarée le lendemain. Veuve d’Édouard Joseph Morel lors de ses noces avec Eugène Beauchet en 1909. Les âges, le nom Beauchet, le commerce du vin et la rue Mélingue la désignent très probablement com
-2 CONC me la première témoin de son frère Julien en 1915. En 1931, on retrouve à côté du marchand de vins une Marie née à Paris en 1870. La mention de son métier se lit vraisemblablement « plumassière », comme à son mariage. À dix
-2 CONC -huit ans, elle est déjà plumassière quand elle épouse Édouard Joseph Morel le 15 décembre 1888. On lit ce métier à chacune des cinq naissances retrouvées entre 1889 et 1901. Marchande de vins au 19 rue Mélingue en 1919, elle a
-2 CONC ssiste aux noces de sa fille Yvonne avec Eugène Beauchet pour témoin. En 1936, au remariage de sa fille, elle est dite décédée.
+1 NOTE À dix-huit ans, Marie Antoinette est déjà plumassière quand elle épouse Édouard Joseph Morel le 15 décembre 1888. Le métier revient dans les cinq naissances de 1889 à 1901. Elle perd Marcelle à six jours. Veuve en 1906, elle s
+2 CONC e remarie en 1909 avec Eugène Beauchet. L’âge, le nom Beauchet, le commerce du vin et la rue Mélingue la désignent très probablement comme première témoin de son frère Julien en 1915. Marchande de vins au 19 en 1919, elle assis
+2 CONC te aux noces de sa fille Yvonne avec Eugène pour témoin. En 1931, on croit lire à nouveau « plumassière ». Le mot est très net sur son acte de décès, qui nomme ses deux époux. Elle meurt au 29 de la même rue le 25 octobre 193
+2 CONC 2 à 8 h 30. Yvonne donne ce numéro en 1936.
 1 SOUR @SJVR38@
 1 SOUR @SJVR47@
 1 SOUR @SJVR39@
@@ -97695,6 +97886,9 @@
 1 SOUR @SJMO10@
 1 SOUR @SJMO12@
 1 SOUR @SJMO13@
+1 SOUR @SPECN3@
+1 SOUR @SPECN4@
+1 SOUR @SPECN5@
 0 @I974983@ INDI
 1 NAME Eugène /BEAUCHET/
 2 GIVN Eugène
@@ -98202,6 +98396,38 @@
 1 SOUR @SGCE8@
 1 SOUR @SGCE9@
 1 SOUR @SAPC1@
+0 @I975210@ INDI
+1 NAME Jean Baptiste /PARENT/
+2 GIVN Jean Baptiste
+2 SURN PARENT
+1 SEX M
+1 DEAT
+2 DATE BEF 15 DEC 1913
+2 SOUR @SPECN1@
+1 FAMS @F975210@
+1 NOTE Père d’Anne selon son acte de décès. Le 15 décembre 1913, les fils d’Anne indiquent que les deux époux sont décédés.
+1 SOUR @SPECN1@
+0 @I975211@ INDI
+1 NAME Marie /BERNARD/
+2 GIVN Marie
+2 SURN BERNARD
+1 SEX F
+1 DEAT
+2 DATE BEF 15 DEC 1913
+2 SOUR @SPECN1@
+1 FAMS @F975210@
+1 NOTE Mère d’Anne selon son acte de décès. Le 15 décembre 1913, les fils d’Anne indiquent que les deux époux sont décédés.
+1 SOUR @SPECN1@
+0 @I975212@ INDI
+1 RESN privacy
+1 NAME Joseph /BATTLOGG/
+2 GIVN Joseph
+2 SURN BATTLOGG
+1 SEX M
+1 FAMS @F975211@
+1 NOTE Le décès de Joséphine à Paris en 1900 nomme son père. Le XIᵉ recopie cet acte du XIIᵉ. Filiation à vérifier à Belfort.
+1 SOUR @SPECN7@
+1 SOUR @SPECN8@
 0 @I975010@ INDI
 1 NAME Édouard Joseph /MOREL/
 2 GIVN Édouard Joseph
@@ -98227,7 +98453,7 @@
 1 FAMC @F975006@
 1 FAMS @F975005@
 1 NOTE À son mariage, il habite comme Marie Antoinette au 16 passage Ménilmontant. Il meurt à dix heures au 21, où vivait sa mère en 1888. Le remariage de sa veuve donne le 25 septembre 1906. La table et la déclaration du 26 novembre sign
-2 CONC ée par deux beaux-frères établissent le 25 novembre. L’épouse, les parents, Belfort et les âges concordent.
+2 CONC ée par deux beaux-frères établissent le 25 novembre. L’épouse, les parents, Belfort et les âges concordent. En août 1889, il signe la naissance puis le décès de sa fille Marcelle avec l’imprimeur Auguste Moulin.
 1 SOUR @SJMO1@
 1 SOUR @SJMO2@
 1 SOUR @SJMO3@
@@ -98239,6 +98465,7 @@
 1 SOUR @SJMO8@
 1 SOUR @SJMO9@
 1 SOUR @SJMO10@
+1 SOUR @SPECN5@
 0 @I975011@ INDI
 1 RESN privacy
 1 NAME Jean Baptiste Édouard /MOREL/
@@ -98250,21 +98477,47 @@
 2 PLAC Lens (Pas-de-Calais)
 2 SOUR @SJMO1@
 1 FAMS @F975006@
-1 NOTE À Lens en décembre 1888, il consent au mariage de son fils devant notaire. Il est encore en vie selon le décès du fils en 1906.
+1 NOTE À Lens en décembre 1888, il consent au mariage de son fils devant notaire. Il est encore en vie selon le décès du fils en 1906. Les deux actes parisiens relatifs au décès de Joséphine en 1900 donnent Jean Baptiste Edmond. Édouar
+2 CONC d est retenu d’après le mariage et le décès de leur fils. À Belfort, le relevé de la table des mariages donne aussi Édouard au 12 mai 1859. L’acte reste à lire.
 1 SOUR @SJMO1@
 1 SOUR @SJMO5@
+1 SOUR @SPECN7@
+1 SOUR @SPECN8@
+1 SOUR @SPECN11@
 0 @I975012@ INDI
 1 NAME Joséphine /BATTLOGG/
 2 GIVN Joséphine
 2 SURN BATTLOGG
 1 SEX F
+1 BIRT
+2 DATE ABT 1840
+2 PLAC Belfort
+2 SOUR @SPECN7@
+2 NOTE Année estimée d’après les 60 ans déclarés au décès. Identité à confirmer à Belfort.
 1 DEAT
-2 DATE BEF 26 NOV 1906
-2 SOUR @SJMO5@
+2 DATE 8 FEB 1900
+2 PLAC Paris 12ᵉ
+2 SOUR @SPECN7@
+2 SOUR @SPECN8@
+2 SOUR @SPECN9@
+2 NOTE Acte du 9 février, transcrit le 26 mai dans le 11ᵉ. Rapprochement très probable malgré la variante Edmond pour Édouard.
+1 OCCU Journalière
+2 DATE 8 FEB 1900
+2 PLAC Paris 12ᵉ
+2 SOUR @SPECN7@
+1 FAMC @F975211@
+2 STAT challenged
 1 FAMS @F975006@
-1 NOTE Elle demeure au 21 passage Ménilmontant et assiste aux noces de son fils en 1888. Déjà décédée en novembre 1906. Graphie du patronyme à contrôler à Belfort.
+1 NOTE Le relevé des mariages de Belfort donne le 12 mai 1859 pour son union avec Jean Baptiste Édouard Morel. Elle demeure au 21 passage Ménilmontant et assiste aux noces de son fils en 1888. En 1900, elle habite au 18 du même passage. Ell
+2 CONC e meurt le 8 février à 23 h au 184 rue du Faubourg-Saint-Antoine. L’acte du 9 la dit née à Belfort, âgée de 60 ans et fille de Joseph. Les déclarants ignorent le nom de sa mère. Le dernier prénom du mari se lit Edmond au lie
+2 CONC u d’Édouard. Le patronyme rare, les deux premiers prénoms du mari, Belfort et le passage Ménilmontant rendent le rapprochement très probable. Le XIᵉ transcrit le décès le 26 mai. Vérifier la filiation et la graphie du nom à B
+2 CONC elfort.
 1 SOUR @SJMO1@
 1 SOUR @SJMO5@
+1 SOUR @SPECN7@
+1 SOUR @SPECN8@
+1 SOUR @SPECN9@
+1 SOUR @SPECN11@
 0 @I975013@ INDI
 1 NAME Marcelle /MOREL/
 2 GIVN Marcelle
@@ -98274,11 +98527,19 @@
 2 DATE 21 AUG 1889
 2 PLAC Paris 11ᵉ
 2 SOUR @SJMO6@
+1 DEAT
+2 DATE 27 AUG 1889
+2 PLAC Paris 11ᵉ
+2 SOUR @SPECN5@
+2 SOUR @SPECN6@
 1 FAMC @F975005@
-1 NOTE Née au 25 passage Ménilmontant, fille de Marie Antoinette Jouve et d’Édouard Joseph Morel. Écarter la Marcelle née le 19 mai dans le même arrondissement, fille de Marie Morel.
+1 NOTE Née au 25 passage Ménilmontant, fille de Marie Antoinette Jouve et d’Édouard Joseph Morel. Écarter la Marcelle née le 19 mai dans le même arrondissement, fille de Marie Morel. Marcelle meurt le 27 août 1889 à 20 h au domicile d
+2 CONC e ses parents, à six jours. Le 28, son père et Auguste Moulin, imprimeur au 84 rue de la Roquette, signent comme ils l’avaient fait le 23 pour sa naissance.
 1 SOUR @SJMO6@
 1 SOUR @SJMO1@
 1 SOUR @SJMO11@
+1 SOUR @SPECN5@
+1 SOUR @SPECN6@
 0 @I975014@ INDI
 1 NAME Marcel /MOREL/
 2 GIVN Marcel
@@ -98343,13 +98604,14 @@
 1 FAMC @F975005@
 1 FAMS @F975007@
 1 FAMS @F975008@
-1 NOTE Née au 18 passage Ménilmontant. En 1919 elle vit avec sa mère au 19 rue Mélingue. Le divorce de 1932 figure en marge. En 1936 elle habite au 29 de la même rue et ses parents sont morts. Le décès à Avallon est inscrit en marge d
-2 CONC e la naissance. Le fichier des décès confirme le 15 août 1989 et donne le numéro 160.
+1 NOTE Née au 18 passage Ménilmontant. En 1919 elle vit avec sa mère au 19 rue Mélingue. Le divorce de 1932 figure en marge. En 1936 elle habite au 29 de la même rue, où sa mère est morte en 1932. Le décès à Avallon est inscrit en mar
+2 CONC ge de la naissance. Le fichier des décès confirme le 15 août 1989 et donne le numéro 160.
 1 SOUR @SJMO10@
 1 SOUR @SJMO12@
 1 SOUR @SJMO13@
 1 SOUR @SJMO1@
 1 SOUR @SJMO15@
+1 SOUR @SPECN3@
 0 @I975018@ INDI
 1 NAME Félix /FRELUPT/
 2 GIVN Félix
@@ -107184,6 +107446,9 @@
 1 CHIL @I969479@
 1 CHIL @I969480@
 1 CHIL @I969481@
+1 CHIL @I975112@
+1 CHIL @I975110@
+1 CHIL @I975111@
 1 MARR
 2 DATE 9 OCT 1820
 2 PLAC Gengenbach, Bade, Allemagne
@@ -112505,6 +112770,19 @@
 1 CHIL @I975010@
 1 SOUR @SJMO1@
 1 SOUR @SJMO5@
+1 SOUR @SPECN7@
+1 SOUR @SPECN8@
+1 SOUR @SPECN11@
+0 @F975210@ FAM
+1 HUSB @I975210@
+1 WIFE @I975211@
+1 CHIL @I974908@
+1 SOUR @SPECN1@
+0 @F975211@ FAM
+1 HUSB @I975212@
+1 CHIL @I975012@
+1 SOUR @SPECN7@
+1 SOUR @SPECN8@
 0 @F975007@ FAM
 1 HUSB @I975018@
 1 WIFE @I975017@
@@ -118769,11 +119047,11 @@
 1 CHIL @I940039@
 1 CHIL @I940017@
 1 CHIL @I940040@
+1 CHIL @I716@
 1 CHIL @I940041@
 1 CHIL @I940042@
 1 CHIL @I940043@
 1 CHIL @I940044@
-1 CHIL @I716@
 1 MARR
 2 DATE 26 FEB 1692
 2 PLAC Heimsbrunn, Haut-Rhin, France
@@ -118794,6 +119072,7 @@
 1 SOUR @SRM28@
 1 SOUR @SRM29@
 1 SOUR @SRM30@
+1 SOUR @SHBRP81@
 0 @F717@ FAM
 1 HUSB @I1434@
 1 WIFE @I1435@
@@ -120411,11 +120690,19 @@
 0 @F1432@ FAM
 1 HUSB @I2864@
 1 WIFE @I2865@
+1 CHIL @I940045@
+1 CHIL @I940046@
 1 CHIL @I1432@
+1 CHIL @I940047@
+1 CHIL @I940048@
+1 CHIL @I940049@
 1 SOUR @SRM14@
 1 SOUR @SRM16@
 1 SOUR @SRM17@
 1 SOUR @SRM18@
+1 SOUR @SHBRP49@
+1 SOUR @SHBRP51@
+1 SOUR @SHBRP54@
 0 @F1433@ FAM
 1 HUSB @I2866@
 1 CHIL @I1433@
@@ -125459,7 +125746,7 @@
 1 TITL AD Moselle • Téterchen, suite du baptême d’Anne Marie Leidinger, signature de Peter, en haut à gauche · 9 NUM /670ED1E5, vue 53
 1 NOTE https://www.archives57.com/ark:/23948/1164669.1828720/dao/0/53
 0 @SRM16@ SOUR
-1 TITL Archives d’Alsace, Colmar • Heimsbrunn, paroisse Saint-Amarin, EDEPOT/141/RP/1, vue 50, p. 96, baptême de Nicolaus Rimelin en 1667. Consultation du 24 décembre 2026
+1 TITL Archives d’Alsace, Colmar • Heimsbrunn, paroisse Saint-Amarin, EDEPOT/141/RP/1, vue 50, p. 96–97, baptême de Nicolaus Rimelin, probablement le 5 octobre 1666. Relecture du 2 janvier 2027
 1 NOTE https://archives68.alsace.eu/ark:/46858/053lwc6hb721/1dfacbe1-abb8-49e2-8e0d-151886a8e34c
 0 @SRM17@ SOUR
 1 TITL Archives d’Alsace, Colmar • Heimsbrunn, paroisse Saint-Amarin, EDEPOT/141/RP/1, vue 52, p. 101, baptêmes de Maria Meyerin et de Joannes Theobaldus Rimelin en 1671. Consultation du 24 décembre 2026
@@ -136888,7 +137175,7 @@
 1 TITL Staatsarchiv Freiburg • L 10 n° 1625, Gengenbach, Franziska Wüßler, naissance le 27 et baptême le 28 février 1832, n° 26, p. 7 à droite
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482257-67
 0 @SSWN6@ SOUR
-1 TITL Staatsarchiv Freiburg • L 10 n° 1625, Gengenbach, table des naissances de 1832, Wüßler Franziska, p. 7, dernière colonne
+1 TITL Staatsarchiv Freiburg • L 10 n° 1625, Gengenbach, table des naissances de 1832, Wüßler Franziska, p. 7, dernière colonne, et Suhm Michael, p. 31
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482257-87
 0 @SSWN7@ SOUR
 1 TITL Staatsarchiv Freiburg • L 10 n° 1625, Gengenbach, naissance et baptême de M. Anna Wüßler le 8 avril 1833, n° 34, p. 12 à gauche
@@ -149704,7 +149991,7 @@
 1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1624, 1827, p. 30–31, n° 111, Bernhard Suhm, deux côtés de la double page
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482256-512
 0 @SSFA10@ SOUR
-1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1624, table de 1827, Bernhard Suhm, renvoi à la page 30
+1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1624, table de 1827, Bernhard Suhm, p. 30, et Martin Suhm, p. 42
 1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482256-523
 0 @SSFA11@ SOUR
 1 TITL Staatsarchiv Freiburg • Gengenbach, L 10 n° 1624, 1829, p. 29 en bas à droite, n° 146, Valentin Suhm et sa marraine Magdalena Faißt
@@ -151454,4 +151741,80 @@
 0 @SLMF75F@ SOUR
 1 TITL Bibliothèques de Metz • P REV 16, Metzer freies Journal, 5 octobre 1938, vue 6, col. 1 à 4 en bas · Die Arbeiter-Kolonie Cuvelette, photographies du Belle-Vue, de l’école et de la mine Reumaux
 1 NOTE https://rgw.atolcd.com/swift/v1/sillon_container_prod/entrepot/B574636101_P_REV_16_19381005_0006.jpg
+0 @SHBRP49@ SOUR
+1 TITL Archives d’Alsace, Colmar • Heimsbrunn, paroisse Saint-Amarin, EDEPOT/141/RP/1, vue 49, p. 94–95, baptêmes de Catharina Rimelin en octobre 1663 et de Maria le 7 octobre 1664. Consultation du 2 janvier 2027
+1 NOTE https://archives68.alsace.eu/ark:/46858/053lwc6hb721/6f6c4ef0-534c-4e7a-be62-246f3cd86796
+0 @SHBRP51@ SOUR
+1 TITL Archives d’Alsace, Colmar • Heimsbrunn, paroisse Saint-Amarin, EDEPOT/141/RP/1, vue 51, p. 99, baptême d’Anna Rimelin en mai 1669. Consultation du 2 janvier 2027
+1 NOTE https://archives68.alsace.eu/ark:/46858/053lwc6hb721/dd19de58-a7f5-44da-a49a-909f8f5d9d0b
+0 @SHBRP54@ SOUR
+1 TITL Archives d’Alsace, Colmar • Heimsbrunn, paroisse Saint-Amarin, EDEPOT/141/RP/1, vue 54, p. 104, baptême de Jacobus Rimelin le 9 novembre 1673. Consultation du 2 janvier 2027
+1 NOTE https://archives68.alsace.eu/ark:/46858/053lwc6hb721/427bcc2e-0977-4e5f-955e-118144b67763
+0 @SHBRP109@ SOUR
+1 TITL Archives d’Alsace, Colmar • Heimsbrunn, paroisse Saint-Amarin, EDEPOT/141/RP/1, vue 109, p. 214, n° 16, décès d’une Catharina le 18 septembre 1664, identification probable. Consultation du 2 janvier 2027
+1 NOTE https://archives68.alsace.eu/ark:/46858/053lwc6hb721/d21be070-8bc9-4b8c-ad11-98af0d288948
+0 @SHBRP110@ SOUR
+1 TITL Archives d’Alsace, Colmar • Heimsbrunn, paroisse Saint-Amarin, EDEPOT/141/RP/1, vue 110, p. 217, début des « Mortui tempore belli » pour 1675. Consultation du 2 janvier 2027
+1 NOTE https://archives68.alsace.eu/ark:/46858/053lwc6hb721/4de79744-4d6d-4b0a-938e-6b355519b500
+0 @SHBRP111@ SOUR
+1 TITL Archives d’Alsace, Colmar • Heimsbrunn, paroisse Saint-Amarin, EDEPOT/141/RP/1, vue 111, p. 218, décès en avril d’un Joannes Theobaldus de quatre ans, identification probable. Consultation du 2 janvier 2027
+1 NOTE https://archives68.alsace.eu/ark:/46858/053lwc6hb721/7f2006ff-a45e-43dc-b42d-034f177a98bc
+0 @SHBRP81@ SOUR
+1 TITL Archives d’Alsace, Colmar • Heimsbrunn, paroisse Saint-Amarin, EDEPOT/141/RP/1, vue 81, p. 158–159, confirmations de 1679, Nicolaus et Hans, sans filiation. Consultation du 2 janvier 2027
+1 NOTE https://archives68.alsace.eu/ark:/46858/053lwc6hb721/8ee968db-3cd2-47a9-9b35-9b197866325d
+0 @SHBRP82@ SOUR
+1 TITL Archives d’Alsace, Colmar • Heimsbrunn, paroisse Saint-Amarin, EDEPOT/141/RP/1, vue 82, p. 160–161, confirmations du 13 septembre 1679, un Jacobus dit Junior. Consultation du 2 janvier 2027
+1 NOTE https://archives68.alsace.eu/ark:/46858/053lwc6hb721/b371c04e-a558-4885-a9a0-9ae91e7fb07f
+0 @SHBRP112@ SOUR
+1 TITL Archives d’Alsace, Colmar • Heimsbrunn, paroisse Saint-Amarin, EDEPOT/141/RP/1, vue 112, p. 220, décès d’un Jacobus le 17 octobre 1681, sans filiation. Consultation du 2 janvier 2027
+1 NOTE https://archives68.alsace.eu/ark:/46858/053lwc6hb721/a7cfa354-29e5-4973-9104-ac93bf643b04
+0 @SSFT98@ SOUR
+1 TITL Tiroler Landesarchiv • Umhausen, MF 0793-5, vue 98, à droite, premier baptême de septembre 1663. Erhardus, fils de Jacob Mang et de Catharina Perger
+1 NOTE https://matriken.tirol.gv.at/view/699469
+0 @SGBSU1@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1625, Gengenbach, naissance et baptême de Wilhelm Suhm, 31 mai 1830, n° 88, p. 24 à gauche, vue 21
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482257-21
+0 @SGBSU2@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1625, Gengenbach, table des naissances de 1830, Suhm Wilhelm, renvoi à la p. 24, vue 6
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482257-6
+0 @SGBSU3@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1625, Gengenbach, naissance de Michael Suhm le 22 septembre 1832, baptême le 23, n° 123, p. 31 à droite, vue 79
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482257-79
+0 @SGBSU4@ SOUR
+1 TITL Staatsarchiv Freiburg • L 10 n° 1624, Gengenbach, naissance et baptême de Martin Suhm, 7 novembre 1827, n° 157, p. 42 à gauche, vue 519
+1 NOTE https://www.landesarchiv-bw.de/plink/?f=5-482256-519
+0 @SPECN1@ SOUR
+1 TITL Archives de Paris • XIᵉ, 11D 246, vue 20, troisième acte à gauche, n° 3968. Anne Parent, veuve Jouve, morte le 14 décembre 1913. Ses deux fils signent le 15.
+1 NOTE https://archives.paris.fr/_recherche-images/show/414584/image/291705/19/full/full/0/default.jpg
+0 @SPECN2@ SOUR
+1 TITL Archives de Paris • XIᵉ, V11E 276, table des décès de 1913 à 1922, vue 18, en bas à gauche. Anne Parent, 15 décembre 1913, date de la déclaration.
+1 NOTE https://archives.paris.fr/_recherche-images/show/88522/image/83057/17/full/full/0/default.jpg
+0 @SPECN3@ SOUR
+1 TITL Archives de Paris • XIXᵉ, 19D 261, vue 28, en bas à gauche, n° 2810. Marie Antoinette Jouve, veuve Morel, épouse Beauchet, morte le 25 octobre 1932, acte du 26.
+1 NOTE https://archives.paris.fr/_recherche-images/show/420587/image/297708/27/full/full/0/default.jpg
+0 @SPECN4@ SOUR
+1 TITL Archives de Paris • XIXᵉ, V11E 685, table des décès de 1923 à 1932, vue 12, feuillet 92. Marie Antoinette Jouve, 25 octobre 1932.
+1 NOTE https://archives.paris.fr/_recherche-images/show/96502/image/91037/11/full/full/0/default.jpg
+0 @SPECN5@ SOUR
+1 TITL Archives de Paris • XIᵉ, V4E 6676, vue 3 du lot 2813 à 3053, troisième acte à droite, n° 2835. Marcelle Morel, morte à six jours le 27 août 1889, acte du 28.
+1 NOTE https://archives.paris.fr/_recherche-images/show/390433/image/267554/2/full/full/0/default.jpg
+0 @SPECN6@ SOUR
+1 TITL Archives de Paris • XIᵉ, D1M9 873, table des décès de 1883 à 1892, vue 12, en bas à gauche. Marcelle Morel, 28 août 1889.
+1 NOTE https://archives.paris.fr/_recherche-images/show/10370/image/10300/11/full/full/0/default.jpg
+0 @SPECN7@ SOUR
+1 TITL Archives de Paris • XIIᵉ, V4E 9445, vue 1 du lot 599 à 819, deuxième acte à gauche, n° 600. Joséphine Battlogg, épouse Morel, décédée le 8 février 1900 à 23 h, acte du 9.
+1 NOTE https://archives.paris.fr/_recherche-images/show/404905/image/282026/0/full/full/0/default.jpg
+0 @SPECN8@ SOUR
+1 TITL Archives de Paris • XIᵉ, V4E 9285, vue 1 du lot 2119 à 2331, troisième acte à droite, n° 2121. Transcription du 26 mai 1900 du décès de Joséphine Battlogg survenu le 8 février dans le XIIᵉ.
+1 NOTE https://archives.paris.fr/_recherche-images/show/404060/image/281181/0/full/full/0/default.jpg
+0 @SPECN9@ SOUR
+1 TITL Archives de Paris • XIᵉ, D1M9 925, table des décès de 1893 à 1902, vue 9 à gauche, Joséphine Battlogg, renvoi à la transcription de mai 1900.
+1 NOTE https://archives.paris.fr/_recherche-images/show/10791/image/10721/8/full/full/0/default.jpg
+0 @SPECN10@ SOUR
+1 TITL Filae • État civil du Cantal, naissance d’Anne Parent, 1839. Recherche à Saint-Amandin avec les noms des deux parents, détails masqués
+1 NOTE https://www.filae.com/search?ln=Parent&fn=Anne&sy=1839&ey=1839&yf=5&lon=2.69469&lat=45.34293&gid=2981842&fc=PPL&di=3028791&ri=11071625&pn=Saint-Amandin%2C+Cantal%2C+Auvergne-Rh%C3%B4ne-Alpes%2C+France&pf=1&fln=Parent&ffn=Jean+Baptiste&m
+2 CONC ln=Bernard&mfn=Marie
+0 @SPECN11@ SOUR
+1 TITL Association LISA • AD90, 1E010, Belfort, tables décennales des mariages, relevé 741477. Joséphine Battlogg et « Jean Baptistze Edouard Morel », 12 mai 1859. Acte à contrôler.
+1 NOTE https://www.lisa90.org/affichage_acte/aff_acte.php?numA=741477&ordr=4&arch=110&from=lisa
 0 TRLR
